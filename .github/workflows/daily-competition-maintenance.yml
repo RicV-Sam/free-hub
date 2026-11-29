@@ -58,15 +58,18 @@ jobs:
           archive_count_before="$(node -e 'const fs=require("fs");const path="data/archive/competitions-expired.json";const rows=fs.existsSync(path)?JSON.parse(fs.readFileSync(path,"utf8")):[];process.stdout.write(String(rows.length));')"
           echo "archive_count_before=${archive_count_before}" >> "$GITHUB_OUTPUT"
 
+      - name: Create maintenance report directory
+        run: mkdir -p "$RUNNER_TEMP/freehub-maintenance"
+
       - name: Run maintenance and regeneration
         shell: bash
         run: |
           set -euo pipefail
-          node scripts/competition-maintenance.js --archive-expired | tee maintenance-report.txt
-          node scripts/generate-pages.js | tee generate-pages-report.txt
+          node scripts/competition-maintenance.js --archive-expired | tee "$RUNNER_TEMP/freehub-maintenance/maintenance-report.txt"
+          node scripts/generate-pages.js | tee "$RUNNER_TEMP/freehub-maintenance/generate-pages-report.txt"
 
       - name: Validate maintenance state
-        run: node scripts/validate-maintenance-state.js > maintenance-summary.json
+        run: node scripts/validate-maintenance-state.js > "$RUNNER_TEMP/freehub-maintenance/maintenance-summary.json"
 
       - name: Collect diff summary
         id: diff
@@ -75,9 +78,9 @@ jobs:
           {
             git diff --name-only
             git ls-files --others --exclude-standard
-          } | sort -u > changed-files.txt
+          } | sort -u > "$RUNNER_TEMP/freehub-maintenance/changed-files.txt"
 
-          if [ -s changed-files.txt ]; then
+          if [ -s "$RUNNER_TEMP/freehub-maintenance/changed-files.txt" ]; then
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
           else
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
@@ -93,11 +96,12 @@ jobs:
           node <<'NODE'
           const fs = require("fs");
 
-          const report = JSON.parse(fs.readFileSync("maintenance-summary.json", "utf8"));
+          const path = require("node:path");
+          const reportDir = path.join(process.env.RUNNER_TEMP, "freehub-maintenance");
+          const report = JSON.parse(fs.readFileSync(path.join(reportDir, "maintenance-summary.json"), "utf8"));
           const summary = report.summary;
-          const changedFiles = fs.existsSync("changed-files.txt")
-            ? fs.readFileSync("changed-files.txt", "utf8").split(/\r?\n/).filter(Boolean)
-            : [];
+          const changedFiles = fs.readFileSync(path.join(reportDir, "changed-files.txt"), "utf8")
+            .split(/\r?\n/).filter(Boolean);
           const archiveCountBefore = Number(process.env.ARCHIVE_COUNT_BEFORE || "0");
           const archiveCountAfter = Number(summary.archivedCompetitionCount || 0);
           const newlyArchived = Math.max(0, archiveCountAfter - archiveCountBefore);
@@ -129,6 +133,15 @@ jobs:
           fs.appendFileSync(process.env.GITHUB_OUTPUT, `out_changed=${outChanged ? "true" : "false"}\n`);
           fs.appendFileSync(process.env.GITHUB_OUTPUT, `archive_file_changed=${archiveFileChanged ? "true" : "false"}\n`);
           NODE
+
+      - name: Save maintenance reports
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: maintenance-reports-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/freehub-maintenance/
+          retention-days: 14
+          if-no-files-found: ignore
 
       - name: Commit maintenance changes
         if: steps.diff.outputs.has_changes == 'true'
