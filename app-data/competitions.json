@@ -1,56 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-11-28",
-  "count": 108,
+  "asOfDate": "2026-11-29",
+  "count": 106,
   "competitions": [
-    {
-      "id": "dhlamini-junction-turns-two-2026",
-      "title": "Dhlamini Junction: R1,000 shopping vouchers and trolley dashes",
-      "brand": "Dhlamini Junction",
-      "summary": "Three R1,000 shopping vouchers per weekly draw. Two Black Friday winners in Soweto each get a trolley dash capped at R2,500.",
-      "imageUrl": "https://freehub.co.za/assets/listings/dhlamini-junction-turns-two-2026.webp",
-      "closingDate": "2026-11-28",
-      "category": "Vouchers",
-      "prizeName": "Three R1,000 shopping vouchers per weekly draw. Two Black Friday winners in Soweto each get a trolley dash capped at R2,500.",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Shopping centre entry stand",
-      "eligibility": "Aged 18+ with valid South African ID, passport or permit. Promoter, store and agency staff and their immediate families are excluded.",
-      "entrySteps": [
-        "Spend a combined R200 across two different participating Dhlamini Junction stores. Take both original slips to the competition stand on a participating Friday or Saturday and complete one entry slip.",
-        "For the trolley dash, enter the separate box on Friday 27 November from 10:00 to 16:15 and be there for the 16:30 draw. Final weekly entries close at 13:30 on Saturday 28 November."
-      ],
-      "officialUrl": "https://dhlaminijunction.co.za/wp-content/uploads/2026/11/Dhlamini_Junction_Turns_2_Competition_Ts_and_Cs.pdf",
-      "termsUrl": "https://dhlaminijunction.co.za/wp-content/uploads/2026/11/Dhlamini_Junction_Turns_2_Competition_Ts_and_Cs.pdf",
-      "lastChecked": "2026-11-22",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "milo-checkers-summer-2026",
-      "title": "Win a cooler or shopping voucher with MILO at Checkers",
-      "brand": "Nestlé MILO / Checkers",
-      "summary": "Win a cooler or shopping voucher with MILO at Checkers. In-store MILO purchase and Xtra Savings card required. Closes 2026-11-28.",
-      "imageUrl": "https://freehub.co.za/assets/listings/milo-checkers-summer-2026.webp",
-      "closingDate": "2026-11-28",
-      "category": "Vouchers",
-      "prizeName": "A cooler or R1,000 shopping voucher",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "SA legal residents/citizens aged 18+, with the required valid identification. See the full restrictions below.",
-      "entrySteps": [
-        "Buy qualifying MILO in a Checkers store and swipe your Xtra Savings card. Qualifying purchases enter automatically; retain the receipt.",
-        "Qualifying in-store MILO purchase and Xtra Savings card required."
-      ],
-      "officialUrl": "https://www.nestle-esar.com/nestle-milo-x-checkers-summer-promotion-2026",
-      "termsUrl": "https://www.nestle-esar.com/nestle-milo-x-checkers-summer-promotion-2026",
-      "lastChecked": "2026-10-08",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "boxer-glen-tea-b-rewards-2026",
       "title": "Boxer and Glen Tea: win R1,100 in B Rewards",
@@ -1330,7 +1282,7 @@
       "termsUrl": "https://hello.virginactive.co.za/support/solutions/articles/201000133030-terms-and-conditions-the-ultimate-getaway-competition",
       "lastChecked": "2026-10-30",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "equisweet-summer-competition-2026",
@@ -1355,7 +1307,7 @@
       "termsUrl": "https://www.hulettssugar.co.za/competition-rules/equisweet-summer-competition-rules/",
       "lastChecked": "2026-11-04",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "penguin-lottie-brooks-christmas-2026",
@@ -1381,7 +1333,7 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-lottie-brookss-twelve-disasters-of-christmas-competition/",
       "lastChecked": "2026-11-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "spar-win-your-shopping-free-2026",
@@ -1406,7 +1358,7 @@
       "termsUrl": "https://www.spar.co.za/SPARFreeShopping",
       "lastChecked": "2026-11-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "imana-spar-mountain-view-potjie-dash-2026",
