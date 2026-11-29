@@ -57,7 +57,9 @@ test("voucher cards keep responsive artwork after the live feed loads", async ({
 });
 
 test("expired recommendations expose useful links and clear the shortlist heading", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2026-10-22T10:00:00Z"));
+  const dates = require("../../data/editorial-picks.json").map(pick => pick.reviewDueAt);
+  const afterReview = new Date(dates.sort().at(-1) + "T22:00:01Z");
+  await page.clock.setFixedTime(afterReview);
   await page.goto("/");
   await expect(page.locator("[data-editorial-pick]")).toHaveCount(0);
   await expect(page.locator("[data-editorial-heading]")).toHaveText("Keep exploring Freehub");

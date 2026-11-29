@@ -83,3 +83,43 @@ test("sitemap expectations follow tag thresholds and active competition videos",
     assert.equal(inventorySitemapCount(shared.getPublishedActiveCompetitions([base, { ...base, publicationStatus: "held" }]), aliases), 0);
   } finally { shared.setReferenceDate(); }
 });
+
+test("a reviewed archive removal still requires an exact permanent HTTP result and an unlinked, disclosed page", () => {
+  const { isConfirmedArchiveRemoval, validateArchiveSourceDisclosure } = require("../../scripts/validate-competition-links.js");
+  const url = "https://example.org/campaign?x=1&y=2";
+  const result = { url, finalUrl: url, lifecycle: "expired-archive", level: "warning", httpStatus: 404 };
+  assert.ok(isConfirmedArchiveRemoval(result));
+  assert.ok(isConfirmedArchiveRemoval({ ...result, httpStatus: 410 }));
+  for (const httpStatus of [200, 403, 429, 500, null]) assert.equal(isConfirmedArchiveRemoval({ ...result, httpStatus }), false);
+  assert.equal(isConfirmedArchiveRemoval({ ...result, lifecycle: "active" }), false);
+  assert.equal(isConfirmedArchiveRemoval({ ...result, finalUrl: "https://example.org/error" }), false);
+  const review = { reviewedAt: "2026-01-01", evidence: "The original source returned 404.", unavailableUrls: [url] };
+  const html = "<p>FreeHub could not verify a working link to the original campaign rules on 1 Jan 2026.</p>";
+  assert.equal(validateArchiveSourceDisclosure(html, review), "");
+  assert.ok(validateArchiveSourceDisclosure(html, { ...review, evidence: "" }));
+  assert.ok(validateArchiveSourceDisclosure("<h1>Closed</h1>", review));
+  assert.ok(validateArchiveSourceDisclosure(html.replace("1 Jan", "2 Jan"), review));
+  assert.ok(validateArchiveSourceDisclosure(html + '<a href="https://example.org/campaign?x=1&amp;y=2#artwork">Source</a>', review));
+});
+
+test("live link probes share only exact results within a run and never overlap requests to one provider", async () => {
+  const { createRunUrlProbe } = require("../../scripts/validate-competition-links.js");
+  const calls = [];
+  let release;
+  const first = "https://example.org/rules?round=1";
+  const second = "https://www.example.org/rules?round=2";
+  const other = "https://other.example/rules";
+  const probe = createRunUrlProbe(async url => {
+    calls.push(url);
+    if (url === first) await new Promise(resolve => { release = resolve; });
+    return url === second ? 429 : 403;
+  });
+  const outstanding = [probe(first), probe(first), probe(second), probe(other)];
+  await Promise.resolve();
+  assert.deepEqual(calls, [first, other]);
+  release();
+  assert.deepEqual(await Promise.all(outstanding), [403, 403, 429, 403]);
+  assert.deepEqual(calls, [first, other, second]);
+  const freshRun = createRunUrlProbe(async () => 404);
+  assert.equal(await freshRun(first), 404);
+});

@@ -1718,5 +1718,255 @@
     "verifiedAt": "2026-11-14",
     "expiresAt": "2026-11-21",
     "evidenceSummary": "The official terms confirm 750 Stars in a 12-month period for Gold, another 750 to retain it, and that the member must provide a birthday."
+  },
+  {
+    "recordId": "blind-designs-free-fabric-samples",
+    "field": "sourceUrl",
+    "hostname": "www.blinddesigns.co.za",
+    "url": "https://www.blinddesigns.co.za/view-blind-type/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official sample selector says up to five fabric pieces per delivery to a South African address, with free delivery. Its stale 2024 holiday notice is not treated as a current closure announcement."
+  },
+  {
+    "recordId": "table-mountain-cableway-birthday-ticket",
+    "field": "sourceUrl",
+    "hostname": "www.tablemountain.net",
+    "url": "https://www.tablemountain.net/plan-your-visit/specials",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official specials page read in the web reader: free ticket during the birthday month for South Africans with valid identification, collected at the ticket office or Visitor Information Centre; under18s need an adult. Paid Fast Track upgrade is separate. Direct HTTP200 capture contained only an app shell; the full web-reader content supplies this evidence."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "sourceUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official page confirms one free birthday-month visit for South Africans, onsite collection and proof of birthday. This is not a claim that a specific visit is booked or available."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "termsUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official page confirms one free birthday-month visit for South Africans, onsite collection and proof of birthday. This is not a claim that a specific visit is booked or available."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "sourceUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official club page describes emailed birthday vouchers valid30days after signup and a separate ID-based birthday-day option. It excludes VIP/Sky Dining and mentions newsletter participation; these routes are not merged into an unrestricted reward."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "termsUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official club page describes emailed birthday vouchers valid30days after signup and a separate ID-based birthday-day option. It excludes VIP/Sky Dining and mentions newsletter participation; these routes are not merged into an unrestricted reward."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "sourceUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/buy-tickets/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official ticket page describes birthday-month access with South African ID or African passport and separate under18 free access. Its FAQ supplies general visiting, tour and photography conditions."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "termsUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/frequently-asked-questions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official ticket page describes birthday-month access with South African ID or African passport and separate under18 free access. Its FAQ supplies general visiting, tour and photography conditions."
+  },
+  {
+    "recordId": "robben-island-museum-birthday-tour",
+    "field": "sourceUrl",
+    "hostname": "www.robben-island.org.za",
+    "url": "https://www.robben-island.org.za/frequently-asked-questions/",
+    "reason": "official_source_verified_despite_automated_access_block",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Exact official FAQ read through the web reader confirms valid-ID and actual-birthdate requirements and alternative dates if the birthdate tour is cancelled. Automated direct retrieval returned403; current booking availability was not tested."
+  },
+  {
+    "recordId": "city-sightseeing-young-explorers-birthday-tickets",
+    "field": "sourceUrl",
+    "hostname": "citysightseeing.co.za",
+    "url": "https://citysightseeing.co.za/en/cape-town/kidsclub-info",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official Young Explorers page describes birthday tickets for a member and friend aged4–17, registration at least two weeks before, validity from one week before to three weeks after, and guardian awareness of newsletter signup."
+  },
+  {
+    "recordId": "upcycles-free-birthday-bike-ride",
+    "field": "sourceUrl",
+    "hostname": "upcycles.co.za",
+    "url": "https://upcycles.co.za/rentals/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official rentals page says a one-hour free birthday ride with proof of birth date. Availability and provider rental conditions apply."
+  },
+  {
+    "recordId": "va-waterfront-pedal-boat-birthday-ride",
+    "field": "sourceUrl",
+    "hostname": "www.waterfront.co.za",
+    "url": "https://www.waterfront.co.za/articles/free-birthday-celebrations",
+    "reason": "official_source_verified_despite_automated_access_block",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Exact official Waterfront article read through the web reader describes a complimentary pedal-boat ride before noon on the birthday or birthday week, with valid ID, linking to the operator. Direct retrieval returned429. No ride or availability was reserved."
+  },
+  {
+    "recordId": "ster-kinekor-sk-club-birthday-ticket",
+    "field": "sourceUrl",
+    "hostname": "www.sterkinekor.com",
+    "url": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official SK Club rules describe a free birthday movie ticket valid30days, signed-in redemption and eligible2D/3D movies. Standard membership and booking restrictions still apply."
+  },
+  {
+    "recordId": "mugg-and-bean-birthday-cake",
+    "field": "sourceUrl",
+    "hostname": "www.muggandbean.co.za",
+    "url": "https://www.muggandbean.co.za/rewards/loyalty-app",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official loyalty page and terms confirm a birthday voucher for qualifying app members, two payment/receipt-scan uses in the preceding12months, and30day validity. Sit-down cake-slice and On The Move benefits differ."
+  },
+  {
+    "recordId": "mugg-and-bean-birthday-cake",
+    "field": "termsUrl",
+    "hostname": "www.muggandbean.co.za",
+    "url": "https://www.muggandbean.co.za/terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official loyalty page and terms confirm a birthday voucher for qualifying app members, two payment/receipt-scan uses in the preceding12months, and30day validity. Sit-down cake-slice and On The Move benefits differ."
+  },
+  {
+    "recordId": "ocean-basket-app-birthday-treat",
+    "field": "sourceUrl",
+    "hostname": "za.oceanbasket.com",
+    "url": "https://za.oceanbasket.com/app-terms-and-conditions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official app terms describe complimentary birthday items available from the birthday for30days in the rewards wallet, adult membership and app conditions. The exact item shown in the member wallet was not inspected."
+  },
+  {
+    "recordId": "ocean-basket-app-birthday-treat",
+    "field": "termsUrl",
+    "hostname": "za.oceanbasket.com",
+    "url": "https://za.oceanbasket.com/app-terms-and-conditions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official app terms describe complimentary birthday items available from the birthday for30days in the rewards wallet, adult membership and app conditions. The exact item shown in the member wallet was not inspected."
+  },
+  {
+    "recordId": "starbucks-gold-birthday-drink",
+    "field": "sourceUrl",
+    "hostname": "www.starbucks.co.za",
+    "url": "https://www.starbucks.co.za/rewards/ts-and-cs",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official Rewards terms say Gold requires750Stars within12months and another750to retain it; providing a birthday is necessary for a birthday reward. This remains a conditional loyalty benefit."
+  },
+  {
+    "recordId": "starbucks-gold-birthday-drink",
+    "field": "termsUrl",
+    "hostname": "www.starbucks.co.za",
+    "url": "https://www.starbucks.co.za/rewards/ts-and-cs",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official Rewards terms say Gold requires750Stars within12months and another750to retain it; providing a birthday is necessary for a birthday reward. This remains a conditional loyalty benefit."
+  },
+  {
+    "recordId": "norval-birthday-free-access",
+    "field": "sourceUrl",
+    "hostname": "www.norvalfoundation.org",
+    "url": "https://www.norvalfoundation.org/visitors-information/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official visitor-information page confirms free birthday-month entry and separate under18 admission. Ordinary parking after30minutes isR20 and is not described as free admission. No new nationality or document rule is inferred."
+  },
+  {
+    "recordId": "norval-birthday-free-access",
+    "field": "termsUrl",
+    "hostname": "www.norvalfoundation.org",
+    "url": "https://www.norvalfoundation.org/visitors-information/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official visitor-information page confirms free birthday-month entry and separate under18 admission. Ordinary parking after30minutes isR20 and is not described as free admission. No new nationality or document rule is inferred."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "sourceUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official birthday page describes one free standard birthday ticket per person per season, online prebooking, South African ID, birthday-month and season restrictions, excluded shows and separately charged rentals."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "termsUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official birthday page describes one free standard birthday ticket per person per season, online prebooking, South African ID, birthday-month and season restrictions, excluded shows and separately charged rentals."
+  },
+  {
+    "recordId": "freedom-adventure-park-birthday-pass",
+    "field": "sourceUrl",
+    "hostname": "freedomadventurepark.co.za",
+    "url": "https://freedomadventurepark.co.za/pricing/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official pricing page offers a free1hour birthday pass on the birthday with online booking. Park conditions require grip socks and age/guardian arrangements; socks and other optional purchases may cost extra."
+  },
+  {
+    "recordId": "freedom-adventure-park-birthday-pass",
+    "field": "termsUrl",
+    "hostname": "freedomadventurepark.co.za",
+    "url": "https://freedomadventurepark.co.za/park-terms-conditions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-11-29",
+    "expiresAt": "2026-12-06",
+    "evidenceSummary": "Official pricing page offers a free1hour birthday pass on the birthday with online booking. Park conditions require grip socks and age/guardian arrangements; socks and other optional purchases may cost extra."
   }
 ]

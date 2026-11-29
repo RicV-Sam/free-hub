@@ -92,7 +92,8 @@ function getCurrentContentBaseline() {
     // resource/under-review pages remain counted by the variable terms below.
     // Six verified competitions added on 22 November each have a detail page. Active exits are counted below.
     // 26 November adds 17 verified competition details. Both consolidated legacy paths remain as redirect pages.
-    generatedFileCount: resourceGuideCount * 2 + groceryPageCount + 548 + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // 29 November preparation: Cashbuild Qwa Qwa, Capitec SBSW26 survey and ATKV each add one verified detail page; active exits are counted below.
+    generatedFileCount: resourceGuideCount * 2 + groceryPageCount + 551 + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

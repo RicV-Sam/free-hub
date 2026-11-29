@@ -7,16 +7,19 @@ const registry = require('../../data/unverified-competitions.json');
 const leads = getPublicUnderReview(registry, { asOfDate: referenceDate });
 const illustratedLead = leads.find(row => row.image);
 const newCompetitions = require('../../data/competitions.json').filter(row => row.researchReference);
-test('new verified pages show their reviewed conditions and local artwork', async ({ page }) => {
+async function serveLocalArtwork(page) {
   await page.route('**/*', route => {
     const url = new URL(route.request().url());
     if (url.hostname === '127.0.0.1') return route.continue();
-    if (url.hostname === 'freehub.co.za' && route.request().resourceType() === 'image') {
+    if (url.origin === 'https://freehub.co.za' && url.pathname.startsWith('/assets/') && route.request().resourceType() === 'image') {
       const file = path.resolve(__dirname, '../..', `.${decodeURIComponent(url.pathname)}`);
       return fs.existsSync(file) ? route.fulfill({ path: file }) : route.abort();
     }
     return route.abort();
   });
+}
+test('new verified pages show their reviewed conditions and local artwork', async ({ page }) => {
+  await serveLocalArtwork(page);
   for (const row of newCompetitions) {
     await page.goto(`/competition/${row.id}/`);
     await expect(page.locator('h1')).toHaveCount(1);
@@ -24,14 +27,15 @@ test('new verified pages show their reviewed conditions and local artwork', asyn
     const picture = page.locator(`img[src*="discovery-2026-10-30"]`).first();
     await picture.scrollIntoViewIfNeeded();
     await expect(picture).toBeVisible();
-    expect(await picture.evaluate(img => img.complete && img.naturalWidth > 0)).toBe(true);
+    await picture.evaluate(img => img.decode());
+    expect(await picture.evaluate(img => img.naturalWidth)).toBeGreaterThan(0);
     if (row.imageReviewStatus === 'editorial-generated') await expect(page.getByText(/FreeHub editorial illustration/i).first()).toBeVisible();
   }
 });
 for (const width of [390, 1440]) {
   test(`under-review disclosure and artwork at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 960 });
-    await page.route('**/*', route => new URL(route.request().url()).hostname === '127.0.0.1' ? route.continue() : route.abort());
+    await serveLocalArtwork(page);
     const collection = await page.goto(PUBLIC_PATH);
     expect(collection.status()).toBe(200);
     if (!illustratedLead) {

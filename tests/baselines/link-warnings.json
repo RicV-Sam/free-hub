@@ -502,7 +502,7 @@
       "recordId": "free-resource:samples:coloplast-south-africa-samples",
       "field": "officialUrl",
       "reason": "manual_check_http_403",
-      "url": "https://products.coloplast.co.za/",
+      "url": "https://products.coloplast.co.za/webshop/requesting-samples/",
       "lifecycle": "active-manual-check"
     },
     {

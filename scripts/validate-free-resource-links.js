@@ -238,9 +238,10 @@ async function checkResource(resource) {
   }
 
   try {
-    const response = await fetchWithRetry(url, { method: "HEAD" });
+    // Some providers send oversized headers on HEAD while the public GET succeeds.
+    const response = await fetchWithTimeout(url, { method: "HEAD" }).catch(() => null);
 
-    if (isAcceptableStatus(response.status)) {
+    if (response && isAcceptableStatus(response.status)) {
       return { ok: true };
     }
 

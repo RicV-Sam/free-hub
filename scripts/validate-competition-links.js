@@ -1,6 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 const shared = require("../shared/page-data.js");
+const archiveSourceReviews = require("../data/archive/competition-source-reviews.json");
+const { parseHtml } = require("./lib/baseline-utils.js");
 const { applyCompetitionRetirements } = require("./lib/competition-retirements.js");
 const {
   compareWarningBaseline,
@@ -29,6 +31,13 @@ const manualRecheckDays = 30;
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 FreeHubValidator/1.0";
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact public campaign pages and full terms reviewed in the owner's Chrome
+  // on 29 November 2026; source-access denials remain errors without this review.
+  ["admyt-park-more-win-more-2026", "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES"],
+  ["onedayonly-november-wallet-credit-2026", "https://deals.onedayonly.co.za/client_customize/onedayonly_cee/competition_pages/4/"],
+  ["capitec-pay-canva-pro-november-2026", "https://www.capitecbank.co.za/personal/transact/capitec-pay/win-a-1-year-canva-pro-subscription/"],
+  ["capitec-sw26-survey-2026", "https://www.capitecbank.co.za/blog/events/2026/swiitchbeauty-and-capitec/"],
+  ["sorbet-turns-21-vouchers-2026", "https://www.instagram.com/reel/DdUHZv1nSoO/"],
   // Exact official Facebook entry posts and full promoter rules inspected on 25 October 2026.
   ["everest-wealth-holiday-2026", "https://www.facebook.com/reel/1629086925671821/"],
   ["first-choice-moms-got-the-power-2026", "https://www.facebook.com/FirstChoiceSA/videos/moms-dont-do-small-moves-they-do-power-moves-the-kind-nobody-sees-but-everybody-/2199509164780452/"],
@@ -468,7 +477,12 @@ async function validateCompetitionLinks(competition) {
     }
 
     const result = await fetchUrlField(competition, field, lifecycle);
-    linkResults.push(result);
+    const removed = staticResults.some(check => check.reason === "archive-page-ok" && check.unlinkedReviewedUrls?.includes(field.url));
+    if (removed && isConfirmedArchiveRemoval(result)) {
+      linkResults.push({ ...result, level: "removed", reason: "reviewed-unlinked-archive-source-gone" });
+    } else {
+      linkResults.push(result);
+    }
   }
 
   return [...linkResults, ...staticResults];
@@ -496,12 +510,33 @@ function collectUrlFields(competition) {
   return fields;
 }
 
+// One live probe per exact URL in this process. Serialise requests to the same
+// provider while retaining concurrency across different providers.
+function createRunUrlProbe(readUrl) {
+  const checked = new Map();
+  const pendingByHost = new Map();
+  return function probe(url) {
+    if (checked.has(url)) return checked.get(url);
+    const host = new URL(url).hostname.replace(/^www\./, "");
+    const previous = pendingByHost.get(host) || Promise.resolve();
+    const result = previous.then(() => readUrl(url));
+    pendingByHost.set(host, result.then(() => undefined, () => undefined));
+    checked.set(url, result);
+    return result;
+  };
+}
+
+const readPublicUrl = createRunUrlProbe(async url => {
+  const response = await fetchWithRetry(url);
+  const body = await response.text();
+  return { status: response.status, url: response.url, classification: classifyResult(response.status, response.url, body) };
+});
+
 async function fetchUrlField(competition, field, lifecycle) {
   const warningOnly = lifecycle !== "active";
 
   try {
-    const response = await fetchWithRetry(field.url);
-    const bodyText = await response.text().catch(() => "");
+    const response = await readPublicUrl(field.url);
     const inconclusiveReason = getCiNetworkInconclusiveReason(
       { status: response.status },
       allowCiNetworkInconclusive
@@ -521,7 +556,7 @@ async function fetchUrlField(competition, field, lifecycle) {
       };
     }
 
-    const classification = classifyResult(response.status, response.url, bodyText);
+    const classification = response.classification;
 
     return {
       id: competition.id,
@@ -715,6 +750,34 @@ function validateActiveOutPage(competition) {
     : [makeStaticResult(competition, "active", "out", `/out/${slug}/`, "ok", "out-page-ok")];
 }
 
+// Keep probing the original URL. Only a direct, permanent-gone response can
+// confirm a reviewed removal. Throttling, access denial and redirects still alert.
+function isConfirmedArchiveRemoval(result) {
+  return result.lifecycle === "expired-archive" && result.level === "warning" &&
+    [404, 410].includes(result.httpStatus) && result.finalUrl === result.url;
+}
+
+function validateArchiveSourceDisclosure(html, review) {
+  if (!isValidIsoDate(review.reviewedAt) || !review.evidence?.trim()) {
+    return "archive-source-removal-missing-review";
+  }
+  const disclosure = `FreeHub could not verify a working link to the original campaign rules on ${shared.formatDate(review.reviewedAt)}.`;
+  if (!html.includes(disclosure)) return "archive-source-removal-missing-disclosure";
+  const anchors = parseHtml(html).anchors;
+  const destination = href => {
+    try {
+      const url = new URL(href, "https://freehub.co.za/");
+      url.hash = "";
+      return url.href;
+    } catch {
+      return href;
+    }
+  };
+  const liveLinks = new Set(anchors.map(destination));
+  if (review.unavailableUrls.some(url => liveLinks.has(destination(url)))) return "archive-still-links-to-reviewed-unavailable-source";
+  return "";
+}
+
 function validateExpiredArchivePage(competition, lifecycle) {
   if (lifecycle !== "expired-archive") {
     return [];
@@ -749,9 +812,16 @@ function validateExpiredArchivePage(competition, lifecycle) {
     results.push(makeStaticResult(competition, lifecycle, "out", `/out/${slug}/`, "error", "expired-archive-has-out-page"));
   }
 
-  return results.length > 0
-    ? results
-    : [makeStaticResult(competition, lifecycle, "archive", `/competition/${slug}/`, "ok", "archive-page-ok")];
+  const recordedReview = archiveSourceReviews[competition.id];
+  const review = recordedReview?.reviewedAt <= shared.getReferenceDate() ? recordedReview : undefined;
+  if (review?.unavailableUrls?.length) {
+    const issue = validateArchiveSourceDisclosure(html, review);
+    if (issue) results.push(makeStaticResult(competition, lifecycle, "archive", `/competition/${slug}/`, "error", issue));
+  }
+  if (results.length) return results;
+  const page = makeStaticResult(competition, lifecycle, "archive", `/competition/${slug}/`, "ok", "archive-page-ok");
+  page.unlinkedReviewedUrls = review?.unavailableUrls || [];
+  return [page];
 }
 
 function validatePrivateGeneratedState(competition, sitemap, collectionFiles) {
@@ -860,6 +930,7 @@ function buildSummary(results, competitions) {
       ok: 0,
       warning: 0,
       inconclusive: 0,
+      removed: 0,
       error: 0,
       byReason: {},
       lifecycleCounts,
@@ -1032,6 +1103,7 @@ async function main() {
     failures,
     warnings,
     inconclusive,
+    confirmedArchiveRemovals: results.filter(result => result.level === "removed"),
     normalizedWarnings,
     warningComparison,
     manualOk: uniqueManualOkResults(manualOkResults).map((result) => ({
@@ -1045,6 +1117,9 @@ async function main() {
     console.log(JSON.stringify(output, null, 2));
   } else {
     printHumanReport(summary, failures, warnings, inconclusive, manualOkResults);
+    for (const result of output.confirmedArchiveRemovals) {
+      console.log(`Confirmed removed archive source (unlinked): ${result.id} | HTTP ${result.httpStatus} | ${result.url}`);
+    }
     if (warningComparison) {
       console.log("");
       console.log("=== Competition Warning Baseline ===");
@@ -1064,4 +1139,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { loadCompetitions };
+module.exports = { loadCompetitions, isConfirmedArchiveRemoval, validateArchiveSourceDisclosure, createRunUrlProbe };

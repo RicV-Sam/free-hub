@@ -46,5 +46,26 @@
       "https://www.penguinrandomhouse.co.za/tos/tscs-win-penguin-post-44-competition/"
     ],
     "evidence": "The entry page was previously confirmed redirecting to the publisher’s 404. Direct requests to the original page and exact terms are blocked. A searchable historical copy does not establish a usable replacement."
+  },
+  "ecr-takealot-30-boxes-black-friday-2026": {
+    "reviewedAt": "2026-11-28",
+    "unavailableUrls": [
+      "https://www.ecr.co.za/comps/win-a-share-of-r180-000-in-takealotcom-vouchers/"
+    ],
+    "evidence": "The original campaign URL returned a provider 404 on 28 November 2026. The historical campaign is identifiable in search, but no working campaign-specific replacement was located. The separate general terms remain available."
+  },
+  "outdoorphoto-wishlist-tenba-2026": {
+    "reviewedAt": "2026-11-28",
+    "unavailableUrls": [
+      "https://www.outdoorphoto.co.za/blogs/blog/outdoorphoto-wishlist-competition"
+    ],
+    "evidence": "The original campaign URL returned a provider 404 on 28 November 2026. The historical campaign is identifiable in search, but no working campaign-specific replacement was located. The separate general terms remain available."
+  },
+  "sorbet-turns-21-vouchers-2026": {
+    "reviewedAt": "2026-11-29",
+    "unavailableUrls": [],
+    "evidence": "The exact Sorbet general-terms URL loaded in owner-authorised Chrome with navigation HTTP200 on29November2026. Its accordion now ends at section31 and does not display the old birthday section36. No URL was declared removed and the historical campaign remains closed. The source URL stays linked as current general terms, with explicit public context.",
+    "contextUrl": "https://www.sorbet.co.za/terms-conditions/",
+    "contextLabel": "Current Sorbet general terms: this page no longer displays the old birthday competition section. Archived campaign details retain their 18 September review provenance."
   }
 }

@@ -119,21 +119,34 @@ test("delayed regeneration removes overdue picks at South African midnight", asy
   await expect(page.locator("[data-comparison-empty]")).toBeVisible();
 });
 
+// Exercise a date-only record rendered as active in this build, including dated CI builds.
+const dateOnlyDetail = require("../../app-data/browser-competitions.json").find(row =>
+  row.closingDate && !row.closingAt && !row.closingTimeLabel && row.image?.includes("/assets/")
+);
+const { formatDate } = require("../../shared/page-data.js");
+
 test("date-only detail stays open on closing day and becomes an archive on return", async ({ page }) => {
-  await page.clock.setFixedTime(new Date("2026-10-31T21:59:30Z"));
-  await page.goto("/competition/cadbury-made-to-share-2026/");
+  expect(dateOnlyDetail, "The build must contain a date-only active detail").toBeTruthy();
+  const { id, closingDate } = dateOnlyDetail;
+  await page.clock.setFixedTime(new Date(closingDate + "T21:59:30Z"));
+  await page.goto("/competition/" + id + "/");
   await expect(page.locator("[data-active-entry]")).toBeVisible();
-  await page.clock.setFixedTime(new Date("2026-10-31T22:00:01Z"));
+  await page.clock.setFixedTime(new Date(closingDate + "T22:00:01Z"));
   await page.evaluate(() => window.dispatchEvent(new Event("pageshow")));
   await expect(page.locator("[data-active-entry]")).toBeHidden();
   await expect(page.locator("[data-runtime-closed]")).toBeVisible();
-  await expect(page.locator(".hero__closing")).toContainText("Closed 31 Oct 2026");
+  await expect(page.locator(".hero__closing")).toContainText("Closed " + formatDate(closingDate));
   await expect(page.locator("[data-runtime-closed]").getByRole("link", { name: /Browse/ }).first()).toBeVisible();
 });
 
 test("missing artwork retains readable decision facts and an official action", async ({ page }) => {
-  await page.route("**/assets/competitions/**", route => route.abort());
-  await page.goto("/competition/cadbury-made-to-share-2026/");
+  expect(dateOnlyDetail).toBeTruthy();
+  const imagePath = new URL(dateOnlyDetail.image, "https://freehub.co.za").pathname;
+  const failedImage = page.waitForEvent("requestfailed", request => new URL(request.url()).pathname === imagePath);
+  await page.route(url => url.pathname === imagePath, route => route.abort());
+  await page.goto("/competition/" + dateOnlyDetail.id + "/");
+  await page.locator(".competition-detail__media").scrollIntoViewIfNeeded();
+  await failedImage;
   await expect(page.locator(".detail-decision")).toContainText("Eligibility");
   await expect(page.locator("[data-active-entry]")).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);

@@ -817,9 +817,19 @@ test("voucher hub separates direct rewards, strict voucher prizes and creator ex
   const voucherResources = page.locator("#current-voucher-offers article.free-resource-card");
   await expect(voucherResources).toHaveCount(reviewedVoucherResources.length);
   for (const record of reviewedVoucherResources) await expect(page.locator('[data-content-id="'+record.id+'"]')).toHaveAttribute('href', record.officialUrl);
-  await expect(voucherResources.filter({hasText:'Spur R50 birthday voucher'})).toContainText('R1,000');
-  const sourceSchema = await page.locator('#structured-data-voucher-resources').evaluate(node => JSON.parse(node.textContent));
-  expect(sourceSchema.itemListElement).toHaveLength(reviewedVoucherResources.length);
+  const spur = voucherResources.filter({hasText:'Spur R50 birthday voucher'});
+  if (reviewedVoucherResources.some(record => record.id === 'spur-r50-birthday-voucher')) {
+    await expect(spur).toContainText('R1,000');
+  } else {
+    await expect(spur).toHaveCount(0);
+  }
+  const schema = page.locator('#structured-data-voucher-resources');
+  if (reviewedVoucherResources.length) {
+    const sourceSchema = await schema.evaluate(node => JSON.parse(node.textContent));
+    expect(sourceSchema.itemListElement).toHaveLength(reviewedVoucherResources.length);
+  } else {
+    await expect(schema).toHaveCount(0);
+  }
   const eligible = current.core.filter(record => record.category === "Vouchers" && sharedData.isVoucherPrizeCompetition(record));
   const free = eligible.filter(record => sharedData.getEntryCostLabel(record)==='Free entry');
   const account = eligible.filter(record => sharedData.getEntryCostLabel(record)==='Account required' && record.purchaseRequired===false);
@@ -836,7 +846,12 @@ test("voucher reward links emit source-safe discovery analytics", async ({ page 
     window.__freehubTestEvents = [];
     window.gtag = (...args) => window.__freehubTestEvents.push(args);
   });
-  const record=reviewedVoucherResources[0]; expect(record).toBeTruthy();
+  const record = reviewedVoucherResources[0];
+  if (!record) {
+    await expect(page.locator('#current-voucher-offers a[data-content-id]')).toHaveCount(0);
+    expect(await page.evaluate(() => window.__freehubTestEvents.filter(event => event[1] === 'official_source_click'))).toEqual([]);
+    return;
+  }
   const source = page.locator('[data-content-id="'+record.id+'"]');
   await source.evaluate(link => link.addEventListener('click', event => event.preventDefault(), {once:true}));
   await source.click();
