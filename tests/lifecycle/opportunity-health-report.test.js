@@ -5,6 +5,12 @@ const path = require("node:path");
 const test = require("node:test");
 const { buildOpportunityHealthReport } = require("../../scripts/lib/opportunity-health-report.js");
 
+function createFixtureDirectory(t) {
+  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), "freehub-opportunity-health-"));
+  t.after(() => fs.rmSync(rootDir, { recursive: true, force: true, maxRetries: 3 }));
+  return rootDir;
+}
+
 function writeJson(filePath, value) {
   fs.mkdirSync(path.dirname(filePath), { recursive: true });
   fs.writeFileSync(filePath, JSON.stringify(value, null, 2));
@@ -15,8 +21,8 @@ function writeText(filePath, value) {
   fs.writeFileSync(filePath, value);
 }
 
-test("Opportunity health report fails closed for disabled flags and active route leakage", () => {
-  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), "freehub-opportunity-health-"));
+test("Opportunity health report fails closed for disabled flags and active route leakage", (t) => {
+  const rootDir = createFixtureDirectory(t);
   writeJson(path.join(rootDir, "tests", "baselines", "seo-baseline.json"), {
     opportunityAllowedSourceHosts: ["samples.example.org"],
   });
@@ -102,8 +108,8 @@ test("Opportunity health report fails closed for disabled flags and active route
   assert.match(report.actionableErrors.join("\n"), /disabled/);
 });
 
-test("Opportunity health report accepts a clean active enabled state", () => {
-  const rootDir = fs.mkdtempSync(path.join(os.tmpdir(), "freehub-opportunity-health-"));
+test("Opportunity health report accepts a clean active enabled state", (t) => {
+  const rootDir = createFixtureDirectory(t);
   writeJson(path.join(rootDir, "tests", "baselines", "seo-baseline.json"), {
     opportunityAllowedSourceHosts: ["samples.example.org"],
   });
