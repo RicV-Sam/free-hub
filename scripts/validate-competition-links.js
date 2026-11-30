@@ -31,6 +31,9 @@ const manualRecheckDays = 30;
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 FreeHubValidator/1.0";
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact existing campaign pages and full terms rechecked on 30 November 2026.
+  ["ackermans-a-plus-shop-spin-win-wardrobe-2026", "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition"],
+  ["verimark-road-to-200k-vouchers-2026", "https://www.verimark.co.za/road-to-200k/"],
   // Exact public campaign pages and full terms reviewed in the owner's Chrome
   // on 29 November 2026; source-access denials remain errors without this review.
   ["admyt-park-more-win-more-2026", "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES"],

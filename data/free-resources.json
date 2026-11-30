@@ -753,14 +753,14 @@
     "availability": "active",
     "verificationStatus": "verified",
     "datePublished": "2026-10-30",
-    "lastReviewed": "2026-10-30",
-    "reviewDueAt": "2026-11-29",
-    "dateModified": "2026-10-30",
+    "lastReviewed": "2026-11-30",
+    "reviewDueAt": "2026-12-30",
+    "dateModified": "2026-11-30",
     "manualOk": true,
-    "manualOkReason": "Official page readable through browser/web tool; automated direct HTTP access returned 403.",
-    "manualOkCheckedAt": "2026-10-30",
+    "manualOkReason": "Exact official page readable through the web tool today; direct HTTP and Chromium received HTTP 403.",
+    "manualOkCheckedAt": "2026-11-30",
     "manualOkAllowedDomain": "www.su.ac.za",
-    "manualOkEvidence": "Official SU short-courses page reviewed on 30 October 2026: free eligible staff/student AI access, university email, registration routes and access conditions. No registration submitted."
+    "manualOkEvidence": "Official SU short-courses page rechecked on 30 November 2026: AI learning remains free for eligible SU staff/students using an @sun.ac.za address. The page retains the registration links, 24-48 business-hour access, approximately 90-day access period and student enrolment during 2026. Other offerings retain separate conditions. No registration submitted."
   },
   {
     "id": "creating-hope-ai-november-2026",

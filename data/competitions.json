@@ -27818,7 +27818,12 @@
     "isHighValue": true,
     "isEndingSoon": false,
     "closingTime": "2026-12-24T23:59:00+02:00",
-    "closingTimeLabel": "24 December 2026: store closing time, or 23:59 online with full payment"
+    "closingTimeLabel": "24 December 2026: store closing time, or 23:59 online with full payment",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated validator and Chromium returned HTTP 403; the web tool retrieved the exact official campaign and full terms today.",
+    "linkValidationCheckedAt": "2026-11-30",
+    "linkValidationAllowedDomain": "www.ctm.co.za",
+    "linkValidationEvidence": "30 November 2026: exact official terms confirm a qualifying South African R10,000 single transaction, age 18+, ten trips for two, 24 December closure, full online payment by 23:59 SAST, travel 30 September to 6 October 2027, stated inclusions and exclusions, and passport/visa conditions. Existing public claims retained; no entry or purchase made."
   },
   {
     "id": "ster-kinekor-street-fighter-watch-win-2026",
@@ -31192,7 +31197,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "editorial-generated",
     "imageReviewCheckedAt": "2026-11-26",
-    "imageReviewNote": "FreeHub editorial illustration. The official campaign was reviewed before artwork was prepared. See the image provenance for details."
+    "imageReviewNote": "FreeHub editorial illustration. The official campaign was reviewed before artwork was prepared. See the image provenance for details.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated validator returned HTTP 429; the exact official campaign and terms rendered successfully in Chromium.",
+    "linkValidationCheckedAt": "2026-11-30",
+    "linkValidationAllowedDomain": "www.ackermans.co.za",
+    "linkValidationEvidence": "30 November 2026: official campaign rules confirm 9 November to 20 December, South African eligibility, an R500 in-store A+ store-card purchase, a required code and spin, ten R10,000 wardrobe prizes, and conditional instant vouchers. Online and other-chain purchases do not qualify. Existing public claims retained; no form submitted."
   },
   {
     "id": "penguin-post-issue-45-book-stack-2026",
@@ -31725,6 +31735,11 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "editorial-generated",
     "imageReviewCheckedAt": "2026-11-26",
-    "imageReviewNote": "FreeHub editorial illustration. Production details are recorded in the listing image metadata."
+    "imageReviewNote": "FreeHub editorial illustration. Production details are recorded in the listing image metadata.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated validator returned HTTP 403 for the campaign and terms; both exact official pages rendered successfully in Chromium.",
+    "linkValidationCheckedAt": "2026-11-30",
+    "linkValidationAllowedDomain": "www.verimark.co.za",
+    "linkValidationEvidence": "30 November 2026: campaign still shows two draws left; official terms confirm South African residents 18+, free social follows, one entry per followed platform, R10,000 milestone vouchers, and closure at 200,000 TikTok followers or 23:59 on 30 November, whichever is first. Voucher spending, delivery and response conditions remain unchanged. Animated follower count was not used to renew the historical numeric snapshot; no entry submitted."
   }
 ]

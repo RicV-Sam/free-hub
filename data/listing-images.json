@@ -5570,5 +5570,38 @@
     "sourcePage": "https://parentinghub.co.za/competitions/win-with-tommee-tippee/",
     "sourceImage": "https://parentinghub.co.za/wp-content/uploads/2026/10/TOMMEE-TIPPEE-1-1.png",
     "provenance": "Downloaded from the actual official campaign page, visually inspected and optimized without cropping."
+  },
+  "best-before-epic-sunflower-oil-2l": {
+    "src": "/assets/grocery-savings/best-before-epic-sunflower-oil-2l.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-11-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6001114003745.jpg",
+    "alt": "Official retailer photograph of Epic pure sunflower oil, 2 litres",
+    "caption": "Official retailer product image. Packaging can differ; check the supplied pack and batch date."
+  },
+  "best-before-noody-durban-curry-noodles-5x65g": {
+    "src": "/assets/grocery-savings/best-before-noody-durban-curry-noodles-5x65g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-11-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6009712761128.jpg",
+    "alt": "Official retailer photograph of Noody Instant Noodles, Durban Curry flavour, 5 x 65g = 325g",
+    "caption": "Official retailer product image. Packaging can differ; check the supplied pack and batch date."
+  },
+  "looters-craft-red-kidney-beans-400g": {
+    "src": "/assets/grocery-savings/looters-craft-red-kidney-beans-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-11-30",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/03/crft-rd-kdny-bns-600x600.webp",
+    "alt": "Official retailer photograph of Craft Red Kidney Beans in Brine, Choice Grade, 400g tin",
+    "caption": "Official retailer product image. Packaging can differ; check the supplied pack and batch date."
   }
 }

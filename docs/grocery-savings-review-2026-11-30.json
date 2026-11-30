@@ -1,0 +1,442 @@
+{
+  "renewed": [
+    "best-before-farmgirl-baked-beans-410g",
+    "looters-koo-mixed-vegetables-410g",
+    "looters-bokomo-weet-bix-450g",
+    "looters-la-italiana-butter-beans-400g",
+    "looters-eezee-assorted-noodles-5x65g",
+    "best-before-serena-chopped-tomatoes-400g",
+    "best-before-donna-zeina-macaroni-500g",
+    "looters-craft-coconut-milk-400ml",
+    "looters-noodle-king-assorted-pasta-2kg",
+    "best-before-liberty-select-baked-beans-410g",
+    "best-before-hommi-chicken-noodles-5x73g",
+    "looters-melvit-instant-oat-flakes-3x400g",
+    "looters-yummy-macaroni-pasta-400g",
+    "looters-la-italiana-processed-peas-400g"
+  ],
+  "new": [
+    "best-before-epic-sunflower-oil-2l",
+    "best-before-noody-durban-curry-noodles-5x65g",
+    "looters-craft-red-kidney-beans-400g"
+  ],
+  "held": [
+    "looters-pasta-joy-elbows-500g",
+    "looters-la-italiana-tomato-puree-400g",
+    "best-before-pride-brown-lentils-500g"
+  ],
+  "otherRenewed": [
+    "makro-msenior-discount"
+  ],
+  "sourceChanged": [
+    "spar-black-friday-rewards-november-2026"
+  ],
+  "catalogueUnchanged": [
+    "makro-iwisa-nyala-super-maize-meal-10kg-november-2026"
+  ],
+  "activePriceIds": [
+    "best-before-farmgirl-baked-beans-410g",
+    "looters-koo-mixed-vegetables-410g",
+    "looters-bokomo-weet-bix-450g",
+    "looters-la-italiana-butter-beans-400g",
+    "looters-eezee-assorted-noodles-5x65g",
+    "best-before-serena-chopped-tomatoes-400g",
+    "best-before-donna-zeina-macaroni-500g",
+    "looters-craft-coconut-milk-400ml",
+    "looters-noodle-king-assorted-pasta-2kg",
+    "makro-iwisa-nyala-super-maize-meal-10kg-november-2026",
+    "best-before-liberty-select-baked-beans-410g",
+    "best-before-hommi-chicken-noodles-5x73g",
+    "looters-melvit-instant-oat-flakes-3x400g",
+    "looters-yummy-macaroni-pasta-400g",
+    "looters-la-italiana-processed-peas-400g",
+    "best-before-epic-sunflower-oil-2l",
+    "best-before-noody-durban-curry-noodles-5x65g",
+    "looters-craft-red-kidney-beans-400g"
+  ],
+  "reviewDueAt": "2026-12-01",
+  "guideReviewDueAt": "2026-12-07",
+  "freshnessRulesChanged": false,
+  "checkedAt": "2026-11-30T09:36:21.323668+00:00",
+  "checks": [
+    {
+      "id": "best-before-farmgirl-baked-beans-410g",
+      "action": "renew",
+      "sourceUrl": "https://www.best-before.co.za/product/farmgirl-baked-beans-410g/",
+      "checkedAt": "2026-11-30T09:29:22.745Z",
+      "priceCents": 1400,
+      "quantity": 410,
+      "unit": "g",
+      "unitPriceCents": 3415,
+      "orderingEnabled": true,
+      "stock": "2002 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "looters-koo-mixed-vegetables-410g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
+      "checkedAt": "2026-11-30T09:29:25.684Z",
+      "priceCents": 990,
+      "quantity": 410,
+      "unit": "g",
+      "unitPriceCents": 2415,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-pasta-joy-elbows-500g",
+      "action": "keep-held",
+      "checkedAt": "2026-11-30T09:29:26.789Z",
+      "sourceUrl": "https://looters.co.za/products/pasta-joy-elbows-pasta-500g-looters/",
+      "historicalRecordUnchanged": true
+    },
+    {
+      "id": "looters-bokomo-weet-bix-450g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/bokomo-weet-bix-450g-ooters/",
+      "checkedAt": "2026-11-30T09:29:27.432Z",
+      "priceCents": 2990,
+      "quantity": 450,
+      "unit": "g",
+      "unitPriceCents": 6644,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-la-italiana-butter-beans-400g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/la-italiana-butter-beans-400g-looters/",
+      "checkedAt": "2026-11-30T09:29:28.377Z",
+      "priceCents": 1690,
+      "quantity": 400,
+      "unit": "g",
+      "unitPriceCents": 4225,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-la-italiana-tomato-puree-400g",
+      "action": "keep-held",
+      "checkedAt": "2026-11-30T09:29:29.164Z",
+      "sourceUrl": "https://looters.co.za/products/la-italiana-italian-tomato-puree/",
+      "historicalRecordUnchanged": true
+    },
+    {
+      "id": "looters-eezee-assorted-noodles-5x65g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/eezee-noodles-assorted-value-pack/",
+      "checkedAt": "2026-11-30T09:29:30.993Z",
+      "priceCents": 2190,
+      "quantity": 325,
+      "unit": "g",
+      "unitPriceCents": 6738,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "best-before-serena-chopped-tomatoes-400g",
+      "action": "renew",
+      "sourceUrl": "https://www.best-before.co.za/product/serena-chopped-tomatoes-400g/",
+      "checkedAt": "2026-11-30T09:29:34.288Z",
+      "priceCents": 2000,
+      "quantity": 400,
+      "unit": "g",
+      "unitPriceCents": 5000,
+      "orderingEnabled": true,
+      "stock": "16 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "best-before-donna-zeina-macaroni-500g",
+      "action": "renew",
+      "sourceUrl": "https://www.best-before.co.za/product/donna-zeina-macaroni-500g/",
+      "checkedAt": "2026-11-30T09:29:37.005Z",
+      "priceCents": 1400,
+      "quantity": 500,
+      "unit": "g",
+      "unitPriceCents": 2800,
+      "orderingEnabled": true,
+      "stock": "21 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "best-before-pride-brown-lentils-500g",
+      "action": "keep-held",
+      "checkedAt": "2026-11-30T09:29:39.829Z",
+      "sourceUrl": "https://www.best-before.co.za/product/pride-brown-lentils-500g/",
+      "historicalRecordUnchanged": true
+    },
+    {
+      "id": "looters-craft-coconut-milk-400ml",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/craft-coconut-milk-choice-grade/",
+      "checkedAt": "2026-11-30T09:29:40.931Z",
+      "priceCents": 2390,
+      "quantity": 400,
+      "unit": "ml",
+      "unitPriceCents": 5975,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-noodle-king-assorted-pasta-2kg",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/noodle-king-assorted-pasta-2kg-looters/",
+      "checkedAt": "2026-11-30T09:29:42.077Z",
+      "priceCents": 4690,
+      "quantity": 2000,
+      "unit": "g",
+      "unitPriceCents": 2345,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "best-before-liberty-select-baked-beans-410g",
+      "action": "renew",
+      "sourceUrl": "https://www.best-before.co.za/product/liberty-select-baked-beans-410g/",
+      "checkedAt": "2026-11-30T09:29:45.164Z",
+      "priceCents": 1300,
+      "quantity": 410,
+      "unit": "g",
+      "unitPriceCents": 3171,
+      "orderingEnabled": true,
+      "stock": "21 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "best-before-hommi-chicken-noodles-5x73g",
+      "action": "renew",
+      "sourceUrl": "https://www.best-before.co.za/product/hommi-chicken-noodles-5x73g/",
+      "checkedAt": "2026-11-30T09:29:48.603Z",
+      "priceCents": 2000,
+      "quantity": 365,
+      "unit": "g",
+      "unitPriceCents": 5479,
+      "orderingEnabled": true,
+      "stock": "51 5-Pack available (255 units); main Add to basket button visible and enabled"
+    },
+    {
+      "id": "looters-melvit-instant-oat-flakes-3x400g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/melvit-instant-oat-flakes-400g/",
+      "checkedAt": "2026-11-30T09:29:50.934Z",
+      "priceCents": 2500,
+      "quantity": 1200,
+      "unit": "g",
+      "unitPriceCents": 2083,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-yummy-macaroni-pasta-400g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/yummy-macaroni-pasta-400g-looters/",
+      "checkedAt": "2026-11-30T09:29:51.772Z",
+      "priceCents": 1290,
+      "quantity": 400,
+      "unit": "g",
+      "unitPriceCents": 3225,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "looters-la-italiana-processed-peas-400g",
+      "action": "renew",
+      "sourceUrl": "https://looters.co.za/products/la-italiana-processed-peas/",
+      "checkedAt": "2026-11-30T09:29:52.625Z",
+      "priceCents": 1590,
+      "quantity": 400,
+      "unit": "g",
+      "unitPriceCents": 3975,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    },
+    {
+      "id": "best-before-epic-sunflower-oil-2l",
+      "action": "add",
+      "sourceUrl": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/",
+      "checkedAt": "2026-11-30T09:29:55.862Z",
+      "priceCents": 6500,
+      "quantity": 2000,
+      "unit": "ml",
+      "unitPriceCents": 3250,
+      "orderingEnabled": true,
+      "stock": "121 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "best-before-noody-durban-curry-noodles-5x65g",
+      "action": "add",
+      "sourceUrl": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/",
+      "checkedAt": "2026-11-30T09:29:58.844Z",
+      "priceCents": 1800,
+      "quantity": 325,
+      "unit": "g",
+      "unitPriceCents": 5538,
+      "orderingEnabled": true,
+      "stock": "230 in stock; main Add to basket button visible and enabled"
+    },
+    {
+      "id": "looters-craft-red-kidney-beans-400g",
+      "action": "add",
+      "sourceUrl": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/",
+      "checkedAt": "2026-11-30T09:30:00.523Z",
+      "priceCents": 1990,
+      "quantity": 400,
+      "unit": "g",
+      "unitPriceCents": 4975,
+      "orderingEnabled": true,
+      "stock": "Main Add to cart button visible and enabled; no stock count stated"
+    }
+  ],
+  "artwork": [
+    {
+      "id": "best-before-epic-sunflower-oil-2l",
+      "sourcePage": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/",
+      "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6001114003745.jpg",
+      "downloadedAt": "2026-11-30T09:36:18.017515+00:00",
+      "sourceSha256": "953dbc497030725335b413adc4516080f47b467c1abfb0e991d071bcb063e1a9",
+      "assetPath": "/assets/grocery-savings/best-before-epic-sunflower-oil-2l.webp",
+      "assetSha256": "b98d4e83386530ba3d8c845cb9a1132d2e4f3b545e811b262efc1a2637932a03",
+      "assetBytes": 46892,
+      "width": 600,
+      "height": 600,
+      "operation": "WebP optimisation only; no product or offer facts added."
+    },
+    {
+      "id": "best-before-noody-durban-curry-noodles-5x65g",
+      "sourcePage": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/",
+      "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6009712761128.jpg",
+      "downloadedAt": "2026-11-30T09:36:18.224642+00:00",
+      "sourceSha256": "a1182add22b0fdaa57a117d23cff52f6f184a0bff3256b9a5da4c256c522a9b1",
+      "assetPath": "/assets/grocery-savings/best-before-noody-durban-curry-noodles-5x65g.webp",
+      "assetSha256": "62c42d289e3c66b640b4869ca83d3f3d61d6442d955ebde7679d41a52b3920d1",
+      "assetBytes": 58890,
+      "width": 600,
+      "height": 600,
+      "operation": "WebP optimisation only; no product or offer facts added."
+    },
+    {
+      "id": "looters-craft-red-kidney-beans-400g",
+      "sourcePage": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/",
+      "sourceImage": "https://looters.co.za/wp-content/uploads/2026/03/crft-rd-kdny-bns-600x600.webp",
+      "downloadedAt": "2026-11-30T09:36:21.310994+00:00",
+      "sourceSha256": "fcd8f8269a402e0b542c178aab975e2a96d5449eb114381b3be236b09d606357",
+      "assetPath": "/assets/grocery-savings/looters-craft-red-kidney-beans-400g.webp",
+      "assetSha256": "b995bdb57f8aebea638f72553b38d714e5f1a9d31e76b3d8d51ddfff67446fff",
+      "assetBytes": 29300,
+      "width": 600,
+      "height": 600,
+      "operation": "WebP optimisation only; no product or offer facts added."
+    }
+  ],
+  "status": "source-checked-for-approved-release",
+  "preparedOn": "2026-11-30",
+  "baseCommit": "8a237918523766dc2f6f35ffd1354f26d054af56",
+  "guideChanges": [
+    "Sources checked 30 November; guide and mSenior review due 7 December.",
+    "No material store/delivery/date-label policy change.",
+    "Historical selected-basket wording retained; no current general savings claim."
+  ],
+  "policyChecks": [
+    {
+      "id": "best-before-branches",
+      "url": "https://www.best-before.co.za/branches/",
+      "checkedAt": "2026-11-30T09:30:35.501Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "best-before-shipping",
+      "url": "https://www.best-before.co.za/shipping-information/",
+      "checkedAt": "2026-11-30T09:30:38.055Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "best-before-buying",
+      "url": "https://www.best-before.co.za/before-you-buy/",
+      "checkedAt": "2026-11-30T09:30:43.287Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "best-before-rewards",
+      "url": "https://www.best-before.co.za/rewards-points-guide/",
+      "checkedAt": "2026-11-30T09:30:51.923Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "best-before-terms",
+      "url": "https://www.best-before.co.za/terms-conditions/",
+      "checkedAt": "2026-11-30T09:30:54.352Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "looters-contact",
+      "url": "https://looters.co.za/contact/",
+      "checkedAt": "2026-11-30T09:30:56.262Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "looters-about",
+      "url": "https://looters.co.za/about-us/",
+      "checkedAt": "2026-11-30T09:30:57.501Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "looters-shipping",
+      "url": "https://looters.co.za/collection-delivery/",
+      "checkedAt": "2026-11-30T09:30:58.339Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "looters-loyalty",
+      "url": "https://looters.co.za/loyalty-program/",
+      "checkedAt": "2026-11-30T09:30:59.093Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "foodeez-find",
+      "url": "https://www.foodeez.co.za/find-us",
+      "checkedAt": "2026-11-30T09:31:03.846Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "foodeez-about",
+      "url": "https://www.foodeez.co.za/about-us",
+      "checkedAt": "2026-11-30T09:31:05.961Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "foodeez-specials",
+      "url": "https://www.foodeez.co.za/specials",
+      "checkedAt": "2026-11-30T09:31:01.688Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "makro-msenior-discount",
+      "url": "https://www.makro.co.za/pages/terms-of-use",
+      "checkedAt": "2026-11-30T09:31:27.884Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "makro-faq",
+      "url": "https://www.makro.co.za/pages/faq",
+      "checkedAt": "2026-11-30T09:31:30.638Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "health-date-labels",
+      "url": "https://www.gov.za/news/media-statements/health-department-publishes-new-regulations-relating-labelling-and",
+      "checkedAt": "2026-11-30T09:31:45.146Z",
+      "httpStatus": 200
+    },
+    {
+      "id": "spar-black-friday-rewards-november-2026",
+      "url": "https://www.spar.co.za/SPARBlackFriday",
+      "checkedAt": "2026-11-30T09:31:34.663Z",
+      "httpStatus": 404
+    }
+  ],
+  "limitations": [
+    "Online ordering indications do not confirm branch stock, address eligibility or completed checkout.",
+    "Actual supplied batch dates not established.",
+    "No current like-for-like saving or cheapest-store claim.",
+    "Held records retain historical dates. Makro catalogue expiry remains 30 November."
+  ],
+  "freshness": "Existing short product review windows unchanged; proposed products become overdue 2 December. No recurring schedule change."
+}

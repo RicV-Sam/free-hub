@@ -1,0 +1,66 @@
+{
+  "checkedAt": "2026-11-30T09:47:17.246868+00:00",
+  "purpose": "Necessary verification maintenance for existing source access failures found by the approved grocery release audit. No new competitions or resources added.",
+  "existingCompetitionChecks": {
+    "ackermans-a-plus-shop-spin-win-wardrobe-2026": {
+      "url": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
+      "domain": "www.ackermans.co.za",
+      "method": "Rendered official campaign and complete terms inspected in Chromium",
+      "reason": "Automated validator returned HTTP 429; the exact official campaign and terms rendered successfully in Chromium.",
+      "evidence": "30 November 2026: official campaign rules confirm 9 November to 20 December, South African eligibility, an R500 in-store A+ store-card purchase, a required code and spin, ten R10,000 wardrobe prizes, and conditional instant vouchers. Online and other-chain purchases do not qualify. Existing public claims retained; no form submitted."
+    },
+    "ctm-australia-trip-competition-2026": {
+      "url": "https://www.ctm.co.za/win-a-trip-for-2-to-australia-in-2027",
+      "domain": "www.ctm.co.za",
+      "method": "Exact official campaign and complete terms retrieved by the web tool; direct fetch and Chromium received HTTP403",
+      "reason": "Automated validator and Chromium returned HTTP 403; the web tool retrieved the exact official campaign and full terms today.",
+      "evidence": "30 November 2026: exact official terms confirm a qualifying South African R10,000 single transaction, age 18+, ten trips for two, 24 December closure, full online payment by 23:59 SAST, travel 30 September to 6 October 2027, stated inclusions and exclusions, and passport/visa conditions. Existing public claims retained; no entry or purchase made."
+    },
+    "verimark-road-to-200k-vouchers-2026": {
+      "url": "https://www.verimark.co.za/road-to-200k/",
+      "domain": "www.verimark.co.za",
+      "method": "Rendered official campaign and separate complete terms inspected in Chromium",
+      "termsUrl": "https://www.verimark.co.za/road-to-200k-terms-and-conditions/",
+      "reason": "Automated validator returned HTTP 403 for the campaign and terms; both exact official pages rendered successfully in Chromium.",
+      "evidence": "30 November 2026: campaign still shows two draws left; official terms confirm South African residents 18+, free social follows, one entry per followed platform, R10,000 milestone vouchers, and closure at 200,000 TikTok followers or 23:59 on 30 November, whichever is first. Voucher spending, delivery and response conditions remain unchanged. Animated follower count was not used to renew the historical numeric snapshot; no entry submitted."
+    }
+  },
+  "existingResource": {
+    "id": "stellenbosch-ai-literacy-access",
+    "url": "https://www.su.ac.za/en/staff/services/teaching/learning-technologies/short-courses-upskilling-learning-units-ulus",
+    "method": "Exact official page retrieved by web tool today; Chromium HTTP403",
+    "facts": "Free eligible SU staff/student access, university email, official registration links, 24-48 business-hour access, approximately 90-day course access, student enrolment in 2026.",
+    "reviewDueAt": "2026-12-30"
+  },
+  "rulesChanged": false,
+  "existingContentAndCompetitionDatesUnchanged": true,
+  "unrelatedRecordsPreserved": true,
+  "reviewedArchiveWarnings": [
+    {
+      "id": "ctm-pro-grip-win-toyota-hilux-2026",
+      "closingDate": "2026-08-31",
+      "sourceUrl": "https://www.ctm.co.za/stand-a-chance-to-win-a-brand-new-toyota-hilux-ctm-competition",
+      "browserCheckedAt": "2026-11-30T09:43:17.788Z",
+      "browserStatus": 403,
+      "browserTitle": "Just a moment...",
+      "strictAuditStatus": 403,
+      "lifecycle": "expired-archive",
+      "closedNoticePresent": true,
+      "entryAndExitAbsent": true,
+      "decision": "Retain honest archived history; accept the observed source-access warning without claiming current campaign availability."
+    },
+    {
+      "id": "outdoorphoto-wishlist-tenba-2026",
+      "closingDate": "2026-11-10",
+      "sourceUrl": "https://www.outdoorphoto.co.za/blogs/blog/outdoorphoto-wishlist-competition",
+      "browserCheckedAt": "2026-11-30T09:43:18.603Z",
+      "browserStatus": 404,
+      "browserTitle": "404 Not Found – Outdoorphoto",
+      "strictAuditStatus": 429,
+      "lifecycle": "expired-archive",
+      "closedNoticePresent": true,
+      "entryAndExitAbsent": true,
+      "decision": "Retain honest archived history; accept the observed source-access warning without claiming current campaign availability."
+    }
+  ]
+}
