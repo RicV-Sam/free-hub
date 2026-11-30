@@ -1,33 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-11-29",
-  "count": 109,
+  "asOfDate": "2026-11-30",
+  "count": 107,
   "competitions": [
-    {
-      "id": "boxer-glen-tea-b-rewards-2026",
-      "title": "Boxer and Glen Tea: win R1,100 in B Rewards",
-      "brand": "Boxer / Glen Tea",
-      "summary": "50 winners receive R1,100 in Boxer B Rewards via SMS, redeemable at Boxer nationwide.",
-      "imageUrl": "https://freehub.co.za/assets/competitions/discovery-2026-11-13-boxer-glen-tea-b-rewards-2026.webp",
-      "closingDate": "2026-11-29",
-      "category": "Vouchers",
-      "prizeName": "50 × R1,100; total R55,000.",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Qualifying purchase",
-      "eligibility": "South African legal residents 18+ with valid South African ID/Smart Card and Boxer Rewards Club card.",
-      "entrySteps": [
-        "Buy any Glen Tea product at a participating Boxer store by 29 November.",
-        "Swipe your valid Boxer Rewards Club card at checkout for automatic entry.",
-        "Keep your registered cellphone details current; separate qualifying transactions can earn additional entries."
-      ],
-      "officialUrl": "https://www.boxer.co.za/page/competitions",
-      "termsUrl": "https://www.boxer.co.za/storage/web/source/2026/Competition%20T&Cs/Boxer%20&%20Glen%20Tea%20Ts&Cs.pdf?_t=1793966483",
-      "lastChecked": "2026-11-13",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "websites4u-starter-website-november-2026",
       "title": "Websites 4U: win a starter website for your business",
@@ -404,35 +379,6 @@
       ],
       "officialUrl": "https://abc.co.za/giveaway/",
       "termsUrl": "https://abc.co.za/giveaway/",
-      "lastChecked": "2026-10-11",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "stimorol-volume-driver-2026",
-      "title": "Stimorol Volume Driver vouchers competition 2026",
-      "brand": "Stimorol / Mondelez South Africa",
-      "summary": "Stimorol Volume Driver offers consumer vouchers of R50–R500 after buying two qualifying promotional gums and uploading a receipt. The terms give 30 November 2026 and use an ambiguous midnight cutoff: plan to enter by 29 November.",
-      "imageUrl": "https://freehub.co.za/assets/listings/stimorol-volume-driver-2026.webp",
-      "closingDate": "2026-11-30",
-      "editorialActiveUntil": "2026-11-29",
-      "category": "Vouchers",
-      "prizeName": "Consumer vouchers ranging from R50 to R500",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African citizens or legal residents aged 18 or older, physically in South Africa, with the stated ID, permit or driver’s licence; household and previous-winner exclusions apply.",
-      "entrySteps": [
-        "Buy two qualifying gums at a South African store displaying the promotion. Check the exact pack sizes below and keep the original receipt.",
-        "Send Stimorol to the official campaign WhatsApp number 063 204 1205.",
-        "Register, supply the requested details and upload the qualifying receipt.",
-        "Use up to three different receipts a day and 50 in total. Each new entry needs new qualifying purchase evidence.",
-        "Check household, earlier-winner and claim conditions in the full terms. Referral merchandise and in-store rewards have separate mechanics.",
-        "Enter by 29 November to avoid the unclear midnight boundary. FreeHub stops promoting this draw before 30 November; it does not extend the official deadline."
-      ],
-      "officialUrl": "https://www.vaultbook.co.za/stimorol-competition/",
-      "termsUrl": "https://www.vaultbook.co.za/stimorol-competition/",
       "lastChecked": "2026-10-11",
       "isHighValue": false,
       "isClosingSoon": true
@@ -1384,7 +1330,7 @@
       "termsUrl": "https://www.imana.co.za/spar-mountain-view-potjie-dash-competition",
       "lastChecked": "2026-11-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "toys-r-us-babies-r-us-christmas-wish-list-2026",
