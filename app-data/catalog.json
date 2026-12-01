@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-01",
-  "count": 76,
+  "count": 77,
   "counts": {
-    "freeStuff": 54,
-    "resources": 54,
+    "freeStuff": 55,
+    "resources": 55,
     "opportunities": 0,
     "offers": 22
   },
@@ -872,6 +872,22 @@
       ],
       "watchOut": "The tribunal screens each complaint. A deposit refund depends on the case and the evidence.",
       "lastChecked": "2026-11-26"
+    },
+    {
+      "id": "paarl-free-health-and-wellness-workshops",
+      "kind": "resource",
+      "title": "Free health and wellness workshops in Paarl",
+      "provider": "Free health and wellness workshops in Paarl",
+      "summary": "Winelands Medical Centre advertises free workshops led by healthcare professionals on the last Friday of each month.",
+      "category": "family-support",
+      "categoryLabel": "Community and family support",
+      "officialUrl": "https://winelandsmedicalcentre.co.za/competition-entry-form/",
+      "bestFor": "People who can attend an in-person health education session in Paarl.",
+      "requirements": [
+        "Contact the centre about the topic, start time and whether to reserve a place for the session you want."
+      ],
+      "watchOut": "The same page also hosts a competition form. Use the centre’s workshop WhatsApp link or reception number for attendance enquiries.",
+      "lastChecked": "2026-12-01"
     },
     {
       "id": "capitec-spotify-three-months-free",

@@ -3342,6 +3342,10 @@
       {
         "href": "/telkom-prepaid-grocery-vouchers-and-fibre-2026/",
         "label": "How Telkom’s prepaid grocery vouchers work"
+      },
+      {
+        "label": "Check your eBucks flight discount",
+        "href": "/guides/fnb-ebucks-flight-discounts/"
       }
     ],
     "actions": [],
@@ -4219,6 +4223,134 @@
       {
         "label": "Check a qualification with SAQA",
         "href": "https://regqs.saqa.org.za/search.php?cat=qual",
+        "className": "btn--primary"
+      }
+    ],
+    "adsAllowed": false
+  },
+  {
+    "id": "fnb-ebucks-flight-discounts",
+    "slug": "guides/fnb-ebucks-flight-discounts",
+    "title": "FNB eBucks flight discounts in South Africa: who gets 80%? | FreeHub",
+    "heading": "How much can you save on flights with FNB eBucks?",
+    "description": "Check which FNB accounts qualify for domestic and international flight discounts, how your reward level affects the fare and when the 80% rate applies.",
+    "intro": "Start with your FNB account and eBucks reward level. On qualifying accounts the standard discount on selected flights ranges from 2.5% to 20%. The advertised 80% requires reward level 5 and qualifying tier 2 FNB Short Term Insurance.",
+    "article": true,
+    "datePublished": "2026-12-01",
+    "dateModified": "2026-12-01",
+    "lastReviewed": "2026-12-01",
+    "sections": [
+      {
+        "heading": "Check your account before choosing a flight",
+        "paragraphs": [
+          "FNB Aspire customers qualify for domestic flight discounts, capped at R100 per one-way ticket. FNB Premier, Private Clients, Private Wealth and RMB Private Bank customers can qualify for both domestic and international flight discounts.",
+          "Search through eBucks Travel on the FNB app. For international flights the terms also allow the eBucks Travel website. Select an eligible airline and itinerary and check the discount displayed against your traveller details."
+        ],
+        "sources": [
+          {
+            "label": "FNB travel eligibility by account",
+            "href": "https://www.online.fnb.co.za/ebweb/travel/faq"
+          }
+        ]
+      },
+      {
+        "heading": "What would you pay on a R2,000 fare?",
+        "paragraphs": [
+          "These examples assume the full R2,000 fare qualifies and your available allocation covers the booking. The standard reward levels apply to eligible accounts outside the Aspire flat cap."
+        ],
+        "table": {
+          "headers": [
+            "eBucks reward level",
+            "Standard discount",
+            "Saving on R2,000",
+            "Fare after discount"
+          ],
+          "rows": [
+            [
+              "1",
+              "2.5%",
+              "R50",
+              "R1,950"
+            ],
+            [
+              "2",
+              "5%",
+              "R100",
+              "R1,900"
+            ],
+            [
+              "3",
+              "10%",
+              "R200",
+              "R1,800"
+            ],
+            [
+              "4",
+              "15%",
+              "R300",
+              "R1,700"
+            ],
+            [
+              "5",
+              "20%",
+              "R400",
+              "R1,600"
+            ]
+          ],
+          "caption": "Standard eBucks discount on a qualifying R2,000 flight"
+        },
+        "sources": [
+          {
+            "label": "eBucks flight discount rates and rules",
+            "href": "https://www.ebucks.com/web/eBucks/legal/termsandconditions/"
+          }
+        ]
+      },
+      {
+        "heading": "When does the 80% rate apply?",
+        "paragraphs": [
+          "On an eligible account, FNB combines your reward level with your qualifying insurance tier. At level 5, the published totals are 20% without an insurance top-up, 40% at tier 1 and 80% at tier 2. On the same qualifying R2,000 fare, the amounts payable would be R1,600, R1,200 and R400 respectively.",
+          "The 80% already includes the programme discount. Check your active insurance tier, remaining discounted flight allocation and the price for the specific itinerary before paying. Compare that final amount with the airline’s price for the same baggage and fare conditions."
+        ],
+        "sources": [
+          {
+            "label": "FNB eBucks Travel FAQs",
+            "href": "https://www.online.fnb.co.za/ebweb/travel/faq"
+          },
+          {
+            "label": "Full programme and insurance top-up conditions",
+            "href": "https://www.ebucks.com/web/eBucks/legal/termsandconditions/"
+          }
+        ]
+      },
+      {
+        "heading": "Which flights qualify?",
+        "paragraphs": [
+          "The domestic terms name Airlink, FlySafair and LIFT. From October 2026 the international rules cover selected partners and qualifying return or multi-city itineraries touching down in South Africa in both directions. Check the airline list for your route.",
+          "The current rules calculate the qualifying discount on the full ticket price including taxes. Price extras such as luggage separately where the airline charges for them."
+        ],
+        "sources": [
+          {
+            "label": "Domestic and international flight terms",
+            "href": "https://www.ebucks.com/web/eBucks/legal/termsandconditions/"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare South African fuel rewards",
+        "href": "/guides/best-fuel-rewards-south-africa/"
+      },
+      {
+        "label": "Compare grocery bank rewards",
+        "href": "/grocery-bank-rewards-south-africa/"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Check FNB flight eligibility",
+        "href": "https://www.online.fnb.co.za/ebweb/travel/faq",
         "className": "btn--primary"
       }
     ],

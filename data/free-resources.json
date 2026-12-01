@@ -1588,5 +1588,24 @@
     "lastReviewed": "2026-11-26",
     "reviewDueAt": "2026-12-26",
     "dateModified": "2026-11-26"
+  },
+  {
+    "id": "paarl-free-health-and-wellness-workshops",
+    "detailSlug": "paarl-free-health-and-wellness-workshops",
+    "name": "Free health and wellness workshops in Paarl",
+    "resourceType": "programme",
+    "category": "family-support",
+    "categoryLabel": "Community and family support",
+    "officialUrl": "https://winelandsmedicalcentre.co.za/competition-entry-form/",
+    "bestFor": "People who can attend an in-person health education session in Paarl.",
+    "freeDetails": "Winelands Medical Centre advertises free workshops led by healthcare professionals on the last Friday of each month.",
+    "requirements": "Contact the centre about the topic, start time and whether to reserve a place for the session you want.",
+    "watchOut": "The same page also hosts a competition form. Use the centre’s workshop WhatsApp link or reception number for attendance enquiries.",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-01",
+    "lastReviewed": "2026-12-01",
+    "reviewDueAt": "2026-12-31",
+    "dateModified": "2026-12-01"
   }
 ]

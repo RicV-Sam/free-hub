@@ -1585,10 +1585,17 @@
     "ctaHeading": "Choose your PLAY course",
     "ctaLabel": "Open PLAY SA",
     "ctaText": "Register with PLAY and choose the age group you work with.",
-    "trustItems": ["Free online training", "Choose an age group", "Completion certificate"],
+    "trustItems": [
+      "Free online training",
+      "Choose an age group",
+      "Completion certificate"
+    ],
     "sourceSummary": "PLAY's course list and programme guide explain the registration, training activities and award.",
     "exitNote": "Choose Register on PLAY and select the course for the age group you teach.",
-    "exitTrustItems": ["Official course provider", "Internet access required"],
+    "exitTrustItems": [
+      "Official course provider",
+      "Internet access required"
+    ],
     "sourceLinks": [
       {
         "label": "PLAY programme, workload and credits",
@@ -1628,10 +1635,17 @@
     "ctaHeading": "Start Xero Level 1",
     "ctaLabel": "Open the Xero course",
     "ctaText": "Use the self-paced learning path for the beginner lessons and assessment.",
-    "trustItems": ["Free assessment", "Xero login required", "Certificate valid for 12 months"],
+    "trustItems": [
+      "Free assessment",
+      "Xero login required",
+      "Certificate valid for 12 months"
+    ],
     "sourceSummary": "Xero's Level 1 learning path lists the modules and assessment. Xero South Africa explains the certification fee, award and renewal period.",
     "exitNote": "Sign in to Xero Learning to open the self-paced Level 1 path.",
-    "exitTrustItems": ["Official course provider", "Internet access required"],
+    "exitTrustItems": [
+      "Official course provider",
+      "Internet access required"
+    ],
     "sourceLinks": [
       {
         "label": "Xero South Africa certification fees, awards and renewal",
@@ -1671,10 +1685,17 @@
     "ctaHeading": "Learn WhatsApp in isiXhosa",
     "ctaLabel": "Open the Android course",
     "ctaText": "View the lesson list and use your free learner account to start.",
-    "trustItems": ["isiXhosa video lessons", "Android phone", "Free learner account"],
+    "trustItems": [
+      "isiXhosa video lessons",
+      "Android phone",
+      "Free learner account"
+    ],
     "sourceSummary": "The course page lists the ten lessons. The provider's sign-in page and terms explain account access and age requirements.",
     "exitNote": "Open the course and choose Start Course to begin with the provider.",
-    "exitTrustItems": ["Official course provider", "Internet access required"],
+    "exitTrustItems": [
+      "Official course provider",
+      "Internet access required"
+    ],
     "sourceLinks": [
       {
         "label": "Register for a learner account",
@@ -1869,6 +1890,42 @@
     "exitTrustItems": [
       "Western Cape Rental Housing Tribunal",
       "Official provider website"
+    ]
+  },
+  {
+    "resourceId": "paarl-free-health-and-wellness-workshops",
+    "provider": "Winelands Medical Centre",
+    "title": "Free monthly health workshops in Paarl | FreeHub",
+    "description": "Find the Winelands Medical Centre workshop venue and contact details. The centre advertises free in-person sessions on the last Friday of the month.",
+    "intro": "Winelands Medical Centre in Paarl hosts free health and wellness workshops on the last Friday of each month. Local healthcare professionals cover practical health topics. Contact reception before travelling, especially for a session near a public holiday.",
+    "accessHeading": "How to confirm the next session",
+    "accessNote": "The centre lists morning and afternoon sessions without a dated timetable. Ask which topic is coming up and when to arrive.",
+    "steps": [
+      "Open the provider page and find the Free Health and Wellness Workshops heading.",
+      "Use its WhatsApp link or call 021 300 1012 to confirm the date, time and whether booking is required.",
+      "Once confirmed, attend the centre at 1D New Eskdale Street, De Zoete Inval, Paarl."
+    ],
+    "sections": [
+      {
+        "heading": "Which form do I use?",
+        "paragraphs": [
+          "The form lower down the provider page asks which medical provider you visited. It is for the centre’s prize draw. For the free workshop, contact the centre using the WhatsApp link above that form."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "The provider page gives the monthly schedule, WhatsApp contact and street address.",
+    "ctaHeading": "Contact the workshop organiser",
+    "ctaText": "Ask the centre about the next workshop before making the trip.",
+    "ctaLabel": "View workshop details",
+    "exitNote": "Continue to Winelands Medical Centre in Paarl.",
+    "trustItems": [
+      "In-person in Paarl",
+      "Free monthly workshops",
+      "Contact reception to confirm"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
     ]
   }
 ]

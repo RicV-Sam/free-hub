@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-01",
-  "count": 68,
+  "count": 73,
   "competitions": [
     {
       "id": "clicks-have-your-say-october-november-2026",
@@ -127,6 +127,32 @@
       "officialUrl": "https://doughcouture.co.za/pages/christmas-giveaway",
       "termsUrl": "https://doughcouture.co.za/pages/christmas-giveaway",
       "lastChecked": "2026-11-09",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "andre-rieu-let-it-snow-cape-town-2026",
+      "title": "Win an André Rieu VIP cinema screening in Cape Town",
+      "brand": "Cape Town Etc / Nu Metro",
+      "summary": "One reader can see André Rieu’s Let It Snow Christmas concert on the big screen at Canal Walk or Cavendish Square.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/andre-rieu-let-it-snow-cape-town-2026.webp",
+      "closingDate": "2026-12-02",
+      "closingAt": "2026-12-02T22:00:00+02:00",
+      "category": "Entertainment",
+      "prizeName": "André Rieu Let It Snow VIP cinema experience",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "WhatsApp",
+      "eligibility": "For a reader able to attend at Canal Walk or Cavendish Square in Cape Town. The campaign article does not specify an age limit, seat allocation or travel allowance.",
+      "entrySteps": [
+        "Use the publisher’s links to follow and like both Cape Town Etc and Nu Metro on Facebook.",
+        "Follow the Cape Town Etc WhatsApp channel.",
+        "Comment on the linked competition post and tag the person you would take. Enter before 22:00 on 2 December."
+      ],
+      "officialUrl": "https://www.capetownetc.com/competitions/andre-rieu-nu-metro/",
+      "termsUrl": "https://www.capetownetc.com/competitions/andre-rieu-nu-metro/",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -355,6 +381,32 @@
       "officialUrl": "https://www.toysrus.co.za/win-your-wishlist",
       "termsUrl": "https://www.toysrus.co.za/terms-conditions?___store=toysrus",
       "lastChecked": "2026-11-26",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "news24-good-news-gives-back-2026",
+      "title": "News24 Good News Gives Back R1,500 reader draw",
+      "brand": "News24",
+      "summary": "Vote for one of News24’s 12 shortlisted South African stories. One reader who backs the winning story receives R1,500.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/news24-good-news-gives-back-2026.webp",
+      "closingDate": "2026-12-11",
+      "closingAt": "2026-12-11T23:00:00+02:00",
+      "category": "Cash",
+      "prizeName": "R1,500 reader cash prize",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Media24 reserves the right to disqualify finalists who lack South African citizenship or residence. Only readers who vote for the winning story enter the random draw.",
+      "entrySteps": [
+        "Read the 12 shortlisted stories on the official voting page.",
+        "Vote once for your chosen story, then complete the entry form shown after voting.",
+        "If your choice wins the public vote, your entry goes into the reader draw. Watch for a call or email from Media24."
+      ],
+      "officialUrl": "https://specialprojects.news24.com/good-news-gives-back/index.html",
+      "termsUrl": "https://specialprojects.news24.com/good-news-gives-back/index.html",
+      "lastChecked": "2026-12-01",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -1317,6 +1369,56 @@
       "isClosingSoon": false
     },
     {
+      "id": "car-magazine-cat-footwear-december-2026",
+      "title": "Win a pair of CAT shoes with CAR magazine",
+      "brand": "CAR magazine / CAT Footwear",
+      "summary": "One South African reader can choose a pair of CAT shoes, subject to availability. Enter through the official Instagram competition post.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/car-magazine-cat-footwear-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Lifestyle",
+      "prizeName": "One pair of CAT shoes of the winner’s choice, subject to availability",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Instagram",
+      "eligibility": "South African residents aged 18 and over. Employees of CAT Footwear, CAR magazine, their agencies and their immediate families are excluded.",
+      "entrySteps": [
+        "Follow @catfootwearsa and @carmagazinesa on Instagram.",
+        "Like the official competition post.",
+        "Share that post to your Instagram Story and tag both accounts."
+      ],
+      "officialUrl": "https://www.carmag.co.za/sponsored/competition-win-caterpillar-footwear-car-magazine/",
+      "termsUrl": "https://www.carmag.co.za/sponsored/competition-win-caterpillar-footwear-car-magazine/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "nu-metro-absa-grocery-vouchers-december-2026",
+      "title": "Win grocery vouchers with Absa Rewards and Nu Metro",
+      "brand": "Nu Metro / Absa Rewards",
+      "summary": "Use your Absa Rewards benefit and Absa card to buy a qualifying Nu Metro ticket, then attend in December. The main prize is R50,000 in grocery vouchers.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/nu-metro-absa-grocery-vouchers-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Vouchers",
+      "prizeName": "R50,000 in grocery vouchers for one winner, plus 44 weekly R500 vouchers",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Ticket",
+      "eligibility": "South African residents aged 18+ with registered Absa Rewards membership and a valid Absa debit or credit card. Nu Metro and Absa employees, their agencies and immediate families are excluded.",
+      "entrySteps": [
+        "Choose a December screening at Nu Metro and apply your Absa Rewards movie benefit when booking.",
+        "Pay with your Absa debit or credit card between 1 and 31 December.",
+        "Attend the screening in December. Each regular 2D or 3D ticket earns one automatic entry. A qualifying VIP or Xtreme ticket earns three."
+      ],
+      "officialUrl": "https://numetro.co.za/a-season-of-rewards-with-absa/",
+      "termsUrl": "https://numetro.co.za/a-season-of-rewards-with-absa/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -1417,6 +1519,31 @@
       "officialUrl": "https://doctalk.co.za/competition/",
       "termsUrl": "https://doctalk.co.za/competition/",
       "lastChecked": "2026-10-15",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "tops-spar-gordons-bos-retro-cooler-2026",
+      "title": "Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR",
+      "brand": "TOPS at SPAR / Gordon’s × BOS",
+      "summary": "Buy a qualifying six-pack and swipe your SPAR Rewards card for a chance to win an orange retro cooler worth R1,200.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/tops-spar-gordons-bos-retro-cooler-2026.webp",
+      "closingDate": "2027-01-15",
+      "category": "Lifestyle",
+      "prizeName": "Gordon’s × BOS retro cooler",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African citizens aged 18 or over with valid identification. The promoter excludes specified employees, suppliers, partners and immediate families.",
+      "entrySteps": [
+        "Choose a six-pack of Gordon’s × BOS Lemon or Peach during the promotion.",
+        "Swipe your valid SPAR Rewards card when paying. Each qualifying six-pack adds one automatic entry.",
+        "Check your till slip for the number of entries and keep your Rewards contact details current."
+      ],
+      "officialUrl": "https://www.topsatspar.co.za/Gordons-BOS-SPAR-Rewards-Competition",
+      "termsUrl": "https://www.topsatspar.co.za/Gordons-BOS-SPAR-Rewards-Competition",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },

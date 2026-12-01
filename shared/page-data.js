@@ -644,7 +644,7 @@
       setReferenceDate();
       return;
     }
-    const timestamp = parseCompetitionClosingAt(value);
+    const timestamp = parseCompetitionTimestamp(value);
     if (!Number.isFinite(timestamp)) throw new Error(`Invalid reference time: ${value}`);
     referenceTimestamp = timestamp;
     referenceDateIso = getSouthAfricanDate(timestamp);
@@ -1419,7 +1419,7 @@
 
   // Explicit deadlines must include seconds and a UTC offset. Never infer an
   // instant from display prose or let Date.parse normalize an invalid date.
-  function parseCompetitionClosingAt(value) {
+  function parseCompetitionTimestamp(value) {
     if (typeof value !== "string") return NaN;
     const match = value.match(/^(\d{4}-\d{2}-\d{2})T(\d{2}):(\d{2}):(\d{2})(?:\.\d{1,3})?(Z|([+-])(\d{2}):(\d{2}))$/);
     if (!match || !Number.isFinite(getCalendarDay(match[1])) ||
@@ -1434,7 +1434,7 @@
     // A date-only competition closes at the start of the following SAST day.
     const dateOnlyDeadline = Date.parse(`${date}T00:00:00+02:00`) + 86400000;
     if (!Object.prototype.hasOwnProperty.call(competition, "closingAt")) return dateOnlyDeadline;
-    const exactDeadline = parseCompetitionClosingAt(competition.closingAt);
+    const exactDeadline = parseCompetitionTimestamp(competition.closingAt);
     // An invalid provided timestamp must not silently fall back to a later date.
     return Number.isFinite(exactDeadline) ? Math.min(exactDeadline, dateOnlyDeadline) : NaN;
   }
@@ -1449,7 +1449,8 @@
 
   function isCompetitionEntryOpen(competition, now = getReferenceTimestamp()) {
     const deadline = getCompetitionClosingTimestamp(competition);
-    return Number.isFinite(deadline) && Number.isFinite(now) && now < deadline;
+    const opensAt = competition && Object.hasOwn(competition, "opensAt") ? parseCompetitionTimestamp(competition.opensAt) : -Infinity;
+    return Number.isFinite(deadline) && Number.isFinite(now) && opensAt <= now && now < deadline;
   }
 
   function isExpiredCompetition(competition) {
@@ -2232,7 +2233,7 @@
     isExpiredCompetition,
     isEditorialPromotionEnded,
     getEffectiveCompetitionEndDate,
-    parseCompetitionClosingAt,
+    parseCompetitionClosingAt: parseCompetitionTimestamp,
     getCompetitionClosingTimestamp,
     validateCompetitionDeadline,
     isCompetitionEntryOpen,

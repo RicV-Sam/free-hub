@@ -23,10 +23,19 @@ function getCurrentContentBaseline() {
   const retirementState = applyCompetitionRetirements(sourceCompetitions, sourceArchive);
   const competitions = retirementState.primary;
   const retiredDetailCount = new Set([...sourceCompetitions, ...sourceArchive]
-    .filter(row => retirementState.retiredIds.has(row.id) && shared.isExpiredArchiveEligibleCompetition(row))
+    .filter(row => !row.opensAt && retirementState.retiredIds.has(row.id) && shared.isExpiredArchiveEligibleCompetition(row))
     .map(shared.getCompetitionSlug)).size;
   const active = shared.getPublishedActiveCompetitions(competitions);
   const core = shared.getPublishedCoreActiveCompetitions(competitions);
+  // The legacy fixed detail count predates scheduled entries. Count their public
+  // routes from the same lifecycle collections as the generator, once per slug.
+  const scheduledDetails = [
+    ...active,
+    ...shared.getNoindexActiveCompetitions(competitions),
+    ...shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]),
+    ...shared.getArchivedLowValueCompetitions(competitions),
+  ].filter(row => row.opensAt);
+  const scheduledDetailCount = new Set(scheduledDetails.map(shared.getCompetitionSlug)).size;
   const resultSlugs = new Set([...competitions, ...retirementState.archive].filter(shared.isIndexableClosedCompetition).map(shared.getCompetitionSlug));
   const enabled = process.env.FREEHUB_ENABLE_OPPORTUNITIES === 'true';
   const options = { asOfDate: buildDate, strictFreeOnly: false, requireSourceEvidence: true,
@@ -93,7 +102,7 @@ function getCurrentContentBaseline() {
     // Six verified competitions added on 22 November each have a detail page. Active exits are counted below.
     // 26 November adds 17 verified competition details. Both consolidated legacy paths remain as redirect pages.
     // 29 November preparation: Cashbuild Qwa Qwa, Capitec SBSW26 survey and ATKV each add one verified detail page; active exits are counted below.
-    generatedFileCount: resourceGuideCount * 2 + groceryPageCount + 551 + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    generatedFileCount: resourceGuideCount * 2 + groceryPageCount + 551 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

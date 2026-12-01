@@ -480,3 +480,12 @@ test("a free newsletter signup is not treated as a paid subscription", () => {
   assert.equal(shared.isGreyAreaCompetition(paidSubscriptionCompetition), true);
   assert.equal(shared.getCompetitionVisibility(paidSubscriptionCompetition), "noindex");
 });
+
+test("scheduled entries open at the stated instant and malformed opening times stay closed", () => {
+  const campaign = { closingDate: "2026-12-11", opensAt: "2026-12-03T00:00:00+02:00" };
+  const opening = Date.parse(campaign.opensAt);
+  assert.equal(shared.isCompetitionEntryOpen(campaign, opening - 1), false);
+  assert.equal(shared.isCompetitionEntryOpen(campaign, opening), true);
+  assert.equal(shared.isCompetitionEntryOpen({ ...campaign, opensAt: "invalid" }, opening), false);
+  assert.equal(shared.isCompetitionEntryOpen(campaign, Date.parse("2026-12-12T00:00:00+02:00")), false);
+});
