@@ -177,5 +177,26 @@
     "device": "Android phone to follow the demonstrations, an internet connection and email for the sign-in link.",
     "assessmentFee": "The ten lessons are free. The provider lists no separate assessment.",
     "award": "The provider lists practical lessons and gives no certificate details for this course."
+  },
+  "studytrust-grad-and-gradnext-student-to-work-guides": {
+    "language": "English editions linked by the provider.",
+    "device": "Read the digital magazines in a browser.",
+    "assessmentFee": "No assessment or examination.",
+    "award": "Practical study and career guides. No credential.",
+    "sourceUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/grad/"
+  },
+  "capitec-moneyup-academy-free-financial-skills-lessons": {
+    "language": "The programme information is available in English.",
+    "device": "Sign in using a browser and an internet connection.",
+    "assessmentFee": "The academy offers its learning content and quizzes free.",
+    "award": "Check the individual lesson for its completion record.",
+    "sourceUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/live-better-academy/"
+  },
+  "google-skilling-africa-with-google": {
+    "language": "Language options vary by learning pathway.",
+    "device": "Use a connected device. Selected lessons can be downloaded for offline use.",
+    "assessmentFee": "Free learning is available. Check the course before booking any separate certification exam.",
+    "award": "Selected courses offer verifiable badges. Credentials depend on the pathway.",
+    "sourceUrl": "https://skillingafrica.withgoogle.com/"
   }
 }

@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 10
+- Matching active public competitions: 11
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -15,6 +15,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Win an André Rieu VIP cinema screening in Cape Town (andre-rieu-let-it-snow-cape-town-2026) | 2026-12-02 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
+| OFM Time Trap air-conditioner draw (ofm-time-trap-air-conditioner-december-2026) | 2026-12-04 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -31,13 +32,14 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 2
+- Matching active public competitions: 3
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Be The 1 to Win – Life cover (1life-be-the-1-to-win-life-cover-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 
@@ -78,7 +80,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 22
+- Matching active public competitions: 30
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -89,10 +91,17 @@ Recommended normalisation:
 | Clicks D’Licious Hamper Giveaway (clicks-dlicious-hamper-october-november-2026) | 2026-12-01 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Clicks DKNY Ice Pop Fragrance Giveaway (clicks-dkny-ice-pop-october-november-2026) | 2026-12-01 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Dough Couture Christmas Giveaway: Win a Festive Hamper (dough-couture-christmas-giveaway-2026) | 2026-12-01 | free-entry | yes | yes | Online entry tag | none |
+| 2027 One Teen Story writing contest (one-teen-story-writing-contest-2027) | 2026-12-01 | free-entry | yes | yes | Online entry tag | none |
 | Penguin Random House: Win a Camp Half-Blood Hamper (prh-camp-half-blood-2026) | 2026-12-04 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| OFM Time Trap air-conditioner draw (ofm-time-trap-air-conditioner-december-2026) | 2026-12-04 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Get the Look with Woolworths and Andrea (canal-walk-woolworths-andrea-voucher-2026) | 2026-12-05 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a Lottie Brooks Christmas book hamper (penguin-lottie-brooks-christmas-2026) | 2026-12-06 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Pick a drink, get a book rec (penguin-starbucks-pick-a-drink-2026) | 2026-12-06 | account-required | yes | yes | Online entry mentioned in entry text | none |
 | Win a Christmas toy wish list worth up to R20,000 (toys-r-us-babies-r-us-christmas-wish-list-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | News24 Good News Gives Back R1,500 reader draw (news24-good-news-gives-back-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
+| 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
+| Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -106,6 +115,7 @@ Recommended normalisation:
 | Win a R200 Mr D voucher in the Colgate app quiz (colgate-mr-d-voucher-quiz-2026) | 2026-12-31 | app-required | yes | yes | Online entry mentioned in entry text | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
+| 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 
 Recommended normalisation:
@@ -131,13 +141,14 @@ Recommended normalisation:
 ## Win Data Competitions in South Africa
 
 - URL: /win-data-competitions-south-africa/
-- Matching active public competitions: 2
+- Matching active public competitions: 3
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win 10GB a month for a year (hi-tfg-win-data-for-a-year-2026) | 2026-12-03 | purchase-required | yes | yes | Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
 | Telkom Datanaire Tap2Win: Cash and Voucher Prizes (telkom-datanaire-tap2win-summer-2026) | 2027-01-31 | purchase-required | yes | yes | Data or connectivity tag | none |
 | Cell C Rewards Platform: One Free Daily Play (cell-c-rewards-platform) | 2027-03-24 | account-required | yes | yes | Data or connectivity tag | none |
 
@@ -148,7 +159,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 6
+- Matching active public competitions: 7
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -160,6 +171,7 @@ Recommended normalisation:
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 
 Recommended normalisation:
@@ -168,7 +180,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 13
+- Matching active public competitions: 15
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -187,6 +199,8 @@ Recommended normalisation:
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
+| Standard Bank Achieva Evolve Checkers trolley dash (standard-bank-achieva-evolve-checkers-trolley-dash-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
+| SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 
 Recommended normalisation:

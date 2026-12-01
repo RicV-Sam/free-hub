@@ -111,7 +111,7 @@
         "deliveryCharge": { "enum": ["none", "required", "unknown"] },
         "stockState": { "enum": ["available", "limited", "application_only", "unknown"] },
         "householdLimit": { "type": ["integer", "null"], "minimum": 1 },
-        "selectionStatus": { "enum": ["guaranteed", "selected_participants", "first_come_first_served", "unknown"] },
+        "selectionStatus": { "enum": ["guaranteed", "selected_participants", "first_come_first_served", "provider_confirmation", "unknown"] },
         "expectedFulfilmentWindow": { "type": "string", "minLength": 1 },
         "privacyUrl": { "type": "string", "format": "uri", "pattern": "^https://" }
       }

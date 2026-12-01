@@ -2677,5 +2677,54 @@
       "recurrence": "annual",
       "voucherDelivery": "none"
     }
+  },
+  {
+    "id": "tilt-architectural-screen-samples",
+    "slug": "tilt-architectural-screen-samples",
+    "type": "free_sample",
+    "title": "Free TILT colour chips and perforated screen samples",
+    "summary": "Request physical colour chips and perforated screen samples. TILT supplies the samples free and quotes the courier charge for your address before dispatch.",
+    "provider": "TILT Architectural Screens",
+    "sourceUrl": "https://www.tiltscreens.co.za/free-samples",
+    "termsUrl": "https://www.tiltscreens.co.za/free-samples",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
+    "country": "ZA",
+    "regions": [
+      "South Africa"
+    ],
+    "lastVerifiedAt": "2026-12-01",
+    "reviewDueAt": "2026-12-08",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "availabilityKind": "ongoing",
+    "costClassification": "delivery_fee",
+    "requirements": [
+      {
+        "kind": "delivery",
+        "required": true,
+        "label": "Pay the location-based courier charge quoted by TILT before dispatch"
+      },
+      {
+        "kind": "location",
+        "required": true,
+        "label": "Provide the delivery address on the official request form"
+      }
+    ],
+    "categories": [
+      "samples"
+    ],
+    "tags": [
+      "colour-chips",
+      "screen-samples"
+    ],
+    "details": {
+      "fulfilmentMethod": "delivery",
+      "deliveryCharge": "required",
+      "stockState": "available",
+      "householdLimit": null,
+      "selectionStatus": "provider_confirmation",
+      "expectedFulfilmentWindow": "Confirm the dispatch and delivery estimate with TILT."
+    }
   }
 ]

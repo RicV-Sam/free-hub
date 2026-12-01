@@ -1968,5 +1968,25 @@
     "verifiedAt": "2026-11-29",
     "expiresAt": "2026-12-06",
     "evidenceSummary": "Official pricing page offers a free1hour birthday pass on the birthday with online booking. Park conditions require grip socks and age/guardian arrangements; socks and other optional purchases may cost extra."
+  },
+  {
+    "recordId": "tilt-architectural-screen-samples",
+    "field": "sourceUrl",
+    "hostname": "www.tiltscreens.co.za",
+    "url": "https://www.tiltscreens.co.za/free-samples",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-01",
+    "expiresAt": "2026-12-08",
+    "evidenceSummary": "The official form offers free samples for homeowners and professionals. The recipient pays courier charges quoted by location."
+  },
+  {
+    "recordId": "tilt-architectural-screen-samples",
+    "field": "termsUrl",
+    "hostname": "www.tiltscreens.co.za",
+    "url": "https://www.tiltscreens.co.za/free-samples",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-01",
+    "expiresAt": "2026-12-08",
+    "evidenceSummary": "The official form offers free samples for homeowners and professionals. The recipient pays courier charges quoted by location."
   }
 ]

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-01",
-  "count": 77,
+  "count": 109,
   "counts": {
-    "freeStuff": 55,
-    "resources": 55,
-    "opportunities": 0,
-    "offers": 22
+    "freeStuff": 71,
+    "resources": 70,
+    "opportunities": 1,
+    "offers": 38
   },
   "items": [
     {
@@ -890,6 +890,262 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "id": "western-cape-education-department-edbuddies-resources-for-grades-1012",
+      "kind": "resource",
+      "title": "EdBuddies resources for Grades 10–12",
+      "provider": "EdBuddies resources for Grades 10–12",
+      "summary": "Free curated FET learning and teaching resources.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://wcedeportal.westerncape.gov.za/edbuddies-fet-phase",
+      "bestFor": "South African FET learners and educators with internet access.",
+      "requirements": [
+        "Open the FET collection and select the subject or resource needed."
+      ],
+      "watchOut": "Free access. Internet or printing may cost extra.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "rhodes-university-family-maths-story-time-and-home-activities",
+      "kind": "resource",
+      "title": "Family Maths Story Time and home activities",
+      "provider": "Family Maths Story Time and home activities",
+      "summary": "Free early-number stories and activities, including English, Afrikaans and isiXhosa versions.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.ru.ac.za/sanc/mathsatschool/resources/families/",
+      "bestFor": "Parents, guardians, carers and young learners in SA.",
+      "requirements": [
+        "Choose a story and language from the Families page and read or print the attached activity."
+      ],
+      "watchOut": "Free downloads. Own data and optional printing.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "studytrust-grad-and-gradnext-student-to-work-guides",
+      "kind": "resource",
+      "title": "GRAD and GRADnext student-to-work guides",
+      "provider": "GRAD and GRADnext student-to-work guides",
+      "summary": "Two free guides on starting tertiary study and moving into work.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/grad/",
+      "bestFor": "South African students, recent graduates and school leavers.",
+      "requirements": [
+        "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant."
+      ],
+      "watchOut": "Free access. Data costs may apply.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "capitec-moneyup-academy-free-financial-skills-lessons",
+      "kind": "resource",
+      "title": "MoneyUp Academy free financial skills lessons",
+      "provider": "MoneyUp Academy free financial skills lessons",
+      "summary": "Free self-paced lessons, quizzes and budgeting skills for personal or business finances.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/live-better-academy/",
+      "bestFor": "Local learners using the MoneyUp platform.",
+      "requirements": [
+        "Use Sign up now on the bank’s academy page to create a learning profile."
+      ],
+      "watchOut": "Free learning account. Data may apply.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "office-of-the-tax-ombud-free-sars-service-complaint-review",
+      "kind": "resource",
+      "title": "Free SARS service-complaint review",
+      "provider": "Free SARS service-complaint review",
+      "summary": "Independent and free review of qualifying SARS administration, service or procedural complaints.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://www.taxombud.gov.za/complaints/",
+      "bestFor": "South African taxpayers with a qualifying complaint. Usually use SARS’s internal complaints process first.",
+      "requirements": [
+        "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud."
+      ],
+      "watchOut": "Free complaint service.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "motor-industry-ombudsman-of-south-africa-motor-industry-dispute-assistance",
+      "kind": "resource",
+      "title": "Motor-industry dispute assistance",
+      "provider": "Motor-industry dispute assistance",
+      "summary": "Independent dispute-resolution service for qualifying vehicle-industry complaints.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://newcomplaints.miosa.co.za/ARF/assistance-request-form.php",
+      "bestFor": "SA consumers with an in-scope automotive dispute.",
+      "requirements": [
+        "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence."
+      ],
+      "watchOut": "Complaint assistance free. Onsite technical inspections may be chargeable.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "legal-aid-south-africa-legal-aid-sa-toll-free-advice-and-callback",
+      "kind": "resource",
+      "title": "Legal Aid SA toll-free advice and callback",
+      "provider": "Legal Aid SA toll-free advice and callback",
+      "summary": "Weekday telephone legal advice or a callback.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://legal-aid.co.za/legal-advice/",
+      "bestFor": "People in South Africa seeking advice. Court representation has separate criteria.",
+      "requirements": [
+        "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179."
+      ],
+      "watchOut": "Toll-free advice or Please Call Me callback.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "cipc-iponline-basic-trade-mark-search-without-a-login",
+      "kind": "resource",
+      "title": "Basic trade mark search without a login",
+      "provider": "Basic trade mark search without a login",
+      "summary": "Free self-service search of the trade mark database.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://iponline.cipc.co.za/Trademarks/Search/FreeTMSearchNotice.aspx",
+      "bestFor": "South Africans researching a name or mark before a filing.",
+      "requirements": [
+        "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark."
+      ],
+      "watchOut": "Basic search free. Formal searches and registration may attract fees.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "central-applications-office-career-self-assessment-quiz",
+      "kind": "resource",
+      "title": "Career self-assessment quiz",
+      "provider": "Career self-assessment quiz",
+      "summary": "Online exercise linking interests and work preferences to career directions.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.cao.ac.za/Quiz.aspx",
+      "bestFor": "Prospective South African students exploring fields of study.",
+      "requirements": [
+        "Answer the CAO self-assessment questions and follow the related learning-field links."
+      ],
+      "watchOut": "Free access to the quiz. Applications for courses are separate.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "sanbi-lowveld-botanical-garden-pensioner-tuesdays",
+      "kind": "resource",
+      "title": "Lowveld Botanical Garden pensioner Tuesdays",
+      "provider": "Lowveld Botanical Garden pensioner Tuesdays",
+      "summary": "Free Tuesday entry for pensioners at Lowveld National Botanical Garden.",
+      "category": "family-support",
+      "categoryLabel": "Community and family support",
+      "officialUrl": "https://www.sanbi.org/gardens/lowveld/visitor-information/information/",
+      "bestFor": "Pensioners visiting the Lowveld garden in Mbombela. No numeric age stated on this tariff.",
+      "requirements": [
+        "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed."
+      ],
+      "watchOut": "Free Tuesday admission. Travel and extras separate.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "university-of-the-witwatersrand-wits-art-museum-free-entry",
+      "kind": "resource",
+      "title": "Wits Art Museum free entry",
+      "provider": "Wits Art Museum free entry",
+      "summary": "Free public gallery admission in Braamfontein.",
+      "category": "entertainment",
+      "categoryLabel": "Free entertainment",
+      "officialUrl": "https://www.wits.ac.za/wam/visit-us/",
+      "bestFor": "Visitors to Wits Art Museum, Johannesburg.",
+      "requirements": [
+        "Visit Tuesday–Saturday, 10:00–16:00, checking the museum’s current notices before travelling."
+      ],
+      "watchOut": "Free. Donations optional. Travel or parking may cost extra.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "lourensford-market-free-admission",
+      "kind": "resource",
+      "title": "Lourensford Market free admission",
+      "provider": "Lourensford Market free admission",
+      "summary": "Free market entry in Somerset West.",
+      "category": "entertainment",
+      "categoryLabel": "Free entertainment",
+      "officialUrl": "https://www.lfhm.co.za/faq/",
+      "bestFor": "Visitors during the published summer market season.",
+      "requirements": [
+        "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates."
+      ],
+      "watchOut": "Free walk-in. Estate parking R30 per vehicle. Drop-off free if exiting within 40 minutes.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "moyaapp-data-free-text-messaging",
+      "kind": "resource",
+      "title": "MoyaApp data-free text messaging",
+      "provider": "MoyaApp data-free text messaging",
+      "summary": "Text messaging without a paid data balance on participating networks.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://moya.app/",
+      "bestFor": "SA users on participating networks. Moya currently names MTN, Vodacom, Cell C and Telkom.",
+      "requirements": [
+        "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it."
+      ],
+      "watchOut": "Eligible text traffic data-free. Calls and app updates use data.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "google-skilling-africa-with-google",
+      "kind": "resource",
+      "title": "Skilling Africa with Google",
+      "provider": "Skilling Africa with Google",
+      "summary": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://skillingafrica.withgoogle.com/",
+      "bestFor": "Open across Africa, including South Africa, to students, jobseekers, entrepreneurs and other learners.",
+      "requirements": [
+        "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed."
+      ],
+      "watchOut": "Free platform; connectivity to sign in or download may cost extra.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "kfc-south-africa-rewards-missions",
+      "kind": "resource",
+      "title": "KFC Rewards monthly missions",
+      "provider": "KFC Rewards monthly missions",
+      "summary": "Complete three monthly missions to unlock a choice of eligible food or app rewards.",
+      "category": "rewards",
+      "categoryLabel": "Loyalty and rewards",
+      "officialUrl": "https://order.kfc.co.za/loyalty-rewards",
+      "bestFor": "South African KFC app members; individual rewards depend on the missions offered.",
+      "requirements": [
+        "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering."
+      ],
+      "watchOut": "Free to join. Purchases and data can be necessary for some missions.",
+      "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "tilt-architectural-screen-samples",
+      "kind": "opportunity",
+      "title": "Free TILT colour chips and perforated screen samples",
+      "provider": "TILT Architectural Screens",
+      "summary": "Request physical colour chips and perforated screen samples. TILT supplies the samples free and quotes the courier charge for your address before dispatch.",
+      "category": "free_sample",
+      "categoryLabel": "Free samples",
+      "officialUrl": "https://www.tiltscreens.co.za/free-samples",
+      "requirements": [
+        "Pay the location-based courier charge quoted by TILT before dispatch",
+        "Provide the delivery address on the official request form"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-01"
+    },
+    {
       "id": "capitec-spotify-three-months-free",
       "kind": "deal",
       "title": "Three months free Spotify Premium Standard for new listeners",
@@ -905,6 +1161,24 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2028-01-07",
       "lastChecked": "2026-11-26",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-dis-chem-selected-brands-15-percent",
+      "kind": "deal",
+      "title": "15% instant discount on selected Dis-Chem brands",
+      "provider": "Capitec",
+      "summary": "Capitec clients can receive a 15% instant discount on more than 140 selected brands at Dis-Chem.",
+      "category": "beauty-health",
+      "categoryLabel": "Beauty & Health",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/",
+      "termsUrl": "https://www.capitecbank.co.za/were-here-to-help/faqs/?selectQuestionSection=Vouchers",
+      "requirements": [
+        "Join Dis-Chem Better Rewards, link the card in the Capitec app, present the rewards card and pay with a Capitec Debit, Credit or Virtual Card. The fixed 15% discount applies only to qualifying brands and can stack with marked discounts. 15% on selected brands plus a conditional extra 5% credit-card boost in store. Eligible Better Rewards members with an activated link to a qualifying Capitec card."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1284,6 +1558,281 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-11-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "panarottis-kids-birthday-meal",
+      "kind": "deal",
+      "title": "Panarottis Kids’ birthday combo",
+      "provider": "Panarottis Rewards",
+      "summary": "One kids’ pizza or pasta, drink, ice cream and lucky packet.",
+      "category": "restaurants-takeaways",
+      "categoryLabel": "Restaurants & Takeaways",
+      "officialUrl": "https://www.panarottis.com/za/kids/exclusive-kids-loyalty-benefit",
+      "termsUrl": "https://cms.panarottis.com/uploads/Updated_06_August_2025_PANAROTTIS_SOUTH_AFRICA_LOYALTY_APP_01e2b34d73.pdf#page=5",
+      "requirements": [
+        "Children aged 0–12 linked to a parent or guardian’s SA Panarottis Rewards profile. Loyalty membership required. Birthday voucher covers the specified meal. Add the child to the parent’s profile before their birthday. Redeem the issued voucher at the restaurant with the child present. The birthday voucher is issued on the birthday morning and is valid for three months. The child must be present."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "snapnsave-grocery-cashback",
+      "kind": "deal",
+      "title": "Book grocery cashback offers and upload the till slip",
+      "provider": "SnapnSave",
+      "summary": "Cashback shown for the specific product, pack and offer in the app.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://play.google.com/store/apps/details?hl=en_US&id=com.ionicframework.snapsaveapp722714",
+      "termsUrl": "https://snapnsaveblog.com/faqs/",
+      "requirements": [
+        "Registered SA shoppers with an eligible receipt and a booked offer. Free account. Qualifying grocery purchase required. Book an offer before shopping, buy the exact product within the offer window, keep the till slip and upload a readable photo. Cashback varies by product and offer. Check the exact pack, participating retailer and offer expiry before buying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-easyequities-investment-credit",
+      "kind": "deal",
+      "title": "R50 EasyEquities investment credit and reduced brokerage",
+      "provider": "Capitec / EasyEquities",
+      "summary": "R50 ZAR-wallet credit and 20% off brokerage fees.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/easyequities/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/easyequities/",
+      "requirements": [
+        "Eligible Capitec partner customers who register and verify an EasyEquities profile. Registration and identity checks. Trading fees and investment risks apply if investing. Follow Capitec’s partner instructions, register and verify identity. The provider says the credit is deposited within 48 hours. The R50 investment credit is locked for 12 months. Investments can lose value and transactions may incur fees."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "new-balance-south-africa-first-order",
+      "kind": "deal",
+      "title": "New Balance newsletter first-order discount",
+      "provider": "New Balance South Africa",
+      "summary": "15% off an eligible first purchase.",
+      "category": "fashion",
+      "categoryLabel": "Fashion",
+      "officialUrl": "https://www.newbalance.co.za/sign_up_now.html",
+      "termsUrl": "https://www.newbalance.co.za/sign_up_now.html",
+      "requirements": [
+        "New qualifying SA online customers subscribing to the newsletter. Purchase required. No universal coupon code. Sign up through New Balance SA and place an eligible first order. Discount is applied automatically. Fixed-price, selected and marked-down items are excluded. The discount cannot be combined with another offer."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "smrk-beauty-first-order",
+      "kind": "coupon",
+      "title": "SMRK Beauty first-order code",
+      "provider": "SMRK Beauty",
+      "summary": "Use WELCOME10 for 10% off your first online order at SMRK Beauty.",
+      "category": "beauty-health",
+      "categoryLabel": "Beauty & Health",
+      "officialUrl": "https://smrkbeauty.co.za/shop/",
+      "termsUrl": "https://smrkbeauty.co.za/shop/",
+      "couponCode": "WELCOME10",
+      "requirements": [
+        "First-time customers of the South African online shop. Purchase required. Delivery may cost extra. Enter WELCOME10 at checkout on the first order and confirm the discount before paying. The shop advertises free shipping over R799. Check the final total at checkout."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "ariam-skincare-first-order",
+      "kind": "coupon",
+      "title": "Ariam Skincare welcome code",
+      "provider": "Ariam Skincare",
+      "summary": "Use WELCOME10 for 10% off your first online order at Ariam Skincare.",
+      "category": "beauty-health",
+      "categoryLabel": "Beauty & Health",
+      "officialUrl": "https://ariamskincare.co.za/",
+      "termsUrl": "https://ariamskincare.co.za/",
+      "couponCode": "WELCOME10",
+      "requirements": [
+        "First-time customers on the South African storefront. Purchase required. Shipping extra below the delivery threshold. Use WELCOME10 at checkout on the first purchase. The shop advertises free shipping over R450. Check the final total at checkout."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "merchants-on-long-first-order",
+      "kind": "coupon",
+      "title": "Merchants On Long subscriber discount",
+      "provider": "Merchants On Long",
+      "summary": "10% off first purchase with WELCOME10.",
+      "category": "fashion",
+      "categoryLabel": "Fashion",
+      "officialUrl": "https://www.merchantsonlong.co.za/pages/confirmation-thank-you-page",
+      "termsUrl": "https://www.merchantsonlong.co.za/pages/confirmation-thank-you-page",
+      "couponCode": "WELCOME10",
+      "requirements": [
+        "New subscribers making a first purchase at the Cape Town retailer. Email signup and purchase required. Subscribe using the retailer’s form and use WELCOME10 for the first order. Use the code for a first purchase after subscribing. The retailer gives no fixed end date."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "puma-south-africa-newsletter-discount",
+      "kind": "deal",
+      "title": "PUMA South Africa first-purchase signup discount",
+      "provider": "PUMA South Africa",
+      "summary": "15% off first eligible purchase.",
+      "category": "fashion",
+      "categoryLabel": "Fashion",
+      "officialUrl": "https://za.puma.com/fenty-signup.html",
+      "termsUrl": "https://za.puma.com/terms-and-conditions.html",
+      "requirements": [
+        "New subscribers on the South African storefront. Email signup and eligible purchase. No public universal code verified. Use the newsletter form on PUMA SA and follow the personal offer instructions before paying. Use the personal instructions provided after signup. Check exclusions and the actual discount before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "cafe-manhattan-pizza-burger-specials",
+      "kind": "deal",
+      "title": "Café Manhattan two-for-one lunch pizza and Monday burgers",
+      "provider": "Café Manhattan",
+      "summary": "One free pizza with another at lunch, or the cheaper of two burgers free on Monday nights.",
+      "category": "restaurants-takeaways",
+      "categoryLabel": "Restaurants & Takeaways",
+      "officialUrl": "https://cafemanhattan.co.za/specials.html",
+      "termsUrl": "https://cafemanhattan.co.za/specials.html",
+      "requirements": [
+        "Diners at 74 Waterkant Street, De Waterkant, Cape Town. Purchase of a qualifying meal required. Order the pizza special between noon and 14:00 daily, or dine in on Monday night for two burgers. The Monday burger offer is dine-in. The lower-priced burger is free. Drinks and tips cost extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-uber-one-membership",
+      "kind": "deal",
+      "title": "Capitec Uber One membership offer",
+      "provider": "Capitec / Uber One",
+      "summary": "New members get three months on debit or six on credit. Returning members can qualify for 20% off for 12 months.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/uber-one/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/uber-one/",
+      "requirements": [
+        "Eligible Capitec Rewards clients using their qualifying card in Uber. Membership subscription. Free or discounted period depends on card and membership history. Open Capitec → Rewards → Uber One and follow the available offer into Uber. Set the qualifying Capitec card as payment method. Uber notifies users before the trial ends. Eligible clients may opt into discounted continuation. Standard subscription fees apply after the discount unless cancelled."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-02-11",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-takealotmore-membership",
+      "kind": "deal",
+      "title": "Capitec TakealotMORE membership savings",
+      "provider": "Capitec / Takealot",
+      "summary": "New Standard on credit up to 12 months free. Debit and Premium plans have different three-month and 25% combinations.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
+      "requirements": [
+        "Eligible Capitec debit/credit clients with the matching Takealot account and plan. Subscription with free or discounted months. Paid standard rate after the promotion unless cancelled. In Capitec Rewards choose TakealotMORE, check the offer shown, sign into Takealot and confirm plan, card and billing schedule. Existing Standard credit members get 100% off for 12 months. Cancelling or changing plans ends the offer. Check current renewal price in the app."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "apple-one-south-africa-new-device-trial",
+      "kind": "deal",
+      "title": "Apple One new-device bundle trial",
+      "provider": "Apple South Africa",
+      "summary": "Three months of eligible Apple One services with a qualifying new iPhone, iPad or Mac.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://offers.appleone.apple/en-za/new-device-offer",
+      "termsUrl": "https://offers.appleone.apple/en-za/new-device-offer",
+      "requirements": [
+        "New and qualifying returning Apple One subscribers in ZA with an eligible device. Device purchase. Auto-renews monthly at the selected plan rate unless cancelled. Set up the eligible device and use Apple’s claim link or the device offer. Review the local price in checkout and cancel at least one day before renewal if desired. Trial covers services not currently subscribed to or trialled. Existing individual paid services can keep billing during the promotional period."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-educate24-course-discount",
+      "kind": "deal",
+      "title": "Half-price Educate24 courses with Capitec",
+      "provider": "Capitec / Educate24",
+      "summary": "50% off online Educate24 courses.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/educate24/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/educate24/",
+      "requirements": [
+        "Capitec customers who pay with a qualifying Capitec card via Educate24. Paid course at discounted rate. Enter via the provider link on Capitec’s partner page and book and pay directly using the Capitec card. Pay the provider with the qualifying card. Check the individual course content and credential before enrolling."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-dragonpass-flight-lounge-access",
+      "kind": "deal",
+      "title": "Capitec airport lounge visits with a qualifying flight",
+      "provider": "Capitec / Dragonpass",
+      "summary": "12 local and 12 international visits during a 12-month membership, subject to usage rules.",
+      "category": "travel",
+      "categoryLabel": "Travel",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/dragonpass/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/dragonpass/",
+      "requirements": [
+        "Capitec credit-card clients purchasing an eligible flight for at least R1,500. Qualifying flight and credit-card relationship required. Book the eligible flight, obtain the membership ID under Capitec Rewards, then register in Dragonpass and use at participating lounges. Check the eligible booking channel and rules for guests and accompanying travellers before booking the flight."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "discovery-bank-insure-fuel-reward-december-2026",
+      "kind": "deal",
+      "title": "Discovery Bank and Insure once-off fuel reward",
+      "provider": "Discovery Bank / Discovery Insure",
+      "summary": "5,000 Discovery Miles, equivalent to R500, once per qualifying participant.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.discovery.co.za/bank/news-activate-insure-special-offer",
+      "termsUrl": "https://www.discovery.co.za/assets/template-resources/terms-and-conditions/car-home-insurance/discovery-insure-vitality-drive-4-special-offer-ts-and-cs.pdf",
+      "requirements": [
+        "Specified Discovery Bank and Vitality Drive clients. Existing clients may qualify after a 12-month gap in qualifying fuel spend. Active Miles account needed at allocation. Qualifying banking/insurance products plus one R500 or larger fuel purchase. Check the client category in the rules, activate required products and pay at a participating bp or Shell with the qualifying Discovery virtual card. Check the client and product category, previous fuel spend and good-standing conditions in the campaign PDF before filling up."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-31",
+      "lastChecked": "2026-12-01",
       "isAffiliate": false,
       "isSponsored": false
     }

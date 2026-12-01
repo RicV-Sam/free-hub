@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes the Paarl community workshops added on 1 December.
-  assert.equal(legacyResources.length, 86);
+  // Includes the fifteen reviewed learning, public-service and reward resources added on 1 December.
+  assert.equal(legacyResources.length, 101);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 
@@ -454,10 +454,11 @@ test("the tracked Opportunity registry contains the reviewed sample and product-
       "norval-birthday-free-access",
       "galileo-birthday-ticket-2026-2027",
       "freedom-adventure-park-birthday-pass",
+      "tilt-architectural-screen-samples",
     ]
   );
   assert.equal(opportunityData.validateOpportunityRegistry(registry).valid, true);
-  assert.equal(registry.filter((record) => record.type === "free_sample").length, 7);
+  assert.equal(registry.filter((record) => record.type === "free_sample").length, 8);
   assert.equal(registry.filter((record) => record.type === "product_testing").length, 17);
   assert.equal(registry.filter((record) => record.type === "birthday_freebie").length, 18);
 

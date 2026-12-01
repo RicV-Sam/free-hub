@@ -8,7 +8,8 @@ const root = path.resolve(__dirname, "../..");
 
 test("browser feed retains full current public records and excludes the editorial ledger", () => {
   const read = name => JSON.parse(fs.readFileSync(path.join(root, name), "utf8"));
-  shared.setReferenceDate(process.env.FREEHUB_AS_OF_DATE || process.env.FREEHUB_BUILD_DATE || shared.getSouthAfricanDate());
+  if (process.env.FREEHUB_AS_OF_TIME) shared.setReferenceTime(process.env.FREEHUB_AS_OF_TIME);
+  else shared.setReferenceDate(process.env.FREEHUB_AS_OF_DATE || process.env.FREEHUB_BUILD_DATE || "");
   const primary = read("data/competitions.json");
   const { primary: retained } = applyCompetitionRetirements(primary, read("data/archive/competitions-expired.json"));
   const expected = shared.getPublishedActiveCompetitions(shared.sortCompetitions(retained));

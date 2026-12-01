@@ -175,7 +175,7 @@ function getOpportunityCardCopy(opportunity) {
 
   const medical = isMedicalSample(opportunity);
   const suitabilityReview = requiresSuitabilityReview(opportunity);
-  const directRequest = opportunity.details?.selectionStatus === "guaranteed";
+  const directRequest = ["guaranteed", "provider_confirmation"].includes(opportunity.details?.selectionStatus);
   const firstCome = opportunity.details?.selectionStatus === "first_come_first_served";
   return {
     compactType: medical ? "Medical product sample request" : "Free sample request",
@@ -279,6 +279,7 @@ function requiresSuitabilityReview(opportunity) {
 
 function getSampleAvailabilityCue(opportunity) {
   const details = opportunity.details || {};
+  if (details.selectionStatus === "provider_confirmation") return "The provider confirms availability and delivery before dispatch";
   if (details.selectionStatus === "selected_participants") return "Application only; fulfilment is not guaranteed";
   if (details.selectionStatus === "first_come_first_served") return "Available while the provider's sample stock lasts";
   if (details.selectionStatus === "guaranteed") return "Available to request under the provider's stated limits";
@@ -288,6 +289,7 @@ function getSampleAvailabilityCue(opportunity) {
 
 function getSampleSelectionLabel(selectionStatus) {
   if (selectionStatus === "selected_participants") return "Application only; selected applicants after provider review";
+  if (selectionStatus === "provider_confirmation") return "The provider confirms each request before dispatch";
   if (selectionStatus === "first_come_first_served") return "First come, first served while stock lasts";
   if (selectionStatus === "guaranteed") return "Direct request under the provider's stated limits";
   return formatToken(selectionStatus);

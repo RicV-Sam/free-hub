@@ -1927,5 +1927,515 @@
     "exitTrustItems": [
       "Official provider page"
     ]
+  },
+  {
+    "resourceId": "western-cape-education-department-edbuddies-resources-for-grades-1012",
+    "provider": "Western Cape Education Department",
+    "title": "EdBuddies resources for Grades 10–12 | FreeHub",
+    "description": "Free curated FET learning and teaching resources.",
+    "intro": "Browse senior-secondary learning materials selected for the South African classroom.",
+    "accessHeading": "How to use this service",
+    "accessNote": "South African FET learners and educators with internet access.",
+    "steps": [
+      "Open the FET collection and select the subject or resource needed."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free access. Internet or printing may cost extra.",
+          "Internet or printing costs can apply. Use the materials for the grade and subject you are studying."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Western Cape Education Department",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Open the FET collection and select the subject or resource needed.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Western Cape Education Department",
+      "Free school resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "rhodes-university-family-maths-story-time-and-home-activities",
+    "provider": "Rhodes University / South African Numeracy Chair",
+    "title": "Family Maths Story Time and home activities | FreeHub",
+    "description": "Free early-number stories and activities, including English, Afrikaans and isiXhosa versions.",
+    "intro": "Use multilingual storybooks and activities to practise early maths at home.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Parents, guardians, carers and young learners in SA.",
+    "steps": [
+      "Choose a story and language from the Families page and read or print the attached activity."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free downloads. Own data and optional printing.",
+          "Choose the language and activity level that suit your child. Some resources are designed to print."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Rhodes University",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Choose a story and language from the Families page and read or print the attached activity.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Rhodes University / South African Numeracy Chair",
+      "Free school resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "studytrust-grad-and-gradnext-student-to-work-guides",
+    "provider": "StudyTrust / Capitec / Van Schaik",
+    "title": "GRAD and GRADnext student-to-work guides | FreeHub",
+    "description": "Two free guides on starting tertiary study and moving into work.",
+    "intro": "Read practical advice for the transition from school to tertiary study and into a first job.",
+    "accessHeading": "How to use this service",
+    "accessNote": "South African students, recent graduates and school leavers.",
+    "steps": [
+      "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free access. Data costs may apply.",
+          "GRAD covers the transition into tertiary study. GRADnext addresses the move from study to employment."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit StudyTrust",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "StudyTrust / Capitec / Van Schaik",
+      "Learning and career resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "capitec-moneyup-academy-free-financial-skills-lessons",
+    "provider": "Capitec",
+    "title": "MoneyUp Academy free financial skills lessons | FreeHub",
+    "description": "Free self-paced lessons, quizzes and budgeting skills for personal or business finances.",
+    "intro": "Study personal and business money-management topics through short online lessons.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Local learners using the MoneyUp platform.",
+    "steps": [
+      "Use Sign up now on the bank’s academy page to create a learning profile."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free learning account. Data may apply.",
+          "Create your learning profile through the academy’s official signup page."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Capitec",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Use Sign up now on the bank’s academy page to create a learning profile.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Capitec",
+      "Learning and career resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "office-of-the-tax-ombud-free-sars-service-complaint-review",
+    "provider": "Office of the Tax Ombud",
+    "title": "Free SARS service-complaint review | FreeHub",
+    "description": "Independent and free review of qualifying SARS administration, service or procedural complaints.",
+    "intro": "Ask the Tax Ombud to review an eligible complaint about SARS administration or service.",
+    "accessHeading": "How to use this service",
+    "accessNote": "South African taxpayers with a qualifying complaint. Usually use SARS’s internal complaints process first.",
+    "steps": [
+      "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free complaint service.",
+          "An objection to a tax assessment follows a different procedure. Read the exceptions to the requirement to first exhaust the SARS complaint process."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Office of the Tax Ombud",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Office of the Tax Ombud",
+      "Free consumer support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "motor-industry-ombudsman-of-south-africa-motor-industry-dispute-assistance",
+    "provider": "Motor Industry Ombudsman of South Africa",
+    "title": "Motor-industry dispute assistance | FreeHub",
+    "description": "Independent dispute-resolution service for qualifying vehicle-industry complaints.",
+    "intro": "Ask a specialist ombudsman to help resolve a dispute with an automotive supplier.",
+    "accessHeading": "How to use this service",
+    "accessNote": "SA consumers with an in-scope automotive dispute.",
+    "steps": [
+      "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Complaint assistance free. Onsite technical inspections may be chargeable.",
+          "An on-site technical inspection may incur a charge. Ask about this before agreeing to an inspection."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Motor Industry Ombudsman of South Africa",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Motor Industry Ombudsman of South Africa",
+      "Free consumer support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "legal-aid-south-africa-legal-aid-sa-toll-free-advice-and-callback",
+    "provider": "Legal Aid South Africa",
+    "title": "Legal Aid SA toll-free advice and callback | FreeHub",
+    "description": "Weekday telephone legal advice or a callback.",
+    "intro": "Get initial legal advice by telephone or request a callback.",
+    "accessHeading": "How to use this service",
+    "accessNote": "People in South Africa seeking advice. Court representation has separate criteria.",
+    "steps": [
+      "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Toll-free advice or Please Call Me callback.",
+          "The phone service provides initial legal advice. Further help depends on the nature of the case and eligibility."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Legal Aid South Africa",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Legal Aid South Africa",
+      "Free consumer support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "cipc-iponline-basic-trade-mark-search-without-a-login",
+    "provider": "CIPC IPOnline",
+    "title": "Basic trade mark search without a login | FreeHub",
+    "description": "Free self-service search of the trade mark database.",
+    "intro": "Check the public trade-mark database before choosing a business or product name.",
+    "accessHeading": "How to use this service",
+    "accessNote": "South Africans researching a name or mark before a filing.",
+    "steps": [
+      "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Basic search free. Formal searches and registration may attract fees.",
+          "A free database lookup cannot guarantee that a trade mark will be registrable."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit CIPC IPOnline",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "CIPC IPOnline",
+      "Free consumer support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "central-applications-office-career-self-assessment-quiz",
+    "provider": "Central Applications Office",
+    "title": "Career self-assessment quiz | FreeHub",
+    "description": "Online exercise linking interests and work preferences to career directions.",
+    "intro": "Explore career interests using the CAO’s public self-assessment.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Prospective South African students exploring fields of study.",
+    "steps": [
+      "Answer the CAO self-assessment questions and follow the related learning-field links."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free access to the quiz. Applications for courses are separate.",
+          "Applications for courses follow a separate process with their own requirements and fees."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Central Applications Office",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Answer the CAO self-assessment questions and follow the related learning-field links.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Central Applications Office",
+      "Free school resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "sanbi-lowveld-botanical-garden-pensioner-tuesdays",
+    "provider": "SANBI",
+    "title": "Lowveld Botanical Garden pensioner Tuesdays | FreeHub",
+    "description": "Free Tuesday entry for pensioners at Lowveld National Botanical Garden.",
+    "intro": "Pensioners can visit the botanical garden without paying Tuesday admission.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Pensioners visiting the Lowveld garden in Mbombela. No numeric age stated on this tariff.",
+    "steps": [
+      "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free Tuesday admission. Travel and extras separate.",
+          "The listed December adult tariff is R80. Take proof of eligibility and check public holiday opening arrangements before travelling."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit SANBI",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "SANBI",
+      "Community and family support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "university-of-the-witwatersrand-wits-art-museum-free-entry",
+    "provider": "University of the Witwatersrand",
+    "title": "Wits Art Museum free entry | FreeHub",
+    "description": "Free public gallery admission in Braamfontein.",
+    "intro": "Visit the university’s public art galleries in Braamfontein.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Visitors to Wits Art Museum, Johannesburg.",
+    "steps": [
+      "Visit Tuesday–Saturday, 10:00–16:00, checking the museum’s current notices before travelling."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free. Donations optional. Travel or parking may cost extra.",
+          "There is no dedicated museum parking. Check seasonal closures before setting out."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit University of the Witwatersrand",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Visit Tuesday–Saturday, 10:00–16:00, checking the museum’s current notices before travelling.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "University of the Witwatersrand",
+      "Free entertainment"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "lourensford-market-free-admission",
+    "provider": "Lourensford Market",
+    "title": "Lourensford Market free admission | FreeHub",
+    "description": "Free market entry in Somerset West.",
+    "intro": "Visit a seasonal weekend market in Somerset West with no visitor admission charge.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Visitors during the published summer market season.",
+    "steps": [
+      "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free walk-in. Estate parking R30 per vehicle. Drop-off free if exiting within 40 minutes.",
+          "Walk-in admission is free. Parking costs R30 per vehicle. Drop-off is free when the vehicle exits within 40 minutes."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Lourensford Market",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Lourensford Market",
+      "Free entertainment"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "moyaapp-data-free-text-messaging",
+    "provider": "MoyaApp",
+    "title": "MoyaApp data-free text messaging | FreeHub",
+    "description": "Text messaging without a paid data balance on participating networks.",
+    "intro": "Send eligible app text messages on a network that supports zero-rating.",
+    "accessHeading": "How to use this service",
+    "accessNote": "SA users on participating networks. Moya currently names MTN, Vodacom, Cell C and Telkom.",
+    "steps": [
+      "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Eligible text traffic data-free. Calls and app updates use data.",
+          "Eligible text messages can be data-free on participating networks. Calls, installation and app updates can use ordinary data."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit MoyaApp",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "MoyaApp",
+      "Free consumer support"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "google-skilling-africa-with-google",
+    "provider": "Google",
+    "title": "Skilling Africa with Google | FreeHub",
+    "description": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
+    "intro": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
+    "accessHeading": "How to use this service",
+    "accessNote": "Open across Africa, including South Africa, to students, jobseekers, entrepreneurs and other learners.",
+    "steps": [
+      "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free platform; connectivity to sign in or download may cost extra.",
+          "Some pathways offer badges. Check the individual course for assessments, credentials and fees."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit Google",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "Google",
+      "Learning and career resources"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
+  },
+  {
+    "resourceId": "kfc-south-africa-rewards-missions",
+    "provider": "KFC South Africa",
+    "title": "KFC Rewards monthly missions | FreeHub",
+    "description": "Complete three monthly missions to unlock a choice of eligible food or app rewards.",
+    "intro": "Complete three monthly missions to unlock a choice of eligible food or app rewards.",
+    "accessHeading": "How to use this service",
+    "accessNote": "South African KFC app members; individual rewards depend on the missions offered.",
+    "steps": [
+      "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering."
+    ],
+    "sections": [
+      {
+        "heading": "Costs and conditions",
+        "paragraphs": [
+          "Free to join. Purchases and data can be necessary for some missions.",
+          "The KFC app shows the current missions and the reward available. Required purchases and offers change by month."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "ctaLabel": "Visit KFC South Africa",
+    "ctaHeading": "Official provider information",
+    "ctaText": "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering.",
+    "exitNote": "Continue to the provider for current availability.",
+    "trustItems": [
+      "KFC South Africa",
+      "Loyalty and rewards"
+    ],
+    "exitTrustItems": [
+      "Official provider page"
+    ]
   }
 ]

@@ -120,8 +120,21 @@ if (opportunitiesEnabled && expectedIds.length > 0) {
       .every((id) => samples.includes(`href="/opportunity/${id}/"`)),
     true
   );
-  check("Privacy boundary on both surfaces", [samples, parent].every((html) => html.includes("Freehub does not receive or assess your application")), true);
-  check("Official consent link on both surfaces", [samples, parent].every((html) => html.includes("https://www.coloplast.co.za/global/declaration-of-consent/")), true);
+  // Check the actual sample cards on each surface. A non-medical sample has
+  // no medical consent to display, and a featured subset may differ from the hub.
+  for (const [html, records, label] of [[samples, current.samples, "samples hub"], [parent, current.featured, "parent"]]) {
+    for (const record of records.filter(item => item.type === "free_sample")) {
+      if (record.tags?.includes("medical-product-sample")) {
+        const boundary = record.tags.includes("suitability-approval-required")
+          ? "Freehub does not receive or assess your application"
+          : "Freehub does not receive or assess your request";
+        check(`Medical privacy boundary on ${label} for ${record.id}`, html.includes(boundary), true);
+      }
+      if (record.details.privacyUrl) {
+        check(`Provider consent link on ${label} for ${record.id}`, html.includes(record.details.privacyUrl), true);
+      }
+    }
+  }
   if (expectedTestingOpportunityCount > 0) {
     check("Creator selection boundary", samples.includes("Applying does not guarantee selection or a product"), true);
   }

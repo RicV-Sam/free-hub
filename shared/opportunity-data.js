@@ -409,7 +409,7 @@
     if (!(details.householdLimit === null || (Number.isInteger(details.householdLimit) && details.householdLimit > 0))) {
       errors.push("householdLimit must be null or a positive integer.");
     }
-    requireEnum(details, "selectionStatus", ["guaranteed", "selected_participants", "first_come_first_served", "unknown"], errors);
+    requireEnum(details, "selectionStatus", ["guaranteed", "selected_participants", "first_come_first_served", "provider_confirmation", "unknown"], errors);
     requireString(details, "expectedFulfilmentWindow", errors);
     if (details.privacyUrl !== undefined && !isHttpUrl(details.privacyUrl)) {
       errors.push("privacyUrl must be an HTTP(S) URL without credentials when present.");

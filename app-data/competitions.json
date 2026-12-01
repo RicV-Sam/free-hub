@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-01",
-  "count": 73,
+  "count": 88,
   "competitions": [
     {
       "id": "clicks-have-your-say-october-november-2026",
@@ -131,6 +131,31 @@
       "isClosingSoon": true
     },
     {
+      "id": "one-teen-story-writing-contest-2027",
+      "title": "2027 One Teen Story writing contest",
+      "brand": "One Story / One Teen Story",
+      "summary": "US$500 on publication for each winning story and an editorial opportunity.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/one-teen-story-writing-contest-2027.webp",
+      "closingDate": "2026-12-01",
+      "category": "Cash",
+      "prizeName": "US$500 on publication for each winning story and an editorial opportunity.",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Age 13–19 on 1 December. The FAQ accepts international submissions. Submit an original, unpublished story in English about teens.",
+      "entrySteps": [
+        "Choose the correct age band in Submittable.",
+        "Submit 2,000–4,500 words.",
+        "AI-assisted writing/translations are excluded; under-18 winners need guardian consent for name publication."
+      ],
+      "officialUrl": "https://one-story.submittable.com/submit",
+      "termsUrl": "https://one-story.com/write/one-teen-story-contest/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
       "id": "andre-rieu-let-it-snow-cape-town-2026",
       "title": "Win an André Rieu VIP cinema screening in Cape Town",
       "brand": "Cape Town Etc / Nu Metro",
@@ -182,12 +207,36 @@
       "isClosingSoon": true
     },
     {
+      "id": "hi-tfg-win-data-for-a-year-2026",
+      "title": "Win 10GB a month for a year",
+      "brand": "hi / TFG",
+      "summary": "One winner receives 10GB monthly for 12 months.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/hi-tfg-win-data-for-a-year-2026.webp",
+      "closingDate": "2026-12-03",
+      "category": "Airtime & Data",
+      "prizeName": "One winner receives 10GB monthly for 12 months",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African residents aged 18+ with a qualifying TFG account or rewards card",
+      "entrySteps": [
+        "Buy a phone in store or online, swipe the TFG Money or Rewards card, RICA a new SIM and buy the qualifying airtime or data."
+      ],
+      "officialUrl": "https://help.bash.com/support/solutions/articles/101000599749-promotional-competition-rules-for-the-win-data-for-a-year-competition",
+      "termsUrl": "https://help.bash.com/support/solutions/articles/101000599749-promotional-competition-rules-for-the-win-data-for-a-year-competition",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
       "id": "prh-camp-half-blood-2026",
       "title": "Penguin Random House: Win a Camp Half-Blood Hamper",
       "brand": "Penguin Random House South Africa",
       "summary": "Two readers each win a Camp Half-Blood hamper containing The Wild Zone and themed merchandise. South African residents aged 18+ can enter the official form once for free by 23:59 SAST on 4 December 2026.",
       "imageUrl": "https://freehub.co.za/assets/listings/prh-camp-half-blood-2026.webp",
       "closingDate": "2026-12-04",
+      "closingAt": "2026-12-04T23:59:00+02:00",
       "category": "Shopping",
       "prizeName": "1 of 2 Camp Half-Blood hampers with The Wild Zone and themed merchandise",
       "entryCostType": "free_entry",
@@ -203,7 +252,7 @@
       ],
       "officialUrl": "https://www.penguinrandomhouse.co.za/competitions/win-camp-half-blood-competition/",
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-camp-half-blood-competition/",
-      "lastChecked": "2026-10-16",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -230,6 +279,80 @@
       "officialUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=461",
       "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=461",
       "lastChecked": "2026-11-26",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "ofm-time-trap-air-conditioner-december-2026",
+      "title": "OFM Time Trap air-conditioner draw",
+      "brand": "OFM / Dunham-Bush",
+      "summary": "R10,000 air conditioner. A 10/10 quiz score also wins R1,000.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/ofm-time-trap-air-conditioner-december-2026.webp",
+      "closingDate": "2026-12-04",
+      "category": "Lifestyle",
+      "prizeName": "R10,000 air conditioner. A 10/10 quiz score also wins R1,000.",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South Africans listening in OFM’s broadcast area. Recent OFM winners and their households face a 60-day exclusion. Cash-prize participants must be 18+.",
+      "entrySteps": [
+        "Send “pressure” to 084 222 9497 on WhatsApp or Telegram.",
+        "Follow the prompts and be available for The Joyride."
+      ],
+      "officialUrl": "https://www.ofm.co.za/competition/3683/stay-cool-under-pressure-and-win-with-dunham-bush-",
+      "termsUrl": "https://www.ofm.co.za/content/10/competition-rules",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "y-now-playing-summer-netflix-2026",
+      "title": "Now Playing Summer with Netflix",
+      "brand": "YFM / Netflix SA",
+      "summary": "R2,500 cash opportunity.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/y-now-playing-summer-netflix-2026.webp",
+      "closingDate": "2026-12-04",
+      "category": "Cash",
+      "prizeName": "R2,500 cash opportunity",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "YFM listeners in SA. Under-18s need parental consent. Previous YFM winners within 90 days excluded.",
+      "entrySteps": [
+        "Comment on Y’s Netflix competition post with the show you will watch.",
+        "Tag Y and Netflix SA and be available to go on air."
+      ],
+      "officialUrl": "https://www.yfm.co.za/2026/11/25/now-playing-summer-with-netflix-andy/",
+      "termsUrl": "https://www.yfm.co.za/2026/11/25/now-playing-summer-with-netflix-andy/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "canal-walk-woolworths-andrea-voucher-2026",
+      "title": "Get the Look with Woolworths and Andrea",
+      "brand": "Canal Walk Shopping Centre / Hyprop",
+      "summary": "R5,000 Woolworths store voucher.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/canal-walk-woolworths-andrea-voucher-2026.webp",
+      "closingDate": "2026-12-05",
+      "closingAt": "2026-12-05T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "R5,000 Woolworths store voucher",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Cape Town residents aged 18+ who are SA citizens or legal residents. Prior promoter winners within the previous three months excluded.",
+      "entrySteps": [
+        "Open the article and scroll to Competition.",
+        "Complete the digital entry form once with a unique email address.",
+        "The winner must collect the voucher in person with identification."
+      ],
+      "officialUrl": "https://canalwalk.co.za/blog/get-the-look-with-woolworths-x-andrea",
+      "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/5/4abfa2c8-da1b-4846-b756-7df8d8ed336e/ce24e0b9-a2d9-4ecc-ad59-0aad2d4615c5.pdf",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -305,7 +428,7 @@
       ],
       "officialUrl": "https://www.penguinrandomhouse.co.za/competitions/win-lottie-brookss-twelve-disasters-of-christmas-competition/",
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-lottie-brookss-twelve-disasters-of-christmas-competition/",
-      "lastChecked": "2026-11-13",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -335,6 +458,30 @@
       "isClosingSoon": true
     },
     {
+      "id": "penguin-starbucks-pick-a-drink-2026",
+      "title": "Pick a drink, get a book rec",
+      "brand": "Penguin Random House SA / Starbucks",
+      "summary": "Six books, a Starbucks voucher and hamper.",
+      "imageUrl": "https://freehub.co.za/assets/competitions/discovery-2026-11-13-penguin-starbucks-pick-a-drink-2026.webp",
+      "closingDate": "2026-12-06",
+      "closingAt": "2026-12-06T23:59:00+02:00",
+      "category": "Lifestyle",
+      "prizeName": "Six books, a Starbucks voucher and hamper",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "SA residents aged 18+. One entry per person.",
+      "entrySteps": [
+        "Follow both brands on Instagram, comment with chosen drink on the competition post, then submit the publisher form."
+      ],
+      "officialUrl": "https://www.penguinrandomhouse.co.za/competitions/win-pick-a-drink-get-a-book-rec/",
+      "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-pick-a-drink-get-a-book-rec/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
       "id": "imana-spar-mountain-view-potjie-dash-2026",
       "title": "IMANA Mountain View: win a R5,000 Potjie Dash",
       "brand": "IMANA / SPAR Mountain View, Gordon’s Bay",
@@ -358,6 +505,30 @@
       "lastChecked": "2026-11-13",
       "isHighValue": false,
       "isClosingSoon": true
+    },
+    {
+      "id": "y-maq-festive-frenzy-2026",
+      "title": "MAQ Festive Frenzy on Y",
+      "brand": "YFM / Bliss Brands",
+      "summary": "Air fryer, smoothie machine or one-pot appliance plus a MAQ hamper.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/y-maq-festive-frenzy-2026.webp",
+      "closingDate": "2026-12-10",
+      "category": "Lifestyle",
+      "prizeName": "Air fryer, smoothie machine or one-pot appliance plus a MAQ hamper",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "Y listeners, with parental consent for under-18s. Prior 90-day Y winners excluded.",
+      "entrySteps": [
+        "Post your funniest festive mess story on Y’s socials and listen to The Way Up or Home Run.",
+        "Selected entrants choose M, A or Q on air."
+      ],
+      "officialUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
+      "termsUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": false
     },
     {
       "id": "toys-r-us-babies-r-us-christmas-wish-list-2026",
@@ -411,6 +582,30 @@
       "isClosingSoon": false
     },
     {
+      "id": "1life-be-the-1-to-win-life-cover-2026",
+      "title": "Be The 1 to Win – Life cover",
+      "brand": "1Life Insurance",
+      "summary": "Two R5,000 cash prizes allocated to December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/1life-be-the-1-to-win-life-cover-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Cash",
+      "prizeName": "Two R5,000 cash prizes allocated to December.",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "SMS",
+      "eligibility": "South African citizens over the age of 18, as worded in clause 2. The organiser excludes connected parties and anyone who won a 1Life competition in the last 12 months.",
+      "entrySteps": [
+        "Complete the life-cover quote through a campaign route.",
+        "Social lead form and invited reverse-billed SMS routes request a callback."
+      ],
+      "officialUrl": "https://www.1life.co.za/competitions/be-the-1-to-win-sept-life",
+      "termsUrl": "https://www.1life.co.za/competitions/be-the-1-to-win-sept-life",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "vodacom-value-news-network-2026",
       "title": "Vodacom Value News Network Competition",
       "brand": "Vodacom",
@@ -434,6 +629,81 @@
       "termsUrl": "https://www.vodacom.co.za/vodacom/terms/competition/value-news-network",
       "lastChecked": "2026-08-10",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "lift-12-days-christmas-getaways-2026",
+      "title": "12 Days of Christmas getaways and LIFT Wallet funds",
+      "brand": "LIFT",
+      "summary": "A daily getaway for two and up to R500 total promotional wallet credit across 12 days.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/lift-12-days-christmas-getaways-2026.webp",
+      "closingDate": "2026-12-12",
+      "closingAt": "2026-12-12T23:59:00+02:00",
+      "category": "Holidays",
+      "prizeName": "A daily getaway for two and up to R500 total promotional wallet credit across 12 days",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "SA citizens with an active LIFT profile and matching email",
+      "entrySteps": [
+        "Register with LIFT.",
+        "Open the emailed door between 09:00 and 23:59 SAST daily.",
+        "Claim the credit, then complete the separate getaway entry."
+      ],
+      "officialUrl": "https://www.lift.co.za/lift-promos/12-days-of-christmas",
+      "termsUrl": "https://www.lift.co.za/lift-promos/12-days-of-christmas",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "lush-galactico-christmas-hunt-2026",
+      "title": "12 Days of Christmas Galactico hunt",
+      "brand": "Lush South Africa",
+      "summary": "Limited Lush prizes for the first eligible finders each day.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/lush-galactico-christmas-hunt-2026.webp",
+      "closingDate": "2026-12-12",
+      "category": "Lifestyle",
+      "prizeName": "Limited Lush prizes for the first eligible finders each day",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Eligible finders with a physical SA delivery address. Lush staff excluded.",
+      "entrySteps": [
+        "Read the 09:00 SAST clue, find Galactico on the site and tap to enter.",
+        "Complete the short claim before the hold expires."
+      ],
+      "officialUrl": "https://lush.co.za/pages/12-days-of-christmas",
+      "termsUrl": "https://lush.co.za/pages/12-days-of-christmas",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "parenting-hub-12-days-christmas-2026",
+      "title": "Parenting Hub’s 12 Days of Christmas",
+      "brand": "Parenting Hub",
+      "summary": "Daily family prizes. Day 1 Bennetts hamper advertised at over R1,000.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/parenting-hub-12-days-christmas-2026.webp",
+      "closingDate": "2026-12-12",
+      "closingAt": "2026-12-12T23:59:00+02:00",
+      "category": "Lifestyle",
+      "prizeName": "Daily family prizes. Day 1 Bennetts hamper advertised at over R1,000.",
+      "entryCostType": "membership_required",
+      "entryCostLabel": "Membership required",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Newsletter subscribers residing in SA. Entry enrols new subscribers.",
+      "entrySteps": [
+        "Open the daily card from 09:00, complete the form and select the prize days.",
+        "Use an email address you check."
+      ],
+      "officialUrl": "https://parentinghub.co.za/12-days-of-christmas/",
+      "termsUrl": "https://parentinghub.co.za/12-days-of-christmas/",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -506,7 +776,7 @@
       ],
       "officialUrl": "https://www.spar.co.za/competitions/vaseline-cera-glow-spar-competition",
       "termsUrl": "https://www.spar.co.za/competitions/vaseline-cera-glow-spar-competition",
-      "lastChecked": "2026-10-14",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -582,7 +852,7 @@
       ],
       "officialUrl": "https://mambos.co.za/win-a-car/",
       "termsUrl": "https://mambos.co.za/win-a-car/",
-      "lastChecked": "2026-10-24",
+      "lastChecked": "2026-12-01",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -683,7 +953,7 @@
       ],
       "officialUrl": "https://www.spar.co.za/competitions/maynards-SPAR-Rewards-competition",
       "termsUrl": "https://www.spar.co.za/competitions/maynards-SPAR-Rewards-competition",
-      "lastChecked": "2026-10-21",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -776,12 +1046,11 @@
       "entryMethod": "WhatsApp",
       "eligibility": "South African or Namibian citizens or permanent residents over 18 with valid ID and a valid driving licence. Promoter-connected people and their families are excluded.",
       "entrySteps": [
-        "Spend R1,000 or more in one transaction at a participating South African BUCO store.",
-        "Scan the in-store QR code and complete the WhatsApp prompts. Keep the receipt. Each qualifying transaction earns one entry."
+        "Spend R1,000 or more in one transaction at a participating South African BUCO store. Scan the in-store QR code and complete the WhatsApp prompts. Keep the receipt. Each qualifying transaction earns one entry."
       ],
-      "officialUrl": "https://buco.com.na/buco-win-a-hilux-competition-terms-conditions/",
-      "termsUrl": "https://buco.com.na/buco-win-a-hilux-competition-terms-conditions/",
-      "lastChecked": "2026-11-29",
+      "officialUrl": "https://www.buco.co.za/buco-win-a-toyota-hilux",
+      "termsUrl": "https://www.buco.co.za/buco-win-a-toyota-hilux",
+      "lastChecked": "2026-12-01",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -1496,6 +1765,30 @@
       "isClosingSoon": false
     },
     {
+      "id": "world-press-photo-contest-2027",
+      "title": "2027 World Press Photo Contest",
+      "brand": "World Press Photo",
+      "summary": "Prizes up to €11,000 and international exhibition for awarded work.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/world-press-photo-contest-2027.webp",
+      "closingDate": "2027-01-13",
+      "closingAt": "2027-01-13T14:00:00+02:00",
+      "category": "Cash",
+      "prizeName": "Prizes up to €11,000 and international exhibition for awarded work",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Professional photojournalists and documentary photographers worldwide. The Africa regional list expressly includes South Africa.",
+      "entrySteps": [
+        "Follow How to enter, register on Picter, provide proof of professional status and submit images, captions and supporting details for the appropriate category."
+      ],
+      "officialUrl": "https://www.worldpressphoto.org/contest/2027",
+      "termsUrl": "https://www.worldpressphoto.org/contest/entry-rules",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "doctalk-suzuki-s-presso-2027",
       "title": "DocTalk: Win a 2026 Suzuki S-Presso",
       "brand": "DocTalk",
@@ -1699,7 +1992,57 @@
       ],
       "officialUrl": "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES",
       "termsUrl": "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES",
-      "lastChecked": "2026-11-26",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "shell-vplus-13th-cheque-2026",
+      "title": "Shell’s 13th Cheque – R100,000 weekly",
+      "brand": "Shell South Africa / V+ Rewards",
+      "summary": "13 weekly R100,000 cash draws across the promotion.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/shell-vplus-13th-cheque-2026.webp",
+      "closingDate": "2027-01-31",
+      "closingAt": "2027-01-31T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "13 weekly R100,000 cash draws across the promotion.",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "V+ Rewards members aged 18+ in SA with suitable ID or permanent-resident documentation. Organiser exclusions apply.",
+      "entrySteps": [
+        "Fuel at a participating Shell station and swipe or scan V+ on that purchase.",
+        "A qualifying Shell Select spend of R150 in the same transaction adds an entry."
+      ],
+      "officialUrl": "https://www.shell.co.za/motorists/offers-and-competitions.html?linkId=685859382&postid=15523363305",
+      "termsUrl": "https://www.shell.co.za/motorists/offers-and-competitions/_jcr_content/root/main/section/text.multi.stream/1793362783448/45e4dd1f80ddedac5fb36ba6a25cf0ddbf74d1f5/stop-to-start-terms-and-conditions.pdf#page=2",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "standard-bank-achieva-evolve-checkers-trolley-dash-2027",
+      "title": "Standard Bank Achieva Evolve Checkers trolley dash",
+      "brand": "Standard Bank",
+      "summary": "Four of ten R10,000 trolley dashes are allocated to the December–January entry cohort.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/standard-bank-achieva-evolve-checkers-trolley-dash-2027.webp",
+      "closingDate": "2027-01-31",
+      "closingAt": "2027-01-31T23:59:00+02:00",
+      "category": "Groceries",
+      "prizeName": "Four of ten R10,000 trolley dashes are allocated to the December–January entry cohort.",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Bank card transaction",
+      "eligibility": "Age 18+ and permanently resident in SA. Eligible new account holders and existing Achieva customers who migrate to Evolve.",
+      "entrySteps": [
+        "Open and activate an eligible Achieva or Evolve account, or migrate Achieva to Evolve.",
+        "Each qualifying R500+ merchant transaction earns an entry under clause 6."
+      ],
+      "officialUrl": "https://www.standardbank.co.za/static_file/South%20Africa/PDF/Terms%20and%20Conditions/TROLLEY%20DASH_%20PUBLIC%20COMP%20_%204%20SEPTEMBER%202026_Final.pdf",
+      "termsUrl": "https://www.standardbank.co.za/static_file/South%20Africa/PDF/Terms%20and%20Conditions/TROLLEY%20DASH_%20PUBLIC%20COMP%20_%204%20SEPTEMBER%202026_Final.pdf",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -1726,6 +2069,29 @@
       "officialUrl": "https://signup.ifaw.org/en/art-contest-2027",
       "termsUrl": "https://signup.ifaw.org/en-au/art-contest-2027",
       "lastChecked": "2026-11-26",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "spar-omo-liquid-vouchers-2027",
+      "title": "SPAR Rewards OMO liquids voucher draw",
+      "brand": "SPAR / Unilever South Africa",
+      "summary": "50 digital SPAR vouchers of R2,000 each.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/spar-omo-liquid-vouchers-2027.webp",
+      "closingDate": "2027-02-21",
+      "category": "Vouchers",
+      "prizeName": "50 digital SPAR vouchers of R2,000 each",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "Qualifying adult South African shoppers with SPAR Rewards, subject to promoter and employee exclusions",
+      "entrySteps": [
+        "Buy an OMO liquid product at a participating SPAR nationally and swipe SPAR Rewards for automatic entry."
+      ],
+      "officialUrl": "https://www.spar.co.za/competitions/omo-liquids-spar-rewards-competition",
+      "termsUrl": "https://www.spar.co.za/competitions/omo-liquids-spar-rewards-competition",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },

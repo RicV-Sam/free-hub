@@ -248,7 +248,7 @@ function getRouteCopy(opportunity) {
 
   const medical = isMedicalSample(opportunity);
   const suitabilityReview = requiresSuitabilityReview(opportunity);
-  const directRequest = opportunity.details?.selectionStatus === "guaranteed";
+  const directRequest = ["guaranteed", "provider_confirmation"].includes(opportunity.details?.selectionStatus);
   return {
     statusLabel: suitabilityReview ? "Suitability review" : directRequest ? "Direct sample request" : "Application only",
     eligibilityCue: suitabilityReview
@@ -341,6 +341,7 @@ function requiresSuitabilityReview(opportunity) {
 
 function getSampleSelectionLabel(selectionStatus) {
   if (selectionStatus === "selected_participants") return "Selected applicants after provider review";
+  if (selectionStatus === "provider_confirmation") return "The provider confirms each request before dispatch";
   if (selectionStatus === "first_come_first_served") return "First come, first served while stock lasts";
   if (selectionStatus === "guaranteed") return "Direct request under the provider's stated limits";
   return formatToken(selectionStatus);

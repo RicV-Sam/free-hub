@@ -142,6 +142,7 @@ const OFFERS_ENABLED = offerData.isOfferFeatureEnabled(process.env.FREEHUB_ENABL
 const OPPORTUNITY_ALLOWED_SOURCE_HOSTS = Object.freeze([
   "brandadvisor.co.za",
   "products.coloplast.co.za",
+  "www.tiltscreens.co.za",
   "www.blinddesigns.co.za",
   "www.tena.co.za",
   "www.tablemountain.net",
@@ -2698,6 +2699,11 @@ function main() {
   writeVideoPages(activeCompetitions);
 
   competitionAliases.forEach(([alias, target]) => writeCompetitionRedirect(alias, target));
+  // Retain the historical URL after the reviewed Penguin lead moved to verified coverage.
+  if (activeCompetitions.some(row => row.id === "penguin-starbucks-pick-a-drink-2026") ||
+      expiredArchiveCompetitions.some(row => row.id === "penguin-starbucks-pick-a-drink-2026")) {
+    writeCompetitionRedirect("penguin-starbucks-pick-a-drink-2026", "penguin-starbucks-pick-a-drink-2026", "unverified-competitions");
+  }
   writeLegacyRedirectPages();
 
   writeStudentNoticePages();
@@ -8428,9 +8434,9 @@ function renderLegacyAccountBenefitsRedirect() {
 }
 
 
-function writeCompetitionRedirect(alias, targetSlug) {
+function writeCompetitionRedirect(alias, targetSlug, collection = "competition") {
   const target = `/competition/${targetSlug}/`;
-  const directory = path.join(ROOT_DIR, "competition", alias);
+  const directory = path.join(ROOT_DIR, collection, alias);
   fs.mkdirSync(directory, { recursive: true });
   writeGeneratedFile(path.join(directory, "index.html"), `<!DOCTYPE html>
 <html lang="en-ZA">
