@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-11-30",
-  "count": 77,
+  "asOfDate": "2026-12-01",
+  "count": 76,
   "counts": {
     "freeStuff": 54,
     "resources": 54,
     "opportunities": 0,
-    "offers": 23
+    "offers": 22
   },
   "items": [
     {
@@ -1124,25 +1124,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-11-30",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "makro-iwisa-nyala-super-maize-meal-10kg-november-2026",
-      "kind": "deal",
-      "title": "Makro 10 kg Iwisa or Nyala Super Maize Meal for R79.95",
-      "provider": "Makro",
-      "summary": "Makro’s 23–30 November grocery catalogue lists either 10 kg pack at R79.95, about R8.00 per kg, while stock lasts.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://business.makro.co.za/sys-master/root/h5b/hd3/30684870869022/Black-Friday.pdf",
-      "termsUrl": "https://business.makro.co.za/sys-master/root/h5b/hd3/30684870869022/Black-Friday.pdf",
-      "requirements": [
-        "Purchase required. Page 2 of Makro’s 23–30 November 2026 catalogue advertises either a 10 kg Iwisa or a 10 kg Nyala Super Maize Meal bag at R79.95. The current official catalogue was checked on 28 November. The exact online product page displayed human verification, so online stock, branch stock and checkout availability are unverified. The actual batch date is not specified. FAQ states R70 delivery for orders under R650 and free delivery for orders over R650. The wording does not settle exactly R650. Confirm product/address eligibility and final fee; typical stated delivery is 2–7 working days. The catalogue price excludes delivery. No membership or minimum basket spend is specified for this catalogue price. mSenior cannot be combined with promotional prices. No independent current like-for-like saving has been verified."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-11-30",
-      "lastChecked": "2026-11-28",
       "isAffiliate": false,
       "isSponsored": false
     },
