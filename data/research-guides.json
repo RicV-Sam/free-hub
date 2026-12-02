@@ -153,6 +153,10 @@
       {
         "label": "Free stuff South Africa",
         "href": "/free-stuff-south-africa/"
+      },
+      {
+        "label": "Save on Table Mountain National Park entry with the My Green Card",
+        "href": "/guides/table-mountain-my-green-card/"
       }
     ],
     "expiresAt": "2026-12-04",
@@ -5199,5 +5203,58 @@
     ],
     "adsAllowed": false,
     "skipTopicNavigation": true
+  },
+  {
+    "id": "table-mountain-my-green-card",
+    "slug": "guides/table-mountain-my-green-card",
+    "title": "Table Mountain My Green Card: R223 for 12 entries | FreeHub",
+    "heading": "Table Mountain National Park My Green Card",
+    "description": "Check the current R223 SANParks tariff, who qualifies for 12 entries and which Table Mountain National Park sites accept the My Green Card.",
+    "intro": "The SANParks My Green Card costs R223 and covers 12 entries to selected Table Mountain National Park pay points. It is available to South African residents of Cape Town. Each person who enters uses one clip.",
+    "article": true,
+    "datePublished": "2026-12-02",
+    "dateModified": "2026-12-02",
+    "lastReviewed": "2026-12-02",
+    "sections": [
+      {
+        "heading": "Where you can use the card",
+        "paragraphs": [
+          "Use it at Cape Point, Boulders Penguin Colony, Oudekraal and Silvermine, or for the Tokai and Newlands braai and picnic areas. The card can cover the holder plus up to five South African guests on the same day. Each person uses one of the 12 entries.",
+          "If you use all 12 entries, the card averages R18.58 per person-entry. You can apply again after the 12-month validity period. Separate activity permits and accommodation charges still apply."
+        ],
+        "sources": [
+          {
+            "label": "SANParks My Green Card rules and sales points",
+            "href": "https://www.sanparks.org/parks/table-mountain/cards-permits/my-green-card"
+          }
+        ]
+      },
+      {
+        "heading": "How to apply and what to pay",
+        "paragraphs": [
+          "Bring an original South African ID, driving licence or passport showing your South African ID number, two ID photos and a paper copy of proof of your Cape Town address in your name that is less than three months old. Take a payment card to a sales point listed by SANParks.",
+          "SANParks lists R223 in its tariff for 1 November 2026 to 31 October 2027. Its general information page still displays R212, the previous tariff."
+        ],
+        "sources": [
+          {
+            "label": "SANParks tariff for 2026–27",
+            "href": "https://www.sanparks.org/wp-content/uploads/2026/10/TMNP-Activities-Other-2026-2027.pdf"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Free V&A Waterfront events in Cape Town",
+        "href": "/cape-town-waterfront-free-events/"
+      }
+    ],
+    "actions": [
+      {
+        "label": "See SANParks application instructions",
+        "href": "https://www.sanparks.org/parks/table-mountain/cards-permits/my-green-card",
+        "className": "btn--primary"
+      }
+    ]
   }
 ]
