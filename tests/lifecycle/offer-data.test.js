@@ -61,11 +61,11 @@ test("offer routes and exact feature flag are safe", () => {
 test("registry rejects duplicate identifiers and production records are validated", () => {
   assert.equal(offerData.validateOfferRegistry([fixture(), fixture()]).valid, false);
   const registry = require("../../data/offers.json");
-  assert.equal(registry.length, 167);
+  assert.equal(registry.length, 169);
   assert.equal(offerData.validateOfferRegistry(registry).valid, true);
   assert.deepEqual(
     registry.reduce((counts, offer) => ({ ...counts, [offer.type]: counts[offer.type] + 1 }), { coupon: 0, deal: 0 }),
-    { coupon: 19, deal: 148 }
+    { coupon: 20, deal: 149 }
   );
   const allowedSourceHosts = new Set([
     "www.newbalance.co.za", "smrkbeauty.co.za", "ariamskincare.co.za", "www.merchantsonlong.co.za",
@@ -94,7 +94,7 @@ test("registry rejects duplicate identifiers and production records are validate
     "umatie.co.za", "micsa.co.za", "fundamentals-skincare.co.za", "payflex.co.za",
     "astronenergy.co.za", "happyfolks.co.za", "offers.applemusic.apple", "thegalileo.co.za",
     "www.atkvresorts.co.za", "www.builders.co.za", "www.johndorys.com", "www.kapstadtbrauhaus.co.za",
-    "www.lg.com", "www.spar.co.za", "www.spotify.com", "www.telkom.co.za",
+    "news.samsung.com", "www.lg.com", "www.spar.co.za", "www.spotify.com", "www.telkom.co.za",
   ]);
   assert.equal(registry.every((offer) => allowedSourceHosts.has(new URL(offer.sourceUrl).hostname)), true);
 });

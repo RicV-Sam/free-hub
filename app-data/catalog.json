@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-03",
-  "count": 91,
+  "count": 93,
   "counts": {
     "freeStuff": 71,
     "resources": 70,
     "opportunities": 1,
-    "offers": 20
+    "offers": 22
   },
   "items": [
     {
@@ -1508,6 +1508,44 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2026-12-31",
       "lastChecked": "2026-12-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "samsung-odyssey-monitor-play-10-percent",
+      "kind": "coupon",
+      "title": "10% off selected Samsung Odyssey monitors with Play",
+      "provider": "Samsung",
+      "summary": "Enter Play at checkout on Samsung South Africa for 10% off eligible gaming monitors through 7 December 2026. Samsung lists the 34-inch Odyssey G55T and 32-inch Odyssey G55C.",
+      "category": "electronics-appliances",
+      "categoryLabel": "Electronics & Appliances",
+      "officialUrl": "https://www.samsung.com/za/offer/",
+      "termsUrl": "https://news.samsung.com/za/make-the-holidays-special-with-cyber-monday-deals-on-samsung-com-and-the-samsung-shop-app",
+      "couponCode": "Play",
+      "requirements": [
+        "Choose an eligible monitor at Samsung’s South African online store. Apply the code before payment and check the basket shows the saving. Availability depends on the model. Samsung gives the monitor promotion a later end date than its other Cyber Monday offers."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-07",
+      "lastChecked": "2026-12-03",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capenature-senior-accommodation-discount",
+      "kind": "deal",
+      "title": "CapeNature senior discount on camping and self-catering stays",
+      "provider": "CapeNature",
+      "summary": "Qualifying South Africans aged 60 or over can save 30% on selected CapeNature campsites and self-catering accommodation in the Western Cape.",
+      "category": "travel",
+      "categoryLabel": "Travel",
+      "officialUrl": "https://www.capenature.co.za/30-percentage-off-for-senior-citizens",
+      "termsUrl": "https://www.capenature.co.za/uploads/files/Senior-Citizen-Discount-09.23-Final-002_2023-10-11-125308_rxcq.pdf",
+      "requirements": [
+        "Book in the eligible guest’s name through CapeNature’s booking portal or contact centre. Bring a valid South African ID. The booking holder must stay throughout. One unit per person or couple qualifies. Easter weekend and the December/January school holidays are excluded. Daily conservation fees are separate unless covered by a valid Wild Card. Subject to availability."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-03",
       "isAffiliate": false,
       "isSponsored": false
     }

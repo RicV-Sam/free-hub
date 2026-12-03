@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-02",
-  "count": 87,
+  "asOfDate": "2026-12-03",
+  "count": 91,
   "competitions": [
-    {
-      "id": "andre-rieu-let-it-snow-cape-town-2026",
-      "title": "Win an André Rieu VIP cinema screening in Cape Town",
-      "brand": "Cape Town Etc / Nu Metro",
-      "summary": "One reader can see André Rieu’s Let It Snow Christmas concert on the big screen at Canal Walk or Cavendish Square.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/andre-rieu-let-it-snow-cape-town-2026.webp",
-      "closingDate": "2026-12-02",
-      "closingAt": "2026-12-02T22:00:00+02:00",
-      "category": "Entertainment",
-      "prizeName": "André Rieu Let It Snow VIP cinema experience",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "WhatsApp",
-      "eligibility": "For a reader able to attend at Canal Walk or Cavendish Square in Cape Town. The campaign article does not specify an age limit, seat allocation or travel allowance.",
-      "entrySteps": [
-        "Use the publisher’s links to follow and like both Cape Town Etc and Nu Metro on Facebook.",
-        "Follow the Cape Town Etc WhatsApp channel.",
-        "Comment on the linked competition post and tag the person you would take. Enter before 22:00 on 2 December."
-      ],
-      "officialUrl": "https://www.capetownetc.com/competitions/andre-rieu-nu-metro/",
-      "termsUrl": "https://www.capetownetc.com/competitions/andre-rieu-nu-metro/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "atkv-win-your-holiday-back-2026",
       "title": "ATKV Resorts: win your holiday booking back",
@@ -376,7 +350,7 @@
       "termsUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "toys-r-us-babies-r-us-christmas-wish-list-2026",
@@ -430,6 +404,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "1life-izwi-lomzansi-december-2026",
+      "title": "Winning at Life with 1Life on Izwi Lomzansi",
+      "brand": "1Life / Izwi Lomzansi",
+      "summary": "Izwi Lomzansi callers pick one of five boxes in an on-air cash game. The largest box contains R8,000, with a separate R2,000 bonus for an eligible life-cover quote.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/1life-izwi-lomzansi-december-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Cash",
+      "prizeName": "On-air cash prize from R2,000 to R8,000, plus a conditional R2,000 bonus",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "USSD",
+      "eligibility": "South African citizens over 18. Previous 1Life competition winners from the past 12 months are excluded, as are listed employees, agencies, suppliers and their families or partners.",
+      "entrySteps": [
+        "From 3 December, open the station’s competition page and follow its link to the entry form. The promoter allows one entry per person per week.",
+        "If 1Life sends you an invitation SMS, you can respond YES. The promoter covers the cost of that reply.",
+        "If the station calls, play on air and choose one of the five boxes. Receiving an optional life-cover quote qualifies you for the additional R2,000."
+      ],
+      "officialUrl": "https://izwi98fm.co.za/winning-at-life-with-1life-competition/",
+      "termsUrl": "https://www.1life.co.za/competitions/izwi-lomzansi-2026-12",
+      "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "1life-be-the-1-to-win-life-cover-2026",
       "title": "Be The 1 to Win – Life cover",
       "brand": "1Life Insurance",
@@ -450,6 +449,31 @@
       "officialUrl": "https://www.1life.co.za/competitions/be-the-1-to-win-sept-life",
       "termsUrl": "https://www.1life.co.za/competitions/be-the-1-to-win-sept-life",
       "lastChecked": "2026-12-01",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "rhodes-quality-juice-quest-east-coast-radio-2026",
+      "title": "Win up to R5,000 in the Rhodes Quality Juice Quest on ECR",
+      "brand": "Rhodes Quality / East Coast Radio",
+      "summary": "Find a juice carton in the mobile game and register for an East Coast Radio callback on 4 or 11 December. Selected listeners win R2,500 with a chance to double it.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-03/rhodes-quality-juice-quest-east-coast-radio-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Cash",
+      "prizeName": "Up to R5,000 per selected listener",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "WhatsApp",
+      "eligibility": "Enter from South Africa as a citizen or permanent resident. The rules require a parent or legal guardian to represent minors. ECR gates its competition area at 18. Promoter-related employees, suppliers and their households are excluded.",
+      "entrySteps": [
+        "Send Rhodes Quality by WhatsApp to 066 050 6830 to get the game link.",
+        "Register, find an apple, apple-cranberry or orange carton, and submit your details in the game.",
+        "Keep your phone available for Stacey & J Sbu on 4 or 11 December. The rules close radio entries at 23:59 on 11 December."
+      ],
+      "officialUrl": "https://www.ecr.co.za/comps/rhodes-quality-juice-quest/",
+      "termsUrl": "https://radiocompetitiontandc.co.za/terms_and_conditions/rhodes-quality/",
+      "lastChecked": "2026-12-03",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -702,6 +726,31 @@
       "termsUrl": "https://mambos.co.za/win-a-car/",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "sowetan-whatsapp-tv-air-fryer-2026",
+      "title": "Win a Toshiba TV or Hisense air fryer with Sowetan",
+      "brand": "Sowetan",
+      "summary": "Follow Sowetan’s WhatsApp channel and refer new followers. The highest verified referrer wins a 55-inch Toshiba smart TV and the runner-up wins a Hisense air fryer.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-03/sowetan-whatsapp-tv-air-fryer-2026.webp",
+      "closingDate": "2026-12-18",
+      "category": "Electronics",
+      "prizeName": "Toshiba 55-inch smart TV or Hisense air fryer",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "WhatsApp",
+      "eligibility": "Entrants must be at least 18. Sowetan requires winners living in and around Johannesburg to arrange their own transport to its Parktown offices. The published rules do not specify delivery arrangements for other areas.",
+      "entrySteps": [
+        "Follow the Sowetan WhatsApp channel using the link on the campaign page.",
+        "Upload proof that you follow it, then refer new followers through your own referral link.",
+        "Submit by 23:59 on 18 December. Sowetan will announce the winners on 22 December."
+      ],
+      "officialUrl": "https://www.sowetan.co.za/news/2026-12-02-xmas-gift-alert-win-a-tv-and-air-fryer-valued-at-r9998-with-sowetans-whatsapp-channel/",
+      "termsUrl": "https://www.sowetan.co.za/news/2026-12-02-xmas-gift-alert-win-a-tv-and-air-fryer-valued-at-r9998-with-sowetans-whatsapp-channel/",
+      "lastChecked": "2026-12-03",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -1609,6 +1658,56 @@
       "officialUrl": "https://beautysouthafrica.com/win-a-festive-nail-care-collection-worth-over-r1090-from-bio-sculpture/",
       "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
       "lastChecked": "2026-12-02",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "sa-rugby-magazine-cat-footwear-december-2026",
+      "title": "Win a pair of CAT shoes with SA Rugby Magazine",
+      "brand": "SA Rugby Magazine / CAT Footwear",
+      "summary": "One South African reader can choose a pair of CAT shoes, subject to stock. Enter through SA Rugby Magazine’s Instagram post by 31 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-03/sa-rugby-magazine-cat-footwear-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Lifestyle",
+      "prizeName": "One pair of CAT Footwear shoes of the winner’s choice, subject to availability",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Instagram",
+      "eligibility": "South African residents aged 18 or older. One entry per person. Employees of the promoters and their associated agencies, and their immediate families, are excluded.",
+      "entrySteps": [
+        "Follow @catfootwearsa and SA Rugby Magazine on Instagram.",
+        "Like SA Rugby Magazine’s official competition post.",
+        "Share that post to your Instagram Story and tag both accounts."
+      ],
+      "officialUrl": "https://www.sarugbymag.co.za/win-pair-cat-footwear/",
+      "termsUrl": "https://www.sarugbymag.co.za/win-pair-cat-footwear/",
+      "lastChecked": "2026-12-03",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "house-and-home-festive-giveaways-2026",
+      "title": "House & Home festive draw for R110,000 in products",
+      "brand": "House & Home",
+      "summary": "Spend at least R2,000 on one invoice to enter. Twelve winners receive products worth R5,000 each and one winner receives products worth R50,000.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-03/house-and-home-festive-giveaways-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Shopping",
+      "prizeName": "R110,000 in House & Home products across 13 winners",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "Open to people lawfully resident in South Africa with acceptable proof of residency. Under-18s need a guardian’s assistance and consent. Promoter-related staff, agents and their immediate families are excluded.",
+      "entrySteps": [
+        "Keep the invoice from your qualifying House & Home purchase.",
+        "Use the official entry form. The rules provide automatic entry for qualifying cash or credit purchases with paid delivery. Submitting the form includes consent to marketing communications.",
+        "For qualifying cash-and-carry purchases from 20 to 24 December, submit the form twice to claim both entries."
+      ],
+      "officialUrl": "https://www.houseandhome.co.za/festive-giveaways-competition",
+      "termsUrl": "https://www.houseandhome.co.za/documents/HH-FESTIVE-GIVEAWAYS-2026-COMPETITION-TsCs.pdf",
+      "lastChecked": "2026-12-03",
       "isHighValue": false,
       "isClosingSoon": false
     },

@@ -30,6 +30,7 @@ for (const [name, change, error] of [
 test("expiry is inclusive and fails closed on the following day", () => {
   const g = copy();
   g.offers.forEach((o) => { delete o.comparison; });
+  g.offers.find((offer) => offer.id === "gautrain-student").expiresOn = "2026-12-31";
   assert.doesNotThrow(() => validateStudentGuide(g, "2026-12-31"));
   assert.throws(() => validateStudentGuide(g, "2027-01-01"), /gautrain-student: expired/);
 });

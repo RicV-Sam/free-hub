@@ -976,5 +976,54 @@
         ]
       }
     ]
+  },
+  "ofm-checkers-better-together-christmas-flights-2026": {
+    "sections": [
+      {
+        "heading": "Choose your breakfast show",
+        "table": {
+          "caption": "Checkers radio entry routes, 7–11 December 2026",
+          "headers": [
+            "Station and official instructions",
+            "How to enter"
+          ],
+          "rows": [
+            [
+              {
+                "label": "OFM Good Morning Breakfast",
+                "href": "https://www.ofm.co.za/competition/3682/checkers-brings-families-together-this-christmas-?isclicked=False"
+              },
+              "Send fly by WhatsApp or Telegram to 084 222 9497. Follow the prompts and explain who you would like to see and why."
+            ],
+            [
+              {
+                "label": "East Coast Breakfast",
+                "href": "https://www.ecr.co.za/comps/this-christmas-let-checkers-bring-you-closer-to-the-o/"
+              },
+              "WhatsApp CHECKERS to 061 700 0800, follow the prompts and listen for the daily call."
+            ],
+            [
+              {
+                "label": "Algoa FM Breakfast",
+                "href": "https://www.algoafm.co.za/competition/win-flights-with-checkers-this-christmas"
+              },
+              "WhatsApp or Telegram CHECKERS to 061 794 0940 with your name, town and why you want to spend Christmas with your chosen person. Answer the live call between 06:00 and 09:00."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the Algoa flight prize covers",
+        "paragraphs": [
+          "Four local winners each receive two economy return tickets worth up to R12,000 per pair. Friday’s international pair is capped at R50,000. Book through Computicket by 30 June 2027 and travel by 30 September 2027. Accommodation, travel documents, insurance and transfers are at the traveller’s expense."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Checkers in-store and Sixty60 flight draw under review",
+        "href": "/unverified-competitions/checkers-christmas-in-store-and-sixty60-flight-draw/"
+      }
+    ]
   }
 }
