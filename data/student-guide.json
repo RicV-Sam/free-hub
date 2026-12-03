@@ -3,7 +3,7 @@
   "heading": "Student Freebies & Discounts in South Africa 2026",
   "description": "Compare verified student software, AI trials, travel discounts and everyday benefits in South Africa, with eligibility, claim steps, costs and official sources.",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-11-09",
+  "dateModified": "2026-12-03",
   "intro": "Start with student tools you can use for free, then compare travel, tech and everyday savings. Each entry explains the published benefit, who can apply, how to claim and what it costs.",
   "categories": [
     {
@@ -367,16 +367,12 @@
       ],
       "limitations": "Excludes OR Tambo station trips, buses, midi-buses and parking. Weekly means 10 trips valid for 10 days; monthly means 44 trips valid for 44 days. Cannot be doubled with Rider Rewards.",
       "region": "Gauteng; selected station pair",
-      "lastChecked": "2026-09-07",
-      "expiresOn": "2026-12-31",
+      "lastChecked": "2026-12-03",
+      "expiresOn": "2030-12-31",
       "sources": [
         {
-          "label": "Gautrain student terms and registration",
+          "label": "Gautrain student fare, validity dates and registration",
           "url": "https://www.mygautrain.co.za/promotions/hey-students-ridewiththeg-and-save-50"
-        },
-        {
-          "label": "Promotion validity dates",
-          "url": "https://www.mygautrain.co.za/"
         }
       ],
       "destination": {
