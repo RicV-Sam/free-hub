@@ -198,5 +198,11 @@
     "assessmentFee": "Free learning is available. Check the course before booking any separate certification exam.",
     "award": "Selected courses offer verifiable badges. Credentials depend on the pathway.",
     "sourceUrl": "https://skillingafrica.withgoogle.com/"
+  },
+  "spinnit-free-ai-courses": {
+    "language": "English.",
+    "device": "A phone, tablet or computer with a web browser. The workbook can also be printed.",
+    "assessmentFee": "R0 for the exercises and self-checks.",
+    "award": "Optional progress ticks in your browser. Spinnit lists no completion certificate."
   }
 }

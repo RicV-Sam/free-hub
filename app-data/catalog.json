@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-02",
+  "asOfDate": "2026-12-03",
   "count": 91,
   "counts": {
     "freeStuff": 71,
@@ -280,22 +280,6 @@
       ],
       "watchOut": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
       "lastChecked": "2026-11-30"
-    },
-    {
-      "id": "resource-famelack-live-tv-radio-webcams",
-      "kind": "resource",
-      "title": "Famelack: Free TV, Radio & Webcams",
-      "provider": "Famelack: Free TV, Radio & Webcams",
-      "summary": "Free browser access to TV, radio and webcams. No subscription or account; data costs apply.",
-      "category": "entertainment",
-      "categoryLabel": "Free Entertainment",
-      "officialUrl": "https://famelack.com/",
-      "bestFor": "People exploring international live TV, radio and webcam views in a browser",
-      "requirements": [
-        "A compatible browser and internet connection. Choose a stream on the provider website; availability varies by source and region."
-      ],
-      "watchOut": "South African access was reported successful by a FreeHub reviewer. Individual stream availability and content rights are not guaranteed. Data costs apply.",
-      "lastChecked": "2026-11-02"
     },
     {
       "id": "zorora-free-fabric-swatches",
@@ -1128,6 +1112,22 @@
       ],
       "watchOut": "Free to join. Purchases and data can be necessary for some missions.",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "id": "spinnit-free-ai-courses",
+      "kind": "resource",
+      "title": "Spinnit free AI courses for beginners",
+      "provider": "Spinnit free AI courses for beginners",
+      "summary": "Start with eight short AI Foundation lessons or try one task, such as spotting a deadline an AI summary got wrong. You can read every lesson without a Spinnit account.",
+      "category": "online-courses",
+      "categoryLabel": "Free online courses",
+      "officialUrl": "https://spinnit.site/learn/",
+      "bestFor": "First-time AI users, including adults over 50 who want to practise at their own pace.",
+      "requirements": [
+        "Open the lessons in a web browser. If you choose to practise in ChatGPT, it may ask you to sign in. A paid AI plan is optional."
+      ],
+      "watchOut": "Allow for your usual data costs. The catalogue lists no certificate or South African NQF credits.",
+      "lastChecked": "2026-12-03"
     },
     {
       "id": "tilt-architectural-screen-samples",

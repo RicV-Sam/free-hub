@@ -1892,5 +1892,25 @@
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
     "dateModified": "2026-12-01"
+  },
+  {
+    "id": "spinnit-free-ai-courses",
+    "detailSlug": "spinnit-free-ai-courses",
+    "name": "Spinnit free AI courses for beginners",
+    "resourceType": "platform",
+    "category": "online-courses",
+    "categoryLabel": "Free online courses",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-03",
+    "lastReviewed": "2026-12-03",
+    "reviewDueAt": "2027-01-02",
+    "dateModified": "2026-12-03",
+    "officialUrl": "https://spinnit.site/learn/",
+    "termsUrl": "https://spinnit.site/terms.html",
+    "bestFor": "First-time AI users, including adults over 50 who want to practise at their own pace.",
+    "freeDetails": "Start with eight short AI Foundation lessons or try one task, such as spotting a deadline an AI summary got wrong. You can read every lesson without a Spinnit account.",
+    "requirements": "Open the lessons in a web browser. If you choose to practise in ChatGPT, it may ask you to sign in. A paid AI plan is optional.",
+    "watchOut": "Allow for your usual data costs. The catalogue lists no certificate or South African NQF credits."
   }
 ]

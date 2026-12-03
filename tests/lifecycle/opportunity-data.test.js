@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes the fifteen reviewed learning, public-service and reward resources added on 1 December.
-  assert.equal(legacyResources.length, 101);
+  // Includes the Spinnit beginner AI courses reviewed on 3 December.
+  assert.equal(legacyResources.length, 102);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 
