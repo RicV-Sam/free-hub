@@ -1,21 +1,22 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-02
+Generated: 2026-12-03
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 11
+- Matching active public competitions: 12
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win an André Rieu VIP cinema screening in Cape Town (andre-rieu-let-it-snow-cape-town-2026) | 2026-12-02 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | OFM Time Trap air-conditioner draw (ofm-time-trap-air-conditioner-december-2026) | 2026-12-04 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
+| Win up to R5,000 in the Rhodes Quality Juice Quest on ECR (rhodes-quality-juice-quest-east-coast-radio-2026) | 2026-12-11 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -32,13 +33,14 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 3
+- Matching active public competitions: 4
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Be The 1 to Win – Life cover (1life-be-the-1-to-win-life-cover-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -50,7 +52,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -71,6 +73,7 @@ Recommended normalisation:
 | Powerade Rugby World Cup 2027 Trip Competition (powerade-rwc-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BIC Summer Braai Voucher Competition (bic-summer-braai-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
@@ -80,7 +83,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 27
+- Matching active public competitions: 29
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -94,6 +97,7 @@ Recommended normalisation:
 | Pick a drink, get a book rec (penguin-starbucks-pick-a-drink-2026) | 2026-12-06 | account-required | yes | yes | Online entry mentioned in entry text | none |
 | Win a Christmas toy wish list worth up to R20,000 (toys-r-us-babies-r-us-christmas-wish-list-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | News24 Good News Gives Back R1,500 reader draw (news24-good-news-gives-back-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
 | 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
 | Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -110,6 +114,7 @@ Recommended normalisation:
 | Win a R200 Mr D voucher in the Colgate app quiz (colgate-mr-d-voucher-quiz-2026) | 2026-12-31 | app-required | yes | yes | Online entry mentioned in entry text | none |
 | Win a R1,000 Lamelle summer skincare set (beautysouthafrica-lamelle-summer-skincare-2026) | 2026-12-31 | account-required | yes | yes | Online entry mentioned in entry text | none |
 | Win a Bio Sculpture nail care set worth over R1,090 (beautysouthafrica-bio-sculpture-festive-nail-care-2026) | 2026-12-31 | account-required | yes | yes | Online entry mentioned in entry text | none |
+| House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
