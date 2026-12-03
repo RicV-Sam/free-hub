@@ -6719,5 +6719,17 @@
     "sourcePage": "https://www.absolutepets.com/cat-in-the-hat-competition",
     "sourceImage": "https://www.absolutepets.com/clients/absolutepets/images/uploads/cat-in-the-hat-double-the-fun.jpg",
     "provenance": "Official image on the linked campaign page, resized for FreeHub."
+  },
+  "spinnit-free-ai-courses": {
+    "src": "/assets/listings/spinnit-free-ai-courses.webp",
+    "width": 960,
+    "height": 540,
+    "alt": "An AI chat reply beside a checklist that a person is reviewing.",
+    "kind": "official-source",
+    "caption": "Illustration from Spinnit’s beginner guide to checking AI answers.",
+    "reviewedAt": "2026-12-03",
+    "sourcePage": "https://spinnit.site/ai-for-over-50s/",
+    "sourceImage": "https://spinnit.site/assets/images/ai-assistant-not-authority.webp",
+    "provenance": "Spinnit’s own beginner guide uses this illustration to explain the reader’s role in checking an AI reply. FreeHub uses the original optimised WebP."
   }
 }

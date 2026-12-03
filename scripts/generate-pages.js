@@ -9063,6 +9063,7 @@ function renderTrustPage(page) {
             <h2 id="everyday-value-ai-title">Try an AI task before paying for a course</h2>
             <p>Our Everyday Value SA blog offers a ten-minute exercise using a fictional email, with three checks for judging the answer. It is a practical starting point, not a qualification or a promise of employment.</p>
             <p><a href="https://everyday-value-sa.blogspot.com/2026/10/before-you-pay-for-ai-course-try-this.html">Read the beginner AI exercise</a></p>
+            ${FREE_RESOURCES.some(resource => resource.id === "spinnit-free-ai-courses") ? '<p>Prefer to work through a course? <a href="/resources/spinnit-free-ai-courses/">Try Spinnit’s free AI lessons for beginners</a>. Start by checking whether a chatbot picked the right deadline from a letter.</p>' : ""}
           </article>
         </section>` : ""}
 
@@ -13432,7 +13433,7 @@ function runFreeResourceChecks() {
       const isReviewedSamplesEditorialDate =
         page.slug === "free-samples-south-africa" && ["2026-07-23", "2026-07-31", "2026-10-02"].includes(page.dateModified);
       const isReviewedCourseEditorialDate =
-        page.slug === COURSE_GUIDE.slug && ["2026-10-05", "2026-11-26"].includes(page.dateModified);
+        page.slug === COURSE_GUIDE.slug && ["2026-10-05", "2026-11-26", "2026-12-03"].includes(page.dateModified);
       const isReviewedFreeStuffEditorialDate =
         page.slug === "free-stuff-south-africa" && ["2026-10-11", "2026-11-02"].includes(page.dateModified);
       if (page.dateModified === BUILD_DATE_ISO && page.dateModified !== page.datePublished && !isReviewedSamplesEditorialDate && !isReviewedCourseEditorialDate && !isReviewedFreeStuffEditorialDate) {

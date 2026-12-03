@@ -2437,5 +2437,72 @@
     "exitTrustItems": [
       "Official provider page"
     ]
+  },
+  {
+    "resourceId": "spinnit-free-ai-courses",
+    "provider": "Spinnit",
+    "title": "Spinnit free AI courses for beginners and adults over 50 | FreeHub",
+    "description": "Explore Spinnit’s free AI courses. Try a five-minute letter exercise, see what you can do without signing up and choose a learning path that fits your goals.",
+    "intro": "If you have never used AI, start with a task you can check yourself. Spinnit gives you a short letter and an AI summary that mixes up two dates. Can you spot which date the reader needs to act on?",
+    "accessHeading": "Start on a phone or computer",
+    "accessNote": "Open the English lessons in your browser. You can read the examples and compare your answers on the page. If you use mobile data, the printable workbook lets you keep practising on paper once you have a copy.",
+    "steps": [
+      "Open the Spinnit course catalogue. Choose “Try the letter challenge” for a five-minute introduction, or “AI Foundation” for the eight-lesson beginner course.",
+      "In the letter challenge, find the reply deadline and the event date in the original notice. Write your own one-sentence reply before opening the model answer.",
+      "For practice with a chatbot, choose “Start guided ChatGPT practice”. You will draft a short message, ask for one change and check whether the new version kept the details you supplied."
+    ],
+    "sections": [
+      {
+        "heading": "Which course fits your goal?",
+        "paragraphs": [
+          "The catalogue contains seven courses with 60 lessons in total. AI Foundation covers first conversations and how to check a reply. Choose AI for Everyday Life if you want to compare prices or make sense of a letter.",
+          "Jobseekers can practise rewriting a CV line using their own experience. Business owners can practise replying to a customer. There are also courses for students and teachers, creators, and people ready to build more advanced workflows."
+        ]
+      },
+      {
+        "heading": "What you can take away",
+        "paragraphs": [
+          "The printable workbook includes 14 exercises and an answer key. For example, one exercise asks you to compare two phone deals over a year, including the upfront fee. You can check the arithmetic on paper before trusting a chatbot’s figures.",
+          "Optional progress tracking remembers completed lessons in the same browser. Clearing its storage removes the ticks. Spinnit lists no formal award for finishing the courses."
+        ]
+      }
+    ],
+    "faq": [],
+    "ctaHeading": "Choose your first Spinnit lesson",
+    "ctaLabel": "Explore Spinnit’s free AI courses",
+    "ctaText": "Open the catalogue to start AI Foundation or go straight to the letter challenge.",
+    "trustItems": [
+      "Free English lessons",
+      "No Spinnit account needed",
+      "Printable practice workbook"
+    ],
+    "sourceSummary": "Spinnit and FreeHub share an owner. FreeHub checked the course catalogue, Foundation outline, guided ChatGPT practice and workbook on 3 December 2026.",
+    "exitNote": "The link opens Spinnit’s free course catalogue. Choose a course or try the letter challenge.",
+    "exitTrustItems": [
+      "Official course catalogue",
+      "Usual data costs apply"
+    ],
+    "sourceLinks": [
+      {
+        "label": "Spinnit course catalogue",
+        "href": "https://spinnit.site/learn/"
+      },
+      {
+        "label": "AI Foundation lesson outline",
+        "href": "https://spinnit.site/learn/foundation/"
+      },
+      {
+        "label": "Try the five-minute letter exercise",
+        "href": "https://spinnit.site/learn/everyday-life/letters-forms-and-official-messages/"
+      },
+      {
+        "label": "Guided ChatGPT practice",
+        "href": "https://spinnit.site/ai-for-over-50s/first-ai-conversation/"
+      },
+      {
+        "label": "Printable workbook and answer key",
+        "href": "https://spinnit.site/ai-practice-workbook/"
+      }
+    ]
   }
 ]
