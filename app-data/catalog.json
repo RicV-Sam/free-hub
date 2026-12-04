@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-03",
-  "count": 93,
+  "asOfDate": "2026-12-04",
+  "count": 88,
   "counts": {
-    "freeStuff": 71,
-    "resources": 70,
+    "freeStuff": 69,
+    "resources": 68,
     "opportunities": 1,
-    "offers": 22
+    "offers": 19
   },
   "items": [
     {
@@ -152,22 +152,6 @@
       ],
       "watchOut": "Treat loan and credit offers as advertising or eligibility guidance, not approval.",
       "lastChecked": "2026-07-27"
-    },
-    {
-      "id": "coloplast-south-africa-samples",
-      "kind": "resource",
-      "title": "Coloplast South Africa Samples",
-      "provider": "Coloplast South Africa Samples",
-      "summary": "Request an eligible ostomy sample through Coloplast’s online basket. For a continence sample, call 011 700 5000 or email dtcsaorders@coloplast.com. Approved samples are delivered free.",
-      "category": "samples",
-      "categoryLabel": "Free samples and product testing",
-      "officialUrl": "https://products.coloplast.co.za/webshop/requesting-samples/",
-      "bestFor": "People in South Africa looking for selected ostomy or continence care samples",
-      "requirements": [
-        "For an online request, choose a sample pack and complete checkout with Coloplast. A Care Advisor calls to check suitability before approving dispatch."
-      ],
-      "watchOut": "Coloplast excludes wound-care products from its consumer sample service. Healthcare professionals can contact Coloplast directly about its professional sample route.",
-      "lastChecked": "2026-11-26"
     },
     {
       "id": "resource-consumer-support-national-consumer-commission-complaints-portal",
@@ -810,22 +794,6 @@
       "lastChecked": "2026-11-26"
     },
     {
-      "id": "nsri-free-survival-swimming",
-      "kind": "resource",
-      "title": "Free NSRI survival swimming lessons at participating pools",
-      "provider": "Free NSRI survival swimming lessons at participating pools",
-      "summary": "NSRI instructors teach survival swimming free of charge by appointment at participating pools.",
-      "category": "family-support",
-      "categoryLabel": "Free family information and support",
-      "officialUrl": "https://www.nsri.org.za/water-safety/survival-swimming",
-      "bestFor": "Families and adults who want to learn basic water-survival skills from an instructor.",
-      "requirements": [
-        "Check the venue, next session and available places with the pool before travelling."
-      ],
-      "watchOut": "Pool admission is separate. Ask whether an entry fee applies to participants and accompanying adults.",
-      "lastChecked": "2026-11-26"
-    },
-    {
       "id": "nbt-free-practice-questions",
       "kind": "resource",
       "title": "Free National Benchmark Test practice questions in English and Afrikaans",
@@ -1146,25 +1114,6 @@
       "lastChecked": "2026-12-01"
     },
     {
-      "id": "capitec-spotify-three-months-free",
-      "kind": "deal",
-      "title": "Three months free Spotify Premium Standard for new listeners",
-      "provider": "Capitec",
-      "summary": "Capitec clients who are new Spotify listeners can claim three months of Spotify Premium Standard through the Capitec app.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/spotify/",
-      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/spotify/",
-      "requirements": [
-        "For new Spotify listeners who use a Capitec debit or credit card. Open the Capitec app, choose Cash back, deals and more, then Rewards and Spotify. Claim your voucher and add the eligible card at Spotify. Redeem within three months of issue and by 7 January 2028. Spotify charges its ongoing subscription fee at the end of the trial unless you cancel. One voucher per transaction; no transfer or cash exchange."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2028-01-07",
-      "lastChecked": "2026-11-26",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "capitec-dis-chem-selected-brands-15-percent",
       "kind": "deal",
       "title": "15% instant discount on selected Dis-Chem brands",
@@ -1179,42 +1128,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-01",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "clicks-babyclub-four-percent-cashback",
-      "kind": "deal",
-      "title": "Clicks BabyClub 4% cashback on most baby products",
-      "provider": "Clicks",
-      "summary": "Eligible BabyClub members earn 4% ClubCard cashback on most baby products, excluding legislated products.",
-      "category": "baby-kids",
-      "categoryLabel": "Baby & Kids",
-      "officialUrl": "https://clicks.co.za/clubcard/babyclub",
-      "termsUrl": "https://clicks.co.za/clubcard/babyclub",
-      "requirements": [
-        "Join BabyClub with your Clicks ClubCard if you are expecting a baby or are a parent or guardian of a child under 36 months. Show your ClubCard when buying eligible baby products to earn 4% in ClubCard cashback. Legislated products are excluded. Cashback is credited under the ClubCard programme and can be spent on a later qualifying purchase."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-11-26",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "clicks-seniors-wednesday-four-percent-cashback",
-      "kind": "deal",
-      "title": "Clicks Seniors Club: double points on qualifying Wednesdays",
-      "provider": "Clicks",
-      "summary": "Eligible Seniors Club members can earn double base ClubCard points on qualifying Wednesday shopping.",
-      "category": "beauty-health",
-      "categoryLabel": "Beauty & Health",
-      "officialUrl": "https://clicks.co.za/clubcard",
-      "termsUrl": "https://help.clicks.co.za/support/solutions/articles/80000958591-what-are-the-terms-and-conditions-of-the-clubcard-programme-",
-      "requirements": [
-        "Age 60+ with date of birth or ID recorded for Seniors Club enrolment. Free ClubCard membership and qualifying purchases are required. Scan the card before payment; exclusions apply to regulated goods and amounts paid with cashback. Points convert to redeemable ClubCard rewards under the programme’s thresholds and expiry rules, rather than cash. The official pages use inconsistent percentage wording, so no flat cashback percentage is promised here."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-11-26",
       "isAffiliate": false,
       "isSponsored": false
     },

@@ -1,56 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-03",
-  "count": 91,
+  "asOfDate": "2026-12-04",
+  "count": 89,
   "competitions": [
-    {
-      "id": "atkv-win-your-holiday-back-2026",
-      "title": "ATKV Resorts: win your holiday booking back",
-      "brand": "ATKV-Sake / ATKV Resorts",
-      "summary": "A new confirmed direct ATKV accommodation booking can enter a draw for a capped booking refund, fuel voucher and restaurant meal.",
-      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-11-29/atkv-win-your-holiday-back-2026.webp",
-      "closingDate": "2026-12-03",
-      "category": "Holidays",
-      "prizeName": "One package: accommodation refund up to R15,000, R1,500 fuel voucher and meal for four up to R1,500",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Automatic purchase entry",
-      "eligibility": "Aged 18+; qualifying booking in own name; stay begins by 28 February 2027.",
-      "entrySteps": [
-        "Make a new confirmed booking directly through ATKV or one of its seven resorts during 25 November–3 December. Website, direct telephone and direct email bookings qualify.",
-        "Meet the applicable confirmation and deposit requirements. Each qualifying booking receives one automatic entry; the stay must begin by 28 February 2027.",
-        "Keep the booking confirmation and read the applicable resort and cancellation terms. Multiple units on one reference do not increase the refund beyond one unit or stand."
-      ],
-      "officialUrl": "https://www.atkvresorts.co.za/promotions/atkv-resorts-win-your-holiday-back/",
-      "termsUrl": "https://www.atkvresorts.co.za/promotions/atkv-resorts-win-your-holiday-back/",
-      "lastChecked": "2026-11-29",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "hi-tfg-win-data-for-a-year-2026",
-      "title": "Win 10GB a month for a year",
-      "brand": "hi / TFG",
-      "summary": "One winner receives 10GB monthly for 12 months.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/hi-tfg-win-data-for-a-year-2026.webp",
-      "closingDate": "2026-12-03",
-      "category": "Airtime & Data",
-      "prizeName": "One winner receives 10GB monthly for 12 months",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "South African residents aged 18+ with a qualifying TFG account or rewards card",
-      "entrySteps": [
-        "Buy a phone in store or online, swipe the TFG Money or Rewards card, RICA a new SIM and buy the qualifying airtime or data."
-      ],
-      "officialUrl": "https://help.bash.com/support/solutions/articles/101000599749-promotional-competition-rules-for-the-win-data-for-a-year-competition",
-      "termsUrl": "https://help.bash.com/support/solutions/articles/101000599749-promotional-competition-rules-for-the-win-data-for-a-year-competition",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "prh-camp-half-blood-2026",
       "title": "Penguin Random House: Win a Camp Half-Blood Hamper",
@@ -375,7 +327,7 @@
       "termsUrl": "https://www.toysrus.co.za/terms-conditions?___store=toysrus",
       "lastChecked": "2026-11-26",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "news24-good-news-gives-back-2026",
@@ -401,7 +353,7 @@
       "termsUrl": "https://specialprojects.news24.com/good-news-gives-back/index.html",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "1life-izwi-lomzansi-december-2026",
@@ -426,7 +378,7 @@
       "termsUrl": "https://www.1life.co.za/competitions/izwi-lomzansi-2026-12",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "1life-be-the-1-to-win-life-cover-2026",
@@ -450,7 +402,7 @@
       "termsUrl": "https://www.1life.co.za/competitions/be-the-1-to-win-sept-life",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "rhodes-quality-juice-quest-east-coast-radio-2026",
@@ -475,7 +427,7 @@
       "termsUrl": "https://radiocompetitiontandc.co.za/terms_and_conditions/rhodes-quality/",
       "lastChecked": "2026-12-03",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "vodacom-value-news-network-2026",
