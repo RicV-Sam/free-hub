@@ -1912,5 +1912,25 @@
     "freeDetails": "Start with eight short AI Foundation lessons or try one task, such as spotting a deadline an AI summary got wrong. You can read every lesson without a Spinnit account.",
     "requirements": "Open the lessons in a web browser. If you choose to practise in ChatGPT, it may ask you to sign in. A paid AI plan is optional.",
     "watchOut": "Allow for your usual data costs. The catalogue lists no certificate or South African NQF credits."
+  },
+  {
+    "id": "microsoft-365-business-basic-nonprofit-grant",
+    "resourceType": "programme",
+    "detailSlug": "microsoft-365-business-basic-nonprofit-grant",
+    "name": "Microsoft 365 Business Basic grant for South African nonprofits",
+    "category": "consumer-support",
+    "categoryLabel": "Nonprofit support",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-04",
+    "lastReviewed": "2026-12-04",
+    "reviewDueAt": "2027-01-03",
+    "dateModified": "2026-12-04",
+    "officialUrl": "https://www.microsoft.com/en-za/microsoft-365/business/nonprofit-plans-and-pricing",
+    "termsUrl": "https://www.microsoft.com/en-us/nonprofits/eligibility",
+    "bestFor": "Registered nonprofits needing organisational email, cloud storage and shared files.",
+    "freeDetails": "Eligible organisations can receive Microsoft 365 Business Basic for up to 300 users at no charge. The plan includes web and mobile Office apps.",
+    "requirements": "Microsoft must validate the organisation and the people who will use the grant licences. A recognised charitable purpose and status are required for the nonprofit route.",
+    "watchOut": "Desktop Office apps and paid Standard or Premium plans are outside the Basic grant. Check user eligibility before assigning any licences."
   }
 ]

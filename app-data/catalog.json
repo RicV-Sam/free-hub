@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-04",
-  "count": 88,
+  "count": 91,
   "counts": {
-    "freeStuff": 69,
-    "resources": 68,
+    "freeStuff": 70,
+    "resources": 69,
     "opportunities": 1,
-    "offers": 19
+    "offers": 21
   },
   "items": [
     {
@@ -1098,6 +1098,22 @@
       "lastChecked": "2026-12-03"
     },
     {
+      "id": "microsoft-365-business-basic-nonprofit-grant",
+      "kind": "resource",
+      "title": "Microsoft 365 Business Basic grant for South African nonprofits",
+      "provider": "Microsoft 365 Business Basic grant for South African nonprofits",
+      "summary": "Eligible organisations can receive Microsoft 365 Business Basic for up to 300 users at no charge. The plan includes web and mobile Office apps.",
+      "category": "consumer-support",
+      "categoryLabel": "Nonprofit support",
+      "officialUrl": "https://www.microsoft.com/en-za/microsoft-365/business/nonprofit-plans-and-pricing",
+      "bestFor": "Registered nonprofits needing organisational email, cloud storage and shared files.",
+      "requirements": [
+        "Microsoft must validate the organisation and the people who will use the grant licences. A recognised charitable purpose and status are required for the nonprofit route."
+      ],
+      "watchOut": "Desktop Office apps and paid Standard or Premium plans are outside the Basic grant. Check user eligibility before assigning any licences.",
+      "lastChecked": "2026-12-04"
+    },
+    {
       "id": "tilt-architectural-screen-samples",
       "kind": "opportunity",
       "title": "Free TILT colour chips and perforated screen samples",
@@ -1459,6 +1475,42 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-03",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "eskom-brackenfell-ev-charging-discount",
+      "kind": "deal",
+      "title": "20% introductory EV charging discount in Brackenfell",
+      "provider": "Eskom",
+      "summary": "Charge at Eskom’s engineering complex in Brackenfell during its introductory EV tariff period. The station is open on weekdays from 06:00 to 18:00.",
+      "category": "other",
+      "categoryLabel": "Other",
+      "officialUrl": "https://www.eskom.co.za/distribution/electric-vehicles/",
+      "termsUrl": "https://www.eskom.co.za/distribution/electric-vehicles/",
+      "requirements": [
+        "Eskom advertises 20% off charging for the first six months. Find the station at 222 Kruispad Road, Brackenfell South. Check the live per-kWh price in ChargePocket before starting. Prices depend on the site and charger. An exact end date for this site has not been published."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-04",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "suzuki-heidelberg-accessories-discount",
+      "kind": "deal",
+      "title": "10% off accessories at Suzuki Heidelberg",
+      "provider": "Suzuki Heidelberg",
+      "summary": "MUJI Motor Group advertises 10% off Suzuki Heidelberg accessories while stocks last. Check compatibility and the fitted price with the dealership before ordering.",
+      "category": "other",
+      "categoryLabel": "Other",
+      "officialUrl": "https://www.mujimotorgroup.co.za/special-offer/all-accessories-10-discount/",
+      "termsUrl": "https://www.mujimotorgroup.co.za/special-offer/all-accessories-10-discount/",
+      "requirements": [
+        "Dealership-specific offer at 53 Schoeman Street, Heidelberg. The dealer gives 010 276 0874 for enquiries. Offer applies while stocks last. The advert does not specify an end date or whether fitting is included."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-04",
       "isAffiliate": false,
       "isSponsored": false
     }

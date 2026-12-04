@@ -33,7 +33,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 4
+- Matching active public competitions: 5
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -43,6 +43,7 @@ Recommended normalisation:
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Be The 1 to Win – Life cover (1life-be-the-1-to-win-life-cover-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 
 Recommended normalisation:
@@ -83,7 +84,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 29
+- Matching active public competitions: 31
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -101,6 +102,7 @@ Recommended normalisation:
 | 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
 | 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
 | Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Play Smile FM’s Hot or Cold radio competition (sunbet-smile-fm-hot-or-cold-2026) | 2026-12-14 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -118,6 +120,7 @@ Recommended normalisation:
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
+| Win the Foord Teach Your Child to Invest books and tote (child-magazine-foord-investing-book-giveaway) | 2027-01-17 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 
 Recommended normalisation:

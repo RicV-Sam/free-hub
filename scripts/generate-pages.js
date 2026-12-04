@@ -1,7 +1,7 @@
 const fs = require("fs");
 const { renderAirtimeDash, renderAirtimeDashAdmin } = require("./lib/airtime-dash-renderer.js");
 const airtimeDashSettings = require("../data/airtime-dash.json");
-const { featuredVideoSlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
+const { featuredVideoSlugs, promotedDiscoverySlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
 const whatsappChannel = require("./lib/whatsapp-channel.js");
 const path = require("path");
 const { createLocalImageDimensionWriter } = require("./lib/local-image-dimensions.js");
@@ -2699,10 +2699,8 @@ function main() {
   writeVideoPages(activeCompetitions);
 
   competitionAliases.forEach(([alias, target]) => writeCompetitionRedirect(alias, target));
-  // Retain the historical URL after the reviewed Penguin lead moved to verified coverage.
-  if (activeCompetitions.some(row => row.id === "penguin-starbucks-pick-a-drink-2026") ||
-      expiredArchiveCompetitions.some(row => row.id === "penguin-starbucks-pick-a-drink-2026")) {
-    writeCompetitionRedirect("penguin-starbucks-pick-a-drink-2026", "penguin-starbucks-pick-a-drink-2026", "unverified-competitions");
+  for (const slug of promotedDiscoverySlugs(activeCompetitions, expiredArchiveCompetitions)) {
+    writeCompetitionRedirect(slug, slug, "unverified-competitions");
   }
   writeLegacyRedirectPages();
 

@@ -8,6 +8,15 @@ function featuredVideoSlugs(competitions) {
   ).map(video => video.slug));
 }
 
+// Old discovery links should keep working while their verified detail pages exist.
+function promotedDiscoverySlugs(active, archived) {
+  const published = new Set([...active, ...archived].map(row => row.id));
+  return [
+    "penguin-starbucks-pick-a-drink-2026",
+    "the-courier-guy-festive-locker-game-12-days-of-festive",
+  ].filter(slug => published.has(slug));
+}
+
 // Tags, competition videos and approved brand collections vary with inventory.
 // Derive their expected presence from source records, never generated output.
 function inventorySitemapCount(active, canonicalAliases) {
@@ -34,4 +43,4 @@ function removeExpiredVideoPages(directory, knownSlugs, activeSlugs) {
     if (fs.readdirSync(target).length === 0) fs.rmdirSync(target);
   }
 }
-module.exports = { featuredVideoSlugs, inventorySitemapCount, removeExpiredVideoPages };
+module.exports = { featuredVideoSlugs, inventorySitemapCount, promotedDiscoverySlugs, removeExpiredVideoPages };

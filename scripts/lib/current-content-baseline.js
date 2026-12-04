@@ -1,5 +1,5 @@
 const fs = require('node:fs');
-const { inventorySitemapCount, featuredVideoSlugs } = require('./inventory-routes.js');
+const { inventorySitemapCount, featuredVideoSlugs, promotedDiscoverySlugs } = require('./inventory-routes.js');
 const path = require('node:path');
 const shared = require('../../shared/page-data.js');
 const { applyCompetitionRetirements } = require('./competition-retirements.js');
@@ -37,8 +37,7 @@ function getCurrentContentBaseline() {
   ].filter(row => row.opensAt);
   const scheduledDetailCount = new Set(scheduledDetails.map(shared.getCompetitionSlug)).size;
   const resultSlugs = new Set([...competitions, ...retirementState.archive].filter(shared.isIndexableClosedCompetition).map(shared.getCompetitionSlug));
-  const promotedPenguinAlias = active.some(row => row.id === "penguin-starbucks-pick-a-drink-2026") ||
-    shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]).some(row => row.id === "penguin-starbucks-pick-a-drink-2026");
+  const discoveryAliases = promotedDiscoverySlugs(active, shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]));
   const enabled = process.env.FREEHUB_ENABLE_OPPORTUNITIES === 'true';
   const options = { asOfDate: buildDate, strictFreeOnly: false, requireSourceEvidence: true,
     sourceEvidence: read('data/opportunity-source-evidence.json'),
@@ -105,7 +104,8 @@ function getCurrentContentBaseline() {
     // 26 November adds 17 verified competition details. Both consolidated legacy paths remain as redirect pages.
     // 29 November preparation: Cashbuild Qwa Qwa, Capitec SBSW26 survey and ATKV each add one verified detail page; active exits are counted below.
     // The 2 and 3 December alert batches add five and four reviewed competition details.
-    generatedFileCount: Number(promotedPenguinAlias) + resourceGuideCount * 2 + groceryPageCount + 560 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // The 4 December batch adds six competitions and the verified Courier Guy detail.
+    generatedFileCount: discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 567 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

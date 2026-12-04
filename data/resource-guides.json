@@ -2504,5 +2504,54 @@
         "href": "https://spinnit.site/ai-practice-workbook/"
       }
     ]
+  },
+  {
+    "resourceId": "microsoft-365-business-basic-nonprofit-grant",
+    "provider": "Microsoft for Nonprofits",
+    "title": "Microsoft 365 Business Basic nonprofit grant in South Africa | FreeHub",
+    "description": "Check who can use Microsoft’s grant of up to 300 Business Basic licences, what the free plan covers and how a South African nonprofit applies.",
+    "intro": "A small charity can use its own email domain and share documents without buying a desktop Office suite. Microsoft offers up to 300 Business Basic licences to validated nonprofits.",
+    "accessHeading": "Who can apply",
+    "accessNote": "An authorised representative should apply for the organisation. Microsoft checks charitable status, mission and who will use the software. Keep organisation and registration details ready.",
+    "steps": [
+      "Read Microsoft’s nonprofit eligibility rules, including its restrictions on beneficiaries and licence users.",
+      "Use the South African nonprofit pricing page and select the Business Basic grant. Sign in or register the organisation with Microsoft.",
+      "Wait for validation. Once approved, an administrator can assign the available licences to eligible users."
+    ],
+    "sections": [
+      {
+        "heading": "What the grant includes",
+        "paragraphs": [
+          "Business Basic includes web and mobile productivity apps, business email and cloud storage. Desktop app licences are a feature of paid plans."
+        ]
+      },
+      {
+        "heading": "Who can use the licences?",
+        "paragraphs": [
+          "The organisation must use the licences for its own eligible work. Microsoft distinguishes grant-eligible staff and unpaid executives from other volunteers. Check the eligibility page before allocating seats."
+        ]
+      }
+    ],
+    "faq": [],
+    "ctaHeading": "Check your organisation’s eligibility",
+    "ctaText": "Open the South African plan comparison, then choose the grant option for Business Basic.",
+    "ctaLabel": "View Microsoft’s nonprofit grant",
+    "trustItems": [
+      "Organisation validation required",
+      "Up to 300 users",
+      "Web and mobile apps"
+    ],
+    "exitTrustItems": [
+      "Official Microsoft website",
+      "Organisation validation required"
+    ],
+    "exitNote": "Microsoft handles application, validation and account setup.",
+    "sourceSummary": "Checked Microsoft’s South African plan comparison and nonprofit eligibility rules on 4 December 2026.",
+    "sourceLinks": [
+      {
+        "label": "Microsoft nonprofit eligibility and licence users",
+        "href": "https://www.microsoft.com/en-us/nonprofits/eligibility"
+      }
+    ]
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-04",
-  "count": 89,
+  "count": 96,
   "competitions": [
     {
       "id": "prh-camp-half-blood-2026",
@@ -531,6 +531,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "the-courier-guy-festive-locker-game-12-days-of-festive",
+      "title": "The Courier Guy festive locker game: R9,000 daily cash draw",
+      "brand": "The Courier Guy",
+      "summary": "Open the daily locker and play in your browser. One cash winner gets R9,000 each day, alongside eight locker vouchers. The daily cash cutoff is 23:00 SAST.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/the-courier-guy-festive-locker-game-12-days-of-festive.webp",
+      "closingDate": "2026-12-12",
+      "closingAt": "2026-12-12T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "Daily R9,000 cash prize and eight locker vouchers totalling R1,000",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Browser game",
+      "eligibility": "Entrants must be 18+, live in South Africa, hold a valid SA ID and have an email address and an SA cellphone number registered in their own name. Promoter-related employees, suppliers and immediate families are excluded.",
+      "entrySteps": [
+        "Open today’s locker on the official game site and finish a round. Enter your own details and accept the rules when prompted.",
+        "Your first three completed rounds each day qualify for the instant voucher draw. Further completed rounds before 23:00 can improve your cash ranking.",
+        "The cash winner is drawn from the three highest-ranked finalists. From 23:00 to 23:59 only eligible voucher entries count."
+      ],
+      "officialUrl": "https://12daysoffestive.thecourierguy.co.za/v2/",
+      "termsUrl": "https://12daysoffestive.thecourierguy.co.za/v2/terms/",
+      "lastChecked": "2026-12-04",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "capitec-sw26-survey-2026",
       "title": "Capitec and swiitchbeauty: win a Samsung Z Flip8 at SBSW26",
       "brand": "Capitec / swiitchbeauty",
@@ -627,6 +653,32 @@
       "termsUrl": "https://www.spar.co.za/competitions/rhodes-spar-rewards-competition",
       "lastChecked": "2026-11-04",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "sunbet-smile-fm-hot-or-cold-2026",
+      "title": "Play Smile FM’s Hot or Cold radio competition",
+      "brand": "Smile FM / SunBet",
+      "summary": "Selected listeners have 30 seconds on air to guess a number from 1 to 50. The participating stations share a weekly R35,000 prize pool.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/sunbet-smile-fm-hot-or-cold-2026.webp",
+      "closingDate": "2026-12-14",
+      "closingAt": "2026-12-14T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "A share of the R35,000 weekly cash pool",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African citizens or permanent residents aged 18+. Smile FM is the Western Cape station. Promoter staff, suppliers and their immediate families are excluded.",
+      "entrySteps": [
+        "Register through Smile FM’s competition form. The standard on-air round gives selected entrants 30 seconds.",
+        "Answer the station’s call and guess the number from 1 to 50 using the presenter’s clues.",
+        "The optional extra-time route involves a SunBet account and qualifying play. That route grants 60 seconds and an extra clue."
+      ],
+      "officialUrl": "https://smilefm.co.za/win-with-sunbets-hot-or-cold-competition/",
+      "termsUrl": "https://hot1027.co.za/wp-content/uploads/2026/12/SUNBET-HOT-OR-COLD-COMPETITION-TsCs.pdf",
+      "lastChecked": "2026-12-04",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -1664,6 +1716,58 @@
       "isClosingSoon": false
     },
     {
+      "id": "radio-2000-iyouth-endala-vip-tickets-2026",
+      "title": "Win iYouth Endala VIP tickets with Radio 2000",
+      "brand": "Radio 2000",
+      "summary": "Choose one of five summer music events in Gauteng, North West, KwaZulu-Natal or Limpopo. Each SMS entry costs R1.50.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/radio-2000-iyouth-endala-vip-tickets-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T00:00:00+02:00",
+      "category": "Entertainment",
+      "prizeName": "VIP tickets to one iYouth Endala Summer Experience event",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
+      "purchaseRequired": false,
+      "entryMethod": "SMS",
+      "eligibility": "Radio 2000 listeners can win for one location. Station employees and their immediate family and friends are excluded. Check admission requirements for the venue.",
+      "entrySteps": [
+        "Choose the keyword for the event you can attend. Send it to 45690 before that event.",
+        "Use iYouthEndalaGP for Disoufeng on 5 December, iYouthEndalaNW for Hartbeespoort on 12 December, iYouthEndalaKZN for Durban on 19 December or iYouthEndalaLMP for Mokopane on 26 December.",
+        "For the 31 December Midrand countdown, send iYouthEndalaNYE. The station lists midnight at the start of 31 December as its overall cutoff. Keep your phone available for a call."
+      ],
+      "officialUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
+      "termsUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
+      "lastChecked": "2026-12-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "bluff-meat-supply-spin-and-win-december-2026",
+      "title": "Bluff Meat Supply Spin & Win rewards",
+      "brand": "Bluff Meat Supply",
+      "summary": "Log into the Bluff Meat Supply app for one free welcome spin. Further spins come from eligible shopping or account loads. Prizes include store credit and spices.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/bluff-meat-supply-spin-and-win-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Shopping",
+      "prizeName": "BMS rewards credit and spice prizes",
+      "entryCostType": "app_required",
+      "entryCostLabel": "App required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "BMS app customers using a rewards card or registered cellphone number at the till. Involved staff, suppliers, directors, agents and immediate families are excluded as set out in the rules.",
+      "entrySteps": [
+        "Log in during December to receive your welcome spin. Use it within seven days.",
+        "For extra spins, use your rewards card or registered cellphone number when you shop or load money. Shopping spins are limited to one per day and three per week.",
+        "Check My Prizes in the app. Collect spice prizes in a BMS store by 30 January 2027."
+      ],
+      "officialUrl": "https://bluffmeatsupply.co.za/spin-win-2/",
+      "termsUrl": "https://bluffmeatsupply.co.za/spin-win-2/",
+      "lastChecked": "2026-12-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -1894,6 +1998,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "child-magazine-foord-investing-book-giveaway",
+      "title": "Win the Foord Teach Your Child to Invest books and tote",
+      "brand": "Child Magazine / Foord",
+      "summary": "Six readers can each win three illustrated books about money and a tote bag. South African residents may submit the Child Magazine form once.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/child-magazine-foord-investing-book-giveaway.webp",
+      "closingDate": "2027-01-17",
+      "category": "Lifestyle",
+      "prizeName": "Three Foord picture books and a tote bag for each of six winners",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents only. One entry per person. Duplicate entries are disqualified.",
+      "entrySteps": [
+        "Open the Child Magazine giveaway and enter your contact and delivery details.",
+        "Read the consent wording. Entry includes the weekly newsletter and permits details to be shared with the organisers for direct marketing.",
+        "Accept the terms and the one-entry limit, then submit once."
+      ],
+      "officialUrl": "https://www.childmag.co.za/win-the-teach-your-child-to-invest-book-series/",
+      "termsUrl": "https://www.childmag.co.za/terms-of-use/",
+      "lastChecked": "2026-12-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "home-assist-geyser-rewards-summer-2026",
       "title": "Home Assist: win an installed smart geyser controller",
       "brand": "HomeAssist",
@@ -2074,6 +2203,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "netstar-hellopeter-takealot-voucher-2027",
+      "title": "Win a R2,500 Takealot voucher with a Netstar review",
+      "brand": "Netstar",
+      "summary": "Netstar draws one R2,500 Takealot voucher each month for a genuine published Hellopeter review. The December and January draws are separate.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/netstar-hellopeter-takealot-voucher-2027.webp",
+      "closingDate": "2027-01-31",
+      "closingAt": "2027-01-31T23:59:00+02:00",
+      "category": "Shopping",
+      "prizeName": "One R2,500 Takealot voucher per monthly draw",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Published customer review",
+      "eligibility": "SA residents aged 18+ reviewing their own Netstar experience. Netstar and Altron staff, agents, directors, consultants and their immediate families are excluded.",
+      "entrySteps": [
+        "Write a genuine review of your own Netstar experience on Hellopeter using your own identity. Follow Hellopeter’s publishing rules.",
+        "A published review automatically enters its monthly draw; only one entry per person per month counts. The December cycle closes at 23:59 on 31 December.",
+        "Read the reuse terms. You may withdraw permission for Netstar to republish your review without losing draw eligibility."
+      ],
+      "officialUrl": "https://www.netstar.co.za/legal/competition-terms",
+      "termsUrl": "https://www.netstar.co.za/hubfs/Terms%20and%20Conditions/Netstar_Hellopeter_Competition_TCs.pdf",
+      "lastChecked": "2026-12-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "world-wildlife-day-international-youth-art-contest-2027",
       "title": "World Wildlife Day 2027 international youth art contest",
       "brand": "IFAW / CITES / UNDP",
@@ -2144,6 +2299,32 @@
       "termsUrl": "https://www.algoafm.co.za/care-like-a-champion-and-win-with-pick-n-pay",
       "lastChecked": "2026-10-08",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "gotyme-ultimate-drive-bmw-118-2027",
+      "title": "Win a BMW 118 Sports Hatch with GoTyme Bank",
+      "brand": "GoTyme Bank",
+      "summary": "Two winners each get a BMW 118 Sports Hatch. Each qualifying GoTyme card purchase of R500 or more earns one entry.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/gotyme-ultimate-drive-bmw-118-2027.webp",
+      "closingDate": "2027-02-28",
+      "closingAt": "2027-02-28T23:59:00+02:00",
+      "category": "Cars",
+      "prizeName": "One BMW 118 Sports Hatch per winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Bank card purchase",
+      "eligibility": "South African residents aged 18+ with an active personal GoTyme Bank account and card. Winners must prove they hold a valid driving licence. Promoter-connected parties and their immediate families are excluded.",
+      "entrySteps": [
+        "Pay R500 or more in a single eligible transaction using your GoTyme card or a supported tap-to-pay wallet.",
+        "Each eligible payment earns one automatic entry, even if you spend well over R500. No separate form is needed.",
+        "Withdrawals, transfers, deposits, fees and failed or cancelled transactions do not count. A refund taking the purchase below R500 removes that entry."
+      ],
+      "officialUrl": "https://gotyme.co.za/personal/ultimate-drive-competition",
+      "termsUrl": "https://gotyme.co.za/personal/terms-and-conditions-for-campaigns",
+      "lastChecked": "2026-12-04",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {

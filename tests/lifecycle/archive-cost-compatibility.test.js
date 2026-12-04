@@ -54,6 +54,13 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     ...require("../baselines/weekly-cost-labels-2026-11-29.json"),
     ...require("../baselines/discovery-cost-labels-2026-12-01.json"),
     ...require("../baselines/alerts-cost-labels-2026-12-03.json"),
+    "radio-2000-iyouth-endala-vip-tickets-2026": "Paid entry",
+    "gotyme-ultimate-drive-bmw-118-2027": "Purchase required",
+    "bluff-meat-supply-spin-and-win-december-2026": "App required",
+    "child-magazine-foord-investing-book-giveaway": "Entry requirements unclear",
+    "netstar-hellopeter-takealot-voucher-2027": "Free entry",
+    "sunbet-smile-fm-hot-or-cold-2026": "Entry requirements unclear",
+    "the-courier-guy-festive-locker-game-12-days-of-festive": "Free entry",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);
