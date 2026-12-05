@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 11
+- Matching active public competitions: 12
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -16,6 +16,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 |---|---:|---|---|---|---|---|
 | Win up to R5,000 in the Rhodes Quality Juice Quest on ECR (rhodes-quality-juice-quest-east-coast-radio-2026) | 2026-12-11 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -52,7 +53,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -64,6 +65,7 @@ Recommended normalisation:
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Easy Build Dezemba Ready: Win R2,000 or R4,000 Vouchers (easy-build-dezemba-ready-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -82,7 +84,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 29
+- Matching active public competitions: 32
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -95,6 +97,7 @@ Recommended normalisation:
 | Win a Christmas toy wish list worth up to R20,000 (toys-r-us-babies-r-us-christmas-wish-list-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | News24 Good News Gives Back R1,500 reader draw (news24-good-news-gives-back-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Old Mutual and East Coast Radio Jan Can Chill cash competition (old-mutual-ecr-jan-can-chill) | 2026-12-11 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
 | 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
 | Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -117,7 +120,9 @@ Recommended normalisation:
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
 | Win the Foord Teach Your Child to Invest books and tote (child-magazine-foord-investing-book-giveaway) | 2027-01-17 | conditional | yes | yes | Online entry mentioned in entry text | none |
+| Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| SADC Media Awards 2027 for Southern African journalists (sadc-media-awards-2027) | 2027-02-28 | conditional | yes | yes | Online entry mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.

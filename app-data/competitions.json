@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-05",
-  "count": 94,
+  "count": 100,
   "competitions": [
     {
       "id": "canal-walk-woolworths-andrea-voucher-2026",
@@ -26,6 +26,32 @@
       "officialUrl": "https://canalwalk.co.za/blog/get-the-look-with-woolworths-x-andrea",
       "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/5/4abfa2c8-da1b-4846-b756-7df8d8ed336e/ce24e0b9-a2d9-4ecc-ad59-0aad2d4615c5.pdf",
       "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "mamelodi-sundowns-qatar-ticket-draw",
+      "title": "Mamelodi Sundowns Qatar trip draw at the Polokwane City match",
+      "brand": "Mamelodi Sundowns",
+      "summary": "Sundowns members attending the 5 December match can put their ticket stub in the yellow box from 15:00 to 17:30 SAST. Bring your original passport and physical membership card.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/mamelodi-sundowns-qatar-ticket-draw.webp",
+      "closingDate": "2026-12-05",
+      "closingAt": "2026-12-05T17:30:00+02:00",
+      "category": "Travel",
+      "prizeName": "Flights and accommodation for the club’s Qatar trip",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In person at the stadium",
+      "eligibility": "Club members aged 18+ who hold a qualifying physical membership card and a passport valid through at least 1 July 2027. You must be available and legally able to travel on the club’s dates.",
+      "entrySteps": [
+        "Buy a match ticket and write your first name, surname, membership number and phone number on the stub.",
+        "Bring your physical membership card and original passport to the stadium. Enter through a designated gate and deposit the stub in the yellow competition box between 15:00 and 17:30 SAST on 5 December.",
+        "Be available at the match for the live draw and document checks."
+      ],
+      "officialUrl": "https://sundownsfc.co.za/qatar-competition-terms-and-conditions/",
+      "termsUrl": "https://sundownsfc.co.za/qatar-competition-terms-and-conditions/",
+      "lastChecked": "2026-12-05",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -325,6 +351,31 @@
       "officialUrl": "https://www.ecr.co.za/comps/rhodes-quality-juice-quest/",
       "termsUrl": "https://radiocompetitiontandc.co.za/terms_and_conditions/rhodes-quality/",
       "lastChecked": "2026-12-03",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "old-mutual-ecr-jan-can-chill",
+      "title": "Old Mutual and East Coast Radio Jan Can Chill cash competition",
+      "brand": "East Coast Radio and Old Mutual",
+      "summary": "Tell East Coast Radio which January expense you are preparing for. Selected breakfast-show callers pick four dates to win cash from a shared R25,000 pool.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/old-mutual-ecr-jan-can-chill.webp",
+      "closingDate": "2026-12-11",
+      "category": "Cash",
+      "prizeName": "Cash amounts revealed behind four January dates",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "The campaign has an 18+ gate. The station requires South African residency and a valid identity document. Its general household, prior-win and promoter exclusions apply.",
+      "entrySteps": [
+        "Complete the station form with your contact details, the January expense on your mind and how you are preparing for it. Select your marketing preference.",
+        "Listen to East Coast Breakfast from 7 to 11 December and be available for the station’s call.",
+        "If selected to play on air, choose four dates on the January calendar. The amounts behind your four choices determine your prize."
+      ],
+      "officialUrl": "https://www.ecr.co.za/comps/januarys-coming-but-jan-can-chill/",
+      "termsUrl": "https://www.ecr.co.za/general-terms-conditions/",
+      "lastChecked": "2026-12-05",
       "isHighValue": true,
       "isClosingSoon": true
     },
@@ -777,6 +828,32 @@
       "termsUrl": "https://www.ctm.co.za/win-a-trip-for-2-to-australia-in-2027",
       "lastChecked": "2026-10-24",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "logitech-g-computer-mania-gaming-pc",
+      "title": "Win a gaming PC with Logitech G and Computer Mania",
+      "brand": "Logitech G and Computer Mania",
+      "summary": "Buy a qualifying Logitech G product from Computer Mania and enter with your invoice. The promoter closes entries at 23:59 SAST on Christmas Day.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/logitech-g-computer-mania-gaming-pc.webp",
+      "closingDate": "2026-12-25",
+      "closingAt": "2026-12-25T23:59:00+02:00",
+      "category": "Technology",
+      "prizeName": "A gaming PC",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South African residents aged 18+. A qualifying Computer Mania invoice is required. One entry per person. Promoter-related parties are excluded.",
+      "entrySteps": [
+        "Check your product against the qualifying list before buying in a participating Computer Mania store or online. Keep the invoice.",
+        "Send CMLogiPC26 on WhatsApp to 081 843 4861. Follow the prompts, name the store and upload an unaltered photo or PDF of the original invoice.",
+        "Submit by 23:59 SAST on 25 December. Keep the original invoice for verification."
+      ],
+      "officialUrl": "https://nexusmedia.co.za/logitechconnect-computermania",
+      "termsUrl": "https://nexusmedia.co.za/logitechconnect-computermania",
+      "lastChecked": "2026-12-05",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -1919,6 +1996,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "gwm-care-360-fuel-voucher",
+      "title": "GWM CARE 360 safety check weekly R5,000 fuel draw",
+      "brand": "GWM South Africa",
+      "summary": "A completed safety check at a participating GWM or HAVAL dealership enters your vehicle into a weekly R5,000 fuel voucher draw.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/gwm-care-360-fuel-voucher.webp",
+      "closingDate": "2027-01-15",
+      "category": "Cars",
+      "prizeName": "A R5,000 fuel voucher in each weekly draw",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Dealer safety check",
+      "eligibility": "South African residents aged 18+ who complete a qualifying check. Employees of the promoter, dealerships, agencies and suppliers and their immediate families are excluded.",
+      "entrySteps": [
+        "Contact a participating authorised GWM or HAVAL dealership and book a GWM 360 Safety Check.",
+        "Complete the check by 15 January and make sure the dealer records it with your correct contact details.",
+        "The recorded check enters the draw automatically. Only one entry per vehicle counts."
+      ],
+      "officialUrl": "https://www.gwm.co.za/terms-and-conditions/gwm-care-360-check-competition-2026",
+      "termsUrl": "https://www.gwm.co.za/terms-and-conditions/gwm-care-360-check-competition-2026",
+      "lastChecked": "2026-12-05",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "cashbuild-duram-christmas-paint-draw-2026",
       "title": "Cashbuild and Duram Christmas draw for cash prizes up to R50,000",
       "brand": "Cashbuild / Duram",
@@ -1967,6 +2069,32 @@
       "termsUrl": "https://www.childmag.co.za/terms-of-use/",
       "lastChecked": "2026-12-04",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "flysafair-first-car-rental-citroen-basalt",
+      "title": "Win a Citroën Basalt Plus with FlySafair and First Car Rental",
+      "brand": "FlySafair and First Car Rental",
+      "summary": "One winner takes home a Citroën Basalt Plus, R25,000 in FlySafair flights and R10,000 in car hire. Entry is free and includes an email subscription.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/flysafair-first-car-rental-citroen-basalt.webp",
+      "closingDate": "2027-01-24",
+      "closingAt": "2027-01-24T23:59:00+02:00",
+      "category": "Cars",
+      "prizeName": "Citroën Basalt Plus and two travel vouchers worth R390,000 in total",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African citizens aged 18+. The winner must provide a South African ID, valid driving licence and proof of address. Promoter-related parties are excluded.",
+      "entrySteps": [
+        "Open the organiser’s entry form, complete your details and agree to the competition terms and email subscription.",
+        "Submit once per person. Sharing the competition is optional. The rules allow you to unsubscribe after entry without losing eligibility.",
+        "Keep the contact details you used available for the winner verification. Entries close at 23:59 SAST on 24 January."
+      ],
+      "officialUrl": "https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1",
+      "termsUrl": "https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1",
+      "lastChecked": "2026-12-05",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -2271,6 +2399,31 @@
       "officialUrl": "https://gotyme.co.za/personal/ultimate-drive-competition",
       "termsUrl": "https://gotyme.co.za/personal/terms-and-conditions-for-campaigns",
       "lastChecked": "2026-12-04",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "sadc-media-awards-2027",
+      "title": "SADC Media Awards 2027 for Southern African journalists",
+      "brand": "Southern African Development Community",
+      "summary": "Journalists can submit reporting on Southern African regional integration in four categories. Each category awards US$2,500 to its winner and US$1,000 to its runner-up.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/sadc-media-awards-2027.webp",
+      "closingDate": "2027-02-28",
+      "category": "Cash",
+      "prizeName": "US$2,500 first prize and US$1,000 runner-up in each category",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "National media coordinator",
+      "eligibility": "Journalists from SADC member states, including South Africa. Work must meet the category rules and have appeared through an eligible registered or authorised media outlet in the region during 2026.",
+      "entrySteps": [
+        "Choose photo, print, radio or television journalism and check the official rules for the length, format and evidence required.",
+        "Select work on regional integration published or broadcast between January and December 2026, then type the requested details on the official form.",
+        "Send the completed entry and supporting material to your national media coordinator by 28 February 2027. The launch page links the coordinator directory and entry form."
+      ],
+      "officialUrl": "https://www.sadc.int/node/6732",
+      "termsUrl": "https://www.sadc.int/node/6732",
+      "lastChecked": "2026-12-05",
       "isHighValue": true,
       "isClosingSoon": false
     },
