@@ -1,20 +1,19 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-04
+Generated: 2026-12-05
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 12
+- Matching active public competitions: 11
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| OFM Time Trap air-conditioner draw (ofm-time-trap-air-conditioner-december-2026) | 2026-12-04 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win up to R5,000 in the Rhodes Quality Juice Quest on ECR (rhodes-quality-juice-quest-east-coast-radio-2026) | 2026-12-11 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
@@ -53,14 +52,13 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 17
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win one of 20 FortKnox hampers at Cashbuild (cashbuild-fortknox-supplier-of-the-month-november-2026) | 2026-12-04 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Equisweet Summer Competition (equisweet-summer-competition-2026) | 2026-12-06 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | IMANA Mountain View: win a R5,000 Potjie Dash (imana-spar-mountain-view-potjie-dash-2026) | 2026-12-07 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -84,15 +82,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 31
+- Matching active public competitions: 29
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Penguin Random House: Win a Camp Half-Blood Hamper (prh-camp-half-blood-2026) | 2026-12-04 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| OFM Time Trap air-conditioner draw (ofm-time-trap-air-conditioner-december-2026) | 2026-12-04 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Get the Look with Woolworths and Andrea (canal-walk-woolworths-andrea-voucher-2026) | 2026-12-05 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a Lottie Brooks Christmas book hamper (penguin-lottie-brooks-christmas-2026) | 2026-12-06 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Pick a drink, get a book rec (penguin-starbucks-pick-a-drink-2026) | 2026-12-06 | account-required | yes | yes | Online entry mentioned in entry text | none |

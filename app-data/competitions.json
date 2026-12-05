@@ -1,109 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-04",
-  "count": 96,
+  "asOfDate": "2026-12-05",
+  "count": 94,
   "competitions": [
-    {
-      "id": "prh-camp-half-blood-2026",
-      "title": "Penguin Random House: Win a Camp Half-Blood Hamper",
-      "brand": "Penguin Random House South Africa",
-      "summary": "Two readers each win a Camp Half-Blood hamper containing The Wild Zone and themed merchandise. South African residents aged 18+ can enter the official form once for free by 23:59 SAST on 4 December 2026.",
-      "imageUrl": "https://freehub.co.za/assets/listings/prh-camp-half-blood-2026.webp",
-      "closingDate": "2026-12-04",
-      "closingAt": "2026-12-04T23:59:00+02:00",
-      "category": "Shopping",
-      "prizeName": "1 of 2 Camp Half-Blood hampers with The Wild Zone and themed merchandise",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18+; one entry per person. Promoter-connected people and immediate family are excluded; ID required if you win.",
-      "entrySteps": [
-        "Check the official rules: you must be a South African resident aged 18 or older and meet the promoter-related exclusions.",
-        "Open the official Camp Half-Blood competition page and complete your first name, surname, email address and province.",
-        "Confirm South African residency and acceptance of the rules. Choose whether to receive the optional newsletter; selecting No, Thanks does not prevent entry.",
-        "Submit your own single entry so that it is received by 23:59 SAST on 4 December 2026. No purchase is necessary; entries through agents or third parties are invalid."
-      ],
-      "officialUrl": "https://www.penguinrandomhouse.co.za/competitions/win-camp-half-blood-competition/",
-      "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-camp-half-blood-competition/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "cashbuild-fortknox-supplier-of-the-month-november-2026",
-      "title": "Win one of 20 FortKnox hampers at Cashbuild",
-      "brand": "Cashbuild / FortKnox",
-      "summary": "Cashbuild Shopper members buying a listed FortKnox product in a South African store can win a hamper worth R500.",
-      "imageUrl": "https://freehub.co.za/assets/listings/cashbuild-fortknox-supplier-of-the-month-november-2026.webp",
-      "closingDate": "2026-12-04",
-      "closingAt": "2026-12-04T23:59:00+02:00",
-      "category": "Home",
-      "prizeName": "Twenty FortKnox hampers worth R500 each",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "South African citizens or residents aged 18 or older with valid ID. Entry requires a registered Cashbuild Shopper cellphone number.",
-      "entrySteps": [
-        "Check the eligible FortKnox products in Annexure A of the rules before shopping.",
-        "Buy a qualifying item at a South African Cashbuild store and provide your Shopper cellphone number, or register at checkout.",
-        "Keep your till slip. Each separate qualifying purchase earns an entry. Winners must collect within 30 days."
-      ],
-      "officialUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=461",
-      "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=461",
-      "lastChecked": "2026-11-26",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "ofm-time-trap-air-conditioner-december-2026",
-      "title": "OFM Time Trap air-conditioner draw",
-      "brand": "OFM / Dunham-Bush",
-      "summary": "R10,000 air conditioner. A 10/10 quiz score also wins R1,000.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/ofm-time-trap-air-conditioner-december-2026.webp",
-      "closingDate": "2026-12-04",
-      "category": "Lifestyle",
-      "prizeName": "R10,000 air conditioner. A 10/10 quiz score also wins R1,000.",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South Africans listening in OFM’s broadcast area. Recent OFM winners and their households face a 60-day exclusion. Cash-prize participants must be 18+.",
-      "entrySteps": [
-        "Send “pressure” to 084 222 9497 on WhatsApp or Telegram.",
-        "Follow the prompts and be available for The Joyride."
-      ],
-      "officialUrl": "https://www.ofm.co.za/competition/3683/stay-cool-under-pressure-and-win-with-dunham-bush-",
-      "termsUrl": "https://www.ofm.co.za/content/10/competition-rules",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "y-now-playing-summer-netflix-2026",
-      "title": "Now Playing Summer with Netflix",
-      "brand": "YFM / Netflix SA",
-      "summary": "R2,500 cash opportunity.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/y-now-playing-summer-netflix-2026.webp",
-      "closingDate": "2026-12-04",
-      "category": "Cash",
-      "prizeName": "R2,500 cash opportunity",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "YFM listeners in SA. Under-18s need parental consent. Previous YFM winners within 90 days excluded.",
-      "entrySteps": [
-        "Comment on Y’s Netflix competition post with the show you will watch.",
-        "Tag Y and Netflix SA and be available to go on air."
-      ],
-      "officialUrl": "https://www.yfm.co.za/2026/11/25/now-playing-summer-with-netflix-andy/",
-      "termsUrl": "https://www.yfm.co.za/2026/11/25/now-playing-summer-with-netflix-andy/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
     {
       "id": "canal-walk-woolworths-andrea-voucher-2026",
       "title": "Get the Look with Woolworths and Andrea",
@@ -453,7 +352,7 @@
       "termsUrl": "https://www.vodacom.co.za/vodacom/terms/competition/value-news-network",
       "lastChecked": "2026-08-10",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "lift-12-days-christmas-getaways-2026",
@@ -479,7 +378,7 @@
       "termsUrl": "https://www.lift.co.za/lift-promos/12-days-of-christmas",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "lush-galactico-christmas-hunt-2026",
@@ -503,7 +402,7 @@
       "termsUrl": "https://lush.co.za/pages/12-days-of-christmas",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "parenting-hub-12-days-christmas-2026",
@@ -528,7 +427,7 @@
       "termsUrl": "https://parentinghub.co.za/12-days-of-christmas/",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "the-courier-guy-festive-locker-game-12-days-of-festive",
@@ -554,7 +453,7 @@
       "termsUrl": "https://12daysoffestive.thecourierguy.co.za/v2/terms/",
       "lastChecked": "2026-12-04",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "capitec-sw26-survey-2026",
@@ -652,6 +551,54 @@
       "officialUrl": "https://www.spar.co.za/competitions/rhodes-spar-rewards-competition",
       "termsUrl": "https://www.spar.co.za/competitions/rhodes-spar-rewards-competition",
       "lastChecked": "2026-11-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "capitec-swiitchweek-jelly-bag-2026",
+      "title": "Swiitchweek Jelly Bag photo-booth giveaway — remaining tour stops",
+      "brand": "Capitec / swiitchbeauty",
+      "summary": "One bag with a Galaxy Z Flip8, apparel, accessories and a R1,000 voucher.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/capitec-swiitchweek-jelly-bag-2026.webp",
+      "closingDate": "2026-12-13",
+      "category": "Tech",
+      "prizeName": "One bag with a Galaxy Z Flip8, apparel, accessories and a R1,000 voucher",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "In person and Instagram",
+      "eligibility": "SA residents 18+ with an active Capitec account and public Instagram. One entry per person.",
+      "entrySteps": [
+        "Register for Durban 5–6 Dec or Johannesburg 12–13 Dec.",
+        "Take a booth picture, post the printed photo to Instagram and tag @CapitecBank and @swiitchbeauty."
+      ],
+      "officialUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-jelly-bag-giveaway-tcs.pdf#page=1",
+      "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-jelly-bag-giveaway-tcs.pdf#page=1",
+      "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "capitec-connect-swiitchweek-recharge-2026",
+      "title": "Swiitchweek Capitec Connect recharge draw — remaining stops",
+      "brand": "Capitec Connect",
+      "summary": "Samsung Galaxy Z Flip8 draw at the participating event.",
+      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/capitec-connect-swiitchweek-recharge-2026.webp",
+      "closingDate": "2026-12-13",
+      "category": "Tech",
+      "prizeName": "Samsung Galaxy Z Flip8 draw at the participating event",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In person",
+      "eligibility": "SA-resident Capitec clients 18+ with active account and qualifying SIM. One entry per person.",
+      "entrySteps": [
+        "Attend Durban 5–6 Dec or Johannesburg 12–13 Dec, scan the stand QR and fill in the form.",
+        "Recharge in the stated 48-hour window."
+      ],
+      "officialUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-capitec-connect-competition-tcs.pdf#page=1",
+      "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-capitec-connect-competition-tcs.pdf#page=1",
+      "lastChecked": "2026-12-01",
       "isHighValue": false,
       "isClosingSoon": false
     },
