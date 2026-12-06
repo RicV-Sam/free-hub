@@ -107,7 +107,8 @@ function getCurrentContentBaseline() {
     // The 4 December batch adds six competitions and the verified Courier Guy detail.
     // The 5 December alerts add six verified competition detail pages.
     // The 6 December IMANA draw adds one date-only competition detail.
-    generatedFileCount: discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 574 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // Cute Pet and the January StarBaby round add two date-only details. The Mochachos detail is counted with scheduled campaigns.
+    generatedFileCount: discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 576 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

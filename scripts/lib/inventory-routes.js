@@ -23,8 +23,10 @@ function inventorySitemapCount(active, canonicalAliases) {
   const tags = shared.TAG_SLUGS.filter(slug =>
     !canonicalAliases[`/tag/${slug}/`] && shared.getTagFilteredCompetitions(active, slug).length >= 2
   );
-  return tags.length + featuredVideoSlugs(active).size
-    + shared.getGeneratedBrandPageDefinitions(active.filter(shared.isCoreCompetition)).length;
+  const brandPages = shared.getGeneratedBrandPageDefinitions(active.filter(shared.isCoreCompetition));
+  // The /brands/ directory is indexable only while it links to a qualifying brand.
+  const brandDirectoryCount = brandPages.length > 0 ? 1 : 0;
+  return tags.length + featuredVideoSlugs(active).size + brandPages.length + brandDirectoryCount;
 }
 
 function removeExpiredVideoPages(directory, knownSlugs, activeSlugs) {

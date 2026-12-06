@@ -7300,5 +7300,53 @@
     "reviewedAt": "2026-12-06",
     "sourcePage": "https://www.beares.co.za/competitions",
     "sourceImage": "https://www.beares.co.za/api/wysiwyg/Home_page/BRS_COMPETITION_Dec_IG.jpg"
+  },
+  "cute-pet-sa-january-2027": {
+    "src": "/assets/listings/alerts-2026-12-06/cute-pet-sa-january-2027.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "A pet owner sitting on the floor with a bulldog.",
+    "kind": "official-source",
+    "caption": "Campaign photograph from Cute Pet SA.",
+    "sourcePage": "https://www.cutepet.co.za/",
+    "sourceImage": "https://www.cutepet.co.za/resources/front/images/cpsa-home-page.jpg",
+    "reviewedAt": "2026-12-06",
+    "provenance": "Campaign photograph from Cute Pet SA."
+  },
+  "starbaby-south-africa-january-2027": {
+    "src": "/assets/listings/alerts-2026-12-06/starbaby-south-africa-january-2027.webp",
+    "width": 894,
+    "height": 1350,
+    "alt": "Baby wearing a yellow bow in StarBaby’s campaign photograph.",
+    "kind": "official-source",
+    "caption": "Campaign photograph from StarBaby South Africa.",
+    "sourcePage": "https://www.star-baby.co.za/",
+    "sourceImage": "https://www.star-baby.co.za/images/starbaby/carousel/1.jpg",
+    "reviewedAt": "2026-12-06",
+    "provenance": "Campaign photograph from StarBaby South Africa."
+  },
+  "mochachos-viva-la-summer-chery-tiggo-cross": {
+    "src": "/assets/listings/alerts-2026-12-06/mochachos-viva-la-summer-chery-tiggo-cross.webp",
+    "width": 884,
+    "height": 1350,
+    "alt": "Mochachos Viva La Summer poster showing the white SUV, food and Coca-Cola drinks.",
+    "kind": "official-source",
+    "caption": "Official Viva La Summer campaign poster from Mochachos.",
+    "sourcePage": "https://www.mochachos.com/",
+    "sourceImage": "https://www.mochachos.com/wp-content/uploads/2026/11/Mochacho-VIASumWIN.webp",
+    "reviewedAt": "2026-12-06",
+    "provenance": "Official Viva La Summer campaign poster from Mochachos."
+  },
+  "steam-dragons-dogma-2-dark-arisen-expansion": {
+    "src": "/assets/listings/alerts-2026-12-06/steam-dragons-dogma-2-dark-arisen-expansion.webp",
+    "width": 460,
+    "height": 215,
+    "alt": "Dragon’s Dogma 2 Dark Arisen Expansion artwork from the Steam store.",
+    "kind": "official-source",
+    "caption": "Publisher artwork from the expansion’s Steam store page.",
+    "sourcePage": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/?cc=za",
+    "sourceImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593290/f0224a5ef749d5211a09e6daede81d5b428faf2a/header.jpg?t=1791505231",
+    "reviewedAt": "2026-12-06",
+    "provenance": "Publisher artwork from the expansion’s Steam store page."
   }
 }

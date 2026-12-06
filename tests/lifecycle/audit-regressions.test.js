@@ -80,6 +80,10 @@ test("sitemap expectations follow tag thresholds and active competition videos",
     shared.setReferenceDate("2026-10-02");
     assert.equal(inventorySitemapCount(shared.getPublishedActiveCompetitions([base, ending]), aliases), 0);
     assert.equal(inventorySitemapCount(shared.getPublishedActiveCompetitions([base, { ...base, id: "second" }]), aliases), 1);
+    const eligibleBrand = Array.from({ length: shared.BRAND_PAGE_MIN_COMPETITIONS }, (_, index) =>
+      ({ ...base, id: `vodacom-fixture-${index}`, brand: "Vodacom", tags: [] }));
+    const beforeThreshold = inventorySitemapCount(eligibleBrand.slice(1), aliases);
+    assert.equal(inventorySitemapCount(eligibleBrand, aliases), beforeThreshold + 2);
     assert.equal(inventorySitemapCount(shared.getPublishedActiveCompetitions([base, { ...base, publicationStatus: "held" }]), aliases), 0);
   } finally { shared.setReferenceDate(); }
 });

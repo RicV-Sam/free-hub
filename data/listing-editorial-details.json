@@ -1025,5 +1025,21 @@
         "href": "/unverified-competitions/checkers-christmas-in-store-and-sixty60-flight-draw/"
       }
     ]
+  },
+  "starbaby-south-africa-monthly-competition-2026": {
+    "relatedLinks": [
+      {
+        "label": "StarBaby January 2027 round and entry dates",
+        "href": "/competition/starbaby-south-africa-january-2027/"
+      }
+    ]
+  },
+  "starbaby-south-africa-january-2027": {
+    "relatedLinks": [
+      {
+        "label": "Previous StarBaby round on FreeHub",
+        "href": "/competition/starbaby-south-africa-monthly-competition-2026/"
+      }
+    ]
   }
 }

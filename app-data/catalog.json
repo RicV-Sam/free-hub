@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-06",
-  "count": 94,
+  "count": 95,
   "counts": {
     "freeStuff": 70,
     "resources": 69,
     "opportunities": 1,
-    "offers": 24
+    "offers": 25
   },
   "items": [
     {
@@ -1566,6 +1566,25 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-05",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "steam-dragons-dogma-2-dark-arisen-expansion",
+      "kind": "deal",
+      "title": "Dragon’s Dogma 2 Dark Arisen Expansion for R283.14 on Steam",
+      "provider": "Steam",
+      "summary": "Steam South Africa lists the PC expansion at R283.14, down from R429. You need Dragon’s Dogma 2 in your Steam library to play it.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/?cc=za",
+      "termsUrl": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/?cc=za",
+      "requirements": [
+        "Save R145.86 (34%) on the expansion. The base game is sold separately. The sale ends on 17 December, and the price is for the South African Steam store. Sign in to the correct regional account and check the rand price before purchase."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-17",
+      "lastChecked": "2026-12-06",
       "isAffiliate": false,
       "isSponsored": false
     }

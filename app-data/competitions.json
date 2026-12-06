@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-06",
-  "count": 100,
+  "count": 103,
   "competitions": [
     {
       "id": "virgin-active-ultimate-getaway-2026",
@@ -1766,6 +1766,56 @@
       "isClosingSoon": false
     },
     {
+      "id": "cute-pet-sa-january-2027",
+      "title": "Cute Pet SA January 2027 photo competition",
+      "brand": "Cute Pet SA",
+      "summary": "Enter a photo of your pet during December for the January vote. First prize is R10,000. Online entry is free, and supporters can use free or paid votes.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-06/cute-pet-sa-january-2027.webp",
+      "closingDate": "2026-12-31",
+      "category": "Cash",
+      "prizeName": "R10,000, R5,000 and R3,000 cash for the three highest vote totals",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older may enter a living domestic pet they lawfully possess. Cash prizes are paid into South African bank accounts.",
+      "entrySteps": [
+        "Check that the Cute Pet SA entry form names January. Add your pet’s name, a photo and a short description.",
+        "Create an account or sign in to complete the entry for the following month. Check your pet’s profile for the voting and elimination dates.",
+        "Voting runs from 1 to 31 January. Check that the pet is still in the running before paying for votes."
+      ],
+      "officialUrl": "https://www.cutepet.co.za/competition-entry",
+      "termsUrl": "https://www.cutepet.co.za/rules",
+      "lastChecked": "2026-12-06",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "starbaby-south-africa-january-2027",
+      "title": "StarBaby South Africa January 2027 photo competition",
+      "brand": "StarBaby South Africa / Babies R Us",
+      "summary": "Enter your baby’s photo by 31 December for the January StarBaby competition. The R40,000 monthly prize pool includes cash and Babies R Us vouchers.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-06/starbaby-south-africa-january-2027.webp",
+      "closingDate": "2026-12-31",
+      "category": "Vouchers",
+      "prizeName": "A share of R40,000 in cash and Babies R Us vouchers",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "The entrant must be the child’s legal guardian, aged 18 or over. The baby must be no older than 36 months during January. Winners need a South African delivery address, an SA ID or permanent residence number, and banking details.",
+      "entrySteps": [
+        "Complete the StarBaby form with one baby’s name, date of birth, a clear photograph and a description of their star qualities.",
+        "Enter during December for the January round. Entries close on 31 December and voting runs from 1 to 31 January.",
+        "Use the baby’s voting profile to check the prize categories, voting prices and elimination rounds."
+      ],
+      "officialUrl": "https://www.star-baby.co.za/enter",
+      "termsUrl": "https://www.star-baby.co.za/terms-and-conditions",
+      "lastChecked": "2026-12-06",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2423,6 +2473,32 @@
       "officialUrl": "https://www.sadc.int/node/6732",
       "termsUrl": "https://www.sadc.int/node/6732",
       "lastChecked": "2026-12-05",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "mochachos-viva-la-summer-chery-tiggo-cross",
+      "title": "Win a Chery Tiggo Cross with Mochachos Viva La Summer",
+      "brand": "Mochachos and Coca-Cola Beverages Africa",
+      "summary": "Spend R200 on food and a qualifying Coca-Cola drink at a South African Mochachos, then enter with your till slip for a chance to win a Chery Tiggo Cross.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-06/mochachos-viva-la-summer-chery-tiggo-cross.webp",
+      "closingDate": "2027-02-28",
+      "closingAt": "2027-02-28T23:59:00+02:00",
+      "category": "Cars",
+      "prizeName": "One Chery Tiggo Cross valued by the promoters at R295,000",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "Open to lawful South African residents aged 18 or older who can receive and register the vehicle. The rules exclude promoter, franchise, dealer and campaign staff and their specified relatives and partners.",
+      "entrySteps": [
+        "Buy food and at least one qualifying Coca-Cola company drink directly from a South African Mochachos. Dine in or collect your takeaway. Delivery and third-party orders are excluded.",
+        "Spend R200 or more on the same receipt after discounts. Tips and gift-card purchases do not count. Keep the original receipt and upload a readable photo with your entry.",
+        "Enter once per qualifying receipt by 23:59 SAST on 28 February 2027. A further qualifying purchase gives another entry."
+      ],
+      "officialUrl": "https://www.mochachos.com/entry-form/",
+      "termsUrl": "https://www.mochachos.com/terms-and-conditions/",
+      "lastChecked": "2026-12-06",
       "isHighValue": true,
       "isClosingSoon": false
     },
