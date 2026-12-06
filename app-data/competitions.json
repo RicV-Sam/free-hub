@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-06",
-  "count": 98,
+  "count": 100,
   "competitions": [
     {
       "id": "virgin-active-ultimate-getaway-2026",
@@ -1740,6 +1740,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "link-cape-town-ride-credit-2026",
+      "title": "Link Cape Town ride-credit draw",
+      "brand": "Link",
+      "summary": "Complete three paid Link rides and follow Link to enter for one of four R6,000 ride credits in Cape Town.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-06/link-cape-town-ride-credit-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "One of four R6,000 Link ride credits, valid up to 12 months",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "App",
+      "eligibility": "Cape Town Link riders aged 18+ with an eligible account and valid ID or passport. Driver and promoter exclusions apply.",
+      "entrySteps": [
+        "Book and complete three trips from your own Link rider account by 23:59 SAST on 31 December 2026. Pay in full by cash or card. Cancelled, reversed, refunded and charged-back trips are excluded.",
+        "Follow Link on at least one of Instagram, Facebook or TikTok during the campaign. Link checks the follow if it contacts you after a draw.",
+        "Entry is automatic once both conditions are met. Your third ride sets your first weekly draw and you remain in later draws until you win. Extra rides do not give additional entries."
+      ],
+      "officialUrl": "https://www.getlink.co.za/win",
+      "termsUrl": "https://www.getlink.co.za/win",
+      "lastChecked": "2026-12-06",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -1787,6 +1813,31 @@
       "officialUrl": "https://www.boxer.co.za/page/competitions",
       "termsUrl": "https://www.boxer.co.za/storage/web/source/2026/Competition%20T&Cs/Boxer%20&%20Nivea%20Ts&Cs.pdf?_t=1793972150",
       "lastChecked": "2026-11-13",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "imana-christmas-recipe-2026",
+      "title": "IMANA Christmas recipe draw for a Le Creuset pot",
+      "brand": "IMANA",
+      "summary": "Send an original recipe using an IMANA product by WhatsApp for a chance at a Le Creuset pot, recipe book and hamper.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-06/imana-christmas-recipe-2026.webp",
+      "closingDate": "2027-01-03",
+      "category": "Groceries",
+      "prizeName": "One Le Creuset pot, one IMANA recipe book and one IMANA hamper",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South African citizens living in South Africa. The rules state no age threshold.",
+      "entrySteps": [
+        "Write an original recipe that uses any IMANA product. Give the recipe a name and include quantities and the preparation and cooking method.",
+        "Send the recipe, your full name and contact details to 064 968 3038 on WhatsApp during the campaign ending 3 January 2027. A dish photo and preparation or cooking time are optional.",
+        "Each original recipe counts as one entry. The promoter draws one recipe at random and tests whether it can be recreated before confirming the winner."
+      ],
+      "officialUrl": "https://www.imana.co.za/competition-south-africa",
+      "termsUrl": "https://www.imana.co.za/imana-christmas-competition",
+      "lastChecked": "2026-12-06",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -2194,9 +2245,9 @@
         "Fuel at a participating Shell station and swipe or scan V+ on that purchase.",
         "A qualifying Shell Select spend of R150 in the same transaction adds an entry."
       ],
-      "officialUrl": "https://www.shell.co.za/motorists/offers-and-competitions.html?linkId=685859382&postid=15523363305",
-      "termsUrl": "https://www.shell.co.za/motorists/offers-and-competitions/_jcr_content/root/main/section/text.multi.stream/1793362783448/45e4dd1f80ddedac5fb36ba6a25cf0ddbf74d1f5/stop-to-start-terms-and-conditions.pdf#page=2",
-      "lastChecked": "2026-12-01",
+      "officialUrl": "https://www.shell.co.za/motorists/offers-and-competitions/_jcr_content/root/main/section/text.multi.stream/1793362783448/45e4dd1f80ddedac5fb36ba6a25cf0ddbf74d1f5/stop-to-start-terms-and-conditions.pdf",
+      "termsUrl": "https://www.shell.co.za/motorists/offers-and-competitions/_jcr_content/root/main/section/text.multi.stream/1793362783448/45e4dd1f80ddedac5fb36ba6a25cf0ddbf74d1f5/stop-to-start-terms-and-conditions.pdf",
+      "lastChecked": "2026-12-06",
       "isHighValue": true,
       "isClosingSoon": false
     },

@@ -31,6 +31,10 @@ const manualRecheckDays = 30;
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 FreeHubValidator/1.0";
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact existing competition URLs reviewed in connected Chrome on 6 December 2026.
+  ["buco-festive-hilux-2026","https://www.buco.co.za/buco-win-a-toyota-hilux"],
+  ["flysafair-first-car-rental-citroen-basalt","https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1"],
+  ["news24-good-news-gives-back-2026","https://specialprojects.news24.com/good-news-gives-back/index.html"],
   // Exact existing campaign pages and full terms rechecked on 30 November 2026.
   ["ackermans-a-plus-shop-spin-win-wardrobe-2026", "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition"],
   ["verimark-road-to-200k-vouchers-2026", "https://www.verimark.co.za/road-to-200k/"],

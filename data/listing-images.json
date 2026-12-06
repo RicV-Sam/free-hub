@@ -7221,5 +7221,84 @@
     "sourcePage": "https://rust-en-vrede.com/portrait-awards",
     "prompt": "Landscape editorial photograph for a South African art award planning guide, a Durbanville artist's workspace with a clean blank stretched canvas and charcoal pencils, a tray of brushes and folded linen in soft natural daylight. No people, portraits, text, insignia or finished artwork. Compose for a 3:2 hero crop.\n",
     "provenance": "Created for FreeHub as an editorial illustration."
+  },
+  "link-cape-town-ride-credit-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/link-cape-town-ride-credit-2026.webp",
+    "width": 675,
+    "height": 762,
+    "alt": "Promoter photo of a rider using Link on a phone, shown on the campaign page.",
+    "kind": "official-source",
+    "caption": "Image from the official listing source.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.getlink.co.za/win",
+    "sourceImage": "https://www.getlink.co.za/assets/photos/rider-headphones.webp"
+  },
+  "imana-christmas-recipe-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/imana-christmas-recipe-2026.webp",
+    "width": 850,
+    "height": 850,
+    "alt": "Official IMANA Christmas recipe artwork showing a yellow Le Creuset pot, IMANA products and a recipe book.",
+    "kind": "official-source",
+    "caption": "Image from the official listing source.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.imana.co.za/competition-south-africa",
+    "sourceImage": "https://static.wixstatic.com/media/d1bdc3_1cd231cbfa3d48cf86d9cc244ed9fce6~mv2.png"
+  },
+  "sasol-rewards-end-of-year-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/sasol-rewards-end-of-year-2026.webp",
+    "width": 1200,
+    "height": 338,
+    "alt": "Official Sasol campaign banner showing Isuzu X-Riders and advertising the fuel-route prizes.",
+    "kind": "official-source",
+    "caption": "Image from the official listing source.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.sasol.com/energy/mobility/sasol-competitions/sasol-rewards-2026-end-of-year-competition",
+    "sourceImage": "https://www.sasol.com/sites/default/files/2026-12/6982%20Sasol%20EOY%20Campaign%20Rollout_Digital%20Assets_sasol.com%20landing%20page_1600x450.png"
+  },
+  "samsung-cell-c-sign-up-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/samsung-cell-c-sign-up-2026.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "FreeHub editorial illustration of an envelope and a generic front-loading appliance.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.samsung.com/za/offer/cellc-sign-up-and-win-terms/",
+    "generationPrompt": "Create a 3:2 landscape raster hero for a South African consumer editorial website. Subject: a stylised, clearly illustrative still life of a plain sealed voucher envelope and a generic front-loading laundry appliance drawn in understated muted teal and warm cream, with gentle graphic shadows. Clean contemporary editorial print illustration, full bleed and readable on mobile. Do not show a phone, brand marks, promotional badges, prices, prize amounts, exact appliance models, readable voucher text, or any text. Do not create a retailer advertisement, a competition entry, or a representation of a specific prize. The website adds its own FreeHub editorial illustration label.",
+    "provenance": "Generated with the built-in Codex ImageGen tool for this FreeHub editorial illustration."
+  },
+  "ster-kinekor-page-to-screen-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/ster-kinekor-page-to-screen-2026.webp",
+    "width": 1200,
+    "height": 800,
+    "alt": "FreeHub editorial illustration of an open book and a projector in a cinema.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.sterkinekor.com/competition/page-to-screen-2026-competition",
+    "generationPrompt": "A 3:2 horizontal web hero for an independent South African consumer guide, clean textured editorial illustration. An open unbranded book and a beam from an old-fashioned movie projector crossing the seats inside a small cinema. Use navy, muted warm gold and off-white. Keep composition clear on mobile. No branded cinema names, recognisable titles, merchandise items, gift hampers, gift cards, cinema tickets, money, prizes, text or typography. The image evokes the theme of book-to-screen adaptations. The website will label it as a FreeHub editorial illustration.",
+    "provenance": "Generated with the built-in Codex ImageGen tool for this FreeHub editorial illustration."
+  },
+  "beares-facebook-washington-dining-suite-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/beares-facebook-washington-dining-suite-2026.webp",
+    "width": 850,
+    "height": 850,
+    "alt": "Beares campaign artwork showing the Washington dining table and six chairs.",
+    "kind": "official-source",
+    "caption": "Image from the official listing source.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.beares.co.za/competitions",
+    "sourceImage": "https://www.beares.co.za/api/wysiwyg/Home_page/BRS_COMPETITION_Dec_FB.jpg"
+  },
+  "beares-instagram-russell-hobbs-microwave-2026": {
+    "src": "/assets/listings/weekly-2026-12-06/beares-instagram-russell-hobbs-microwave-2026.webp",
+    "width": 850,
+    "height": 850,
+    "alt": "Beares campaign artwork showing a Russell Hobbs 32-litre microwave with air fryer.",
+    "kind": "official-source",
+    "caption": "Image from the official listing source.",
+    "reviewedAt": "2026-12-06",
+    "sourcePage": "https://www.beares.co.za/competitions",
+    "sourceImage": "https://www.beares.co.za/api/wysiwyg/Home_page/BRS_COMPETITION_Dec_IG.jpg"
   }
 }

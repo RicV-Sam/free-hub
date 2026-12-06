@@ -67,6 +67,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "netstar-hellopeter-takealot-voucher-2027": "Free entry",
     "sunbet-smile-fm-hot-or-cold-2026": "Entry requirements unclear",
     "the-courier-guy-festive-locker-game-12-days-of-festive": "Free entry",
+    "link-cape-town-ride-credit-2026": "Purchase required",
+    "imana-christmas-recipe-2026": "Free entry",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);
