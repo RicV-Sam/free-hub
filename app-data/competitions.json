@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-05",
-  "count": 99,
+  "asOfDate": "2026-12-06",
+  "count": 98,
   "competitions": [
-    {
-      "id": "canal-walk-woolworths-andrea-voucher-2026",
-      "title": "Get the Look with Woolworths and Andrea",
-      "brand": "Canal Walk Shopping Centre / Hyprop",
-      "summary": "R5,000 Woolworths store voucher.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/canal-walk-woolworths-andrea-voucher-2026.webp",
-      "closingDate": "2026-12-05",
-      "closingAt": "2026-12-05T23:59:00+02:00",
-      "category": "Vouchers",
-      "prizeName": "R5,000 Woolworths store voucher",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Cape Town residents aged 18+ who are SA citizens or legal residents. Prior promoter winners within the previous three months excluded.",
-      "entrySteps": [
-        "Open the article and scroll to Competition.",
-        "Complete the digital entry form once with a unique email address.",
-        "The winner must collect the voucher in person with identification."
-      ],
-      "officialUrl": "https://canalwalk.co.za/blog/get-the-look-with-woolworths-x-andrea",
-      "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/5/4abfa2c8-da1b-4846-b756-7df8d8ed336e/ce24e0b9-a2d9-4ecc-ad59-0aad2d4615c5.pdf",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "virgin-active-ultimate-getaway-2026",
       "title": "Virgin Active Ultimate Getaway Competition",
@@ -503,7 +477,7 @@
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-survey-lucky-draw-tcs.pdf",
       "lastChecked": "2026-11-29",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "dis-chem-vaseline-sun-city-2026",
@@ -527,7 +501,7 @@
       "termsUrl": "https://www.dischem.co.za/cera-glow-vaseline-summer-2026-competition",
       "lastChecked": "2026-10-08",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "spar-vaseline-cera-glow-summer-2026",
@@ -552,7 +526,7 @@
       "termsUrl": "https://www.spar.co.za/competitions/vaseline-cera-glow-spar-competition",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "rhodes-quality-spar-summer-cash-2026",
@@ -577,7 +551,7 @@
       "termsUrl": "https://www.spar.co.za/competitions/rhodes-spar-rewards-competition",
       "lastChecked": "2026-11-04",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "capitec-swiitchweek-jelly-bag-2026",
@@ -601,7 +575,7 @@
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-jelly-bag-giveaway-tcs.pdf#page=1",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "capitec-connect-swiitchweek-recharge-2026",
@@ -625,7 +599,7 @@
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-capitec-connect-competition-tcs.pdf#page=1",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "sunbet-smile-fm-hot-or-cold-2026",
