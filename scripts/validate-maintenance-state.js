@@ -5,6 +5,8 @@ const { validateEditorialFreshness } = require("./lib/editorial-freshness.js");
 const { getEditorialHealth } = require("./lib/editorial-picks.js");
 const { applyCompetitionRetirements } = require("./lib/competition-retirements.js");
 
+const { promotedDiscoverySlugs } = require("./lib/inventory-routes.js");
+
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_PATH = path.join(ROOT_DIR, "data", "competitions.json");
 const ARCHIVE_PATH = path.join(ROOT_DIR, "data", "archive", "competitions-expired.json");
@@ -99,6 +101,7 @@ function validateMaintenanceState(options = {}) {
   const sitemap = fs.existsSync(SITEMAP_PATH) ? fs.readFileSync(SITEMAP_PATH, "utf8") : "";
   const publicListingFiles = walkPublicListingFiles(ROOT_DIR);
   const archiveIds = new Set(archivedCompetitions.map((competition) => competition.id));
+  const promotedAliasSlugs = new Set(promotedDiscoverySlugs(competitions, archivedCompetitions));
   const archiveById = new Map(archivedCompetitions.map((competition) => [competition.id, competition]));
 
   const expiredPublishedCompetitions = competitions.filter((competition) => {
@@ -238,7 +241,16 @@ function validateMaintenanceState(options = {}) {
 
     expiredPublishedCompetitions.forEach((competition) => {
       const slug = getCompetitionSlug(competition);
-      if (html.includes(`/competition/${slug}/`)) {
+      const target = `/competition/${slug}/`;
+      if (html.includes(target)) {
+        // A generated discovery alias links to the archived detail, not to an active listing.
+        const isPromotedArchiveRedirect = promotedAliasSlugs.has(slug)
+          && archiveIds.has(competition.id)
+          && relativePath === `unverified-competitions/${slug}/index.html`
+          && html.includes('<meta name="robots" content="noindex, follow" />')
+          && html.includes(`<meta http-equiv="refresh" content="0; url=${target}" />`)
+          && html.includes(`<link rel="canonical" href="${shared.CANONICAL_ORIGIN}${target}" />`);
+        if (isPromotedArchiveRedirect) return;
         const confirmedResult = shared.isIndexableConfirmedResultCompetition(archiveById.get(competition.id) || competition);
         if (confirmedResult && relativePath === "competitions/index.html") {
           return;
