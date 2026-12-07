@@ -7348,5 +7348,49 @@
     "sourceImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2593290/f0224a5ef749d5211a09e6daede81d5b428faf2a/header.jpg?t=1791505231",
     "reviewedAt": "2026-12-06",
     "provenance": "Publisher artwork from the expansion’s Steam store page."
+  },
+  "best-before-la-italiana-smooth-peanut-butter-400g": {
+    "src": "/assets/grocery-savings/best-before-la-italiana-smooth-peanut-butter-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-07",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/04/6009697957677.jpg",
+    "alt": "Official retailer photograph of La Italiana Smooth Peanut Butter, 400g pack",
+    "caption": "Official retailer product image. Packaging can differ; the image does not establish the supplied batch date."
+  },
+  "best-before-la-italiana-whole-peeled-tomato-400g": {
+    "src": "/assets/grocery-savings/best-before-la-italiana-whole-peeled-tomato-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-07",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/la-italiana-whole-peeled-tomato-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/8033229792069.jpg",
+    "alt": "Official retailer photograph of La Italiana Whole Peeled Tomatoes in Tomato Juice, 400g pack",
+    "caption": "Official retailer product image. Packaging can differ; the image does not establish the supplied batch date."
+  },
+  "best-before-la-italiana-sugar-beans-400g": {
+    "src": "/assets/grocery-savings/best-before-la-italiana-sugar-beans-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-07",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/la-italiana-sugar-beans-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/04/8033229792137.jpg",
+    "alt": "Official retailer photograph of La Italiana Italian Sugar Beans, 400g pack",
+    "caption": "Official retailer product image. Packaging can differ; the image does not establish the supplied batch date."
+  },
+  "best-before-liberty-select-chick-peas-400g": {
+    "src": "/assets/grocery-savings/best-before-liberty-select-chick-peas-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-07",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/liberty-select-chick-peas-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/11/6009684163357.jpg",
+    "alt": "Official retailer photograph of Liberty Select Chick Peas in Brine, 400g pack",
+    "caption": "Official retailer product image. Packaging can differ; the image does not establish the supplied batch date."
   }
 }

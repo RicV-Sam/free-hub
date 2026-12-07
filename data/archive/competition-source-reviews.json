@@ -67,5 +67,54 @@
     "evidence": "The exact Sorbet general-terms URL loaded in owner-authorised Chrome with navigation HTTP200 on29November2026. Its accordion now ends at section31 and does not display the old birthday section36. No URL was declared removed and the historical campaign remains closed. The source URL stays linked as current general terms, with explicit public context.",
     "contextUrl": "https://www.sorbet.co.za/terms-conditions/",
     "contextLabel": "Current Sorbet general terms: this page no longer displays the old birthday competition section. Archived campaign details retain their 18 September review provenance."
+  },
+  "best-home-electric-kelvinator-top-loader-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://bestelectric.co.za/bhe-competition-landing.php"
+    ],
+    "evidence": "The exact original URL displayed Error 404: Not Found in connected Chrome. Automated probes returned an access-denial challenge, so a permanent HTTP removal is not asserted. No current working campaign source was verified."
+  },
+  "metro-fm-nandos-taaaste-monials-challenge": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.metrofm.co.za/metro-fm/wp-content/uploads/2026/05/NANDOS-TM-TS-AND-CS.pdf"
+    ],
+    "evidence": "The original rules PDF URL returned HTTP 404 and rendered the official Metro FM no-result page in both browser checks. No working replacement rules URL was verified."
+  },
+  "ofm-time-trap-air-conditioner-december-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.ofm.co.za/competition/3683/stay-cool-under-pressure-and-win-with-dunham-bush-"
+    ],
+    "evidence": "The exact original campaign URL redirected to the official Page not found page. This is a redirect observation, not a direct HTTP 404/410 removal. No working campaign-specific replacement was verified."
+  },
+  "prh-braai-broekies-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.penguinrandomhouse.co.za/competitions/win-braai-broekies-x-idees-vol-vrees/"
+    ],
+    "evidence": "The original URL returned HTTP 404 in the strict check; subsequent rendered-browser navigation timed out. A working campaign source could not be verified; no result or replacement is inferred."
+  },
+  "prh-camp-half-blood-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.penguinrandomhouse.co.za/competitions/win-camp-half-blood-competition/"
+    ],
+    "evidence": "The original URL returned HTTP 404 in the strict check; subsequent rendered-browser navigation timed out. A working campaign source could not be verified; no result or replacement is inferred."
+  },
+  "prh-greenie-do-not-feed-the-monkey-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.penguinrandomhouse.co.za/competitions/win-do-not-feed-the-monkey/"
+    ],
+    "evidence": "The original URL returned HTTP 404 in the strict check and HTTP 500 with a visible WordPress critical-error message in a subsequent browser check. A working campaign source could not be verified; permanent removal is not assumed."
+  },
+  "spar-win-your-shopping-free-2026": {
+    "reviewedAt": "2026-12-07",
+    "unavailableUrls": [
+      "https://www.spar.co.za/SPARFreeShopping"
+    ],
+    "evidence": "The original campaign URL returned HTTP 404 and displayed the SPAR page-not-found message in the browser. No working campaign-specific replacement was verified."
   }
 }

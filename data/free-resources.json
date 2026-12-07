@@ -1625,7 +1625,12 @@
     "datePublished": "2026-12-01",
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-01",
+    "manualOk": true,
+    "manualOkReason": "Exact official page visibly reviewed in connected Chrome; automated HTTP 403.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "wcedeportal.westerncape.gov.za",
+    "manualOkEvidence": "The EdBuddies FET page states no-cost learning and teaching resources and exposes subject sections and resource links. Third-party resources were not individually re-audited."
   },
   {
     "id": "rhodes-university-family-maths-story-time-and-home-activities",
@@ -1663,7 +1668,12 @@
     "datePublished": "2026-12-01",
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-01",
+    "manualOk": true,
+    "manualOkReason": "Exact official page visibly reviewed in connected Chrome; automated HTTP 403.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "www.capitecbank.co.za",
+    "manualOkEvidence": "The page still describes the two free guides and shows Get the magazine links for GRAD and GRADnext. No download or account form was submitted."
   },
   {
     "id": "capitec-moneyup-academy-free-financial-skills-lessons",
@@ -1682,7 +1692,12 @@
     "datePublished": "2026-12-01",
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-01",
+    "manualOk": true,
+    "manualOkReason": "Exact official page visibly reviewed in connected Chrome; automated HTTP 403.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "www.capitecbank.co.za",
+    "manualOkEvidence": "The page describes free financial-skills courses, quizzes, points and a Sign up now link. This check does not promise any particular voucher or successful enrolment."
   },
   {
     "id": "office-of-the-tax-ombud-free-sars-service-complaint-review",
@@ -1758,7 +1773,12 @@
     "datePublished": "2026-12-01",
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-01",
+    "manualOk": true,
+    "manualOkReason": "Exact official page read through the web source reader on 7 December; local requests and Chrome navigation timed out.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "iponline.cipc.co.za",
+    "manualOkEvidence": "The source reader returned the current IPOnline notice describing the no-login basic search, no fees, downloadable results and the legal disclaimer that search confers no registration rights. The search form was not submitted, and local-browser service availability remains unconfirmed."
   },
   {
     "id": "central-applications-office-career-self-assessment-quiz",
@@ -1891,7 +1911,12 @@
     "datePublished": "2026-12-01",
     "lastReviewed": "2026-12-01",
     "reviewDueAt": "2026-12-31",
-    "dateModified": "2026-12-01"
+    "dateModified": "2026-12-01",
+    "manualOk": true,
+    "manualOkReason": "The exact official page rendered HTTP 200 in Chromium on 7 December; automated requests intermittently timed out.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "order.kfc.co.za",
+    "manualOkEvidence": "At 11:34 UTC the rendered Rewards page showed monthly missions, a choice of unlocked rewards and the app signup route. Personal missions, purchases and redemption were not tested. No account or order form was submitted; existing conditional-reward wording and review deadline remain unchanged."
   },
   {
     "id": "spinnit-free-ai-courses",
@@ -1931,6 +1956,11 @@
     "bestFor": "Registered nonprofits needing organisational email, cloud storage and shared files.",
     "freeDetails": "Eligible organisations can receive Microsoft 365 Business Basic for up to 300 users at no charge. The plan includes web and mobile Office apps.",
     "requirements": "Microsoft must validate the organisation and the people who will use the grant licences. A recognised charitable purpose and status are required for the nonprofit route.",
-    "watchOut": "Desktop Office apps and paid Standard or Premium plans are outside the Basic grant. Check user eligibility before assigning any licences."
+    "watchOut": "Desktop Office apps and paid Standard or Premium plans are outside the Basic grant. Check user eligibility before assigning any licences.",
+    "manualOk": true,
+    "manualOkReason": "Exact official South African pricing page rendered in Chromium; direct probes timed out or returned HTTP 403.",
+    "manualOkCheckedAt": "2026-12-07",
+    "manualOkAllowedDomain": "www.microsoft.com",
+    "manualOkEvidence": "The rendered Business Basic nonprofit card says Grant and Free up to 300 users, lists web/mobile apps, and links to eligibility. No signup or grant application was submitted. Existing eligibility and desktop-app exclusions remain."
   }
 ]

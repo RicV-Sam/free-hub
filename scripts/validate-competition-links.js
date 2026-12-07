@@ -31,6 +31,9 @@ const manualRecheckDays = 30;
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 FreeHubValidator/1.0";
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Official PDFs rendered in connected Chrome and read in full on 7 December 2026.
+  ["capitec-connect-swiitchweek-recharge-2026", "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-capitec-connect-competition-tcs.pdf#page=1"],
+  ["capitec-swiitchweek-jelly-bag-2026", "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-jelly-bag-giveaway-tcs.pdf#page=1"],
   // Exact existing competition URLs reviewed in connected Chrome on 6 December 2026.
   ["buco-festive-hilux-2026","https://www.buco.co.za/buco-win-a-toyota-hilux"],
   ["flysafair-first-car-rental-citroen-basalt","https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1"],

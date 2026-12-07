@@ -1271,8 +1271,8 @@
     "summary": "People in South Africa can order up to five Blind Designs blind or curtain fabric sample pieces per delivery with free delivery to a South African address.",
     "provider": "Blind Designs",
     "sourceUrl": "https://www.blinddesigns.co.za/view-blind-type/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "National"
@@ -1280,7 +1280,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-07-31",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "ongoing",
     "costClassification": "completely_free",
     "requirements": [
@@ -1318,7 +1318,9 @@
       "householdLimit": null,
       "selectionStatus": "guaranteed",
       "expectedFulfilmentWindow": "Blind Designs does not state a delivery timeframe on the official fabric-sample page."
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "brand-advisor-eskort-ribs-testing",
@@ -1448,8 +1450,8 @@
     "summary": "South African citizens can collect a free Cableway birthday ticket during their calendar birthday month by showing accepted South African identification in person at the ticket office or Visitor Information Centre.",
     "provider": "Table Mountain Aerial Cableway",
     "sourceUrl": "https://www.tablemountain.net/plan-your-visit/specials",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1457,7 +1459,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1493,7 +1495,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "in_store"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "two-oceans-aquarium-birthday-entry",
@@ -1503,8 +1507,8 @@
     "summary": "South African citizens and permanent residents aged four or older can claim one complimentary Aquarium visit during their birthday month at the onsite ticket office.",
     "provider": "Two Oceans Aquarium",
     "sourceUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1512,7 +1516,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1554,7 +1558,9 @@
       "recurrence": "annual",
       "voucherDelivery": "in_store"
     },
-    "termsUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday"
+    "termsUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "cape-wheel-birthday-club-ride",
@@ -1564,8 +1570,8 @@
     "summary": "Cape Wheel Birthday Club members over 12 receive a free standard ride after signing up before their birthday. VIP and Sky Dining are excluded; any photo-pack purchase is separate.",
     "provider": "Cape Wheel",
     "sourceUrl": "https://capewheel.co.za/clubs/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1573,7 +1579,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
@@ -1621,7 +1627,9 @@
       "recurrence": "annual",
       "voucherDelivery": "email"
     },
-    "termsUrl": "https://capewheel.co.za/clubs/"
+    "termsUrl": "https://capewheel.co.za/clubs/",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "zeitz-mocaa-free-access",
@@ -1631,8 +1639,8 @@
     "summary": "Visitors with accepted South African or African identification can visit free during their birthday month; African citizens also receive free entry every Wednesday from 10:00 to 13:00, and under-18s enter free year-round.",
     "provider": "Zeitz MOCAA",
     "sourceUrl": "https://zeitzmocaa.museum/buy-tickets/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1640,7 +1648,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1678,7 +1686,9 @@
       "recurrence": "annual",
       "voucherDelivery": "in_store"
     },
-    "termsUrl": "https://zeitzmocaa.museum/frequently-asked-questions/"
+    "termsUrl": "https://zeitzmocaa.museum/frequently-asked-questions/",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "robben-island-museum-birthday-tour",
@@ -1688,8 +1698,8 @@
     "summary": "Visitors with a South African ID can collect a complimentary standard Robben Island tour ticket at the Nelson Mandela Gateway ticket sales office on their actual birthday, subject to tour capacity and operations.",
     "provider": "Robben Island Museum",
     "sourceUrl": "https://www.robben-island.org.za/frequently-asked-questions/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1697,7 +1707,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1739,7 +1749,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "in_store"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "lion-safari-park-birthday-safari",
@@ -1807,8 +1819,8 @@
     "summary": "Young Explorers Club members aged four to 17 receive a free one-day Classic bus ticket for themselves and one friend, valid from one week before to three weeks after the birthday.",
     "provider": "City Sightseeing South Africa",
     "sourceUrl": "https://citysightseeing.co.za/en/cape-town/kidsclub-info",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town",
@@ -1817,7 +1829,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
@@ -1860,7 +1872,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "email"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "upcycles-free-birthday-bike-ride",
@@ -1870,8 +1884,8 @@
     "summary": "UpCycles offers a complimentary one-hour bicycle ride on the visitor's actual birthday, with proof of birth date required at an operating Up Station.",
     "provider": "UpCycles",
     "sourceUrl": "https://upcycles.co.za/rentals/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1879,7 +1893,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1921,7 +1935,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "in_store"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "va-waterfront-pedal-boat-birthday-ride",
@@ -1931,8 +1947,8 @@
     "summary": "The V&A Waterfront's current birthday guide lists a complimentary pedal-boat ride before noon on the birthday or during the birthday week, with identification showing the birth date required.",
     "provider": "V&A Waterfront / Pedal Boat Cape Town",
     "sourceUrl": "https://www.waterfront.co.za/articles/free-birthday-celebrations",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
@@ -1940,7 +1956,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1977,7 +1993,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "in_store"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "ster-kinekor-sk-club-birthday-ticket",
@@ -1987,8 +2005,8 @@
     "summary": "SK Club members receive one free 2D or 3D birthday ticket valid for 30 days from their birth date after completing at least one SK Club transaction since joining.",
     "provider": "Ster-Kinekor",
     "sourceUrl": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Participating Ster-Kinekor cinemas in South Africa"
@@ -1996,7 +2014,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
@@ -2038,7 +2056,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "account"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "mcdonalds-app-birthday-ice-cream",
@@ -2180,8 +2200,8 @@
     "summary": "Qualifying Mugg & Bean Loyalty App members receive a birthday voucher for a cake slice at a Sit-Down restaurant or a bundt cake at On-The-Move. From 1 September 2026 it is issued on the actual birthday and is valid for 30 days. Two qualifying app uses in the preceding 12 months are required.",
     "provider": "Mugg & Bean",
     "sourceUrl": "https://www.muggandbean.co.za/rewards/loyalty-app",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Participating Mugg & Bean locations in South Africa"
@@ -2189,7 +2209,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "purchase_required",
     "requirements": [
@@ -2237,7 +2257,9 @@
       "recurrence": "annual",
       "voucherDelivery": "app"
     },
-    "termsUrl": "https://www.muggandbean.co.za/terms-and-conditions"
+    "termsUrl": "https://www.muggandbean.co.za/terms-and-conditions",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "rubybox-beauty-product-testing",
@@ -2311,8 +2333,8 @@
     "provider": "Ocean Basket",
     "sourceUrl": "https://za.oceanbasket.com/app-terms-and-conditions/",
     "termsUrl": "https://za.oceanbasket.com/app-terms-and-conditions/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Participating South African restaurants"
@@ -2320,7 +2342,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-09-17",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "app_required",
     "requirements": [
@@ -2371,7 +2393,9 @@
       "recurrence": "annual",
       "voucherDelivery": "app"
     },
-    "imageUrl": "https://freehub.co.za/assets/listings/ocean-basket-app-birthday-treat.webp"
+    "imageUrl": "https://freehub.co.za/assets/listings/ocean-basket-app-birthday-treat.webp",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "starbucks-gold-birthday-drink",
@@ -2382,8 +2406,8 @@
     "provider": "Starbucks South Africa",
     "sourceUrl": "https://www.starbucks.co.za/rewards/ts-and-cs",
     "termsUrl": "https://www.starbucks.co.za/rewards/ts-and-cs",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Participating South African restaurants"
@@ -2391,7 +2415,7 @@
     "lastVerifiedAt": "2026-11-14",
     "reviewDueAt": "2026-11-21",
     "publishedAt": "2026-09-17",
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "purchase_required",
     "requirements": [
@@ -2437,7 +2461,9 @@
       "recurrence": "annual",
       "voucherDelivery": "account"
     },
-    "imageUrl": "https://freehub.co.za/assets/listings/starbucks-gold-birthday-drink.webp"
+    "imageUrl": "https://freehub.co.za/assets/listings/starbucks-gold-birthday-drink.webp",
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "norval-birthday-free-access",
@@ -2449,8 +2475,8 @@
     "provider": "Norval Foundation",
     "sourceUrl": "https://www.norvalfoundation.org/visitors-information/",
     "termsUrl": "https://www.norvalfoundation.org/visitors-information/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Western Cape"
@@ -2458,7 +2484,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-10-30",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -2522,7 +2548,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "in_store"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "galileo-birthday-ticket-2026-2027",
@@ -2534,8 +2562,8 @@
     "provider": "The Galileo Open Air Cinema",
     "sourceUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
     "termsUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Western Cape"
@@ -2543,7 +2571,7 @@
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
     "publishedAt": "2026-10-30",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "availabilityKind": "fixed_window",
     "startsAt": "2026-10-15",
     "expiresAt": "2027-05-15",
@@ -2614,7 +2642,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "none"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "freedom-adventure-park-birthday-pass",
@@ -2625,15 +2655,15 @@
     "provider": "Freedom Adventure Park",
     "sourceUrl": "https://freedomadventurepark.co.za/pricing/",
     "termsUrl": "https://freedomadventurepark.co.za/park-terms-conditions/",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "Canal Walk and Somerset West, Western Cape"
     ],
     "lastVerifiedAt": "2026-11-13",
     "reviewDueAt": "2026-11-20",
-    "updatedAt": "2026-11-13",
+    "updatedAt": "2026-12-07",
     "publishedAt": "2026-11-13",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
@@ -2676,7 +2706,9 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "none"
-    }
+    },
+    "withdrawnAt": "2026-12-07",
+    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
   },
   {
     "id": "tilt-architectural-screen-samples",

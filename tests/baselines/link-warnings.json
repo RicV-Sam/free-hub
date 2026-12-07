@@ -45,6 +45,14 @@
       "sourceType": "competition",
       "recordId": "best-home-electric-kelvinator-top-loader-2026",
       "field": "url",
+      "reason": "expired_archive_403",
+      "url": "https://bestelectric.co.za/bhe-competition-landing.php",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "best-home-electric-kelvinator-top-loader-2026",
+      "field": "url",
       "reason": "expired_archive_404",
       "url": "https://bestelectric.co.za/bhe-competition-landing.php",
       "lifecycle": "expired-archive"
@@ -267,6 +275,14 @@
     },
     {
       "sourceType": "competition",
+      "recordId": "ofm-time-trap-air-conditioner-december-2026",
+      "field": "url",
+      "reason": "redirected_to_error_like_url",
+      "url": "https://www.ofm.co.za/competition/3683/stay-cool-under-pressure-and-win-with-dunham-bush-",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
       "recordId": "onedayonly-elephant-walk-tented-camp-getaway-2026",
       "field": "termsUrl",
       "reason": "expired_archive_403",
@@ -291,11 +307,27 @@
     },
     {
       "sourceType": "competition",
+      "recordId": "penguin-lottie-brooks-christmas-2026",
+      "lifecycle": "expired-archive",
+      "field": "termsUrl",
+      "reason": "expired_archive_500",
+      "url": "https://www.penguinrandomhouse.co.za/tos/tscs-win-lottie-brookss-twelve-disasters-of-christmas-competition/"
+    },
+    {
+      "sourceType": "competition",
       "recordId": "penguin-random-house-art-of-hosting-2026",
       "field": "url",
       "reason": "expired_archive_404",
       "url": "https://www.penguinrandomhouse.co.za/competitions/win-set-the-table-set-the-mood-the-art-of-hosting/",
       "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "penguin-random-house-art-of-hosting-2026",
+      "lifecycle": "expired-archive",
+      "field": "url",
+      "reason": "expired_archive_503",
+      "url": "https://www.penguinrandomhouse.co.za/competitions/win-set-the-table-set-the-mood-the-art-of-hosting/"
     },
     {
       "sourceType": "competition",
@@ -347,6 +379,14 @@
     },
     {
       "sourceType": "competition",
+      "recordId": "penguin-random-house-penguin-post-44-2026",
+      "lifecycle": "expired-archive",
+      "field": "url",
+      "reason": "expired_archive_500",
+      "url": "https://www.penguinrandomhouse.co.za/competitions/win-penguin-post-44-competition/"
+    },
+    {
+      "sourceType": "competition",
       "recordId": "penguin-random-house-peppa-pig-hamper-2026",
       "field": "url",
       "reason": "expired_archive_404",
@@ -368,6 +408,30 @@
       "reason": "expired_archive_429",
       "url": "https://www.pepstores.com/pages/competitions-promotions",
       "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "prh-braai-broekies-2026",
+      "lifecycle": "expired-archive",
+      "field": "url",
+      "reason": "expired_archive_404",
+      "url": "https://www.penguinrandomhouse.co.za/competitions/win-braai-broekies-x-idees-vol-vrees/"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "prh-camp-half-blood-2026",
+      "lifecycle": "expired-archive",
+      "field": "url",
+      "reason": "expired_archive_404",
+      "url": "https://www.penguinrandomhouse.co.za/competitions/win-camp-half-blood-competition/"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "prh-greenie-do-not-feed-the-monkey-2026",
+      "lifecycle": "expired-archive",
+      "field": "url",
+      "reason": "expired_archive_404",
+      "url": "https://www.penguinrandomhouse.co.za/competitions/win-do-not-feed-the-monkey/"
     },
     {
       "sourceType": "competition",
@@ -499,6 +563,14 @@
     },
     {
       "sourceType": "free-resource",
+      "recordId": "free-resource:consumer-support:basic-trade-mark-search-without-a-login",
+      "field": "officialUrl",
+      "reason": "manual_check_fetch_failed",
+      "url": "https://iponline.cipc.co.za/Trademarks/Search/FreeTMSearchNotice.aspx",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
       "recordId": "free-resource:consumer-support:free-basic-municipal-services",
       "field": "officialUrl",
       "reason": "manual_check_fetch_failed",
@@ -511,6 +583,22 @@
       "field": "officialUrl",
       "reason": "manual_check_http_500",
       "url": "https://www.gov.za/services/place-live/municipal-services",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
+      "recordId": "free-resource:consumer-support:microsoft-365-business-basic-grant-for-south-african-nonprofits",
+      "field": "officialUrl",
+      "reason": "manual_check_http_403",
+      "url": "https://www.microsoft.com/en-za/microsoft-365/business/nonprofit-plans-and-pricing",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
+      "recordId": "free-resource:consumer-support:microsoft-365-business-basic-grant-for-south-african-nonprofits",
+      "field": "officialUrl",
+      "reason": "manual_check_this_operation_was_aborted",
+      "url": "https://www.microsoft.com/en-za/microsoft-365/business/nonprofit-plans-and-pricing",
       "lifecycle": "active-manual-check"
     },
     {
@@ -547,10 +635,34 @@
     },
     {
       "sourceType": "free-resource",
+      "recordId": "free-resource:online-courses:grad-and-gradnext-student-to-work-guides",
+      "field": "officialUrl",
+      "reason": "manual_check_http_403",
+      "url": "https://www.capitecbank.co.za/rewards/money-up/learning/grad/",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
+      "recordId": "free-resource:online-courses:moneyup-academy-free-financial-skills-lessons",
+      "field": "officialUrl",
+      "reason": "manual_check_http_403",
+      "url": "https://www.capitecbank.co.za/rewards/money-up/learning/live-better-academy/",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
       "recordId": "free-resource:online-courses:openlearn-free-courses-and-participation-statements",
       "field": "officialUrl",
       "reason": "manual_check_http_403",
       "url": "https://www.open.edu/openlearn/free-courses/full-catalogue",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
+      "recordId": "free-resource:rewards:kfc-rewards-monthly-missions",
+      "field": "officialUrl",
+      "reason": "manual_check_this_operation_was_aborted",
+      "url": "https://order.kfc.co.za/loyalty-rewards",
       "lifecycle": "active-manual-check"
     },
     {
@@ -583,6 +695,14 @@
       "field": "officialUrl",
       "reason": "manual_check_fetch_failed",
       "url": "https://reviewclub.co.za/how-it-works/",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
+      "recordId": "free-resource:school-resources:edbuddies-resources-for-grades-10-12",
+      "field": "officialUrl",
+      "reason": "manual_check_http_403",
+      "url": "https://wcedeportal.westerncape.gov.za/edbuddies-fet-phase",
       "lifecycle": "active-manual-check"
     }
   ]

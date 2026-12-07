@@ -32832,7 +32832,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "editorial-generated",
     "imageReviewCheckedAt": "2026-12-01",
-    "imageReviewNote": "FreeHub editorial illustration."
+    "imageReviewNote": "FreeHub editorial illustration.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-07",
+    "linkValidationAllowedDomain": "capitecbank.co.za",
+    "linkValidationReason": "Official PDF readable in connected Chrome despite automated HTTP 403.",
+    "linkValidationEvidence": "On 7 December 2026 the official PDF rendered in connected Chrome; its complete text was also read through the official-source reader. The #page=1 suffix is the viewer page selector. One-page rules confirm the event dates through 13 December, adult South African clients with an active account, public Instagram photo entry with both tags, one entry per person, stated jelly-bag prize and free entry subject to the account/event requirements. Source-access review only; campaign dates and publication status were not extended. No entry was submitted."
   },
   {
     "id": "capitec-connect-swiitchweek-recharge-2026",
@@ -32880,7 +32885,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "editorial-generated",
     "imageReviewCheckedAt": "2026-12-01",
-    "imageReviewNote": "FreeHub editorial illustration."
+    "imageReviewNote": "FreeHub editorial illustration.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-07",
+    "linkValidationAllowedDomain": "capitecbank.co.za",
+    "linkValidationReason": "Official PDF readable in connected Chrome despite automated HTTP 403.",
+    "linkValidationEvidence": "On 7 December 2026 the official PDF rendered in connected Chrome; its complete text was also read through the official-source reader. The #page=1 suffix is the viewer page selector. Two-page rules confirm the event dates through 13 December, adult South African Capitec clients, event attendance, SIM activation and qualifying R10 recharge within the stated 48-hour window; porting and one-entry restrictions remain. Source-access review only; campaign dates and publication status were not extended. No entry was submitted."
   },
   {
     "id": "canal-walk-woolworths-andrea-voucher-2026",
