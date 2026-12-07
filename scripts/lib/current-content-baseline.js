@@ -38,6 +38,7 @@ function getCurrentContentBaseline() {
   const scheduledDetailCount = new Set(scheduledDetails.map(shared.getCompetitionSlug)).size;
   const resultSlugs = new Set([...competitions, ...retirementState.archive].filter(shared.isIndexableClosedCompetition).map(shared.getCompetitionSlug));
   const discoveryAliases = promotedDiscoverySlugs(active, shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]));
+  const previewRedirectCount = new Set(scheduledDetails.filter(row => row.previewBeforeOpening === true && shared.isPublicCompetition(row)).map(shared.getCompetitionSlug)).size;
   const enabled = process.env.FREEHUB_ENABLE_OPPORTUNITIES === 'true';
   const options = { asOfDate: buildDate, strictFreeOnly: false, requireSourceEvidence: true,
     sourceEvidence: read('data/opportunity-source-evidence.json'),
@@ -108,7 +109,8 @@ function getCurrentContentBaseline() {
     // The 5 December alerts add six verified competition detail pages.
     // The 6 December IMANA draw adds one date-only competition detail.
     // Cute Pet and the January StarBaby round add two date-only details. The Mochachos detail is counted with scheduled campaigns.
-    generatedFileCount: discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 576 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // The Boksburg e-book draw adds one date-only detail. The December photo competitions have opening dates.
+    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 577 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

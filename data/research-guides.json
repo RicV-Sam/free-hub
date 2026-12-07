@@ -5487,5 +5487,76 @@
     "adsAllowed": false,
     "skipTopicNavigation": true,
     "expiresAt": "2027-06-15"
+  },
+  {
+    "id": "dundee-global-excellence-masters-january-2027",
+    "slug": "guides/dundee-global-excellence-masters-january-2027",
+    "title": "Dundee £8,000 master’s scholarship for South Africans | FreeHub",
+    "heading": "University of Dundee £8,000 master’s scholarship for January 2027",
+    "description": "South African applicants can qualify for £8,000 off eligible Dundee master’s fees. Check the degree result, fee threshold, January start and scholarship deadline.",
+    "intro": "If you have an offer to start an eligible taught master’s at Dundee on 11 January 2027, your final degree result could reduce your tuition fee by £8,000. Admissions checks eligibility using your course application.",
+    "article": true,
+    "datePublished": "2026-12-07",
+    "dateModified": "2026-12-07",
+    "lastReviewed": "2026-12-07",
+    "expiresAt": "2027-01-29",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "Which South Africans qualify?",
+        "paragraphs": [
+          "Dundee lists South Africa among eligible countries. You need international fee status, a UK first-class degree or an equivalent qualification accepted by Dundee, and an offer for a full-time, on-campus taught master’s with a programme fee of at least £22,250. Check the course exclusions in the university’s key facts."
+        ],
+        "sources": [
+          {
+            "label": "January 2027 eligibility and deadline",
+            "href": "https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-january-2027"
+          }
+        ]
+      },
+      {
+        "heading": "How the fee reduction works",
+        "paragraphs": [
+          "There is no separate scholarship form. Send your final academic results with your programme application or when Admissions requests them. The university assesses the evidence and confirms any award. Predicted grades alone are insufficient.",
+          "At the minimum eligible fee of £22,250, an £8,000 award would leave £14,250 in tuition. Budget separately for travel, accommodation and living expenses."
+        ],
+        "sources": [
+          {
+            "label": "University scholarship key facts",
+            "href": "https://www.dundee.ac.uk/corporate-information/key-facts-global-excellence-scholarship"
+          }
+        ]
+      },
+      {
+        "heading": "Two January dates to keep separate",
+        "paragraphs": [
+          "The course intake starts on 11 January. The university lists the scholarship closing date as 29 January 2027 at 23:59 UK time. Check your programme’s admissions and enrolment deadlines before arranging travel."
+        ],
+        "sources": [
+          {
+            "label": "Dates for this specific intake",
+            "href": "https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-january-2027"
+          }
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Read Dundee’s January scholarship details",
+        "href": "https://www.dundee.ac.uk/scholarships/global-excellence-scholarship-postgraduate-january-2027",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Student discounts and resources in South Africa",
+        "href": "/student-freebies-discounts-south-africa/"
+      },
+      {
+        "label": "RUDN Open Olympiad scholarship dates",
+        "href": "/guides/rudn-open-olympiad-2027/"
+      }
+    ]
   }
 ]

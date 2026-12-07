@@ -341,6 +341,7 @@ const TRUST_PAGE_DEFINITIONS = [
     ],
     sections: [],
     links: [
+      { label: "Dundee January 2027 master’s scholarship", href: "/guides/dundee-global-excellence-masters-january-2027/" },
       { label: "Free stuff guide", href: "/free-stuff-south-africa/" },
       { label: "Birthday freebies", href: "/birthday-freebies/" },
       { label: "Free online courses", href: "/free-online-courses-south-africa/" },
@@ -2701,6 +2702,12 @@ function main() {
   competitionAliases.forEach(([alias, target]) => writeCompetitionRedirect(alias, target));
   for (const slug of promotedDiscoverySlugs(activeCompetitions, expiredArchiveCompetitions)) {
     writeCompetitionRedirect(slug, slug, "unverified-competitions");
+  }
+  for (const row of [...activeCompetitions, ...expiredArchiveCompetitions]) {
+    if (row.previewBeforeOpening === true) {
+      const slug = shared.getCompetitionSlug(row);
+      writeCompetitionRedirect(slug, slug, "guides");
+    }
   }
   writeLegacyRedirectPages();
 

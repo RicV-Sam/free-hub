@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-07",
-  "count": 99,
+  "count": 102,
   "competitions": [
     {
       "id": "imana-spar-mountain-view-potjie-dash-2026",
@@ -49,6 +49,31 @@
       "officialUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
       "termsUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
       "lastChecked": "2026-12-01",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "boksburg-hexadecagon-ebook-giveaway",
+      "title": "Win both Hexadecagon thriller e-books with the Boksburg Advertiser",
+      "brand": "Boksburg Advertiser",
+      "summary": "One Boksburg Advertiser reader will receive both books by Sean Towsen and Craig Palmer. Email the newspaper with your answer by 10 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/boksburg-hexadecagon-ebook-giveaway.webp",
+      "closingDate": "2026-12-10",
+      "category": "Entertainment",
+      "prizeName": "Both Hexadecagon crime thrillers as e-books",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Email the newspaper",
+      "eligibility": "The newspaper invites Boksburg Advertiser readers and asks where they live. It gives no age limit or further residence conditions.",
+      "entrySteps": [
+        "Answer the question asking who wrote the Hexadecagon series. The authors are Sean Towsen and Craig Palmer.",
+        "Email jani@caxton.co.za with Book as the subject. Include your answer, name, contact details and where you live.",
+        "Send the email by 10 December. The authors will contact the winner by email."
+      ],
+      "officialUrl": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/05/win-local-duo-release-another-thrilling-novel/",
+      "termsUrl": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/05/win-local-duo-release-another-thrilling-novel/",
+      "lastChecked": "2026-12-07",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -1711,6 +1736,56 @@
       "officialUrl": "https://www.star-baby.co.za/enter",
       "termsUrl": "https://www.star-baby.co.za/terms-and-conditions",
       "lastChecked": "2026-12-06",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "cute-kid-sa-january-2027",
+      "title": "Cute Kid SA January 2027 photo competition",
+      "brand": "Cute Kid SA",
+      "summary": "South African parents can enter a child aged 0–9 for the January vote. Online entry is free. The highest vote total wins R5,000 from the R20,000 monthly pool.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/cute-kid-sa-january-2027.webp",
+      "closingDate": "2026-12-31",
+      "category": "Cash",
+      "prizeName": "A share of R20,000 in cash prizes, with R5,000 for the most votes",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "A South African resident aged 18 or older who is the participating child’s parent and legal guardian. Children must be aged 0–9. The promoter may check guardianship before paying a winner.",
+      "entrySteps": [
+        "Open the official entry form and check that it names the January round. Enter your child’s first name, upload a suitable photo and complete the requested details.",
+        "Create an account or sign in to finish entering. The organiser checks submissions before a voting ID is issued.",
+        "January voting runs from 1 to 31 January. The top three vote totals earn R5,000, R3,000 and R2,000 respectively."
+      ],
+      "officialUrl": "https://www.cutekid.co.za/competition-entry",
+      "termsUrl": "https://www.cutekid.co.za/rules",
+      "lastChecked": "2026-12-07",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "starpet-sa-january-2027",
+      "title": "StarPet South Africa January 2027 photo competition",
+      "brand": "StarPet South Africa / Absolute Pets",
+      "summary": "Enter your pet’s photo by 31 December for the January round. StarPet offers R22,500 in cash and Absolute Pets vouchers, plus a separate dog DNA test.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/starpet-sa-january-2027.webp",
+      "closingDate": "2026-12-31",
+      "category": "Vouchers",
+      "prizeName": "A share of R22,500 in cash and Absolute Pets vouchers",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older who are the legal guardian of the pet they enter. Winners must meet the promoter’s South African identification, delivery and banking requirements.",
+      "entrySteps": [
+        "Use the official StarPet form to submit a clear photo, your pet’s name and a description of its star qualities.",
+        "Enter each pet separately and only once for the January round. Entries close on 31 December. January voting runs from the first to the last day of the month.",
+        "Check the prize category before voting. People’s Choice uses vote totals. Other prizes have judging and minimum-vote requirements."
+      ],
+      "officialUrl": "https://www.star-pet.co.za/enter",
+      "termsUrl": "https://www.star-pet.co.za/terms-and-conditions",
+      "lastChecked": "2026-12-07",
       "isHighValue": false,
       "isClosingSoon": false
     },

@@ -7392,5 +7392,90 @@
     "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/11/6009684163357.jpg",
     "alt": "Official retailer photograph of Liberty Select Chick Peas in Brine, 400g pack",
     "caption": "Official retailer product image. Packaging can differ; the image does not establish the supplied batch date."
+  },
+  "boksburg-hexadecagon-ebook-giveaway": {
+    "src": "/assets/listings/alerts-2026-12-07/boksburg-hexadecagon-ebook-giveaway.webp",
+    "width": 780,
+    "height": 470,
+    "kind": "official-source",
+    "alt": "A dark wooden cabin beside the water in the Hexadecagon cover artwork.",
+    "caption": "Cover artwork accompanying the Boksburg Advertiser giveaway.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/05/win-local-duo-release-another-thrilling-novel/",
+    "provenance": "Cover artwork accompanying the Boksburg Advertiser giveaway.",
+    "sourceImage": "https://images.caxton.co.za/wp-content/uploads/sites/25/2026/11/Hexadecagon-Closer-than-Memories-780x470.jpg"
+  },
+  "disney-avengers-doomsday-emperors-palace-hampers": {
+    "src": "/assets/listings/alerts-2026-12-07/disney-avengers-doomsday-emperors-palace-hampers.webp",
+    "width": 1152,
+    "height": 494,
+    "kind": "official-source",
+    "alt": "Green-lit Avengers emblem in Disney’s artwork for Avengers: Doomsday.",
+    "caption": "Official film artwork from Disney South Africa. The prize is a merchandise hamper.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.disney.co.za/movies/avengers-doomsday",
+    "provenance": "Official film artwork from Disney South Africa. The prize is a merchandise hamper.",
+    "sourceImage": "https://lumiere-a.akamaihd.net/v1/images/image_433c0898.jpeg?region=0,0,2048,878&width=1536"
+  },
+  "cute-kid-sa-january-2027": {
+    "src": "/assets/listings/alerts-2026-12-07/cute-kid-sa-january-2027.webp",
+    "width": 1152,
+    "height": 648,
+    "kind": "editorial-generated",
+    "alt": "FreeHub editorial illustration of a parent framing a child’s outdoor portrait on a phone.",
+    "caption": "FreeHub editorial illustration created for this guide.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.cutekid.co.za/competition-entry",
+    "provenance": "FreeHub editorial illustration created for this guide.",
+    "generationTool": "OpenAI image generation",
+    "generationPrompt": "Create a warm, horizontal editorial illustration for a South African family photo contest guide, showing an adult's hands holding a smartphone to frame a smiling child outdoors. Use clearly illustrated, textured, hand-painted shapes and natural daylight. Do not imitate a real child, a user-submitted photo, a phone brand or a promoter's logo. No words, numerals, watermarks or prizes. Keep the subject readable on a mobile screen.\n"
+  },
+  "starpet-sa-january-2027": {
+    "src": "/assets/listings/alerts-2026-12-07/starpet-sa-january-2027.webp",
+    "width": 769,
+    "height": 1152,
+    "kind": "official-source",
+    "alt": "Small dog in a blue shirt against a yellow backdrop in StarPet’s campaign photograph.",
+    "caption": "Official campaign photograph from StarPet South Africa.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.star-pet.co.za/",
+    "provenance": "Official campaign photograph from StarPet South Africa.",
+    "sourceImage": "https://www.star-pet.co.za/images/starpet/carousel/1.jpg"
+  },
+  "vw-commercial-polokwane-pensioner-service": {
+    "src": "/assets/listings/alerts-2026-12-07/vw-commercial-polokwane-pensioner-service.webp",
+    "width": 1152,
+    "height": 949,
+    "kind": "official-source",
+    "alt": "VW Commercial Polokwane pensioner service poster with a white van and the 15% offer.",
+    "caption": "Offer artwork from CFAO Mobility VW Commercial Polokwane.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.cfaomobility.co.za/specials/vw-commercial-vehicles/commercial-pensioner-service-discount/827",
+    "provenance": "Offer artwork from CFAO Mobility VW Commercial Polokwane.",
+    "sourceImage": "https://www.cfaomobility.co.za/_next/image?url=https%3A%2F%2Fd1d03xd77mfwxv.cloudfront.net%2Fspecials%2Fca429ae5-d426-48c4-a532-44f4f2a5c834.webp&w=1920&q=75"
+  },
+  "patcham-place-clarens-stay-discounts": {
+    "src": "/assets/listings/alerts-2026-12-07/patcham-place-clarens-stay-discounts.webp",
+    "width": 620,
+    "height": 620,
+    "kind": "official-source",
+    "alt": "Breakfast dishes and coffee on an outdoor table at Patcham Place in Clarens.",
+    "caption": "Breakfast photograph from the guesthouse’s own offer page.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.patchamplace.co.za/offers/early-bird-discount/",
+    "provenance": "Breakfast photograph from the guesthouse’s own offer page.",
+    "sourceImage": "https://b-cdn.springnest.com/media/img/sn/breakfast_199afb60b.jpg?aspect_ratio=620%3A620&width=620"
+  },
+  "dundee-global-excellence-masters-january-2027": {
+    "src": "/assets/listings/alerts-2026-12-07/dundee-global-excellence-masters-january-2027.webp",
+    "width": 920,
+    "height": 542,
+    "kind": "official-source",
+    "alt": "University of Dundee photograph of students studying.",
+    "caption": "University of Dundee study photograph.",
+    "reviewedAt": "2026-12-07",
+    "sourcePage": "https://www.dundee.ac.uk/",
+    "provenance": "University of Dundee study photograph.",
+    "sourceImage": "https://uod.widen.net/content/dgrhof3rrg/web/stu-contentcreatr-study-0526-032.webp?crop=yes&w=920&h=542&k=c&v=4fcae5af-4dc0-4650-91e3-a12e6cca0aa5&itok=ConiLxOg"
   }
 }

@@ -1,4 +1,27 @@
 const guides = require("../../data/research-guides.json");
+const competitions = require("../../data/competitions.json");
+const shared = require("../../shared/page-data.js");
+
+// Keep event information shareable before entries open. The generator redirects
+// the guide to the normal competition page once that page becomes available.
+function upcomingPreviews(asOfDate) {
+  return competitions.filter(row => row.previewBeforeOpening === true &&
+    shared.isPublicCompetition(row) && asOfDate >= row.dateAdded &&
+    asOfDate < shared.getSouthAfricanDate(Date.parse(row.opensAt))).map(row => ({
+    id: row.id, slug: "guides/" + shared.getCompetitionSlug(row),
+    title: row.seoTitle, heading: row.title, description: row.seoDescription,
+    intro: row.summary, article: true, eyebrow: "Upcoming competition",
+    datePublished: row.dateAdded, dateModified: row.lastChecked, lastReviewed: row.lastChecked,
+    adsAllowed: false, skipTopicNavigation: true,
+    sections: [
+      { heading: "Who can take part", paragraphs: [row.eligibility, row.entryCostSummary] },
+      { heading: "What you can win", paragraphs: [row.prizeContext] },
+      { heading: "How entry will work", paragraphs: row.entrySteps,
+        sources: [{ label: "Official competition rules", href: row.termsUrl }] },
+    ],
+    links: [{ label: "Browse current competitions", href: "/competitions/" }],
+  }));
+}
 
 function getReviewedGuides(asOfDate) {
   return guides.map((guide) => {
@@ -17,7 +40,7 @@ function getReviewedGuides(asOfDate) {
       intro: expired ? "The application, offer or event period covered by this page has ended. This page is kept for reference. Check the official provider for a new announcement before acting on these details." : guide.intro,
       trustItems: [`Sources checked ${guide.lastReviewed}`, "Costs and conditions explained", expired ? "Dates have ended" : "Official routes linked"],
     };
-  });
+  }).concat(upcomingPreviews(asOfDate));
 }
 
 module.exports = { getReviewedGuides };

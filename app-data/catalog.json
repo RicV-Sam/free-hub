@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-07",
-  "count": 115,
+  "count": 116,
   "counts": {
-    "freeStuff": 70,
+    "freeStuff": 69,
     "resources": 69,
-    "opportunities": 1,
-    "offers": 45
+    "opportunities": 0,
+    "offers": 47
   },
   "items": [
     {
@@ -1114,22 +1114,6 @@
       "lastChecked": "2026-12-04"
     },
     {
-      "id": "tilt-architectural-screen-samples",
-      "kind": "opportunity",
-      "title": "Free TILT colour chips and perforated screen samples",
-      "provider": "TILT Architectural Screens",
-      "summary": "Request physical colour chips and perforated screen samples. TILT supplies the samples free and quotes the courier charge for your address before dispatch.",
-      "category": "free_sample",
-      "categoryLabel": "Free samples",
-      "officialUrl": "https://www.tiltscreens.co.za/free-samples",
-      "requirements": [
-        "Pay the location-based courier charge quoted by TILT before dispatch",
-        "Provide the delivery address on the official request form"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-01"
-    },
-    {
       "id": "capitec-dis-chem-selected-brands-15-percent",
       "kind": "deal",
       "title": "15% instant discount on selected Dis-Chem brands",
@@ -1942,6 +1926,43 @@
       "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
         "Purchase required; online terms require buyers to be 18 or older. No coupon or optional loyalty membership condition is displayed for the quoted pack price. Rewards excluded; account/checkout flow not tested. One stated pack; no additional multi-buy required for the quoted price. Visible enabled Add to basket; no numeric stock count. Branch stock and checkout availability were not verified. No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the supplied pack, batch date and final total before paying. No current like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-07",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "vw-commercial-polokwane-pensioner-service",
+      "kind": "deal",
+      "title": "VW Commercial Polokwane pensioner discount on parts and labour",
+      "provider": "CFAO Mobility VW Commercial Polokwane",
+      "summary": "Pensioners can save 15% on both parts and labour when servicing a commercial vehicle at CFAO Mobility VW Commercial Polokwane.",
+      "category": "other",
+      "categoryLabel": "Other",
+      "officialUrl": "https://www.cfaomobility.co.za/specials/vw-commercial-vehicles/commercial-pensioner-service-discount/827",
+      "termsUrl": "https://www.cfaomobility.co.za/specials/vw-commercial-vehicles/commercial-pensioner-service-discount/827",
+      "requirements": [
+        "Only this Polokwane branch advertises the benefit. Mention the pensioner special when booking and ask for the eligible parts and labour to be shown on your quote. The dealer gives 31 March 2027 as the end date, subject to availability. Its page does not specify a minimum age or required proof."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2026-12-07",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "patcham-place-clarens-stay-discounts",
+      "kind": "deal",
+      "title": "Patcham Place Clarens discounts for early, late and longer stays",
+      "provider": "Patcham Place",
+      "summary": "Patcham Place advertises 20% off advance bookings, 15% off its last-minute rate and 25% off a stay of four nights or more. Breakfast is included.",
+      "category": "travel",
+      "categoryLabel": "Travel",
+      "officialUrl": "https://www.patchamplace.co.za/offers/",
+      "termsUrl": "https://www.patchamplace.co.za/offers/",
+      "requirements": [
+        "The early-bird rate requires booking at least 30 days before arrival. The last-minute offer specifies booking two days before arrival. The long-stay rate requires at least four nights. Each saving is per person sharing per night with breakfast. Use the guesthouse’s booking link to compare the final rate for your dates. No end date or combined discount is advertised."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-07",

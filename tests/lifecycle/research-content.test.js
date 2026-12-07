@@ -5,6 +5,17 @@ const { getReviewedGuides } = require("../../scripts/lib/research-guides.js");
 const { createEditorialSectionsRenderer } = require("../../scripts/lib/editorial-sections.js");
 const { buildMobileFeed } = require("../../scripts/lib/mobile-feed.js");
 
+test("the Disney screening guide precedes the public competition without opening entry early", () => {
+  const row = require("../../data/competitions.json").find(c => c.id === "disney-avengers-doomsday-emperors-palace-hampers");
+  const previewAt = date => getReviewedGuides(date).find(page => page.slug === "guides/" + row.id);
+  assert.equal(previewAt("2026-12-06"), undefined);
+  assert.equal(previewAt("2026-12-07").id, row.id);
+  assert.equal(shared.isCompetitionEntryOpen(row, Date.parse("2026-12-14T23:59:59+02:00")), false);
+  assert.equal(previewAt("2026-12-15"), undefined);
+  assert.equal(shared.isCompetitionEntryOpen(row, Date.parse("2026-12-15T12:00:00+02:00")), true);
+  assert.equal(shared.isCompetitionEntryOpen(row, Date.parse(row.closingAt)), false);
+});
+
 test("an earlier editorial cutoff removes promotion without changing the official date", () => {
   const draw = require("../../data/competitions.json").find(item => item.id === "stimorol-volume-driver-2026");
   try {
