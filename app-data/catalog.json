@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-07",
-  "count": 116,
+  "count": 117,
   "counts": {
-    "freeStuff": 69,
+    "freeStuff": 70,
     "resources": 69,
-    "opportunities": 0,
+    "opportunities": 1,
     "offers": 47
   },
   "items": [
@@ -1112,6 +1112,22 @@
       ],
       "watchOut": "Desktop Office apps and paid Standard or Premium plans are outside the Basic grant. Check user eligibility before assigning any licences.",
       "lastChecked": "2026-12-04"
+    },
+    {
+      "id": "tilt-architectural-screen-samples",
+      "kind": "opportunity",
+      "title": "Free TILT colour chips and perforated screen samples",
+      "provider": "TILT Architectural Screens",
+      "summary": "Request physical colour chips and perforated screen samples. TILT supplies the samples free and quotes the courier charge for your address before dispatch.",
+      "category": "free_sample",
+      "categoryLabel": "Free samples",
+      "officialUrl": "https://www.tiltscreens.co.za/free-samples",
+      "requirements": [
+        "Pay the location-based courier charge quoted by TILT before dispatch",
+        "Provide the delivery address on the official request form"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-01"
     },
     {
       "id": "capitec-dis-chem-selected-brands-15-percent",
