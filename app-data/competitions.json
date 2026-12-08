@@ -1,33 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-07",
-  "count": 102,
+  "asOfDate": "2026-12-08",
+  "count": 101,
   "competitions": [
-    {
-      "id": "imana-spar-mountain-view-potjie-dash-2026",
-      "title": "IMANA Mountain View: win a R5,000 Potjie Dash",
-      "brand": "IMANA / SPAR Mountain View, Gordon’s Bay",
-      "summary": "Win a two-minute grocery dash, filling a provided potjie pot with eligible consumable ingredients, up to R5,000.",
-      "imageUrl": "https://freehub.co.za/assets/competitions/discovery-2026-11-13-imana-spar-mountain-view-potjie-dash-2026.webp",
-      "closingDate": "2026-12-07",
-      "category": "Groceries",
-      "prizeName": "Groceries up to R5,000",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Qualifying purchase",
-      "eligibility": "South African residents aged 18 or older able to shop and take part at SPAR Mountain View, Gordon’s Bay.",
-      "entrySteps": [
-        "Shop at SPAR Mountain View in Gordon’s Bay during the competition period.",
-        "Spend R500 in one transaction, including two Super Sheba Potjie Mix sachets.",
-        "Write the required contact details on the till slip and put it in the store’s entry box by 7 December."
-      ],
-      "officialUrl": "https://www.imana.co.za/competition-south-africa",
-      "termsUrl": "https://www.imana.co.za/spar-mountain-view-potjie-dash-competition",
-      "lastChecked": "2026-11-13",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "y-maq-festive-frenzy-2026",
       "title": "MAQ Festive Frenzy on Y",
@@ -576,7 +551,7 @@
       "termsUrl": "https://www.sausagesaloon.co.za/competitions/",
       "lastChecked": "2026-10-21",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "mambos-suzuki-swift-2026",
@@ -600,7 +575,7 @@
       "termsUrl": "https://mambos.co.za/win-a-car/",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "sowetan-whatsapp-tv-air-fryer-2026",

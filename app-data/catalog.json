@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-07",
-  "count": 117,
+  "asOfDate": "2026-12-08",
+  "count": 116,
   "counts": {
     "freeStuff": 70,
     "resources": 69,
     "opportunities": 1,
-    "offers": 47
+    "offers": 46
   },
   "items": [
     {
@@ -1725,26 +1725,6 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2026-12-31",
       "lastChecked": "2026-12-01",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "samsung-odyssey-monitor-play-10-percent",
-      "kind": "coupon",
-      "title": "10% off selected Samsung Odyssey monitors with Play",
-      "provider": "Samsung",
-      "summary": "Enter Play at checkout on Samsung South Africa for 10% off eligible gaming monitors through 7 December 2026. Samsung lists the 34-inch Odyssey G55T and 32-inch Odyssey G55C.",
-      "category": "electronics-appliances",
-      "categoryLabel": "Electronics & Appliances",
-      "officialUrl": "https://www.samsung.com/za/offer/",
-      "termsUrl": "https://news.samsung.com/za/make-the-holidays-special-with-cyber-monday-deals-on-samsung-com-and-the-samsung-shop-app",
-      "couponCode": "Play",
-      "requirements": [
-        "Choose an eligible monitor at Samsung’s South African online store. Apply the code before payment and check the basket shows the saving. Availability depends on the model. Samsung gives the monitor promotion a later end date than its other Cyber Monday offers."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-07",
-      "lastChecked": "2026-12-03",
       "isAffiliate": false,
       "isSponsored": false
     },
