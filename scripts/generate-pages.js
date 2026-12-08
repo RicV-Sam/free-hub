@@ -690,8 +690,15 @@ const TRUST_PAGE_DEFINITIONS = [
       "A scam competition often looks familiar at first glance: a known brand name, a logo, a prize image and a link that feels urgent. The safer move is to slow down and match the claim to an official source.",
     article: true,
     datePublished: "2026-07-07",
-    dateModified: "2026-07-07",
+    dateModified: "2026-12-08",
     sections: [
+      {
+        heading: "Pretoria Zoo’s fake 40% ticket sale",
+        paragraphs: [
+          "On 6 December 2026, the National Zoological Garden warned that a copycat website had copied its branding to advertise a 40% flash sale. The zoo said it was running no such promotion.",
+          "For Pretoria Zoo tickets, start at pretoriazoo.org or follow the zoo link from SANBI. If a discount appears in a forwarded message, check the ticket price with the zoo before entering card details.",
+        ],
+      },
       {
         heading: "Ask: where did this competition come from?",
         paragraphs: [
@@ -771,6 +778,8 @@ const TRUST_PAGE_DEFINITIONS = [
       },
     ],
     links: [
+      { label: "Pretoria Zoo’s official website", href: "https://www.pretoriazoo.org/" },
+      { label: "Rekord’s report of the zoo warning", href: "https://www.citizen.co.za/rekord/news-headlines/2026/12/07/scam-alert-fake-pretoria-zoo-website-offers-40-off-tickets/" },
       { label: "Legit competitions guide", href: "/legit-competitions-south-africa/" },
       { label: "How to enter safely", href: "/how-to-enter-competitions-safely/" },
       { label: "Purchase required guide", href: "/purchase-required-competitions-explained/" },

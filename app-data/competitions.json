@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-08",
-  "count": 101,
+  "count": 105,
   "competitions": [
     {
       "id": "y-maq-festive-frenzy-2026",
@@ -578,6 +578,31 @@
       "isClosingSoon": true
     },
     {
+      "id": "ackermans-beauty-survey-december-2026",
+      "title": "Win an Ackermans R50 voucher in the December beauty survey",
+      "brand": "Ackermans",
+      "summary": "Ackermans is giving away ten R50 virtual vouchers. Complete its beauty survey through Facebook or Instagram Stories by 15 December. One free entry per person.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/ackermans-beauty-survey-december-2026.webp",
+      "closingDate": "2026-12-15",
+      "category": "Vouchers",
+      "prizeName": "One of ten R50 Ackermans virtual vouchers",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Open to participants in South Africa. Ackermans excludes people connected to the promotion and their listed relatives, partners and associates.",
+      "entrySteps": [
+        "Find the beauty survey in Ackermans’ official Facebook or Instagram Stories.",
+        "Complete the customer survey once and provide the mobile number on which you can receive your voucher.",
+        "Keep that number available on 18 December. Ackermans gives 10:00–15:00 as its winner-contact window."
+      ],
+      "officialUrl": "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition",
+      "termsUrl": "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition",
+      "lastChecked": "2026-12-08",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
       "id": "sowetan-whatsapp-tv-air-fryer-2026",
       "title": "Win a Toshiba TV or Hisense air fryer with Sowetan",
       "brand": "Sowetan",
@@ -752,6 +777,31 @@
       "termsUrl": "https://www.easybuildgroup.co.za/dezemba-ready/terms/",
       "lastChecked": "2026-11-09",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "petshop-science-christmas-cash-2026",
+      "title": "Petshop Science Christmas draw for three R100,000 cash prizes",
+      "brand": "Petshop Science / Shoprite Checkers",
+      "summary": "Buy a qualifying pet product with Xtra Savings for one entry per transaction. Three shoppers will win R100,000 each. Some purchases also receive an instant reward.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/petshop-science-christmas-cash-2026.webp",
+      "closingDate": "2026-12-27",
+      "category": "Cash",
+      "prizeName": "R100,000 cash per grand-prize winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Petshop Science stores or Checkers Sixty60",
+      "eligibility": "South African residents aged 18+ with proof of residency and a registered Xtra Savings profile. People connected to the promoter, suppliers or campaign and the family or partners listed in the rules are excluded.",
+      "entrySteps": [
+        "Check clause 10 of the rules for participating brands, which include Montego Classic, Royal Canin, Petshop Science and Rogz.",
+        "Buy an eligible product at a Petshop Science store or through Sixty60. Swipe your Xtra Savings card in store or link your profile to the order.",
+        "Keep your receipt and your Xtra Savings contact details current. Each separate qualifying transaction earns another entry."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
+      "lastChecked": "2026-12-08",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -1765,6 +1815,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "ukhozi-fm-ingoma-ehlukanisa-unyaka-2026",
+      "title": "Ukhozi FM Song of the Year listener car competition",
+      "brand": "Ukhozi FM",
+      "summary": "Vote in Ukhozi FM’s Top 10 by noon on 31 December. The listener with the most valid votes across the campaign wins the car. Each SMS costs R1.50.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/ukhozi-fm-ingoma-ehlukanisa-unyaka-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T12:00:00+02:00",
+      "category": "Cars",
+      "prizeName": "A new car for the listener with the highest total of valid votes",
+      "entryCostType": "standard_data_may_apply",
+      "entryCostLabel": "SMS/data rates may apply",
+      "purchaseRequired": false,
+      "entryMethod": "SMS",
+      "eligibility": "South African residents aged 18+. SABC, Ukhozi FM and campaign sponsor employees, their immediate families and people administering the competition are excluded.",
+      "entrySteps": [
+        "Find your song’s letter, A–J, on Ukhozi FM’s official Top 10 list.",
+        "For SMS, send INGOMA followed by the song’s letter to 33329. For WhatsApp, send INGOMA to 078 738 7582 and follow the prompts.",
+        "Complete voting before 12:00 SAST on 31 December. Ukhozi counts valid votes received through its official channels."
+      ],
+      "officialUrl": "https://www.ukhozifm.co.za/ukhozifm/competition/%F0%9F%9A%A8-ingoma-ehlukanisa-unyaka-2026-ukhozi-fm-top-10%F0%9F%9A%A8/",
+      "termsUrl": "https://www.ukhozifm.co.za/ukhozifm/wp-content/uploads/2026/11/Ingoma-Ehlukanisa-Unyaka-2026-TCs.pdf",
+      "lastChecked": "2026-12-08",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2298,6 +2374,31 @@
       "officialUrl": "https://www.netstar.co.za/legal/competition-terms",
       "termsUrl": "https://www.netstar.co.za/hubfs/Terms%20and%20Conditions/Netstar_Hellopeter_Competition_TCs.pdf",
       "lastChecked": "2026-12-04",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "virgin-active-win-a-free-year-2027",
+      "title": "Win a year of Virgin Active membership through weekly rewards",
+      "brand": "Virgin Active",
+      "summary": "Virgin Active members can earn a draw entry when they reveal a weekly reward in the app. One winner receives 12 months on their existing membership tier.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/virgin-active-win-a-free-year-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Lifestyle",
+      "prizeName": "12 months of Virgin Active membership on the winner’s existing tier",
+      "entryCostType": "membership_required",
+      "entryCostLabel": "Membership required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "Registered Virgin Active app members in South Africa, Botswana or Namibia who are 18 by midnight on 31 January. Membership must be active and in good standing at entry and draw. Promoter-related parties and their immediate families are excluded.",
+      "entrySteps": [
+        "Open the registered Virgin Active app and check your weekly visit goal. Each week runs Monday to Sunday.",
+        "Meet the goal and reveal your weekly reward. The app randomly allocates draw-entry vouchers among the possible rewards.",
+        "A draw-entry voucher gives one entry. Your entry still counts when the voucher leaves the wallet after seven days. The draw is scheduled for 2 February."
+      ],
+      "officialUrl": "https://hello.virginactive.co.za/support/solutions/articles/201000135957-terms-and-conditions-win-a-free-year-on-us-competition",
+      "termsUrl": "https://hello.virginactive.co.za/support/solutions/articles/201000135957-terms-and-conditions-win-a-free-year-on-us-competition",
+      "lastChecked": "2026-12-08",
       "isHighValue": false,
       "isClosingSoon": false
     },
