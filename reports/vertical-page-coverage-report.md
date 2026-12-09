@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 15
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -16,6 +16,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 |---|---:|---|---|---|---|---|
 | Checkers Christmas flights on OFM, East Coast Radio and Algoa FM (ofm-checkers-better-together-christmas-flights-2026) | 2026-12-11 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win up to R5,000 in the Rhodes Quality Juice Quest on ECR (rhodes-quality-juice-quest-east-coast-radio-2026) | 2026-12-11 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Win a R750 fuel voucher on Algoa FM with Eastern Cape Motors (algoa-fm-eastern-cape-motors-fuel-vouchers-2026) | 2026-12-11 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
@@ -29,6 +30,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
+| Win a Nutribullet blender or Philips air fryer with Danone NutriDay (danone-nutriday-kitchen-appliances-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.
@@ -36,13 +38,14 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 11
+- Matching active public competitions: 12
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win one of five R1,000 Checkers vouchers with the 1Life App (1life-app-checkers-vouchers-december-2026) | 2026-12-09 | app-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Be The 1 to Win – Life cover (1life-be-the-1-to-win-life-cover-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win up to R10,000 on Lesedi FM with 1Life (1life-lesedi-fm-december-2026) | 2026-12-11 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
@@ -62,7 +65,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 19
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -87,6 +90,7 @@ Recommended normalisation:
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win a Nutribullet blender or Philips air fryer with Danone NutriDay (danone-nutriday-kitchen-appliances-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
 Recommended normalisation:
 - Use explicit till-slip, receipt or proof-of-purchase tags instead of relying on broad purchase-required matching.
@@ -179,13 +183,14 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 8
+- Matching active public competitions: 9
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win one of five R1,000 Checkers vouchers with the 1Life App (1life-app-checkers-vouchers-december-2026) | 2026-12-09 | app-required | yes | yes | Grocery or supermarket voucher intent | none |
 | SPAR Vaseline Cera Glow Summer: Win a R15,000 Voucher (spar-vaseline-cera-glow-summer-2026) | 2026-12-13 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
@@ -201,13 +206,14 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 15
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win one of five R1,000 Checkers vouchers with the 1Life App (1life-app-checkers-vouchers-december-2026) | 2026-12-09 | app-required | yes | yes | Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Checkers Christmas flights on OFM, East Coast Radio and Algoa FM (ofm-checkers-better-together-christmas-flights-2026) | 2026-12-11 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | SPAR Vaseline Cera Glow Summer: Win a R15,000 Voucher (spar-vaseline-cera-glow-summer-2026) | 2026-12-13 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Rhodes Quality and SPAR Summer Cash Competition (rhodes-quality-spar-summer-cash-2026) | 2026-12-13 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |

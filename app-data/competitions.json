@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-09",
-  "count": 112,
+  "count": 116,
   "competitions": [
+    {
+      "id": "1life-app-checkers-vouchers-december-2026",
+      "title": "Win one of five R1,000 Checkers vouchers with the 1Life App",
+      "brand": "1Life",
+      "summary": "Register on the 1Life App by 9 December for a chance to win a R1,000 Checkers voucher. Five winners each receive one voucher.",
+      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/1life-app-checkers-vouchers-december-2026.webp",
+      "closingDate": "2026-12-09",
+      "category": "Vouchers",
+      "prizeName": "R1,000 Checkers voucher",
+      "entryCostType": "app_required",
+      "entryCostLabel": "App required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "South African citizens over 18. One entry per person. Previous 1Life competition winners from the past 12 months and the related parties listed in the rules are excluded.",
+      "entrySteps": [
+        "Download the 1Life App from Google Play or the Apple App Store. If 1Life invited you by SMS, follow the link in the message.",
+        "Complete your registration during the competition period. You can enter once."
+      ],
+      "officialUrl": "https://www.1life.co.za/competitions/checkers-voucher",
+      "termsUrl": "https://www.1life.co.za/competitions/checkers-voucher",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
     {
       "id": "y-maq-festive-frenzy-2026",
       "title": "MAQ Festive Frenzy on Y",
@@ -249,6 +273,30 @@
       "termsUrl": "https://www.1life.co.za/competitions/lesedi-fm-2026-12",
       "lastChecked": "2026-12-09",
       "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "algoa-fm-eastern-cape-motors-fuel-vouchers-2026",
+      "title": "Win a R750 fuel voucher on Algoa FM with Eastern Cape Motors",
+      "brand": "Algoa FM and Eastern Cape Motors Ford William Moffett",
+      "summary": "Identify the location of the Ford Territory in Kaycee Rossouw’s daily photo for a chance to win a R750 fuel voucher, redeemable at Astron Energy on William Moffett.",
+      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/algoa-fm-eastern-cape-motors-fuel-vouchers-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Vouchers",
+      "prizeName": "R750 fuel voucher",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Radio and messaging",
+      "eligibility": "Listeners aged 18 or older in Algoa FM’s broadcast area who have not won an Algoa FM prize in the preceding 90 days. The promoter’s exclusions apply.",
+      "entrySteps": [
+        "Tune in to Kaycee Rossouw on Algoa FM between noon and 3pm South African time and check the daily photo on Kaycee’s Algoa FM Facebook page.",
+        "Identify where the Ford Territory is parked. Send FORD, your name, town and answer by WhatsApp or Telegram to 061 794 0940."
+      ],
+      "officialUrl": "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett",
+      "termsUrl": "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -2016,6 +2064,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "huletts-festive-table-2026",
+      "title": "Huletts Festive Table competition offers R5,000 cash prizes and kitchen appliances",
+      "brand": "Huletts",
+      "summary": "Share a dish or drink made with Huletts Sugar in the matching weekly round. Five entrants win R5,000 each week, with 22 kitchen appliance prizes across the competition.",
+      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/huletts-festive-table-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Cash",
+      "prizeName": "R5,000 cash or a kitchen appliance",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Facebook or Instagram comment",
+      "eligibility": "South African citizens living in South Africa with a valid ID. Under-18s need a guardian’s consent and assistance. The promoter’s staff and related-party exclusions apply.",
+      "entrySteps": [
+        "Choose the December round for your recipe. Starters run 7–13 December, mains 14–20, desserts 21–27 and drinks 28–31.",
+        "Make the dish or drink yourself with Huletts Sugar. Take an original photo or video showing the Huletts product, then post it in the comments on that week’s Huletts Facebook or @huletts_sa Instagram competition post. Each entry must be unique. AI-generated entries are ineligible.",
+        "Keep your direct messages open. Selected entrants have 48 hours to reply. The final round closes at 11:59pm South African time on 31 December."
+      ],
+      "officialUrl": "https://www.hulettssugar.co.za/competitions/huletts-festive-table-competition/",
+      "termsUrl": "https://www.hulettssugar.co.za/competition-rules/huletts-festive-table-competition-ts-and-cs/",
+      "lastChecked": "2026-12-09",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2725,6 +2798,30 @@
       "termsUrl": "https://www.mochachos.com/terms-and-conditions/",
       "lastChecked": "2026-12-06",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "danone-nutriday-kitchen-appliances-2027",
+      "title": "Win a Nutribullet blender or Philips air fryer with Danone NutriDay",
+      "brand": "Danone NutriDay",
+      "summary": "Buy qualifying NutriDay plain yoghurt and send your till slip on WhatsApp. Food Lover’s Market shoppers can win a blender and participating Makro shoppers can win an air fryer.",
+      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/danone-nutriday-kitchen-appliances-2027.webp",
+      "closingDate": "2027-02-28",
+      "category": "Home",
+      "prizeName": "Nutribullet Original 600W blender or Philips 6.2L manual air fryer",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South African citizens or legal residents aged 18 or older with valid ID. Multiple entries are allowed, with a maximum of one prize per person. The rules exclude specified related parties.",
+      "entrySteps": [
+        "Buy NutriDay Plain Full Cream or Plain Double Cream yoghurt in a 6 × 100g pack or 900g tub at a participating Makro or Food Lover’s Market.",
+        "Photograph your till slip and send it on WhatsApp to +27 87 711 2586. Complete the prompts and keep the slip as proof of purchase."
+      ],
+      "officialUrl": "https://www.makro.co.za/nutriday-competition",
+      "termsUrl": "https://www.makro.co.za/nutriday-competition",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {

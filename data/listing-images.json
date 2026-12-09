@@ -7695,5 +7695,53 @@
     "sourcePage": "https://www.bestelectric.co.za/competitions",
     "generationPrompt": "Produce a square image divided into THREE equal, edge-to-edge horizontal strips, each a separate landscape 3:1 editorial photograph-style illustration for a South African consumer website. Exact strip boundaries at one-third and two-thirds of canvas height. No borders, graphics, text, writing, people, logos, watermarks or shared objects across strips. Keep each subject in central half of width. TOP: a broadcast microphone on a studio desk, headphones beside it and five small identical closed prize boxes, warm studio lighting. MIDDLE: a simple freestanding TV stand, a low contemporary timber console in a neutral lounge with a quietly styled wall, suggest furniture prize with no specific brand or model. BOTTOM: a single silver countertop microwave, closed, black glass door, in a bright modern kitchen, no branding. Each strip a complete independent, well-composed horizontal image, separated by a hard cut. Treat all three as editorial illustrations of prize categories.",
     "provenance": "FreeHub editorial illustration. Cropped from a commissioned three-panel image."
+  },
+  "1life-app-checkers-vouchers-december-2026": {
+    "src": "/assets/listings/crawl-165-2026-12-09/1life-app-checkers-vouchers-december-2026.webp",
+    "width": 764,
+    "height": 508,
+    "alt": "Groceries beside a smartphone and a voucher on a kitchen counter.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.1life.co.za/competitions/checkers-voucher",
+    "generationPrompt": "Groceries beside a smartphone and a voucher on a kitchen counter. Realistic editorial illustration without brands or text.",
+    "provenance": "FreeHub editorial illustration generated for this listing."
+  },
+  "algoa-fm-eastern-cape-motors-fuel-vouchers-2026": {
+    "src": "/assets/listings/crawl-165-2026-12-09/algoa-fm-eastern-cape-motors-fuel-vouchers-2026.webp",
+    "width": 764,
+    "height": 508,
+    "alt": "Fuel pump nozzle at a sunlit petrol station.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett",
+    "generationPrompt": "Fuel pump nozzle at a sunlit petrol station. Realistic editorial illustration without brands or text.",
+    "provenance": "FreeHub editorial illustration generated for this listing."
+  },
+  "huletts-festive-table-2026": {
+    "src": "/assets/listings/crawl-165-2026-12-09/huletts-festive-table-2026.webp",
+    "width": 764,
+    "height": 508,
+    "alt": "Homemade fruit tart and a bowl of sugar on a festive table.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.hulettssugar.co.za/competitions/huletts-festive-table-competition/",
+    "generationPrompt": "Homemade fruit tart and a bowl of sugar on a festive table. Realistic editorial illustration without brands or text.",
+    "provenance": "FreeHub editorial illustration generated for this listing."
+  },
+  "danone-nutriday-kitchen-appliances-2027": {
+    "src": "/assets/listings/crawl-165-2026-12-09/danone-nutriday-kitchen-appliances-2027.webp",
+    "width": 764,
+    "height": 508,
+    "alt": "Plain yoghurt beside a countertop blender and air fryer.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.makro.co.za/nutriday-competition",
+    "generationPrompt": "Plain yoghurt beside a countertop blender and air fryer. Realistic editorial illustration without brands or text.",
+    "provenance": "FreeHub editorial illustration generated for this listing."
   }
 }
