@@ -58,6 +58,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "amc-cookware-12-days-christmas-2026": "Account required",
     "virgin-active-win-a-free-year-2027": "Membership required",
     "ukhozi-fm-ingoma-ehlukanisa-unyaka-2026": "SMS/data rates may apply",
+    "kaya-959-festive-reading-treat-2026": "Free entry",
+    "flash-telkom-homemaker-airtime-competition": "Purchase required",
     "petshop-science-christmas-cash-2026": "Purchase required",
     "boksburg-hexadecagon-ebook-giveaway": "Entry requirements unclear",
     "cute-kid-sa-january-2027": "Free entry",

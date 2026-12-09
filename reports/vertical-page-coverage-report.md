@@ -98,13 +98,14 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 37
+- Matching active public competitions: 39
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win four tickets to the Proteas vs Bangladesh in Benoni (benoni-city-times-proteas-bangladesh-tickets) | 2026-12-09 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Win a Christmas toy wish list worth up to R20,000 (toys-r-us-babies-r-us-christmas-wish-list-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | News24 Good News Gives Back R1,500 reader draw (news24-good-news-gives-back-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
@@ -116,6 +117,7 @@ Recommended normalisation:
 | Play Smile FM’s Hot or Cold radio competition (sunbet-smile-fm-hot-or-cold-2026) | 2026-12-14 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -149,7 +151,7 @@ Recommended normalisation:
 ## Win Airtime Competitions in South Africa
 
 - URL: /win-airtime-competitions-south-africa/
-- Matching active public competitions: 3
+- Matching active public competitions: 4
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -157,6 +159,7 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Sparletta Local Jewels Airtime, Fuel and Trolley Dash Competition (sparletta-local-jewels-2026) | 2026-12-31 | purchase-required | yes | yes | Airtime prize text | consider airtime or recharge tag if prize terms confirm |
+| Win R50,000 with Flash and Telkom Homemaker (flash-telkom-homemaker-airtime-competition) | 2027-01-07 | purchase-required | yes | yes | Airtime tag; Airtime prize text | none |
 | Telkom Datanaire Tap2Win: Cash and Voucher Prizes (telkom-datanaire-tap2win-summer-2026) | 2027-01-31 | purchase-required | yes | yes | Airtime tag; Airtime prize text | none |
 | Cell C Rewards Platform: One Free Daily Play (cell-c-rewards-platform) | 2027-03-24 | account-required | yes | yes | Airtime tag; Airtime prize text | none |
 
@@ -166,13 +169,14 @@ Recommended normalisation:
 ## Win Data Competitions in South Africa
 
 - URL: /win-data-competitions-south-africa/
-- Matching active public competitions: 2
+- Matching active public competitions: 3
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
+| Win a pre-owned iPhone 11 Pro 256GB with TechExchange (techexchange-iphone-11-pro-256gb-draw) | 2027-01-15 | purchase-required | yes | yes | Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
 | Telkom Datanaire Tap2Win: Cash and Voucher Prizes (telkom-datanaire-tap2win-summer-2026) | 2027-01-31 | purchase-required | yes | yes | Data or connectivity tag | none |
 | Cell C Rewards Platform: One Free Daily Play (cell-c-rewards-platform) | 2027-03-24 | account-required | yes | yes | Data or connectivity tag | none |
 

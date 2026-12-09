@@ -4398,5 +4398,29 @@
     "publishedAt": "2026-12-08",
     "publicationStatus": "published",
     "verificationStatus": "verified"
+  },
+  {
+    "id": "victoria-beachcomber-mauritius-honeymoon-february-2027",
+    "brand": "Dreams Unlimited",
+    "brandSlug": "dreams-unlimited",
+    "title": "Victoria Beachcomber Mauritius honeymoon package from R25,890 per person",
+    "summary": "Five nights at Victoria Beachcomber on half board, with return flights from Johannesburg and transfers. The advertised honeymoon rate starts at R25,890 per person sharing.",
+    "category": "travel",
+    "terms": "Book by 15 December 2026 for travel from 6 to 27 February 2027, within 12 months of marriage. The package is for a Superior First Floor Room. Dreams Unlimited advertises a 30% honeymoon discount without a whole-package comparison price. Airfares, airport taxes, exchange rates and availability can change. Visas, travel insurance and personal expenses are excluded. Request a formal quote for your dates.",
+    "reviewDueAt": "2026-12-15",
+    "slug": "victoria-beachcomber-mauritius-honeymoon-february-2027",
+    "type": "deal",
+    "country": "ZA",
+    "affiliate": false,
+    "sponsored": false,
+    "lastChecked": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "publishedAt": "2026-12-09",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
+    "sourceUrl": "https://www.dreamsunlimited.co.za/package/446/victoria-beachcomber-30-honeymoon-discount-06-27-february-2027",
+    "destinationUrl": "https://www.dreamsunlimited.co.za/package/446/victoria-beachcomber-30-honeymoon-discount-06-27-february-2027",
+    "termsUrl": "https://www.dreamsunlimited.co.za/package/446/victoria-beachcomber-30-honeymoon-discount-06-27-february-2027",
+    "expiresAt": "2026-12-15"
   }
 ]

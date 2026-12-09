@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-09",
-  "count": 116,
+  "count": 120,
   "competitions": [
     {
       "id": "1life-app-checkers-vouchers-december-2026",
@@ -23,6 +23,30 @@
       ],
       "officialUrl": "https://www.1life.co.za/competitions/checkers-voucher",
       "termsUrl": "https://www.1life.co.za/competitions/checkers-voucher",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "benoni-city-times-proteas-bangladesh-tickets",
+      "title": "Win four tickets to the Proteas vs Bangladesh in Benoni",
+      "brand": "Benoni City Times",
+      "summary": "One winner gets four tickets worth R1,000 in total for the 12 December cricket match at Willowmoore Park. Enter once through the Benoni City Times form by 9 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/benoni-city-times-proteas-bangladesh-tickets.webp",
+      "closingDate": "2026-12-09",
+      "category": "Sport",
+      "prizeName": "Four general-admission tickets to Willowmoore Park",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older. Organiser employees, their families and associates are excluded.",
+      "entrySteps": [
+        "Open the Benoni City Times competition form and name the two teams playing at Willowmoore Park on Saturday 12 December.",
+        "Enter your name and email, accept the rules and submit once. Check your email on 10 December."
+      ],
+      "officialUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
+      "termsUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
       "lastChecked": "2026-12-09",
       "isHighValue": false,
       "isClosingSoon": true
@@ -723,6 +747,30 @@
       "termsUrl": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
       "lastChecked": "2026-11-26",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "kaya-959-festive-reading-treat-2026",
+      "title": "Win Kaya 959’s festive four-book collection",
+      "brand": "Kaya 959",
+      "summary": "Tell Kaya 959 who you would give the joy of reading to and why. One listener wins all four books, from Onezwa Mbola’s A Food Love Story to Julia Donaldson’s The Baddies.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/kaya-959-festive-reading-treat-2026.webp",
+      "closingDate": "2026-12-20",
+      "category": "Lifestyle",
+      "prizeName": "A set of four books",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Kaya’s general rules require entrants to be over 18. A win on a Kaya platform in the preceding 90 days makes you ineligible. The station and sponsor’s staff, related parties and associates listed in the rules are excluded.",
+      "entrySteps": [
+        "Open Kaya 959’s festive reading competition and explain who you would give the joy of reading to and why.",
+        "Fill in your contact details and location, choose your marketing preference, accept the terms and submit by Sunday 20 December."
+      ],
+      "officialUrl": "https://www.kaya959.co.za/competitions/win-a-festive-reading-treat-with-kaya-959/",
+      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -2242,6 +2290,30 @@
       "isClosingSoon": false
     },
     {
+      "id": "flash-telkom-homemaker-airtime-competition",
+      "title": "Win R50,000 with Flash and Telkom Homemaker",
+      "brand": "Flash / Telkom",
+      "summary": "Buy a qualifying Telkom airtime or data voucher worth at least R29 from a Flash Trader and enter the slip reference by USSD. Twelve people win R50,000 each.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/flash-telkom-homemaker-airtime-competition.webp",
+      "closingDate": "2027-01-07",
+      "category": "Cash",
+      "prizeName": "R50,000 cash per cash-prize winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "USSD",
+      "eligibility": "For eligible participants in South Africa. Flash employees, employees of associated companies and Flash Traders are excluded.",
+      "entrySteps": [
+        "Buy a Telkom airtime or data voucher of R29 or more from a Flash Trader. For Eezi Airtime, buy a voucher of at least R29 and redeem it to Telkom first.",
+        "Dial *130*3621*8*REF# and replace REF with the reference on your slip. Each qualifying purchase needs its own completed USSD entry."
+      ],
+      "officialUrl": "https://flash.co.za/news/telkom-airtime-competition-homemaker",
+      "termsUrl": "https://flash.co.za/news/telkom-airtime-competition-homemaker",
+      "lastChecked": "2026-12-09",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "world-press-photo-contest-2027",
       "title": "2027 World Press Photo Contest",
       "brand": "World Press Photo",
@@ -2340,6 +2412,30 @@
       "termsUrl": "https://www.gwm.co.za/terms-and-conditions/gwm-care-360-check-competition-2026",
       "lastChecked": "2026-12-05",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "techexchange-iphone-11-pro-256gb-draw",
+      "title": "Win a pre-owned iPhone 11 Pro 256GB with TechExchange",
+      "brand": "TechExchange",
+      "summary": "Each order placed on TechExchange’s website earns one entry for a pre-owned iPhone 11 Pro 256GB valued at R6,099. The draw closes at noon on 15 January.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/techexchange-iphone-11-pro-256gb-draw.webp",
+      "closingDate": "2027-01-15",
+      "category": "Electronics",
+      "prizeName": "Pre-owned Apple iPhone 11 Pro 256GB",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "The prize includes South African delivery. The rules exclude TechExchange staff, directors, agents, suppliers, marketing providers, the auditor and the family members specified in the rules. The rules give no minimum age.",
+      "entrySteps": [
+        "Place an order on techexchange.co.za during the promotion. Each qualifying order counts once.",
+        "For optional extra entries, follow TechExchange and comment on the giveaway post on Facebook or Instagram. Customers can also leave an honest Google review before closing. The rating does not affect entry."
+      ],
+      "officialUrl": "https://techexchange.co.za/pages/competition-rules",
+      "termsUrl": "https://techexchange.co.za/pages/competition-rules",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
