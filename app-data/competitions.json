@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-09",
-  "count": 106,
+  "count": 112,
   "competitions": [
     {
       "id": "y-maq-festive-frenzy-2026",
@@ -223,6 +223,31 @@
       "officialUrl": "https://www.ecr.co.za/comps/januarys-coming-but-jan-can-chill/",
       "termsUrl": "https://www.ecr.co.za/general-terms-conditions/",
       "lastChecked": "2026-12-05",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "1life-lesedi-fm-december-2026",
+      "title": "Win up to R10,000 on Lesedi FM with 1Life",
+      "brand": "1Life / Lesedi FM",
+      "summary": "A selected Lesedi FM listener picks a box worth R2,000 to R8,000 on air. Receiving an optional funeral-cover quote adds R2,000 to the prize.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/1life-lesedi-fm-december-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Cash",
+      "prizeName": "R2,000 to R8,000 cash on air, plus a conditional R2,000 bonus",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
+      "purchaseRequired": false,
+      "entryMethod": "SMS",
+      "eligibility": "Open to South African citizens over 18 who have not won a 1Life competition in the previous 12 months. The rules exclude the promoter’s listed staff, partners, suppliers and family members.",
+      "entrySteps": [
+        "Text 1Life Funeral to 38596 for R1.50. Free SMS bundles do not apply. The rules also allow entry on the station website or by replying YES to a direct invitation from 1Life.",
+        "Enter once per person per week. If Lesedi FM calls, choose one of the five boxes on air.",
+        "You can enter without taking a funeral-cover quote. Receiving the optional quote qualifies you for a R2,000 bonus if you win."
+      ],
+      "officialUrl": "https://www.1life.co.za/competitions/lesedi-fm-2026-12",
+      "termsUrl": "https://www.1life.co.za/competitions/lesedi-fm-2026-12",
+      "lastChecked": "2026-12-09",
       "isHighValue": true,
       "isClosingSoon": true
     },
@@ -650,6 +675,31 @@
       "termsUrl": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
       "lastChecked": "2026-11-26",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "spar2u-kzn-find-the-elf-2026",
+      "title": "Find an elf or Santa in your SPAR2U delivery in KZN",
+      "brand": "SPAR KZN / SPAR2U",
+      "summary": "A hidden elf in a participating KwaZulu-Natal SPAR2U delivery wins a R500 SPAR voucher. A hidden Santa wins R2,000.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/spar2u-kzn-find-the-elf-2026.webp",
+      "closingDate": "2026-12-22",
+      "category": "Vouchers",
+      "prizeName": "R500 SPAR voucher for an elf or R2,000 SPAR voucher for a Santa",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "SPAR2U delivery order",
+      "eligibility": "Customers ordering delivery from participating SPAR stores in KwaZulu-Natal. SPAR KZN and participating store employees and their immediate families are excluded.",
+      "entrySteps": [
+        "Order through SPAR2U from a participating KwaZulu-Natal store between 1 and 22 December.",
+        "Check your delivery bag for a promotional elf or Santa. Keep the item and your order details as proof.",
+        "SPAR2U contacts winners using their order details. After verification, SPAR sends the voucher by text message."
+      ],
+      "officialUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
+      "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -1863,6 +1913,106 @@
       "termsUrl": "https://www.ukhozifm.co.za/ukhozifm/wp-content/uploads/2026/11/Ingoma-Ehlukanisa-Unyaka-2026-TCs.pdf",
       "lastChecked": "2026-12-08",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "beares-washington-dining-suite-december-2026",
+      "title": "Beares Facebook draw: win a Washington seven-piece dining suite",
+      "brand": "Beares",
+      "summary": "Like Beares on Facebook and enter its December draw for a seven-piece dining suite. The winner can arrange branch delivery or collection.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/beares-washington-dining-suite-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Home",
+      "prizeName": "Washington seven-piece dining suite",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Botswana, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
+      "entrySteps": [
+        "Like Beares on Facebook and complete the entry form once.",
+        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
+      ],
+      "officialUrl": "https://www.beares.co.za/facebook-competition",
+      "termsUrl": "https://www.beares.co.za/beares-facebook-competition-terms-conditions-rsa-december-2026",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "beares-russell-hobbs-microwave-air-fryer-december-2026",
+      "title": "Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer",
+      "brand": "Beares",
+      "summary": "Beares is giving away a 32-litre Russell Hobbs microwave with an air-fryer function. Follow its Instagram page and enter using the retailer’s form.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/beares-russell-hobbs-microwave-air-fryer-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Home",
+      "prizeName": "Russell Hobbs 32L microwave with air fryer",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Botswana, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
+      "entrySteps": [
+        "Follow Beares on Instagram and complete the entry form once.",
+        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
+      ],
+      "officialUrl": "https://www.beares.co.za/instagram-competition",
+      "termsUrl": "https://www.beares.co.za/beares-instagram-competition-terms-conditions-rsa-december-2026",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "best-home-electric-oryan-tv-stand-december-2026",
+      "title": "Best Home & Electric Facebook draw: win an Oryan TV stand",
+      "brand": "Best Home & Electric",
+      "summary": "One entrant can win an Oryan TV stand in Best Home & Electric’s December Facebook draw. Submit the retailer’s entry form once.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/best-home-electric-oryan-tv-stand-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Home",
+      "prizeName": "Oryan TV stand",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
+      "entrySteps": [
+        "Use the official Facebook competition form to send your entry once.",
+        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
+      ],
+      "officialUrl": "https://www.bestelectric.co.za/facebook-competition-form-sa",
+      "termsUrl": "https://www.bestelectric.co.za/sa-fb-competition-terms-conditions",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "best-home-electric-kelvinator-microwave-december-2026",
+      "title": "Best Home & Electric Instagram draw: win a Kelvinator 45L silver microwave",
+      "brand": "Best Home & Electric",
+      "summary": "Best Home & Electric is giving away a silver 45-litre Kelvinator microwave in its December Instagram draw. Enter using the retailer’s form.",
+      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/best-home-electric-kelvinator-microwave-december-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Home",
+      "prizeName": "Kelvinator 45L silver microwave",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
+      "entrySteps": [
+        "Use the official Instagram competition form to send your entry once.",
+        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
+      ],
+      "officialUrl": "https://www.bestelectric.co.za/instagram-competition-form-sa",
+      "termsUrl": "https://www.bestelectric.co.za/sa-ig-competition-terms-conditions",
+      "lastChecked": "2026-12-09",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {

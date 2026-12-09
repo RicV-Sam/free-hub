@@ -36,7 +36,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 10
+- Matching active public competitions: 11
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -45,6 +45,7 @@ Recommended normalisation:
 |---|---:|---|---|---|---|---|
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Be The 1 to Win – Life cover (1life-be-the-1-to-win-life-cover-2026) | 2026-12-11 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Win up to R10,000 on Lesedi FM with 1Life (1life-lesedi-fm-december-2026) | 2026-12-11 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -93,7 +94,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 32
+- Matching active public competitions: 37
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -104,6 +105,7 @@ Recommended normalisation:
 | News24 Good News Gives Back R1,500 reader draw (news24-good-news-gives-back-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Winning at Life with 1Life on Izwi Lomzansi (1life-izwi-lomzansi-december-2026) | 2026-12-11 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Old Mutual and East Coast Radio Jan Can Chill cash competition (old-mutual-ecr-jan-can-chill) | 2026-12-11 | conditional | yes | yes | Online entry mentioned in entry text | none |
+| Win up to R10,000 on Lesedi FM with 1Life (1life-lesedi-fm-december-2026) | 2026-12-11 | sms-rate | yes | yes | Online entry mentioned in entry text | none |
 | 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
 | 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
 | Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -124,6 +126,10 @@ Recommended normalisation:
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Beares Facebook draw: win a Washington seven-piece dining suite (beares-washington-dining-suite-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer (beares-russell-hobbs-microwave-air-fryer-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Best Home & Electric Facebook draw: win an Oryan TV stand (best-home-electric-oryan-tv-stand-december-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Best Home & Electric Instagram draw: win a Kelvinator 45L silver microwave (best-home-electric-kelvinator-microwave-december-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
@@ -173,7 +179,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 7
+- Matching active public competitions: 8
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -181,6 +187,7 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | SPAR Vaseline Cera Glow Summer: Win a R15,000 Voucher (spar-vaseline-cera-glow-summer-2026) | 2026-12-13 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win Cat in the Hat prizes with Absolute Pets (absolute-pets-cat-in-the-hat-spend-and-win-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
@@ -194,7 +201,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 14
+- Matching active public competitions: 15
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -204,6 +211,7 @@ Recommended normalisation:
 | Checkers Christmas flights on OFM, East Coast Radio and Algoa FM (ofm-checkers-better-together-christmas-flights-2026) | 2026-12-11 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | SPAR Vaseline Cera Glow Summer: Win a R15,000 Voucher (spar-vaseline-cera-glow-summer-2026) | 2026-12-13 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Rhodes Quality and SPAR Summer Cash Competition (rhodes-quality-spar-summer-cash-2026) | 2026-12-13 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Sparletta Local Jewels Airtime, Fuel and Trolley Dash Competition (sparletta-local-jewels-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner | none |

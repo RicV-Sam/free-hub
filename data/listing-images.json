@@ -7623,5 +7623,77 @@
     "sourcePage": "https://www.born2housemusic.co.za/competition/",
     "provenance": "Event photograph from Born2HouseMusic’s competition page.",
     "sourceImage": "https://www.born2housemusic.co.za/images/gallery/IMG_1977.jpg"
+  },
+  "1life-lesedi-fm-december-2026": {
+    "src": "/assets/listings/scan-2026-12-09/1life-lesedi-fm-december-2026.webp",
+    "width": 1200,
+    "height": 396,
+    "alt": "FreeHub editorial illustration of a radio microphone, headphones and five closed prize boxes.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.1life.co.za/competitions/lesedi-fm-2026-12",
+    "generationPrompt": "Produce a square image divided into THREE equal, edge-to-edge horizontal strips, each a separate landscape 3:1 editorial photograph-style illustration for a South African consumer website. Exact strip boundaries at one-third and two-thirds of canvas height. No borders, graphics, text, writing, people, logos, watermarks or shared objects across strips. Keep each subject in central half of width. TOP: a broadcast microphone on a studio desk, headphones beside it and five small identical closed prize boxes, warm studio lighting. MIDDLE: a simple freestanding TV stand, a low contemporary timber console in a neutral lounge with a quietly styled wall, suggest furniture prize with no specific brand or model. BOTTOM: a single silver countertop microwave, closed, black glass door, in a bright modern kitchen, no branding. Each strip a complete independent, well-composed horizontal image, separated by a hard cut. Treat all three as editorial illustrations of prize categories.",
+    "provenance": "FreeHub editorial illustration. Cropped from a commissioned three-panel image."
+  },
+  "spar2u-kzn-find-the-elf-2026": {
+    "src": "/assets/listings/scan-2026-12-09/spar2u-kzn-find-the-elf-2026.webp",
+    "width": 720,
+    "height": 480,
+    "alt": "SPAR2U Find the Elf campaign artwork showing an elf and the R500 SPAR voucher.",
+    "kind": "official-source",
+    "caption": "Official campaign artwork from the promoter.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
+    "sourceImage": "https://www.spar.co.za/assets/cms/2026_SPAR_2_U_Find_The_ELF_9d764a6b12.jpg",
+    "provenance": "Official campaign artwork, resized and converted to WebP."
+  },
+  "beares-washington-dining-suite-december-2026": {
+    "src": "/assets/listings/scan-2026-12-09/beares-washington-dining-suite-december-2026.webp",
+    "width": 900,
+    "height": 900,
+    "alt": "Beares campaign artwork showing the Washington table and six chairs.",
+    "kind": "official-source",
+    "caption": "Official campaign artwork from the promoter.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.beares.co.za/competitions",
+    "sourceImage": "https://www.beares.co.za/api/wysiwyg/Home_page/BRS_COMPETITION_Dec_FB.jpg",
+    "provenance": "Official campaign artwork, resized and converted to WebP."
+  },
+  "beares-russell-hobbs-microwave-air-fryer-december-2026": {
+    "src": "/assets/listings/scan-2026-12-09/beares-russell-hobbs-microwave-air-fryer-december-2026.webp",
+    "width": 900,
+    "height": 900,
+    "alt": "Beares campaign artwork showing the Russell Hobbs microwave with air fryer.",
+    "kind": "official-source",
+    "caption": "Official campaign artwork from the promoter.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.beares.co.za/competitions",
+    "sourceImage": "https://www.beares.co.za/api/wysiwyg/Home_page/BRS_COMPETITION_Dec_IG.jpg",
+    "provenance": "Official campaign artwork, resized and converted to WebP."
+  },
+  "best-home-electric-oryan-tv-stand-december-2026": {
+    "src": "/assets/listings/scan-2026-12-09/best-home-electric-oryan-tv-stand-december-2026.webp",
+    "width": 1200,
+    "height": 396,
+    "alt": "FreeHub editorial illustration of a TV cabinet in a lounge. The television is not part of the prize.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.bestelectric.co.za/competitions",
+    "generationPrompt": "Produce a square image divided into THREE equal, edge-to-edge horizontal strips, each a separate landscape 3:1 editorial photograph-style illustration for a South African consumer website. Exact strip boundaries at one-third and two-thirds of canvas height. No borders, graphics, text, writing, people, logos, watermarks or shared objects across strips. Keep each subject in central half of width. TOP: a broadcast microphone on a studio desk, headphones beside it and five small identical closed prize boxes, warm studio lighting. MIDDLE: a simple freestanding TV stand, a low contemporary timber console in a neutral lounge with a quietly styled wall, suggest furniture prize with no specific brand or model. BOTTOM: a single silver countertop microwave, closed, black glass door, in a bright modern kitchen, no branding. Each strip a complete independent, well-composed horizontal image, separated by a hard cut. Treat all three as editorial illustrations of prize categories.",
+    "provenance": "FreeHub editorial illustration. Cropped from a commissioned three-panel image."
+  },
+  "best-home-electric-kelvinator-microwave-december-2026": {
+    "src": "/assets/listings/scan-2026-12-09/best-home-electric-kelvinator-microwave-december-2026.webp",
+    "width": 1200,
+    "height": 396,
+    "alt": "FreeHub editorial illustration of a silver countertop microwave.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-09",
+    "sourcePage": "https://www.bestelectric.co.za/competitions",
+    "generationPrompt": "Produce a square image divided into THREE equal, edge-to-edge horizontal strips, each a separate landscape 3:1 editorial photograph-style illustration for a South African consumer website. Exact strip boundaries at one-third and two-thirds of canvas height. No borders, graphics, text, writing, people, logos, watermarks or shared objects across strips. Keep each subject in central half of width. TOP: a broadcast microphone on a studio desk, headphones beside it and five small identical closed prize boxes, warm studio lighting. MIDDLE: a simple freestanding TV stand, a low contemporary timber console in a neutral lounge with a quietly styled wall, suggest furniture prize with no specific brand or model. BOTTOM: a single silver countertop microwave, closed, black glass door, in a bright modern kitchen, no branding. Each strip a complete independent, well-composed horizontal image, separated by a hard cut. Treat all three as editorial illustrations of prize categories.",
+    "provenance": "FreeHub editorial illustration. Cropped from a commissioned three-panel image."
   }
 }
