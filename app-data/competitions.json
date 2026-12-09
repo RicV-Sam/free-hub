@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-08",
-  "count": 105,
+  "asOfDate": "2026-12-09",
+  "count": 106,
   "competitions": [
     {
       "id": "y-maq-festive-frenzy-2026",
@@ -700,6 +700,31 @@
       "termsUrl": "https://www.ctm.co.za/win-a-trip-for-2-to-australia-in-2027",
       "lastChecked": "2026-10-24",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "amc-cookware-12-days-christmas-2026",
+      "title": "AMC Cookware’s 12 Days ’til Christmas giveaway",
+      "brand": "AMC Cookware",
+      "summary": "AMC will reveal its Christmas giveaways on weekdays from 9 to 24 December. SA residents aged 18+ must follow AMC on at least two of its three named social channels.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/amc-cookware-12-days-christmas-2026.webp",
+      "closingDate": "2026-12-24",
+      "category": "Lifestyle",
+      "prizeName": "Daily prizes announced by AMC Cookware",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "South African residents aged 18+. AMC consultants, managers, staff and their immediate families are excluded from winning the cookware prize.",
+      "entrySteps": [
+        "Follow AMC Cookware on at least two of its official Instagram, Facebook and TikTok channels. Links to each are on AMC’s website.",
+        "Check the weekday giveaway post for that day’s prize and entry instructions.",
+        "AMC selects the winner at random and announces the result the next day, excluding weekends and public holidays."
+      ],
+      "officialUrl": "https://www.amcsa.co.za/en/amc-cookware-blog/12-days-till-christmas-giveaway/",
+      "termsUrl": "https://www.amcsa.co.za/en/amc-cookware-blog/12-days-till-christmas-giveaway/",
+      "lastChecked": "2026-12-08",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
