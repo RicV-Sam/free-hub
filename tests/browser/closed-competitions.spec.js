@@ -40,6 +40,19 @@ test("all eligible closed pages have consistent indexing, closure, advertising a
   for (const record of closed) expect(incoming.has(shared.getCompetitionSlug(record))).toBe(true);
 });
 
+test("archives present documented prizes and omit unsupported fallback facts", async ({ page }) => {
+  await page.goto("/competition/woolworths-mydifference-cash-boost/");
+  const facts = page.getByRole("region", { name: "Archived competition details" });
+  await expect(facts).toContainText("26 Apr 2026");
+  await expect(facts.locator(".competition-detail__fact--prize, .competition-detail__fact--eligibility")).toHaveCount(0);
+  await expect(facts).toContainText("Entry requirements unclear");
+  await page.goto("/competition/nestle-nido-grow-with-love/");
+  await expect(facts).toContainText("50 Clicks ClubCard vouchers of R3,000 each");
+  await expect(facts).toContainText("Purchase required");
+  await expect(facts).toContainText("18 or older");
+  await expect(page.locator("[data-active-entry]")).toHaveCount(0);
+});
+
 for (const width of [375, 1365]) {
   test(`closed competition prompts work at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 950 });

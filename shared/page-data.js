@@ -347,9 +347,9 @@
       description:
         "Find current South African car competitions, vehicle giveaways and win-a-car promotions. Compare closing dates, entry costs and official promoter links.",
       heading: "Win a Car Competitions in South Africa",
-      dateModified: "2026-08-06",
+      dateModified: "2026-12-10",
       intro:
-        "Find current South African car and vehicle competitions from official promoter sources. Freehub does not run these competitions or collect entries; use each listing to compare the basics, then enter through the official promoter link.",
+        "Find South African competitions offering a car, SUV or bakkie to keep. Compare the vehicle, entry cost and closing date, then check the promoter’s rules for registration and collection costs.",
       support:
         "Compare closing dates, entry costs, purchase requirements and official terms before entering. Car competitions may involve free online forms, qualifying purchases, paid tickets, till slips, licences, insurance or other handover conditions.",
     },
@@ -1588,6 +1588,8 @@
       }
 
       switch (tag) {
+        case "win-a-car":
+          return isVehicleRelatedCompetition(competition);
         case "free-entry":
           return getEntryCostLabel(competition) === "Free entry";
         case "purchase-required":
@@ -1745,6 +1747,9 @@
 
     if (routeContext.type === "category") {
       const targetCategory = CATEGORY_COPY[routeContext.slug].category;
+      if (routeContext.slug === "cars") {
+        return sortCompetitions(coreCompetitions.filter(isVehicleRelatedCompetition));
+      }
       const categoryCompetitions =
         routeContext.slug === "groceries"
           ? coreCompetitions.filter(isGroceryPrizeCompetition)
@@ -1920,20 +1925,16 @@
   function isVehicleRelatedCompetition(competition) {
     const tags = Array.isArray(competition.tags) ? competition.tags : [];
     const prizeType = normalizePrizeType(competition.prizeType);
-    const title = String(competition.title || "").toLowerCase();
-    const prizeText = [competition.prizeName, competition.prizeContext, competition.seoContext]
-      .join(" ")
-      .toLowerCase();
+    if (["car", "vehicle", "motor-vehicle"].includes(prizeType)) return true;
+    if (tags.some((tag) => ["win-a-car", "car-prize", "vehicle-prize"].includes(tag))) return true;
+    if (prizeType) return false;
 
-    return (
-      competition.category === "Cars" ||
-      ["car", "vehicle", "motor-vehicle"].includes(prizeType) ||
-      tags.includes("win-a-car") ||
-      tags.includes("car-prize") ||
-      tags.includes("vehicle-prize") ||
-      (!prizeType && /\b(car|motor vehicle|vehicle|suv|bakkie)\b/.test(prizeText)) ||
-      /\b(?:win|giveaway|prize)\b.{0,40}\b(?:car|motor vehicle|vehicle|suv|bakkie)\b/.test(title)
-    );
+    // Older records may only name the prize. Promoter names, entry steps and travel perks
+    // are deliberately excluded from the evidence that the winner receives a vehicle.
+    const prizeName = getPrizeName(competition);
+    const namesVehicle = /\b(?:cars?|vehicles?|suvs?|bakkies?)[.!]?$/i.test(prizeName);
+    const describesOtherPrize = /\b(?:hire|rental|lease|use|experience|drive|ride|trip|weekend|toy|miniature|replica|model car|remote[- ]control(?:led)?|voucher|discount|towards?|for (?:a|an|your|the))\b/i.test(prizeName);
+    return namesVehicle && !describesOtherPrize;
   }
 
   function isStrictFreeEntryCompetition(competition) {

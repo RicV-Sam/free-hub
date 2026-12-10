@@ -96,41 +96,35 @@
     "entryType": "Online",
     "closingDate": "2026-04-26",
     "url": "https://mtd.woolworths.co.za/mydifference-cash-boost-2026",
-    "summary": "Join or log in to MyDifference, complete the featured impact action, and submit your entry online. One grand-prize winner takes home R250,000 in cash, with smaller weekly cash prizes up for grabs.",
+    "summary": "FreeHub recorded a MyDifference promotion with a closing date of 26 April 2026. The original Woolworths rules could not be located to confirm the prize amount or entry requirements.",
     "tags": [
-      "online-entry",
-      "cash",
-      "high-value",
-      "free-entry",
-      "weekly-draw",
-      "ending-soon"
+      "cash"
     ],
     "verificationStatus": "published",
     "archivedAt": "2026-04-27",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown",
+    "archiveQuickAnswer": "FreeHub recorded a MyDifference promotion with a closing date of 26 April 2026. The original Woolworths rules could not be located to confirm the prize amount or entry requirements."
   },
   {
     "id": "picknpay-voucher",
     "title": "Pick n Pay Voucher Giveaway",
     "brand": "Pick n Pay",
-    "summary": "Pick n Pay is a natural fit for the vouchers category because shoppers know the value is immediately usable. This entry gives the hub another recognisable grocery-led reward option.",
-    "entrySteps": "Open the Pick n Pay site, look for the current competitions or promotions section, and follow the active giveaway instructions.",
+    "summary": "FreeHub has an archived record of this Pick n Pay voucher giveaway. The original campaign rules could not be located to confirm the prize or qualifying requirements.",
     "image": "https://images.unsplash.com/photo-1583258292688-d0213dc5a3a8?auto=format&fit=crop&w=900&q=80",
     "closingDate": "2026-04-27",
     "category": "Vouchers",
-    "entryType": "Free Entry",
+    "entryType": "Unconfirmed",
     "tags": [
-      "vouchers",
-      "free-entry",
-      "ending-soon",
-      "new"
+      "vouchers"
     ],
     "isHighValue": false,
     "isEndingSoon": true,
     "url": "https://www.pnp.co.za/",
     "verificationStatus": "published",
     "archivedAt": "2026-04-28",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown"
   },
   {
     "id": "pick-n-pay-smart-shopper-tech-treats",
@@ -140,68 +134,70 @@
     "entryType": "App",
     "closingDate": "2026-04-29",
     "url": "https://www.picknpay.co.za/campaigns/smartshopper-tech-treats-2026",
-    "summary": "Scan your Smart Shopper card in-app on qualifying shops and tap the promo tile to enter. Win one of 10 Samsung Galaxy S25 smartphones, plus daily grocery tech deals for Smart Shopper members.",
+    "summary": "FreeHub has an archived record of this Pick n Pay Smart Shopper promotion. The original campaign rules could not be located to confirm the prize or qualifying requirements.",
     "tags": [
-      "app-entry",
-      "app-only",
-      "electronics",
-      "high-value",
-      "purchase-required",
-      "weekly-draw",
-      "ending-soon"
+      "electronics"
     ],
     "verificationStatus": "published",
     "archivedAt": "2026-04-30",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown"
   },
   {
     "id": "nestle-nido-grow-with-love",
     "title": "Nestle NIDO 3+ Grow with Love Campaign Competition",
     "brand": "Nestlé NIDO",
-    "summary": "Nestlé's NIDO campaign is built around Clicks cashback, making it useful for shoppers who prefer practical rewards they can actually use. It is a good example of a retail-linked prize that still feels low-friction to enter.",
-    "entrySteps": "Visit the competition page, confirm the qualifying purchase details, and follow the brand's listed entry process.",
+    "summary": "Nestlé and Clicks offered R150,000 in Clicks ClubCard vouchers. A qualifying purchase and ClubCard swipe entered the shopper into the draw.",
+    "entrySteps": [
+      "Entrants bought a 900 g pack of Nestlé NIDO 3+ and swiped their Clicks ClubCard.",
+      "Each entry needed its own qualifying purchase. Entrants had to keep the original till slip."
+    ],
     "closingDate": "2026-04-30",
-    "category": "Cash",
+    "category": "Vouchers",
     "entryType": "In-store Purchase",
     "tags": [
-      "cash",
-      "free-entry",
-      "ending-soon",
-      "new"
+      "vouchers",
+      "purchase-required"
     ],
     "isHighValue": false,
-    "isEndingSoon": true,
+    "isEndingSoon": false,
     "url": "https://clicks.co.za/clubcard/competitions/nestle-nido3-grow-with-love-campaign-competition",
     "verificationStatus": "published",
     "archivedAt": "2026-05-01",
     "archiveReason": "expired",
     "sourceUrl": "https://clicks.co.za/clubcard/competitions/nestle-nido3-grow-with-love-campaign-competition",
     "termsUrl": "https://www.nestle-esar.com/nestle-nido-3-grow-love-campaign-2026",
-    "sourceDomain": "clicks.co.za"
+    "sourceDomain": "clicks.co.za",
+    "lastChecked": "2026-12-10",
+    "prizeName": "50 Clicks ClubCard vouchers of R3,000 each",
+    "competitionPeriod": "2 March to 30 April 2026",
+    "entryCostType": "purchase-required",
+    "purchaseRequired": true,
+    "eligibility": "South African citizens or legal residents aged 18 or older. The rules excluded promoter employees and their specified relatives and associates."
   },
   {
     "id": "gummy-vites-back-to-school",
     "title": "Gummy Vites Back to School Competition",
     "brand": "Gummy Vites",
-    "summary": "Gummy Vites is offering a family travel voucher, which gives the holidays section another practical local getaway option. It is a useful mid-range travel prize rather than an ultra-luxury destination draw.",
-    "entrySteps": "Open the listing, review the promo mechanics, and complete the required store or brand entry steps.",
+    "summary": "Clicks advertised a R15,000 voucher for a local family getaway and marks this competition closed.",
     "closingDate": "2026-04-30",
     "category": "Holidays",
     "entryType": "In-store Purchase",
     "tags": [
-      "holidays",
-      "free-entry",
-      "ending-soon",
-      "new"
+      "holidays"
     ],
     "isHighValue": false,
     "isEndingSoon": true,
-    "url": "https://gummyvites.co.za/landing/back-to-school-competition-terms-and-conditions/",
+    "url": "https://www.clicks.co.za/clubcard/competitions/gummy-vites-back-to-school-competition",
     "verificationStatus": "published",
     "archivedAt": "2026-05-01",
     "archiveReason": "expired",
-    "sourceUrl": "https://gummyvites.co.za/landing/back-to-school-competition-terms-and-conditions/",
-    "sourceDomain": "gummyvites.co.za"
+    "sourceUrl": "https://www.clicks.co.za/clubcard/competitions/gummy-vites-back-to-school-competition",
+    "sourceDomain": "clicks.co.za",
+    "lastChecked": "2026-12-10",
+    "prizeName": "R15,000 family getaway travel voucher",
+    "archiveQuickAnswer": "Clicks confirms the travel voucher and shows the draw as closed. Its remaining campaign page does not give the original entry conditions.",
+    "entryCostType": "unknown"
   },
   {
     "id": "standard-bank-credit-card-spend-back-april",
@@ -231,7 +227,14 @@
     "entryChannel": "Qualifying Standard Bank credit card spend",
     "region": "South Africa",
     "archivedAt": "2026-05-01",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "lastChecked": "2026-12-10",
+    "prizeName": "Cashback on one day’s qualifying credit-card spend, capped at R5,000",
+    "numberOfPrizes": 5,
+    "competitionPeriod": "20 to 30 April 2026",
+    "entryCostType": "purchase-required",
+    "eligibility": "Invited customers aged 18 or older who held an active Standard Bank credit card and a Standard Bank transactional account.",
+    "termsUrl": "https://www.standardbank.co.za/static_file/South%20Africa/PDF/Campaigns%20Ts%20and%20Cs/SBSA_Credit_Card_100_Spend_Challenge_Win_Your_Spend_Back_April_terms_and_conditions.pdf"
   },
   {
     "id": "nedbank-we-love-nedbank-cash",
@@ -242,12 +245,6 @@
     "closingDate": "2026-04-30",
     "url": "https://personal.nedbank.co.za/legal/terms-and-conditions/we-love-nedbank-t-and-c.html",
     "summary": "Answer the Nedbank social media question and include 'WeNedbank' in your reply to stand a chance to win 1 of 15 cash prizes worth R1,000 each.",
-    "entrySteps": [
-      "Visit Nedbank's Facebook or X competition post during the campaign period.",
-      "Answer the question posted on the social media page.",
-      "Include 'WeNedbank' in your reply.",
-      "Submit your reply before 23:59 on 30 April 2026."
-    ],
     "tags": [
       "cash",
       "social-entry",
@@ -255,12 +252,12 @@
       "ending-soon"
     ],
     "verificationStatus": "published",
-    "entryFeeLabel": "Free entry",
-    "purchaseRequired": false,
     "entryChannel": "Facebook or X reply",
     "region": "South Africa",
     "archivedAt": "2026-05-01",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown",
+    "archiveQuickAnswer": "The Nedbank terms at the original address now cover a December promotion. FreeHub could not verify the rules for the April draw from that page."
   },
   {
     "id": "mtn-promo-giveaway",
@@ -271,12 +268,9 @@
     "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=80",
     "closingDate": "2026-05-01",
     "category": "Tech",
-    "entryType": "Free Entry",
+    "entryType": "Unconfirmed",
     "tags": [
       "tech",
-      "free-entry",
-      "ending-soon",
-      "new",
       "mtn"
     ],
     "isHighValue": false,
@@ -284,7 +278,8 @@
     "url": "https://www.mtn.co.za/",
     "verificationStatus": "published",
     "archivedAt": "2026-05-02",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown"
   },
   {
     "id": "vodacom-rewards",
@@ -295,12 +290,9 @@
     "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80",
     "closingDate": "2026-05-03",
     "category": "Tech",
-    "entryType": "Free Entry",
+    "entryType": "Unconfirmed",
     "tags": [
       "tech",
-      "free-entry",
-      "ending-soon",
-      "new",
       "vodacom"
     ],
     "isHighValue": false,
@@ -308,7 +300,8 @@
     "url": "https://www.vodacom.co.za/",
     "verificationStatus": "published",
     "archivedAt": "2026-05-04",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown"
   },
   {
     "id": "hinds-pick-n-pay-suzuki-swift",
@@ -426,26 +419,35 @@
   {
     "id": "cruise-nicely-this-easter",
     "title": "Cruise Nicely this Easter!",
-    "brand": "MSC Cruises",
-    "summary": "This travel promotion offers a cruise prize instead of a simple voucher, which makes it one of the stronger holiday-style entries on the hub. It is a clear fit for users chasing experience-led rewards.",
-    "entrySteps": "Open the campaign page, review the purchase or entry requirements, and complete the steps listed by the promoter.",
+    "brand": "Sasol Rewards",
+    "summary": "Sasol offered ten four-night MSC cruise vouchers for up to three people each. The draw required a fuel purchase and a Sasol Rewards card.",
+    "entrySteps": [
+      "Members spent at least R500 on fuel at a participating Sasol site and scanned or swiped their rewards card.",
+      "The forecourt payment terminal, Sasol Rewards app and WhatsApp were entry options. Spending another R50 at Sasol Delight doubled the chance of winning."
+    ],
     "closingDate": "2026-05-06",
     "category": "Holidays",
     "entryType": "In-store Purchase",
     "tags": [
       "holidays",
-      "free-entry",
-      "high-value",
-      "new"
+      "purchase-required"
     ],
     "isHighValue": true,
     "isEndingSoon": false,
-    "url": "https://sasolrewards.co.za/offers/MOF_501",
+    "url": "https://www.sasol.com/our-businesses/energy/mobility/sasol-competitions/cruise-nicely-this-easter-with-sasol-rewards",
     "verificationStatus": "published",
     "archivedAt": "2026-05-07",
     "archiveReason": "expired",
-    "sourceUrl": "https://sasolrewards.co.za/offers/MOF_501",
-    "sourceDomain": "sasolrewards.co.za"
+    "sourceUrl": "https://www.sasol.com/our-businesses/energy/mobility/sasol-competitions/cruise-nicely-this-easter-with-sasol-rewards",
+    "sourceDomain": "sasol.com",
+    "termsUrl": "https://www.sasol.com/sites/default/files/2026-03/SASOL%20REWARDS%202026%20EASTER%20FORECOURT%20AND%20C-STORE%20COMPETITON%20TERMS%20AND%20CONDTIONS.pdf",
+    "lastChecked": "2026-12-10",
+    "prizeName": "10 four-night MSC cruise vouchers, each for up to three people",
+    "entryCostType": "purchase-required",
+    "purchaseRequired": true,
+    "minimumSpend": "R500 on fuel in one transaction",
+    "eligibility": "Sasol Rewards members aged 18 or older with the identification or residence documents specified in the rules. Recent Sasol competition winners and people connected to the promoter were excluded.",
+    "competitionPeriod": "12 March to 6 May 2026"
   },
   {
     "id": "dis-chem-wellness-cash-dash",
@@ -572,18 +574,17 @@
     "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?auto=format&fit=crop&w=900&q=80",
     "closingDate": "2026-05-10",
     "category": "Tech",
-    "entryType": "Free Entry",
+    "entryType": "Unconfirmed",
     "tags": [
-      "tech",
-      "free-entry",
-      "new"
+      "tech"
     ],
     "isHighValue": false,
     "isEndingSoon": false,
     "url": "https://www.game.co.za/",
     "verificationStatus": "published",
     "archivedAt": "2026-05-12",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "entryCostType": "unknown"
   },
   {
     "id": "mr-price-wardrobe-refresh-vouchers",
@@ -26444,6 +26445,121 @@
     "imageAlt": "Official IMANA Potjie Dash artwork naming SPAR Mountain View in Gordon’s Bay.",
     "imageLayout": "landscape",
     "archivedAt": "2026-12-08",
+    "archiveReason": "expired"
+  },
+  {
+    "id": "1life-app-checkers-vouchers-december-2026",
+    "title": "Win one of five R1,000 Checkers vouchers with the 1Life App",
+    "brand": "1Life",
+    "category": "Vouchers",
+    "summary": "Register on the 1Life App by 9 December for a chance to win a R1,000 Checkers voucher. Five winners each receive one voucher.",
+    "prizeName": "R1,000 Checkers voucher",
+    "prizeType": "voucher",
+    "numberOfPrizes": "5",
+    "prizeContext": "Five vouchers worth R1,000 each.",
+    "startDate": "2026-11-30",
+    "closingDate": "2026-12-09",
+    "eligibility": "South African citizens over 18. One entry per person. Previous 1Life competition winners from the past 12 months and the related parties listed in the rules are excluded.",
+    "entryType": "App registration",
+    "entryCostType": "app-required",
+    "purchaseRequired": false,
+    "entryFeeLabel": "App registration is required. Mobile data charges may apply.",
+    "entrySteps": [
+      "Download the 1Life App from Google Play or the Apple App Store. If 1Life invited you by SMS, follow the link in the message.",
+      "Complete your registration during the competition period. You can enter once."
+    ],
+    "url": "https://www.1life.co.za/competitions/checkers-voucher",
+    "tags": [
+      "vouchers",
+      "groceries",
+      "app-entry"
+    ],
+    "imageAlt": "Groceries beside a smartphone and a voucher on a kitchen counter.",
+    "opensAt": "2026-11-30T00:00:00+02:00",
+    "proposedSlug": "1life-app-checkers-vouchers-december-2026",
+    "entryChannel": "App registration",
+    "entryCostSummary": "App registration is required. Mobile data charges may apply.",
+    "sourceDomain": "www.1life.co.za",
+    "sourceUrl": "https://www.1life.co.za/competitions/checkers-voucher",
+    "termsUrl": "https://www.1life.co.za/competitions/checkers-voucher",
+    "officialDestinationType": "instructions",
+    "region": "South Africa",
+    "verificationStatus": "published",
+    "publicationStatus": "published",
+    "sourceReviewStatus": "editorially-reviewed",
+    "visibility": "public",
+    "doNotPublish": false,
+    "dateAdded": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "seoTitle": "Win one of five R1,000 Checkers vouchers with the 1Life App | FreeHub",
+    "seoDescription": "Register on the 1Life App by 9 December for a chance to win a R1,000 Checkers voucher. Five winners each receive one voucher.",
+    "quickAnswer": "Register on the 1Life App by 9 December for a chance to win a R1,000 Checkers voucher. Five winners each receive one voucher.",
+    "verificationNote": "Entry details and closing date checked against the official competition rules on 9 December 2026.",
+    "evidenceNotes": "Full-registry crawl 165. Verified against the linked official rules.",
+    "image": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/1life-app-checkers-vouchers-december-2026.webp",
+    "imageLayout": "landscape",
+    "imageReviewStatus": "editorial-generated",
+    "imageReviewCheckedAt": "2026-12-09",
+    "imageReviewNote": "FreeHub editorial illustration.",
+    "archivedAt": "2026-12-10",
+    "archiveReason": "expired"
+  },
+  {
+    "id": "benoni-city-times-proteas-bangladesh-tickets",
+    "title": "Win four tickets to the Proteas vs Bangladesh in Benoni",
+    "brand": "Benoni City Times",
+    "category": "Sport",
+    "prizeName": "Four general-admission tickets to Willowmoore Park",
+    "prizeType": "tickets",
+    "prizeValueAmount": 1000,
+    "numberOfPrizes": 1,
+    "summary": "One winner gets four tickets worth R1,000 in total for the 12 December cricket match at Willowmoore Park. Enter once through the Benoni City Times form by 9 December.",
+    "prizeContext": "The match starts at 6pm on Saturday 12 December 2026. The organiser announces the winner on 10 December and gives them 12 hours to respond. The terms specify the closing day without a cutoff time.",
+    "eligibility": "South African residents aged 18 or older. Organiser employees, their families and associates are excluded.",
+    "entryCostType": "free-entry",
+    "purchaseRequired": false,
+    "entryFeeLabel": "Online form entry. No purchase or entry payment is listed in the rules.",
+    "entryChannel": "Online entry form",
+    "entrySteps": [
+      "Open the Benoni City Times competition form and name the two teams playing at Willowmoore Park on Saturday 12 December.",
+      "Enter your name and email, accept the rules and submit once. Check your email on 10 December."
+    ],
+    "startDate": "2026-12-08",
+    "closingDate": "2026-12-09",
+    "tags": [
+      "cricket",
+      "tickets",
+      "gauteng"
+    ],
+    "termsUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
+    "proposedSlug": "benoni-city-times-proteas-bangladesh-tickets",
+    "url": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
+    "sourceUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
+    "sourceDomain": "www.citizen.co.za",
+    "region": "South Africa",
+    "entryType": "Online entry form",
+    "entryCostSummary": "Online form entry. No purchase or entry payment is listed in the rules.",
+    "quickAnswer": "One winner gets four tickets worth R1,000 in total for the 12 December cricket match at Willowmoore Park. Enter once through the Benoni City Times form by 9 December.",
+    "seoTitle": "Win four tickets to the Proteas vs Bangladesh in Benoni | FreeHub",
+    "seoDescription": "One winner gets four tickets worth R1,000 in total for the 12 December cricket match at Willowmoore Park. Enter once through the Benoni City Times form by 9 December.",
+    "eligibilitySummary": "South African residents aged 18 or older. Organiser employees, their families and associates are excluded.",
+    "lastChecked": "2026-12-09",
+    "dateAdded": "2026-12-09",
+    "verificationStatus": "published",
+    "visibility": "public",
+    "publicationStatus": "published",
+    "sourceReviewStatus": "editorially-reviewed",
+    "officialDestinationType": "instructions",
+    "doNotPublish": false,
+    "image": "https://freehub.co.za/assets/listings/alerts-2026-12-09/benoni-city-times-proteas-bangladesh-tickets.webp",
+    "imageAlt": "Cricket ball resting beside the stumps on a sunny pitch.",
+    "imageLayout": "landscape",
+    "imageReviewStatus": "editorial-generated",
+    "imageReviewCheckedAt": "2026-12-09",
+    "imageReviewNote": "FreeHub editorial illustration.",
+    "opensAt": "2026-12-08T00:00:00+02:00",
+    "prizeValueCurrency": "ZAR",
+    "archivedAt": "2026-12-10",
     "archiveReason": "expired"
   }
 ]

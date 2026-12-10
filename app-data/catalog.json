@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-09",
-  "count": 85,
+  "asOfDate": "2026-12-10",
+  "count": 83,
   "counts": {
-    "freeStuff": 69,
-    "resources": 69,
+    "freeStuff": 67,
+    "resources": 67,
     "opportunities": 0,
     "offers": 16
   },
@@ -264,38 +264,6 @@
       ],
       "watchOut": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
       "lastChecked": "2026-11-30"
-    },
-    {
-      "id": "zorora-free-fabric-swatches",
-      "kind": "resource",
-      "title": "Zorora free sofa fabric swatches",
-      "provider": "Zorora free sofa fabric swatches",
-      "summary": "Up to four different sofa fabric swatches with free shipping.",
-      "category": "samples",
-      "categoryLabel": "Free samples and product testing",
-      "officialUrl": "https://zororasofas.co.za/pages/fabric-swatch-page",
-      "bestFor": "Sofa shoppers comparing fabrics",
-      "requirements": [
-        "Select swatches and check shipping for your address in Zorora’s cart."
-      ],
-      "watchOut": "Extra swatches cost R20 each.",
-      "lastChecked": "2026-11-09"
-    },
-    {
-      "id": "dbe-state-owned-school-textbooks",
-      "kind": "resource",
-      "title": "Department of Basic Education free school textbooks",
-      "provider": "Department of Basic Education free school textbooks",
-      "summary": "Download selected state-owned school textbooks for free.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.education.gov.za/Curriculum/LearningandTeachingSupportMaterials(LTSM)/State-owned-textbooks.aspx",
-      "bestFor": "South African learners, parents and teachers",
-      "requirements": [
-        "Choose the right grade, subject, language and edition."
-      ],
-      "watchOut": "Data and printing can still cost money.",
-      "lastChecked": "2026-11-09"
     },
     {
       "id": "sap-learning-hub-student-edition",

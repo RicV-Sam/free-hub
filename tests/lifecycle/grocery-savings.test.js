@@ -169,11 +169,16 @@ test("preview renders uncertainty, noindex and the empty state without fabricate
   const hub = grocery.getGroceryPages({ preview: true })[0];
   const html = renderer.renderPage(hub, prices);
   assert.ok(html.includes('content="noindex, nofollow"'));
+  assert.match(html, /class="btn btn--primary" href="#price-checked-finds"/);
   assert.ok(html.includes("Batch date unavailable"));
   assert.ok(html.includes("No supermarket price saving has been established"));
   const schemas = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(match => JSON.parse(match[1]));
   assert.deepEqual(schemas.map(schema => schema["@type"]), ["CollectionPage", "BreadcrumbList"]);
   const empty = renderer.renderPage(hub, []);
+  assert.match(empty, /class="btn btn--primary" href="#where-to-shop"/);
+  assert.match(empty, /id="where-to-shop"/);
+  assert.match(empty, /id="price-checked-finds"/);
+  assert.doesNotMatch(empty, /href="#price-checked-finds"|price-checked finds|checked pack prices|checked prices/i);
   assert.ok(empty.includes("No current price checks to show"));
   assert.ok(!empty.includes("R9.90"));
 });

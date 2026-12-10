@@ -3798,7 +3798,7 @@ function renderOfferCollectionPage({ type, offers, category = "", brandSlug = ""
     <main id="main-content" class="main-content offer-page">
       <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span>${category || brand ? '<a href="/offers/">Offers</a><span aria-hidden="true">/</span>' : ""}<span aria-current="page">${escapeHtml(qualifier || noun)}</span></nav>
       <section class="offer-trust" aria-label="How coupons and deals are organised"><strong>Coupons use codes; deals do not.</strong> We separate code-based coupons from ordinary promotions, then link you to the source to check the final price and terms.</section>
-      ${GROCERY_PAGES.length && !brand && (!category || category === "groceries") ? '<section class="offer-trust"><strong>Plan a cheaper grocery shop.</strong> <a href="/grocery-savings/">Explore Grocery Savings: store guides and price-checked finds →</a></section>' : ""}
+      ${GROCERY_PAGES.length && !brand && (!category || category === "groceries") ? '<section class="offer-trust"><strong>Plan a cheaper grocery shop.</strong> <a href="/grocery-savings/">Compare grocery stores and delivery options →</a></section>' : ""}
       ${offers.length ? `<p class="offer-results">Showing ${offers.length} verified ${offers.length === 1 ? resultLabel : `${resultLabel}s`}</p><div class="offer-grid">${offers.map(renderOfferCard).join("\n")}</div>` : `<section class="state-card">${renderMascot("recover")}<p class="state-card__title">No verified ${noun.toLowerCase()} listed yet</p><p class="state-card__text">No offer is published until its source, terms and coupon code, when needed, have been checked.</p></section>`}
       ${!category && !brand ? renderOfferTaxonomyLinks(offers) : ""}
       ${!category && !brand ? renderOfferContributionPanel() : ""}
@@ -4447,7 +4447,7 @@ function getFlagshipHeroActions(routeContext) {
   if (isWinACarHub(routeContext)) {
     return [
       { label: "View Car Competitions", href: "#competitionsGrid", className: "btn--primary" },
-      { label: "Free Entry Picks", href: "/free-competitions/", className: "btn--secondary" },
+      { label: "All free-entry competitions", href: "/free-competitions/", className: "btn--secondary" },
     ];
   }
 
@@ -4519,7 +4519,7 @@ function renderVerticalEditorial(routeContext) {
           <div class="seo-copy-block__content hub-editorial">
             <section class="hub-editorial__section">
               ${paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join("\n              ")}
-              ${GROCERY_PAGES.length && ["win-grocery-vouchers-south-africa", "supermarket-competitions-south-africa"].includes(verticalPage.slug) ? '<p>Looking to reduce your shopping bill? <a href="/grocery-savings/">Explore Grocery Savings</a> for discount stores, checked pack prices and delivery information.</p>\n              ' : ""}<p>Freehub summarises competitions and links to official promoter pages. Always confirm the final rules on the promoter's website.</p>
+              ${GROCERY_PAGES.length && ["win-grocery-vouchers-south-africa", "supermarket-competitions-south-africa"].includes(verticalPage.slug) ? '<p>Looking to reduce your shopping bill? <a href="/grocery-savings/">Explore Grocery Savings</a> for discount stores, collection options and delivery information.</p>\n              ' : ""}<p>Freehub summarises competitions and links to official promoter pages. Always confirm the final rules on the promoter's website.</p>
             </section>
           </div>
         </section>`;
@@ -4602,7 +4602,7 @@ function renderWinACarEditorial(routeContext) {
           <div class="seo-copy-block__content hub-editorial hub-editorial--split">
             <section class="hub-editorial__section">
               <h3>How car competitions usually work</h3>
-              <p>Vehicle giveaways attract strong interest because the prize is practical, high value and easy to understand. South African car competitions can include hatchbacks, SUVs, bakkies, luxury vehicles, fuel-linked prizes or cash alternatives.</p>
+              <p>Start with the model the winner receives. If the prize includes fuel, travel vouchers or a cash alternative, check what comes with the vehicle and which benefits require a separate claim.</p>
               <p>Promoters often use online forms, till-slip uploads, unique codes, loyalty-card swipes, finance applications, charity tickets, app tasks, social entries, WhatsApp flows or in-store product purchases. The official terms explain which entries qualify.</p>
             </section>
             <section class="hub-editorial__section">
@@ -4821,11 +4821,7 @@ function getCurrentVoucherOpportunities() {
   });
 }
 
-function renderVoucherIntentSection(routeContext, competitions) {
-  if (routeContext.type !== "category" || routeContext.slug !== "vouchers") {
-    return "";
-  }
-
+function renderVoucherSections(competitions, voucherResources, voucherOpportunities) {
   const lower = (value) => String(value || "").toLowerCase();
   const haystack = (competition) =>
     [
@@ -4842,14 +4838,11 @@ function renderVoucherIntentSection(routeContext, competitions) {
   const countMatching = (patterns) =>
     competitions.filter((competition) => patterns.some((pattern) => pattern.test(haystack(competition)))).length;
   const getTags = (competition) => Array.isArray(competition.tags) ? competition.tags.map(lower) : [];
-  const voucherCompetitions = competitions.filter(shared.isVoucherPrizeCompetition);
-  const voucherResources = getCurrentVoucherResources();
-  const voucherOpportunities = getCurrentVoucherOpportunities();
-  const freeEntryPicks = getFreeEntryPicks(voucherCompetitions, 6);
-  const freeEntryCount = voucherCompetitions.filter(
+  const freeEntryPicks = getFreeEntryPicks(competitions, 6);
+  const freeEntryCount = competitions.filter(
     (competition) => shared.getEntryCostLabel(competition) === "Free entry"
   ).length;
-  const accountLinkedCompetitions = voucherCompetitions.filter(
+  const accountLinkedCompetitions = competitions.filter(
     (competition) =>
       shared.getEntryCostLabel(competition) === "Account required" && competition.purchaseRequired === false
   );
@@ -4903,16 +4896,13 @@ function renderVoucherIntentSection(routeContext, competitions) {
     ...(voucherOpportunities.length > 0
       ? [{ href: "#creator-voucher-exchanges", count: voucherOpportunities.length, label: "Creator exchanges", text: "Selected campaigns with content work required." }]
       : []),
-    { href: "#competitionsGrid", count: voucherCompetitions.length, label: "All voucher listings", text: "Every current voucher, gift-card or cashback competition and cost label." },
+    { href: "#competitionsGrid", count: competitions.length, label: "All voucher listings", text: "Every current voucher, gift-card or cashback competition and cost label." },
   ];
 
-  return `<section class="seo-copy-block seo-copy-block--category voucher-answer" aria-label="Free voucher finder">
-          <h2 class="seo-copy-block__title">Free vouchers in South Africa: what is available now?</h2>
-          <div class="seo-copy-block__content hub-editorial">
-            <section class="hub-editorial__section voucher-answer__quick">
-              <p class="section-kicker">Quick answer</p>
-              <h3>Choose the route before you give anyone your details</h3>
-              <p>There is no universal Freehub voucher code. We currently separate ${escapeHtml(String(voucherResources.length))} checked reward or public-service voucher routes, ${escapeHtml(String(freeEntryCount))} unrestricted free-entry voucher draws, ${escapeHtml(String(accountLinkedCompetitions.length))} no-purchase draws that require an eligible account and ${escapeHtml(String(voucherOpportunities.length))} selected creator exchanges. A direct reward, a competition and a product trade are different offers, so the requirement appears before the link.</p>
+  const quickAnswer = `<section class="seo-copy-block seo-copy-block--category voucher-answer" aria-labelledby="voucher-finder-heading">
+          <h2 class="seo-copy-block__title" id="voucher-finder-heading">Free vouchers in South Africa: what is available now?</h2>
+          <div class="seo-copy-block__content voucher-answer__quick">
+              <p>There is no universal FreeHub voucher code. ${voucherResources.length ? "Check the current rewards to see whether you qualify for a voucher." : "We currently have no verified vouchers you can claim directly."} ${competitions.length ? "The competitions below give you a chance to win." : "There are no current voucher draws."}</p>
               <nav class="voucher-route-grid" aria-label="Choose a voucher route">
                 ${routeLinks
                   .map(
@@ -4924,7 +4914,12 @@ function renderVoucherIntentSection(routeContext, competitions) {
                   )
                   .join("\n                ")}
               </nav>
-            </section>
+          </div>
+        </section>`;
+
+  const details = `<section class="seo-copy-block seo-copy-block--category" aria-labelledby="voucher-shortlists-heading">
+          <h2 class="seo-copy-block__title" id="voucher-shortlists-heading">Voucher shortlists and entry requirements</h2>
+          <div class="seo-copy-block__content hub-editorial">
             ${voucherResources.length > 0
               ? `<div class="anchor-target" id="current-voucher-offers">
             ${freeResourceRenderer.renderFreeResourceSection({
@@ -4942,7 +4937,7 @@ function renderVoucherIntentSection(routeContext, competitions) {
                   <p class="section-kicker">Chance to win &middot; no purchase or account required</p>
                   <h3>Current unrestricted free-entry voucher prize draws</h3>
                 </div>
-                <a href="#competitionsGrid">See all ${escapeHtml(String(voucherCompetitions.length))} voucher competitions</a>
+                <a href="#competitionsGrid">See all ${escapeHtml(String(competitions.length))} voucher competitions</a>
               </div>
               ${freeEntryPicks.length > 0
                 ? `<div class="voucher-free-picks__grid">
@@ -5019,6 +5014,7 @@ function renderVoucherIntentSection(routeContext, competitions) {
             </section>
           </div>
         </section>`;
+  return { quickAnswer, details };
 }
 
 function getCategoryEditorial(slug, competitions) {
@@ -5732,7 +5728,8 @@ function renderClosedCompetitionLinks(currentCompetition = null) {
 
 function renderPage(routeContext, competitions) {
   const hasPromotionLayout = promotions.replacesLegacy(routeContext.path);
-  if (routeContext.type === "category" && routeContext.slug === "vouchers") {
+  const isVoucherHub = routeContext.type === "category" && routeContext.slug === "vouchers";
+  if (isVoucherHub) {
     competitions = competitions.filter(shared.isVoucherPrizeCompetition);
   }
   const pageCopy = getRoutePageCopy(routeContext);
@@ -5742,12 +5739,9 @@ function renderPage(routeContext, competitions) {
     : "index, follow, max-image-preview:large";
   const supportCopy = getRouteSupportCopy(routeContext);
   const structuredData = buildRouteStructuredData(competitions, routeContext);
-  const voucherResources = routeContext.type === "category" && routeContext.slug === "vouchers"
-    ? getCurrentVoucherResources()
-    : [];
-  const voucherOpportunities = routeContext.type === "category" && routeContext.slug === "vouchers"
-    ? getCurrentVoucherOpportunities()
-    : [];
+  const voucherResources = isVoucherHub ? getCurrentVoucherResources() : [];
+  const voucherOpportunities = isVoucherHub ? getCurrentVoucherOpportunities() : [];
+  const voucherSections = isVoucherHub ? renderVoucherSections(competitions, voucherResources, voucherOpportunities) : null;
   const voucherResourceStructuredData = freeResourceRenderer.buildFreeResourceItemList({
     resources: voucherResources,
     name: "Current South African voucher and reward routes",
@@ -5777,7 +5771,7 @@ function renderPage(routeContext, competitions) {
           description: pageCopy.description,
           url: canonicalUrl,
           inLanguage: "en-ZA",
-          ...(routeContext.type === "category" && routeContext.slug === "vouchers"
+          ...(isVoucherHub
             ? { dateModified: getRouteLastmod(routeContext, competitions) }
             : pageCopy.dateModified
               ? { dateModified: pageCopy.dateModified }
@@ -5872,7 +5866,7 @@ function renderPage(routeContext, competitions) {
     ${renderGoogleTagManagerHead(`{ page_type: '${routeContext.type}'${routeContext.type === "hub" ? `, hub_slug: '${routeContext.slug}'` : ""}${routeContext.type === "brand" ? `, brand_slug: '${routeContext.slug}'` : ""} }`)}
     ${renderMetaPixelHead()}
   </head>
-    <body data-collection-page="true"${routeContext.type === "category" && routeContext.slug === "vouchers" ? ' data-voucher-hub-version="2"' : ""}${hasPromotionLayout ? ' data-promotion-layout="competition"' : ""}>
+    <body data-collection-page="true"${isVoucherHub ? ' data-voucher-hub-version="2"' : ""}${hasPromotionLayout ? ' data-promotion-layout="competition"' : ""}>
     ${renderGoogleTagManagerNoScript()}
     ${renderMetaPixelNoScript()}
     <div class="site-shell">
@@ -5886,7 +5880,7 @@ function renderPage(routeContext, competitions) {
       <main id="main-content" class="main-content">
         ${isCollectionPage ? renderCollectionBreadcrumb(pageCopy.heading) : ""}
 
-        ${renderDurableInventoryNotice(routeContext, competitions)}
+        ${renderDurableInventoryNotice(routeContext, competitions)}${voucherSections ? `\n        ${voucherSections.quickAnswer}` : ""}
         ${isPrimaryCompetitionHub ? `<aside class="collection-review-link" aria-label="Unverified competition discovery"><a class="btn btn--secondary" href="${unverifiedCompetitionData.PUBLIC_PATH}">View all unverified competitions</a> <span>Unconfirmed leads, separate from verified listings.</span></aside>` : ""}
         <section class="controls" aria-label="Competition filters">
           <label class="search-field" for="searchInput">
@@ -5940,7 +5934,7 @@ ${confirmedResultsMarkup ? `\n        ${confirmedResultsMarkup}\n` : ""}
           </div>
         </section>
 
-        ${isPrimaryCompetitionHub ? "" : renderVoucherIntentSection(routeContext, competitions)}
+        ${voucherSections ? voucherSections.details : ""}
         ${isPrimaryCompetitionHub ? "" : renderInternalLinksSection(routeContext, competitions)}
         ${isPrimaryCompetitionHub ? "" : routeContext.type === "hub" && ["competitions", "free-competitions", "win-a-car"].includes(routeContext.slug) ? renderVerticalDiscoveryLinks() : ""}
         ${isPrimaryCompetitionHub ? "" : renderHubSupportLinks(routeContext, competitions)}
@@ -7207,7 +7201,7 @@ function renderTopPickCard(entry) {
 
 function renderIntentTilesSection() {
   const intentLinks = [
-    { label: "Win a car", href: "/win-a-car/", text: "Vehicle prizes and car-focused campaigns" },
+    { label: "Win a car", href: "/win-a-car/", text: "Competitions offering a vehicle to keep" },
     { label: "Cash prizes", href: "/category/cash/", text: "Money prizes with clear cost labels" },
     { label: "Vouchers", href: "/category/vouchers/", text: "Gift cards, store credit and reward prizes" },
     { label: "Holidays & travel", href: "/category/holidays/", text: "Trips, getaways and accommodation prizes" },
@@ -7345,9 +7339,9 @@ function renderGrocerySavingsPromotion() {
   if (!GROCERY_PAGES.length) return "";
   return `<section class="home-cta" aria-label="Grocery Savings guides">
           <div><p class="section-kicker">Everyday savings</p><h2 class="home-cta__title">Compare discount grocery stores before you shop</h2>
-          <p class="home-section__intro">Find stores for your area, compare checked pack prices and include delivery costs in your decision.</p></div>
-          <div class="home-cta__actions"><a class="btn btn--primary" href="/grocery-savings/">Explore Grocery Savings</a>
-          <a class="btn btn--secondary" href="/discount-grocery-stores-south-africa/">Compare stores</a></div></section>`;
+          <p class="home-section__intro">See which stores serve your area and how to collect your groceries or have them delivered.</p></div>
+          <div class="home-cta__actions"><a class="btn btn--primary" href="/discount-grocery-stores-south-africa/">Compare stores</a>
+          <a class="btn btn--secondary" href="/grocery-savings/">Explore Grocery Savings</a></div></section>`;
 }
 
 function renderHomepageResourcesSection() {
@@ -10885,6 +10879,9 @@ function getTrustPageUsefulLinks(page) {
 function isEditorialLinkAvailable(link) {
   if (link.requiresOffers && !OFFERS_ENABLED) return false;
   const route = String(link.href || "").split(/[?#]/)[0];
+  if (route.startsWith(unverifiedCompetitionData.PUBLIC_PATH) && route !== unverifiedCompetitionData.PUBLIC_PATH) {
+    return publicUnderReviewCompetitions.some((record) => unverifiedCompetitionData.getDetailPath(record) === route);
+  }
   if (/^\/(?:deal|coupon)\//.test(route)) {
     return OFFERS_ENABLED && publicOffers.some((offer) => offerData.getOfferPath(offer) === route);
   }
@@ -11152,9 +11149,10 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
     ? `<span class="badge badge--category">${escapeHtml(competition.brand)}</span>`
     : "";
   const entryStepsMarkup = buildHowToEnterSteps(competition);
-  const tagsMarkup = (competition.tags || []).length > 0
+  const detailTags = (competition.tags || []).filter(tag => !expired || !["ending-soon", "new"].includes(tag));
+  const tagsMarkup = detailTags.length > 0
     ? `<div class="competition-detail__tags">
-              ${competition.tags.map(tag => `<span class="badge badge--tag">${escapeHtml(tag)}</span>`).join(' ')}
+              ${detailTags.map(tag => `<span class="badge badge--tag">${escapeHtml(tag)}</span>`).join(' ')}
             </div>`
     : "";
   const heroSubline = expired
@@ -11176,7 +11174,7 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
     termsUrl
   );
   const breadcrumbMarkup = renderCompetitionBreadcrumb(competition, categorySlug, categoryPath);
-  const trustStripMarkup = renderCompetitionTrustStrip(competition, officialSource, lastChecked);
+  const trustStripMarkup = renderCompetitionTrustStrip(competition, officialSource, lastChecked, expired);
   const beforeYouEnterMarkup = expired ? "" : renderBeforeYouEnterBlock(competition);
   const brandPrizeContextMarkup = expired ? "" : renderBrandPrizeContextSection(competition);
   const entryCostEligibilityMarkup = expired ? "" : renderEntryCostEligibilityNotes(competition);
@@ -11297,19 +11295,17 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
 
         ${expired ? `<section class="state-card closed-competition-promo" aria-label="${promotionEndedEarly ? "FreeHub promotion ended" : "Competition closed"}">
           <p class="state-card__title">${promotionEndedEarly ? "FreeHub has stopped promoting this competition." : "This competition has closed."}</p>
-          <p class="state-card__text">Looking for your next chance to win? Visit the FreeHub homepage to see which competitions are live now.</p>
-          <p class="state-card__text">Find your next competition through our WhatsApp channel. Tap Follow, then turn on the notification bell for alerts when we post.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="/">See live competitions</a>
             <a class="btn btn--whatsapp" href="${escapeAttribute(WHATSAPP_CHANNEL_URL)}" target="_blank" rel="noopener noreferrer" data-whatsapp-placement="closed-competition">Follow on WhatsApp</a>
           </div>
-          <p class="state-card__text">${promotionEndedEarly ? `The closing hour is ambiguous. FreeHub recommended entering by ${shared.formatDate(shared.getEffectiveCompetitionEndDate(competition))} and retains the official ${formattedDate} date as a reference. Check the promoter for confirmation.` : confirmedResult ? "The promoter has published an official winner announcement, which Freehub has checked and summarised below." : "This Freehub page is kept as an archive to help users confirm the prize, brand, closing date and official source. Browse current competitions below."}</p>
+          ${promotionEndedEarly ? `<p class="state-card__text">The closing hour is ambiguous. FreeHub recommended entering by ${shared.formatDate(shared.getEffectiveCompetitionEndDate(competition))} and retains the official ${formattedDate} date as a reference. Check the promoter for confirmation.</p>` : confirmedResult ? '<p class="state-card__text">The promoter has published an official winner announcement, which Freehub has checked and summarised below.</p>' : ""}
         </section>` : ""}
 
         <article class="competition-detail" aria-label="${escapeAttribute(competition.title)}">
           <div class="competition-detail__body">
             ${renderCompetitionQuickAnswer(competition, expired)}${resultConfirmationMarkup ? `\n            ${resultConfirmationMarkup}` : ""}
-            <section class="detail-decision" aria-label="Deadline, cost and eligibility"><dl><div><dt>Closing date</dt><dd>${escapeHtml(formattedDate)}${competition.closingTimeLabel ? ` · ${escapeHtml(competition.closingTimeLabel)}` : ""}<span data-urgency-date="${escapeAttribute(competition.closingDate)}"></span></dd></div><div><dt>Cost</dt><dd>${escapeHtml(competition.entryCostSummary || competition.entryFeeLabel || shared.getEntryCostLabel(competition))}</dd></div><div><dt>Eligibility</dt><dd>${escapeHtml(competition.eligibilitySummary || competition.eligibility || "Check the official promoter rules")}</dd></div></dl></section>
+            ${expired ? `<section class="detail-decision" aria-labelledby="archive-details-title"><h2 id="archive-details-title" class="detail-section-title">Archived competition details</h2>${detailFactsMarkup}</section>` : `<section class="detail-decision" aria-label="Deadline, cost and eligibility"><dl><div><dt>Closing date</dt><dd>${escapeHtml(formattedDate)}${competition.closingTimeLabel ? ` · ${escapeHtml(competition.closingTimeLabel)}` : ""}<span data-urgency-date="${escapeAttribute(competition.closingDate)}"></span></dd></div><div><dt>Cost</dt><dd>${escapeHtml(competition.entryCostSummary || competition.entryFeeLabel || shared.getEntryCostLabel(competition))}</dd></div><div><dt>Eligibility</dt><dd>${escapeHtml(competition.eligibilitySummary || competition.eligibility || "Check the official promoter rules")}</dd></div></dl></section>`}
             ${expired ? renderExpiredCompetitionActions(competition, categorySlug, generatedBrandSlugs, officialSourceUrl, promotionEndedEarly) : `<a class="competition-detail__cta" data-active-entry${competition.closingAt !== undefined ? ` hidden data-entry-path="${escapeAttribute(outPath)}"` : ` href="${escapeAttribute(outPath)}"`} target="_blank" rel="noopener noreferrer" ${ctaAttributes}>${escapeHtml(ctaLabel)}</a><p class="competition-detail__cta-note"${competition.closingAt !== undefined ? " hidden" : ""}>You will leave Freehub for the official promoter. Freehub does not collect your entry.</p>${competition.closingAt !== undefined ? '<noscript><p>Check the stated closing time and the official terms below. The entry button requires JavaScript to confirm that entries are still open.</p></noscript>' : ""}`}
             ${expired ? "" : `<section class="state-card" data-runtime-closed hidden aria-label="Promotion status"><h2>${competition.editorialActiveUntil ? "FreeHub promotion has ended." : "This competition has closed."}</h2><p>${competition.editorialActiveUntil ? "FreeHub stops promotion before the ambiguous closing hour. The official terms date remains above; check the promoter for confirmation." : "These are archived details. Confirm current information with the promoter."}</p>${renderExpiredCompetitionActions(competition, categorySlug, generatedBrandSlugs, officialSourceUrl, Boolean(competition.editorialActiveUntil))}</section>`}
             ${expired ? "" : renderWhatsAppChannelCta(null, { compact: true, placement: "competition-detail" })}
@@ -11317,13 +11313,13 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
             ${renderEditorialImageDisclosure(competition, unavailableUrls)}
             ${expired ? "" : renderCompetitionVideoFeature(competition)}
             ${entryStepsMarkup}
-            ${detailFactsMarkup}
+            ${expired ? "" : detailFactsMarkup}
             ${officialEntryAccountsMarkup}
             ${beforeYouEnterMarkup}
             ${authPanelMarkup}
-            <div class="competition-detail__summary">
+            ${!expired || competition.archiveSeoDescription ? `<div class="competition-detail__summary">
               <p>${escapeHtml(description)}</p>
-            </div>
+            </div>` : ""}
             ${brandPrizeContextMarkup}
             ${editorialSections.renderListingDetails(listingEditorialDetails[competition.id])}
             ${tagsMarkup}
@@ -11427,7 +11423,7 @@ function renderCompetitionBreadcrumb(competition, categorySlug, categoryPath) {
         </nav>`;
 }
 
-function renderCompetitionTrustStrip(competition, officialSource, lastChecked) {
+function renderCompetitionTrustStrip(competition, officialSource, lastChecked, expired) {
   const items = [];
 
   if (shared.isVerifiedPaidEntryCompetition(competition)) {
@@ -11435,7 +11431,7 @@ function renderCompetitionTrustStrip(competition, officialSource, lastChecked) {
   }
 
   if (competition.verificationStatus === "published") {
-    items.push("Verified listing");
+    items.push(expired ? "Archived listing" : "Verified listing");
   }
 
   if (lastChecked) {
@@ -11737,20 +11733,8 @@ function buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired
     return [
       ...confirmedResultItems,
       {
-        question: "Is this competition still open?",
-        answer: "No. This competition has closed and is kept on Freehub as an archive page.",
-      },
-      {
-        question: "Can I still enter this competition?",
-        answer: "No. Freehub does not show an enter button for closed competitions. Browse current competitions instead.",
-      },
-      {
-        question: "Where can I find current competitions like this?",
-        answer: `Use the current competitions, category and related listings on this page to find active South African competitions${competition.category ? ` in ${competition.category}` : ""}.`,
-      },
-      {
-        question: "Why does Freehub keep closed competition pages?",
-        answer: "Freehub keeps useful closed pages so users can confirm the prize, brand, closing date and official source after a competition has ended.",
+        question: `When did ${competition.title} close?`,
+        answer: `Entries closed on ${shared.formatDate(competition.closingDate)}${competition.closingTimeLabel ? ` (${competition.closingTimeLabel})` : ""}.`,
       },
     ];
   }
@@ -12292,7 +12276,7 @@ function getRelatedCompetitions(competition, allCompetitions) {
 
 function renderCompetitionDetailFacts(competition, formattedDate, officialSource, officialSourceUrl, closingSoon, expired, termsUrl) {
   const facts = [
-    { label: "Prize", value: competition.prizeName || shared.getPrizeCue(competition) },
+    { label: "Prize", value: competition.prizeName || (expired ? competition.prize : shared.getPrizeCue(competition)) },
     { label: "Prize value", value: formatPrizeValue(competition) },
     { label: "Number of prizes", value: competition.numberOfPrizes },
     { label: "Competition period", value: competition.competitionPeriod },
@@ -12300,10 +12284,10 @@ function renderCompetitionDetailFacts(competition, formattedDate, officialSource
     { label: "Category", value: competition.category },
     {
       label: "Closing date",
-      value: `${formattedDate}${closingSoon && !expired ? " · ending soon" : ""}`,
+      value: `${formattedDate}${expired && competition.closingTimeLabel ? ` · ${competition.closingTimeLabel}` : ""}${closingSoon && !expired ? " · ending soon" : ""}`,
       urgent: closingSoon && !expired,
     },
-    { label: "Entry cost", value: shared.getEntryCostLabel(competition) },
+    { label: "Entry cost", value: (expired && competition.entryCostSummary) || shared.getEntryCostLabel(competition) },
     { label: "Entry fee", value: competition.entryFeeLabel },
     {
       label: "Purchase required",
@@ -12319,7 +12303,7 @@ function renderCompetitionDetailFacts(competition, formattedDate, officialSource
     { label: "Minimum spend", value: competition.minimumSpend },
     { label: "Product required", value: competition.requiredProduct },
     { label: "Entry channel", value: competition.entryChannel },
-    { label: "Eligibility", value: competition.eligibility },
+    { label: "Eligibility", value: competition.eligibility || (expired && competition.eligibilitySummary) || "" },
     { label: "Driver's licence requirement", value: formatDriverLicenceRequirement(competition.driverLicenceRequired) },
     { label: "Region", value: competition.region },
     {
@@ -13949,7 +13933,7 @@ function writeGroceryPreview() {
     if (!fs.existsSync(file)) continue;
     const html = fs.readFileSync(file, "utf8")
       .replace(/<section class="offer-trust" data-grocery-preview>[\s\S]*?<\/section>/g, "")
-      .replace(/(<main[^>]*>)/, '$1<section class="offer-trust" data-grocery-preview><strong>Grocery Savings — private preview.</strong> <a href="/grocery-savings/">Explore the new guides and price-checked finds →</a></section>');
+      .replace(/(<main[^>]*>)/, '$1<section class="offer-trust" data-grocery-preview><strong>Grocery Savings — private preview.</strong> <a href="/grocery-savings/">Compare grocery stores and delivery options →</a></section>');
     fs.writeFileSync(file, html);
   }
   return { pages: grocery.settings.pages.length, priceChecks: prices.length, publicationStatus: grocery.settings.publicationStatus };

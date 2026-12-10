@@ -1,56 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-09",
-  "count": 120,
+  "asOfDate": "2026-12-10",
+  "count": 118,
   "competitions": [
-    {
-      "id": "1life-app-checkers-vouchers-december-2026",
-      "title": "Win one of five R1,000 Checkers vouchers with the 1Life App",
-      "brand": "1Life",
-      "summary": "Register on the 1Life App by 9 December for a chance to win a R1,000 Checkers voucher. Five winners each receive one voucher.",
-      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/1life-app-checkers-vouchers-december-2026.webp",
-      "closingDate": "2026-12-09",
-      "category": "Vouchers",
-      "prizeName": "R1,000 Checkers voucher",
-      "entryCostType": "app_required",
-      "entryCostLabel": "App required",
-      "purchaseRequired": false,
-      "entryMethod": "App",
-      "eligibility": "South African citizens over 18. One entry per person. Previous 1Life competition winners from the past 12 months and the related parties listed in the rules are excluded.",
-      "entrySteps": [
-        "Download the 1Life App from Google Play or the Apple App Store. If 1Life invited you by SMS, follow the link in the message.",
-        "Complete your registration during the competition period. You can enter once."
-      ],
-      "officialUrl": "https://www.1life.co.za/competitions/checkers-voucher",
-      "termsUrl": "https://www.1life.co.za/competitions/checkers-voucher",
-      "lastChecked": "2026-12-09",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "benoni-city-times-proteas-bangladesh-tickets",
-      "title": "Win four tickets to the Proteas vs Bangladesh in Benoni",
-      "brand": "Benoni City Times",
-      "summary": "One winner gets four tickets worth R1,000 in total for the 12 December cricket match at Willowmoore Park. Enter once through the Benoni City Times form by 9 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/benoni-city-times-proteas-bangladesh-tickets.webp",
-      "closingDate": "2026-12-09",
-      "category": "Sport",
-      "prizeName": "Four general-admission tickets to Willowmoore Park",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18 or older. Organiser employees, their families and associates are excluded.",
-      "entrySteps": [
-        "Open the Benoni City Times competition form and name the two teams playing at Willowmoore Park on Saturday 12 December.",
-        "Enter your name and email, accept the rules and submit once. Check your email on 10 December."
-      ],
-      "officialUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
-      "termsUrl": "https://www.citizen.co.za/benoni-city-times/win-4-tickets-to-watch-the-proteas-live-in-benoni/",
-      "lastChecked": "2026-12-09",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "y-maq-festive-frenzy-2026",
       "title": "MAQ Festive Frenzy on Y",
@@ -2393,25 +2345,25 @@
       "id": "gwm-care-360-fuel-voucher",
       "title": "GWM CARE 360 safety check weekly R5,000 fuel draw",
       "brand": "GWM South Africa",
-      "summary": "A completed safety check at a participating GWM or HAVAL dealership enters your vehicle into a weekly R5,000 fuel voucher draw.",
+      "summary": "Qualifying GWM owners can enter a weekly R5,000 fuel voucher draw by completing a complimentary CARE 360 safety check at a participating authorised dealer.",
       "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/gwm-care-360-fuel-voucher.webp",
       "closingDate": "2027-01-15",
-      "category": "Cars",
+      "category": "Vouchers",
       "prizeName": "A R5,000 fuel voucher in each weekly draw",
       "entryCostType": "unclear",
       "entryCostLabel": "Entry requirements unclear",
       "purchaseRequired": false,
       "entryMethod": "Dealer safety check",
-      "eligibility": "South African residents aged 18+ who complete a qualifying check. Employees of the promoter, dealerships, agencies and suppliers and their immediate families are excluded.",
+      "eligibility": "GWM vehicle owners aged 18 or older who live in South Africa and complete a qualifying check. The promoter may exclude employees, agents and immediate family members connected to the campaign.",
       "entrySteps": [
-        "Contact a participating authorised GWM or HAVAL dealership and book a GWM 360 Safety Check.",
-        "Complete the check by 15 January and make sure the dealer records it with your correct contact details.",
-        "The recorded check enters the draw automatically. Only one entry per vehicle counts."
+        "Book a CARE 360 safety check at a participating authorised GWM dealership.",
+        "Complete the check by 15 January 2027 and give the dealer your contact details.",
+        "Each qualifying check earns one entry automatically. GWM verifies any additional entries."
       ],
       "officialUrl": "https://www.gwm.co.za/terms-and-conditions/gwm-care-360-check-competition-2026",
       "termsUrl": "https://www.gwm.co.za/terms-and-conditions/gwm-care-360-check-competition-2026",
-      "lastChecked": "2026-12-05",
-      "isHighValue": true,
+      "lastChecked": "2026-12-10",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {

@@ -116,5 +116,61 @@
       "https://www.spar.co.za/SPARFreeShopping"
     ],
     "evidence": "The original campaign URL returned HTTP 404 and displayed the SPAR page-not-found message in the browser. No working campaign-specific replacement was verified."
+  },
+  "woolworths-mydifference-cash-boost": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://mtd.woolworths.co.za/mydifference-cash-boost-2026"
+    ],
+    "evidence": "The original Woolworths campaign URL could not be accessed. No campaign-specific official rules were located to verify the archived cash amount, entry costs or eligibility. The earlier listing described a R250,000 cash prize and smaller weekly draws. Those amounts were not independently confirmed."
+  },
+  "picknpay-voucher": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.pnp.co.za/"
+    ],
+    "evidence": "The saved source is the Pick n Pay shopping homepage, not campaign-specific terms. No official evidence for the original prize or entry requirements was located."
+  },
+  "pick-n-pay-smart-shopper-tech-treats": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.picknpay.co.za/campaigns/smartshopper-tech-treats-2026"
+    ],
+    "evidence": "The original campaign URL could not be accessed. No matching official terms were located to confirm a specific handset, prize count or purchase conditions. The original listing described ten Samsung Galaxy S25 handsets; no campaign-specific official documentation was found."
+  },
+  "nedbank-we-love-nedbank-cash": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://personal.nedbank.co.za/legal/terms-and-conditions/we-love-nedbank-t-and-c.html"
+    ],
+    "evidence": "The saved Nedbank page now describes an edition running 1–22 December 2026. It does not document the April edition. The earlier record described fifteen R1,000 prizes and a free social-media reply. The December rules cannot verify those April terms."
+  },
+  "game-store-gadget-giveaway": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.game.co.za/"
+    ],
+    "evidence": "The archive linked only to the Game homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "mtn-promo-giveaway": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.mtn.co.za/"
+    ],
+    "evidence": "The archive linked only to the MTN homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "vodacom-rewards": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.vodacom.co.za/"
+    ],
+    "evidence": "The archive linked only to the Vodacom homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "gummy-vites-back-to-school": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://gummyvites.co.za/landing/back-to-school-competition-terms-and-conditions/"
+    ],
+    "evidence": "The previously linked Gummy Vites rules concern a 2025 school-fees draw. Clicks confirms the R15,000 family travel voucher for the closed campaign but its campaign page no longer supplies full entry conditions."
   }
 }

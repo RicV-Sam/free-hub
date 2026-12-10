@@ -318,6 +318,27 @@ test("win-a-car discovery matches vehicle prizes rather than automotive entry co
   );
 });
 
+test("car hub and its aliases show vehicles to keep, including mixed prizes", () => {
+  const base = fixtures.activePublic;
+  const records = [
+    { ...base, id: "travel", category: "Holidays", prizeName: "Getaway for two", prizeContext: "Includes flights, car hire and accommodation" },
+    { ...base, id: "fuel", category: "Cars", prizeType: "voucher", prizeName: "A R5,000 fuel voucher" },
+    { ...base, id: "shoes", title: "Win shoes with CAR magazine", prizeType: "product", prizeName: "A pair of shoes" },
+    { ...base, id: "seat", title: "Win a car seat", prizeName: "An infant car seat" },
+    { ...base, id: "rental", tags: ["cars"], prizeName: "A week's use of a new SUV" },
+    { ...base, id: "discount", prizeName: "R5,000 towards a car" },
+    { ...base, id: "toy", prizeName: "A remote-control car" },
+    { ...base, id: "mixed", category: "Holidays", prizeType: "car", prizeName: "Citroën Basalt and two travel vouchers", brand: "First Car Rental" },
+    { ...base, id: "secondary", category: "Cash", tags: ["vehicle-prize"], prizeName: "A cash prize or a Suzuki Swift" },
+    { ...base, id: "closed", prizeType: "car", closingDate: "2000-01-01" },
+    { ...base, id: "held", prizeType: "vehicle", publicationStatus: "held", verificationStatus: "held" },
+  ];
+  for (const url of ["/win-a-car/", "/category/cars/", "/tag/win-a-car/"]) {
+    const matches = shared.filterCompetitionsByRoute(records, shared.getRouteContext(url));
+    assert.deepEqual(matches.map((competition) => competition.id), ["mixed", "secondary"], url);
+  }
+});
+
 test("experience discovery uses explicit prize classification", () => {
   assert.equal(shared.isExperiencePrizeCompetition({ prizeType: "experience" }), true);
   assert.equal(shared.isExperiencePrizeCompetition({ tags: ["experience-prize"] }), true);

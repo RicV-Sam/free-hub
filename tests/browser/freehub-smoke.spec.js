@@ -811,6 +811,14 @@ test("voucher hub separates direct rewards, strict voucher prizes and creator ex
   await expectCanonical(page, "/category/vouchers/");
   await expect(page.locator('body[data-voucher-hub-version="2"]')).toHaveCount(1);
   await expect(page.getByRole("heading", { level: 2, name: "Free vouchers in South Africa: what is available now?" })).toBeVisible();
+  const voucherRoutes = page.getByRole("navigation", { name: "Choose a voucher route" });
+  await expect(voucherRoutes).toHaveCount(1);
+  expect(await voucherRoutes.evaluate(nav =>
+    Boolean(nav.compareDocumentPosition(document.getElementById("competitionsGrid")) & Node.DOCUMENT_POSITION_FOLLOWING)
+  )).toBe(true);
+  for (const fragment of await voucherRoutes.getByRole("link").evaluateAll(links => links.map(link => link.hash))) {
+    await expect(page.locator(fragment)).toHaveCount(1);
+  }
   await expect(page.locator("#free-entry-vouchers")).toContainText("Current unrestricted free-entry voucher prize draws");
   await expect(page.locator('.hero-preview-panel a[href="/competition/clicks-babyclub-competition/"]')).toHaveCount(0);
 

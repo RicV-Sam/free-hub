@@ -108,12 +108,20 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
       <a class="grocery-text-link" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}>Price and shopping details <span aria-hidden="true">→</span></a></div></article>`;
   }
   function pricesSection(prices) {
+    if (!prices.length) return '<section class="grocery-section grocery-empty" id="price-checked-finds"><h2>No current price checks to show</h2><p>Check today’s shelf or online price with the retailer before you shop.</p></section>';
     return `<section class="grocery-section" id="price-checked-finds"><div class="grocery-section-heading"><div><p class="grocery-kicker">Start with the pack price</p><h2>Price-checked grocery finds</h2></div><p>Product prices only. Unit prices use net pack weight or volume. No supermarket price saving has been established.</p></div>
-      ${prices.length ? `<div class="grocery-find-grid">${prices.map(priceCard).join("")}</div>` : '<div class="grocery-empty"><h3>No current price checks to show</h3><p>Our last checks are due for review. Use the store guide to browse official shops and confirm their latest prices.</p></div>'}</section>`;
+      <div class="grocery-find-grid">${prices.map(priceCard).join("")}</div></section>`;
   }
-  function hero(page) {
+  function hero(page, prices = []) {
+    let actions = "";
+    if (page.kind === "hub") {
+      const primary = prices.length
+        ? '<a class="btn btn--primary" href="#price-checked-finds">See price-checked finds</a>'
+        : '<a class="btn btn--primary" href="#where-to-shop">Compare stores by area</a>';
+      actions = `<div class="grocery-actions">${primary}<a class="grocery-text-link" href="/discount-grocery-stores-south-africa/">Read the full store comparison →</a></div>`;
+    }
     return `<header class="grocery-hero${page.kind === "hub" ? " grocery-hero--hub" : ""}"><div><p class="grocery-kicker">FreeHub Grocery Savings</p><h1>${esc(page.heading)}</h1><p class="grocery-intro">${esc(page.intro)}</p><p class="grocery-reviewed">Sources checked ${esc(date(settings.lastReviewed))}</p>
-      ${page.kind === "hub" ? '<div class="grocery-actions"><a class="btn btn--primary" href="#price-checked-finds">See price-checked finds</a><a class="grocery-text-link" href="/discount-grocery-stores-south-africa/">Compare the stores →</a></div>' : ""}</div>${image(page.imageId, { hero: true })}</header>`;
+      ${actions}</div>${image(page.imageId, { hero: true })}</header>`;
   }
   function storeRows() {
     return `<section id="stores-compared" class="grocery-stores" aria-labelledby="stores-heading"><h2 id="stores-heading">Three retailers to compare</h2><p class="grocery-muted">Locations and policies checked on ${esc(date(settings.lastReviewed))}. These are shopping options, not a cheapest-store ranking.</p>${settings.stores.map((store, index) => `<article class="grocery-store"><div><span class="grocery-store__number">0${index + 1}</span><h3>${esc(store.name)}</h3><p class="grocery-store__area">${esc(store.area)}</p></div><div><p>${esc(store.summary)}</p><dl><div><dt>Where to shop</dt><dd>${esc(store.locations)}</dd></div><div><dt>Delivery & collection</dt><dd>${esc(store.delivery)}</dd></div><div><dt>Date information</dt><dd>${esc(store.dates)}</dd></div></dl>${sources(store.links)}${index === 0 ? '<p><a href="/best-before-south-africa-explained/">Read our Best Before explainer →</a></p>' : ""}</div></article>`).join("")}</section>`;
@@ -126,7 +134,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
   function renderPage(page, prices) {
     let body;
     if (page.kind === "hub") {
-      body = `${hero(page)}${areaComparison()}<section class="grocery-reading grocery-section" aria-labelledby="reading-heading"><div><p class="grocery-kicker">Plan before you shop</p><h2 id="reading-heading">Find a store that works for you.</h2><p>Check your area, the range and the cost of getting the groceries home.</p></div><div class="grocery-reading__links"><a href="/discount-grocery-stores-south-africa/"><span>Start here</span><h3>Discount grocery stores in South Africa</h3><p>Best Before, Foodeez and Looters: locations, shopping options and the details to check.</p><b aria-hidden="true">→</b></a><a href="/best-before-south-africa-explained/"><span>Retailer explained</span><h3>How shopping at Best Before works</h3><p>Clearance stock, delivery, date labels and what the reported basket saving tells you.</p><b aria-hidden="true">→</b></a></div></section>${pricesSection(prices)}
+      body = `${hero(page, prices)}${areaComparison()}<section class="grocery-reading grocery-section" aria-labelledby="reading-heading"><div><p class="grocery-kicker">Plan before you shop</p><h2 id="reading-heading">Find a store that works for you.</h2><p>Check your area, the range and the cost of getting the groceries home.</p></div><div class="grocery-reading__links"><a href="/discount-grocery-stores-south-africa/"><span>Start here</span><h3>Discount grocery stores in South Africa</h3><p>Best Before, Foodeez and Looters: locations, shopping options and the details to check.</p><b aria-hidden="true">→</b></a><a href="/best-before-south-africa-explained/"><span>Retailer explained</span><h3>How shopping at Best Before works</h3><p>Clearance stock, delivery, date labels and what the reported basket saving tells you.</p><b aria-hidden="true">→</b></a></div></section>${pricesSection(prices)}
       <section class="grocery-method grocery-section" aria-labelledby="method-heading"><h2 id="method-heading">A lower shelf price is the starting point.</h2><div><p><strong>Match the pack.</strong> Compare the brand, variant and size. Use a unit price when sizes differ.</p><p><strong>Check the date.</strong> A missing batch date is a question for the retailer, not evidence of fresh stock.</p><p><strong>Add the journey.</strong> Include delivery, travel and any qualifying spend in your decision.</p></div></section>`;
     } else {
       const toc = [...(page.kind === "stores" ? [{ id: "stores-compared", heading: "Compare the retailers" }] : []), ...page.sections];
