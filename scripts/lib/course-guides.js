@@ -130,7 +130,7 @@ const CS50_GUIDE = {
     { question: "Do I have to pay edX to get the CS50 Certificate?", answer: "No. CS50 offers its own free certificate. Register with edX using the free or audit route; the verified certificate is an optional paid choice." },
     { question: "Is the free CS50 certificate a Harvard degree?", answer: "No. CS50's FAQ says its free and verified certificates are not accredited academic offerings from Harvard or its affiliates." },
   ],
-  links: [{ label: "Compare free online courses", href: "/free-online-courses-south-africa/" }, { label: "Student benefits and discounts", href: "/student-freebies-discounts-south-africa/" }, { label: "FreeHub blog", href: "/blog/" }],
+  links: [{ label: "Compare free online courses", href: "/free-online-courses-south-africa/" }, { label: "Student benefits and discounts", href: "/student-freebies-discounts-south-africa/" }, { label: "More FreeHub guides", href: "/guides/" }],
 };
 
 module.exports = { COURSE_GUIDE, CS50_GUIDE };

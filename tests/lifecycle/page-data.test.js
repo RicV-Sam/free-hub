@@ -8,6 +8,27 @@ const fixtures = JSON.parse(
   fs.readFileSync(path.join(__dirname, "..", "fixtures", "competition-lifecycle.json"), "utf8")
 );
 
+test("legacy tag URLs use the canonical hub eligibility and ordering even when stored flags disagree", () => {
+  try {
+    shared.setReferenceDate("2026-12-10");
+    const base = { ...fixtures.activePublic, closingDate: "2026-12-15" };
+    const records = [
+      { ...base, id: "current", isEndingSoon: false },
+      { ...base, id: "later", isEndingSoon: true, closingDate: "2026-12-28" },
+      { ...base, id: "sms", entryFeeAmount: 3, tags: ["sms-entry"] },
+    ];
+    for (const [tag, hub] of Object.entries(shared.TAG_HUB_SLUGS)) {
+      const aliasRoute = shared.getRouteContext(`/tag/${tag}/`);
+      const hubRoute = shared.getRouteContext(`/${hub}/`);
+      assert.equal(shared.getPageCopy(aliasRoute).canonical, shared.getPageCopy(hubRoute).canonical);
+      assert.deepEqual(shared.filterCompetitionsByRoute(records, aliasRoute), shared.filterCompetitionsByRoute(records, hubRoute));
+    }
+    assert.ok(shared.getTagFilteredCompetitions(records, "ending-soon").some(row => row.id === "current"));
+    assert.ok(!shared.getTagFilteredCompetitions(records, "ending-soon").some(row => row.id === "later"));
+    assert.ok(!shared.getTagFilteredCompetitions(records, "free-entry").some(row => row.id === "sms"));
+  } finally { shared.setReferenceDate(); }
+});
+
 test("international hub requires verified South African eligibility and strictly free active entry", () => {
   const valid = { ...fixtures.activePublic, region: "International", southAfricanEligibilityVerified: true };
   const variants = [
@@ -24,6 +45,13 @@ test("international hub requires verified South African eligibility and strictly
   ];
   assert.deepEqual(shared.getHubFilteredCompetitions(variants, "international-competitions").map(x => x.id), [valid.id]);
   assert.equal(shared.HUB_SLUGS.includes("international-competitions"), true);
+});
+
+test("prize card headings keep stated quantities without inserting an article", () => {
+  const headline = (prizeName) => shared.getCardHeadline({ prizeName, prizeType: "car" });
+  assert.equal(headline("One Suzuki Swift 1.2 GL Auto"), "Win one Suzuki Swift 1.2 GL Auto");
+  assert.equal(headline("1 of 2 Suzuki Swift cars"), "Win 1 of 2 Suzuki Swift cars");
+  assert.equal(headline("Audi Q3"), "Win an Audi Q3");
 });
 
 test("international prize amounts retain their currency without converting to rand", () => {

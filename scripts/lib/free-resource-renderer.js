@@ -51,6 +51,7 @@ function createFreeResourceRenderer({ escapeHtml, escapeAttribute, formatDate, l
       : "";
     const image = resource.id && listingImages[resource.id];
     const anchor = image ? ` id="resource-${escapeAttribute(resource.id)}"` : "";
+    const voucherAttributes = pageType === "voucher_hub" ? ` data-voucher-claim data-valid-through="${escapeAttribute(resource.reviewDueAt)}"` : "";
     const imageMarkup = image
       ? `<figure class="free-resource-card__image"><img src="${escapeAttribute(image.src)}" width="${image.width}" height="${image.height}" alt="${escapeAttribute(image.alt)}" loading="lazy" decoding="async" /><figcaption>${escapeHtml(image.caption)}${image.sourcePage ? ` <a href="${escapeAttribute(image.sourcePage)}" target="_blank" rel="noopener noreferrer">Image source</a>` : ""}</figcaption></figure>`
       : "";
@@ -73,7 +74,7 @@ function createFreeResourceRenderer({ escapeHtml, escapeAttribute, formatDate, l
         : "";
 
     if (detailPath) {
-      return `<article class="free-resource-card"${anchor}>
+      return `<article class="free-resource-card"${anchor}${voucherAttributes}>
         <a class="free-resource-card__detail" href="${escapeAttribute(detailPath)}"${analyticsAttributes} aria-label="View details for ${escapeAttribute(resource.name)}">
         <div class="free-resource-card__top"><span class="free-resource-card__category">${escapeHtml(resource.categoryLabel)}</span><span class="free-resource-card__reviewed">Reviewed ${escapeHtml(formatDate(resource.lastReviewed))}</span></div>
         <h3>${escapeHtml(resource.name)}</h3>
@@ -86,7 +87,7 @@ function createFreeResourceRenderer({ escapeHtml, escapeAttribute, formatDate, l
       </article>`.replace(/>\s+</g, "><");
     }
 
-    return `<article class="free-resource-card"${anchor}>
+    return `<article class="free-resource-card"${anchor}${voucherAttributes}>
               <div class="free-resource-card__top">
                 <span class="free-resource-card__category">${escapeHtml(resource.categoryLabel)}</span>
                 <span class="free-resource-card__reviewed">Reviewed ${escapeHtml(formatDate(resource.lastReviewed))}</span>

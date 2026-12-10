@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-10",
-  "count": 118,
+  "count": 117,
   "competitions": [
     {
       "id": "y-maq-festive-frenzy-2026",
@@ -738,7 +738,7 @@
       "entryCostLabel": "Purchase required",
       "purchaseRequired": true,
       "entryMethod": "SPAR2U delivery order",
-      "eligibility": "Customers ordering delivery from participating SPAR stores in KwaZulu-Natal. SPAR KZN and participating store employees and their immediate families are excluded.",
+      "eligibility": "Customers ordering delivery from participating SPAR stores in KwaZulu-Natal. SPAR KZN and participating store employees and their immediate families are excluded. The rules do not name the participating branches. Check with the store serving your address before placing a paid order.",
       "entrySteps": [
         "Order through SPAR2U from a participating KwaZulu-Natal store between 1 and 22 December.",
         "Check your delivery bag for a promotional elf or Santa. Keep the item and your order details as proof.",
@@ -746,7 +746,7 @@
       ],
       "officialUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
       "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -1979,12 +1979,12 @@
       "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Botswana, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
       "entrySteps": [
         "Like Beares on Facebook and complete the entry form once.",
-        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "Read clause 8 before submitting. Beares says entrants agree to marketing, and the form shows a separate marketing checkbox. The published instructions do not explain whether leaving it empty changes that condition.",
         "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
       ],
       "officialUrl": "https://www.beares.co.za/facebook-competition",
       "termsUrl": "https://www.beares.co.za/beares-facebook-competition-terms-conditions-rsa-december-2026",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -2004,12 +2004,12 @@
       "eligibility": "Residents aged 18 or older with a valid ID or passport in South Africa, Botswana, Lesotho, Namibia or Eswatini. One entry per person. The rules exclude specified Lewis Stores employees, associates and their families.",
       "entrySteps": [
         "Follow Beares on Instagram and complete the entry form once.",
-        "Review the rules on marketing consent. Use contact details where the retailer can reach you, and enter only once.",
+        "Read clause 8 before submitting. Beares says entrants agree to marketing, and the form shows a separate marketing checkbox. The published instructions do not explain whether leaving it empty changes that condition.",
         "The retailer calls the selected winner and follows up by email to arrange delivery or collection."
       ],
       "officialUrl": "https://www.beares.co.za/instagram-competition",
       "termsUrl": "https://www.beares.co.za/beares-instagram-competition-terms-conditions-rsa-december-2026",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -2846,30 +2846,6 @@
       "termsUrl": "https://www.mochachos.com/terms-and-conditions/",
       "lastChecked": "2026-12-06",
       "isHighValue": true,
-      "isClosingSoon": false
-    },
-    {
-      "id": "danone-nutriday-kitchen-appliances-2027",
-      "title": "Win a Nutribullet blender or Philips air fryer with Danone NutriDay",
-      "brand": "Danone NutriDay",
-      "summary": "Buy qualifying NutriDay plain yoghurt and send your till slip on WhatsApp. Food Lover’s Market shoppers can win a blender and participating Makro shoppers can win an air fryer.",
-      "imageUrl": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/danone-nutriday-kitchen-appliances-2027.webp",
-      "closingDate": "2027-02-28",
-      "category": "Home",
-      "prizeName": "Nutribullet Original 600W blender or Philips 6.2L manual air fryer",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African citizens or legal residents aged 18 or older with valid ID. Multiple entries are allowed, with a maximum of one prize per person. The rules exclude specified related parties.",
-      "entrySteps": [
-        "Buy NutriDay Plain Full Cream or Plain Double Cream yoghurt in a 6 × 100g pack or 900g tub at a participating Makro or Food Lover’s Market.",
-        "Photograph your till slip and send it on WhatsApp to +27 87 711 2586. Complete the prompts and keep the slip as proof of purchase."
-      ],
-      "officialUrl": "https://www.makro.co.za/nutriday-competition",
-      "termsUrl": "https://www.makro.co.za/nutriday-competition",
-      "lastChecked": "2026-12-09",
-      "isHighValue": false,
       "isClosingSoon": false
     },
     {

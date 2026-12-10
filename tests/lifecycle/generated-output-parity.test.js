@@ -164,7 +164,7 @@ test("the December quality review pins both hashes for each changed existing pag
   const manifest = require("../baselines/quality-review-2026-12-10-generated-output.json");
   assert.equal(manifest.buildDate, "2026-09-08");
   for (const [file, pair] of Object.entries(manifest.files)) {
-    assert.match(file, /^(?:[a-z0-9-]+\/)*(?:index\.html|sitemap\.xml)$/);
+    assert.match(file, /^(?:404\.html|sitemap\.xml|(?:[a-z0-9-]+\/)*index\.html)$/);
     assert.match(pair.expected, /^[a-f0-9]{64}$/);
     assert.match(pair.actual, /^[a-f0-9]{64}$/);
     assert.notEqual(pair.expected, pair.actual);

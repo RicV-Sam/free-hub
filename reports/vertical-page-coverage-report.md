@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 17
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -30,7 +30,6 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
-| Win a Nutribullet blender or Philips air fryer with Danone NutriDay (danone-nutriday-kitchen-appliances-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.
@@ -64,7 +63,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 19
+- Matching active public competitions: 18
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -89,7 +88,6 @@ Recommended normalisation:
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| Win a Nutribullet blender or Philips air fryer with Danone NutriDay (danone-nutriday-kitchen-appliances-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
 Recommended normalisation:
 - Use explicit till-slip, receipt or proof-of-purchase tags instead of relying on broad purchase-required matching.

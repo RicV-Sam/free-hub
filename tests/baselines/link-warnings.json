@@ -587,6 +587,14 @@
     },
     {
       "sourceType": "free-resource",
+      "recordId": "free-resource:consumer-support:free-basic-municipal-services",
+      "field": "officialUrl",
+      "reason": "manual_check_this_operation_was_aborted",
+      "url": "https://www.gov.za/services/place-live/municipal-services",
+      "lifecycle": "active-manual-check"
+    },
+    {
+      "sourceType": "free-resource",
       "recordId": "free-resource:consumer-support:microsoft-365-business-basic-grant-for-south-african-nonprofits",
       "field": "officialUrl",
       "reason": "manual_check_http_403",

@@ -260,13 +260,25 @@ test("homepage navigation reaches canonical pillar routes", async ({ page }) => 
   await expectCanonical(page, "/free-online-courses-south-africa/");
 });
 
+test("the old blog index sends visitors to the canonical guides collection", async ({ page }) => {
+  const response = await page.request.get("/blog/");
+  const html = await response.text();
+  expect(response.ok()).toBe(true);
+  expect(html).toContain('<meta http-equiv="refresh" content="0; url=/guides/"');
+  expect(html).toContain('<meta name="robots" content="noindex, follow"');
+  expect(html).toContain('href="/guides/"');
+  await page.goto("/blog/");
+  await expect(page).toHaveURL(/\/guides\/$/);
+  await expectCanonical(page, "/guides/");
+});
+
 test("generated pages contain one first-party ad gate and no raw Adsterra tags", async ({ page }) => {
   const homepageHtml = await (await page.request.get("/")).text();
   expect(homepageHtml.split(`src="${GUEST_ADS_LOADER_SRC}"`)).toHaveLength(2);
   expect(homepageHtml).not.toContain("effectivecpmnetwork.com");
   expect(homepageHtml).not.toContain("profitableratecpmnetwork.com");
 
-  for (const route of ["/about/", "/club/dashboard/"]) {
+  for (const route of ["/about/", "/club/dashboard/", "/blog/"]) {
     const html = await (await page.request.get(route)).text();
     expect(html).not.toContain("/shared/guest-ads.js");
     expect(html).not.toContain("effectivecpmnetwork.com");
@@ -274,7 +286,6 @@ test("generated pages contain one first-party ad gate and no raw Adsterra tags",
   }
 
   for (const route of [
-    "/blog/",
     "/guides/",
     "/best-competitions-south-africa-this-month/",
     "/out/one-life-winning-wednesday-cash-2026/",
@@ -438,7 +449,7 @@ test("evergreen prize pages are indexable, useful and linked from discovery area
   const routes = [
     ["/win-a-car/", "Win a Car Competitions in South Africa"],
     ["/category/cash/", "Cash Competitions in South Africa"],
-    ["/category/vouchers/", "Free Voucher Giveaways and Competitions in South Africa"],
+    ["/category/vouchers/", "Free vouchers, codes and prize draws in South Africa"],
     ["/category/holidays/", "Holiday Competitions in South Africa"],
     ["/category/tech/", "Tech Competitions in South Africa"],
     ["/category/groceries/", "Win Groceries in South Africa"],
@@ -804,9 +815,9 @@ test("Free Samples v4 preserves its canonical and separates official sites from 
 
 test("voucher hub separates direct rewards, strict voucher prizes and creator exchanges", async ({ page }) => {
   await page.goto("/category/vouchers/");
-  await expect(page).toHaveTitle("Free Voucher Giveaways South Africa | Offers & Competitions");
+  await expect(page).toHaveTitle("Free Vouchers in South Africa | Codes, Rewards & Prize Draws");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-    "Free Voucher Giveaways and Competitions in South Africa"
+    "Free vouchers, codes and prize draws in South Africa"
   );
   await expectCanonical(page, "/category/vouchers/");
   await expect(page.locator('body[data-voucher-hub-version="2"]')).toHaveCount(1);
@@ -846,6 +857,57 @@ test("voucher hub separates direct rewards, strict voucher prizes and creator ex
   await expect(page.locator('#account-linked-vouchers .voucher-free-pick')).toHaveCount(Math.min(6,account.length));
   await expect(page.locator('#creator-voucher-exchanges article.opportunity-card')).toHaveCount(0);
   await expect(page.locator('#competitionsGrid article.competition-card')).toHaveCount(eligible.length);
+});
+
+test("voucher finder distinguishes claimable codes from draws, including without JavaScript", async ({ page, request }) => {
+  const path = "/category/vouchers/";
+  const html = await (await request.get(path)).text();
+  const coupons = activeOffers.filter(offer => offer.type === "coupon");
+  expect(html.match(/<article class="voucher-code"/g) || []).toHaveLength(coupons.length);
+  for (const coupon of coupons) {
+    expect(html).toContain(offerData.getOfferPath(coupon));
+    expect(html).toContain(coupon.couponCode);
+  }
+  expect(html).toContain('id="voucher-draw-results"');
+  expect(html).toContain('id="voucher-finder-controls" hidden');
+  await page.goto(path);
+  const retailer = page.getByLabel("Find a retailer or promoter");
+  const mode = page.locator("#voucher-intent");
+  const results = page.locator("#voucher-matches");
+  const draws = page.locator("#voucher-draw-results");
+  await expect(retailer).toBeVisible();
+  await mode.selectOption("claim");
+  await expect(draws).toBeHidden();
+  await expect(page.locator("#voucher-claim-results")).toBeVisible();
+  if (activeCoupon) {
+    await retailer.fill(activeCoupon.brand);
+    const card = page.locator(".voucher-code").filter({ hasText: activeCoupon.title });
+    await expect(card).toBeVisible();
+    await expect(card).toContainText(activeCoupon.couponCode);
+    await expect(card).toHaveAttribute("data-valid-through", [activeCoupon.expiresAt, activeCoupon.reviewDueAt].filter(Boolean).sort()[0]);
+  }
+  await retailer.fill("Unknown-retailer-12345");
+  await expect(results).toContainText("No matches");
+  await expect(page.locator("#voucher-no-code")).toBeVisible();
+  await mode.selectOption("draw");
+  await page.evaluate(() => document.dispatchEvent(new CustomEvent("freehub:competition-cards-rendered")));
+  await expect(page.locator("#voucher-claim-results")).toBeHidden();
+  await expect(draws.locator(".competition-card:visible")).toHaveCount(0);
+  await expect(results).toContainText("No matches");
+  await page.getByRole("button", { name: "Clear filters" }).click();
+  await expect(retailer).toHaveValue("");
+  await expect(mode).toHaveValue("all");
+  await expect(draws).toBeVisible();
+  await expect(results).toContainText("draw");
+  if (coupons.length) {
+    await page.locator(".voucher-code").evaluateAll(cards => {
+      for (const card of cards) card.dataset.validThrough = "2000-01-01";
+      window.dispatchEvent(new Event("pageshow"));
+    });
+    await expect(page.locator(".voucher-code")).toHaveCount(0);
+    await expect(page.locator("#voucher-no-code")).toBeVisible();
+    await expect(page.locator('.voucher-route-grid a[href="#voucher-codes"]')).toBeHidden();
+  }
 });
 
 test("voucher reward links emit source-safe discovery analytics", async ({ page }) => {

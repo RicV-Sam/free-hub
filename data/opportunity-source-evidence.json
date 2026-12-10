@@ -1988,5 +1988,25 @@
     "verifiedAt": "2026-12-01",
     "expiresAt": "2026-12-08",
     "evidenceSummary": "The official form offers free samples for homeowners and professionals. The recipient pays courier charges quoted by location."
+  },
+  {
+    "recordId": "tilt-architectural-screen-samples",
+    "field": "sourceUrl",
+    "hostname": "www.tiltscreens.co.za",
+    "url": "https://www.tiltscreens.co.za/free-samples",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-10",
+    "expiresAt": "2026-12-17",
+    "evidenceSummary": "TILT limits physical samples to architects, interior designers, developers and contractors working on a project. Delivery is at cost. Homeowners can view colours online or visit the showroom."
+  },
+  {
+    "recordId": "tilt-architectural-screen-samples",
+    "field": "termsUrl",
+    "hostname": "www.tiltscreens.co.za",
+    "url": "https://www.tiltscreens.co.za/free-samples",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-10",
+    "expiresAt": "2026-12-17",
+    "evidenceSummary": "TILT limits physical samples to architects, interior designers, developers and contractors working on a project. Delivery is at cost. Homeowners can view colours online or visit the showroom."
   }
 ]

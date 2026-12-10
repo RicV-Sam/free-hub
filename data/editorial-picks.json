@@ -1,56 +1,56 @@
 [
   {
     "surface": "home",
-    "kind": "offer",
-    "recordId": "mtn-app-first-login-1gb-2026",
-    "reason": "First login to the new MTN app can earn eligible customers 1 GB in My Gifts.",
-    "caution": "Claim within 24 hours of the notification. The data lasts 24 hours after redemption.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-29"
+    "kind": "competition",
+    "recordId": "kaya-959-festive-reading-treat-2026",
+    "reason": "One entry covers four books for different readers, including a picture book and two thrillers. The form asks who you would give a book to and why.",
+    "caution": "Have your phone number, email and location ready. The form lets you decline future marketing.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-17"
+  },
+  {
+    "surface": "home",
+    "kind": "resource",
+    "recordId": "sa-youth-work-learning-support",
+    "reason": "Young jobseekers can browse work and learning opportunities on SA Youth without using mobile data.",
+    "caution": "Registration asks for identity or work-permit details and a postal code. Following a link to another site may use data.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-13"
   },
   {
     "surface": "home",
     "kind": "competition",
-    "recordId": "websites4u-starter-website-november-2026",
-    "reason": "An owner or representative of a South African business can enter for a starter website and initial .co.za domain registration.",
-    "caution": "Free entry. The prize includes one month of hosting. Check the ongoing cost before accepting.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-29"
-  },
-  {
-    "surface": "home",
-    "kind": "offer",
-    "recordId": "astron-energy-xtra-savings-fuel-rewards",
-    "reason": "Earn Xcash at participating Astron forecourts by identifying your Xtra Savings membership before paying for qualifying fuel.",
-    "caution": "The purchase earns shopping rewards. The monthly caps and fuel-spend tiers apply.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-29"
+    "recordId": "spar2u-kzn-find-the-elf-2026",
+    "reason": "Worth checking if you already order groceries for delivery in KwaZulu-Natal. Keep any promotional elf or Santa you find in the bag as proof.",
+    "caution": "A paid order from a participating store is required. The rules do not list the branches, so check yours before ordering.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-17"
   },
   {
     "surface": "monthly",
     "kind": "competition",
-    "recordId": "buco-festive-hilux-2026",
-    "reason": "A qualifying in-store BUCO purchase can enter the Toyota Hilux draw.",
-    "caution": "Spend at least R1,000 in one transaction and complete the in-store QR and WhatsApp entry. A valid driving licence is required.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-29"
+    "recordId": "kaya-959-festive-reading-treat-2026",
+    "reason": "For readers who prefer a form to a social-media entry. Say who you would give a book to and why for a chance to win the four-book collection.",
+    "caution": "Enter by 20 December. The form asks for contact details and location, and lets you choose whether Kaya can send marketing.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-17"
   },
   {
     "surface": "monthly",
     "kind": "competition",
-    "recordId": "dhlamini-junction-turns-two-2026",
-    "reason": "Dhlamini Junction shoppers in Soweto can enter for weekly shopping vouchers and two Black Friday trolley dashes.",
-    "caution": "Spend R200 across two participating stores. The trolley dash has a separate entry box and the winner must be present for the draw.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-28"
+    "recordId": "spar2u-kzn-find-the-elf-2026",
+    "reason": "For shoppers already ordering a grocery delivery in KwaZulu-Natal. An elf in the bag wins a R500 voucher and a Santa wins R2,000.",
+    "caution": "Confirm that your store participates first. Keep the promotional item and order details until SPAR has checked the claim.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-17"
   },
   {
     "surface": "monthly",
     "kind": "competition",
-    "recordId": "websites4u-starter-website-november-2026",
-    "reason": "South African business owners can enter for up to eight pages of website design and a month of hosting.",
-    "caution": "Free entry closes at 23:59 SAST on 30 November. Judges assess the written motivation.",
-    "reviewedAt": "2026-11-22",
-    "reviewDueAt": "2026-11-29"
+    "recordId": "beares-washington-dining-suite-december-2026",
+    "reason": "Facebook users can enter once on the Beares website for a dining suite. The rules explain how Beares will contact the selected winner.",
+    "caution": "Read the marketing clause first. The written rules treat entry as consent, while the form shows a separate checkbox.",
+    "reviewedAt": "2026-12-10",
+    "reviewDueAt": "2026-12-17"
   }
 ]

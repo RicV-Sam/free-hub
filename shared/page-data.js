@@ -103,13 +103,13 @@
     vouchers: {
       category: "Vouchers",
       navigationLabel: "Win Vouchers",
-      title: "Free Voucher Giveaways South Africa | Offers & Competitions",
+      title: "Free Vouchers in South Africa | Codes, Rewards & Prize Draws",
       description:
-        "Find current free vouchers, rewards and voucher competitions in South Africa. Compare eligibility, costs, expiry dates and official source links.",
-      heading: "Free Voucher Giveaways and Competitions in South Africa",
-      dateModified: "2026-07-31",
+        "Find voucher codes, check which rewards you can claim and compare voucher prize draws in South Africa. Search by retailer and see what each offer requires.",
+      heading: "Free vouchers, codes and prize draws in South Africa",
+      dateModified: "2026-12-10",
       intro:
-        "Looking for free vouchers in South Africa? Start with current rewards and public-service voucher routes, then compare free-entry voucher competitions and other shopping, grocery, fuel, airtime, data and retail voucher prizes. Each route shows what you must do before you open the official source.",
+        "Search by retailer or promoter to find discount codes, check reward conditions or enter a draw for a shopping, fuel or airtime voucher.",
       support:
         "Use the quick answer to separate direct rewards, public-service vouchers, creator exchanges and prize draws. The full voucher competitions hub also includes purchase-required, app-based, account-linked, rewards-card, till-slip, WhatsApp, online and in-store promotions, each with a visible cost label and official source.",
     },
@@ -149,6 +149,13 @@
       "Freehub lists South African giveaways, competitions, voucher prizes and cash draws from published sources so you can compare entry costs, closing dates and official promoter links.",
     canonical: `${CANONICAL_ORIGIN}/`,
   };
+  const TAG_HUB_SLUGS = Object.freeze({
+    "ending-soon": "competitions-ending-soon",
+    "free-entry": "free-competitions",
+    "paid-entry": "paid-entry-competitions",
+    "purchase-required": "purchase-required-competitions",
+    "win-a-car": "win-a-car",
+  });
   const TAG_COPY = {
     "free-entry": {
       title: "Free Entry Competitions South Africa",
@@ -164,9 +171,9 @@
       title: "Competitions Ending Soon South Africa",
       description:
         "Browse competitions ending soon in South Africa and enter before the closing dates pass.",
-      heading: "Competitions Ending Soon You Should Enter Today",
+      heading: "Competitions closing in the next seven days",
       intro:
-        "Do not miss out on free-entry competitions in South Africa that are closing soon. These no-cost giveaways are nearing their deadlines, so this page helps you act quickly before the best opportunities disappear.",
+        "Compare entries by their South African closing date. Check the cost and the exact cut-off on each listing before you enter.",
       support:
         "South African competition listings move fast, especially when popular brands or bigger prizes are involved. This page brings together competitions with near-term closing dates so you can prioritise urgent entries first.",
     },
@@ -1167,7 +1174,11 @@
       return prizeName;
     }
 
-    if (/^(?:1|one|\d+)\s+of\b/i.test(prizeName)) {
+    if (/^(?:one|two|three|four|five|six|seven|eight|nine|ten)\s/i.test(prizeName)) {
+      return `Win ${prizeName[0].toLowerCase()}${prizeName.slice(1)}`;
+    }
+
+    if (/^\d+\s+(?:of|x)\b/i.test(prizeName) || /^the\s/i.test(prizeName)) {
       return `Win ${prizeName}`;
     }
 
@@ -1578,26 +1589,15 @@
   }
 
   function getTagFilteredCompetitions(competitions, tag) {
+    if (Object.hasOwn(TAG_HUB_SLUGS, tag)) {
+      return getHubFilteredCompetitions(competitions, TAG_HUB_SLUGS[tag]);
+    }
     return getPublishedActiveCompetitions(competitions).filter((competition) => {
-      if (tag === "ending-soon" && typeof competition.isEndingSoon === "boolean") {
-        return competition.isEndingSoon;
-      }
-
       if (tag === "high-value" && typeof competition.isHighValue === "boolean") {
         return competition.isHighValue;
       }
 
       switch (tag) {
-        case "win-a-car":
-          return isVehicleRelatedCompetition(competition);
-        case "free-entry":
-          return getEntryCostLabel(competition) === "Free entry";
-        case "purchase-required":
-          return competition.purchaseRequired === true;
-        case "paid-entry":
-          return getEntryCostLabel(competition) === "Paid entry";
-        case "ending-soon":
-          return isClosingWithinDays(competition.closingDate, ENDING_SOON_TAG_DAYS);
         case "high-value":
           return isHighValueCompetition(competition);
         default:
@@ -1707,7 +1707,7 @@
         description: copy.description,
         heading: copy.heading,
         intro: copy.intro,
-        canonical: `${CANONICAL_ORIGIN}${({ "win-a-car": "/win-a-car/", "free-entry": "/free-competitions/", "purchase-required": "/purchase-required-competitions/", "paid-entry": "/paid-entry-competitions/" })[routeContext.slug] || `/tag/${routeContext.slug}/`}`,
+        canonical: `${CANONICAL_ORIGIN}/${TAG_HUB_SLUGS[routeContext.slug] || `tag/${routeContext.slug}`}/`,
       };
     }
 
@@ -2182,6 +2182,7 @@
     CATEGORY_COPY,
     DEFAULT_COPY,
     TAG_COPY,
+    TAG_HUB_SLUGS,
     HUB_COPY,
     BRAND_INDEX_COPY,
     APPROVED_BRAND_PAGES,

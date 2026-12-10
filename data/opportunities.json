@@ -2719,8 +2719,8 @@
     "provider": "TILT Architectural Screens",
     "sourceUrl": "https://www.tiltscreens.co.za/free-samples",
     "termsUrl": "https://www.tiltscreens.co.za/free-samples",
-    "publicationStatus": "published",
-    "verificationStatus": "verified",
+    "publicationStatus": "withdrawn",
+    "verificationStatus": "withdrawn",
     "country": "ZA",
     "regions": [
       "South Africa"
@@ -2728,7 +2728,7 @@
     "lastVerifiedAt": "2026-12-01",
     "reviewDueAt": "2026-12-08",
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-10",
     "availabilityKind": "ongoing",
     "costClassification": "delivery_fee",
     "requirements": [
@@ -2757,6 +2757,8 @@
       "householdLimit": null,
       "selectionStatus": "provider_confirmation",
       "expectedFulfilmentWindow": "Confirm the dispatch and delivery estimate with TILT."
-    }
+    },
+    "withdrawnAt": "2026-12-10",
+    "withdrawalReason": "On 10 December 2026 TILT offered physical samples to professionals working on a project. It directs homeowners to online colours or its showroom. FreeHub withdrew the household sample listing."
   }
 ]

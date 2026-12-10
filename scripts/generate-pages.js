@@ -226,8 +226,8 @@ const FREE_STUFF_CHILD_LINKS = Object.freeze([
   { label: "Credit Reports", contentType: "credit_reports", href: "/free-credit-report-south-africa/" },
 ]);
 const TAG_LINKS = [
-  { label: "Free Entry", href: "/tag/free-entry/" },
-  { label: "Ending Soon", href: "/tag/ending-soon/" },
+  { label: "Free Entry", href: "/free-competitions/" },
+  { label: "Ending Soon", href: "/competitions-ending-soon/" },
   { label: "High Value", href: "/tag/high-value/" },
 ];
 const HUB_LINKS = [
@@ -239,12 +239,6 @@ const HUB_LINKS = [
   { label: "Ending soon", href: "/competitions-ending-soon/" },
   { label: "Purchase required", href: "/purchase-required-competitions/" },
 ];
-const DUPLICATE_TAG_CANONICAL_PATHS = {
-  "win-a-car": "/win-a-car/",
-  "free-entry": "/free-competitions/",
-  "purchase-required": "/purchase-required-competitions/",
-  "paid-entry": "/paid-entry-competitions/",
-};
 const MIN_INDEXABLE_COLLECTION_COMPETITIONS = 2;
 const EVERGREEN_HUB_SLUGS = new Set(["win-a-car", "paid-entry-competitions"]);
 const MIN_INDEXABLE_VERTICAL_COMPETITIONS = 3;
@@ -259,22 +253,13 @@ const VERTICAL_PAGE_SLUGS = [
   "supermarket-competitions-south-africa",
 ];
 const VERTICAL_PAGE_SLUG_SET = new Set(VERTICAL_PAGE_SLUGS);
-const CONTENT_INDEX_PAGES = [
-  {
-    slug: "guides",
-    title: "Freehub Guides",
-    description: "Practical South African guides to student benefits, free resources and entering competitions safely.",
-    heading: "FreeHub guides for South Africa",
-    intro: "Find useful student benefits and compare competition entry costs, deadlines and safety checks, with links to official sources.",
-  },
-  {
-    slug: "blog",
-    title: "Freehub Blog",
-    description: "FreeHub learning explainers, free resource guides and practical competition roundups for South Africa.",
-    heading: "FreeHub blog and practical explainers",
-    intro: "Read course and certificate explainers, free resource guides and competition roundups backed by official-source checks.",
-  },
-];
+const GUIDE_INDEX = {
+  slug: "guides",
+  title: "South African Savings, Free Learning & Competition Guides | FreeHub",
+  description: "Compare grocery stores and fuel rewards, check which course certificates are free, and understand competition entry costs in South Africa.",
+  heading: "FreeHub guides for South Africa",
+  intro: "Plan a grocery shop, compare fuel rewards or choose a free course. For competitions, check the entry cost, the deadline and what the promoter asks you to share.",
+};
 const MONTHLY_GUIDE_SLUG = "best-competitions-south-africa-this-month";
 const EDITORIAL_BANNER_GUIDES = new Set([
   "free-stuff-south-africa", "birthday-freebies", "free-online-courses-south-africa",
@@ -3265,18 +3250,16 @@ function getGeneratedRouteContexts(competitions, generatedBrandPages = []) {
     noindex: slug === "cars",
   }));
   const activeTagRouteContexts = shared.TAG_SLUGS
-    .filter((slug) => shared.getTagFilteredCompetitions(competitions, slug).length > 0)
+    .filter((slug) => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(competitions, slug).length > 0)
     .map((slug) => {
       const path = `/tag/${slug}/`;
       const competitionCount = shared.getTagFilteredCompetitions(competitions, slug).length;
-      const canonicalPath = DUPLICATE_TAG_CANONICAL_PATHS[slug] || path;
 
       return {
         type: "tag",
         slug,
         path,
-        noindex: canonicalPath !== path || competitionCount < MIN_INDEXABLE_COLLECTION_COMPETITIONS,
-        canonicalOverride: `${shared.CANONICAL_ORIGIN}${canonicalPath}`,
+        noindex: Boolean(shared.TAG_HUB_SLUGS[slug]) || competitionCount < MIN_INDEXABLE_COLLECTION_COMPETITIONS,
       };
     });
   const hubRouteContexts = shared.HUB_SLUGS.map((slug) => ({
@@ -4822,6 +4805,7 @@ function getCurrentVoucherOpportunities() {
 }
 
 function renderVoucherSections(competitions, voucherResources, voucherOpportunities) {
+  const coupons = publicOffers.filter((offer) => offer.type === "coupon");
   const lower = (value) => String(value || "").toLowerCase();
   const haystack = (competition) =>
     [
@@ -4886,6 +4870,7 @@ function renderVoucherSections(competitions, voucherResources, voucherOpportunit
     },
   ];
   const routeLinks = [
+    ...(coupons.length ? [{ href: "#voucher-codes", count: coupons.length, label: "Voucher codes", text: "Check the qualifying purchase and redemption instructions." }] : []),
     ...(voucherResources.length > 0
       ? [{ href: "#current-voucher-offers", count: voucherResources.length, label: "Current rewards", text: "Official reward and public-service voucher routes." }]
       : []),
@@ -4902,7 +4887,13 @@ function renderVoucherSections(competitions, voucherResources, voucherOpportunit
   const quickAnswer = `<section class="seo-copy-block seo-copy-block--category voucher-answer" aria-labelledby="voucher-finder-heading">
           <h2 class="seo-copy-block__title" id="voucher-finder-heading">Free vouchers in South Africa: what is available now?</h2>
           <div class="seo-copy-block__content voucher-answer__quick">
-              <p>There is no universal FreeHub voucher code. ${voucherResources.length ? "Check the current rewards to see whether you qualify for a voucher." : "We currently have no verified vouchers you can claim directly."} ${competitions.length ? "The competitions below give you a chance to win." : "There are no current voucher draws."}</p>
+              <p>A voucher code gives a discount on a qualifying purchase. A voucher prize draw gives you a chance to win. Check whether a spin or entry needs a purchase, an app or a loyalty account.</p>
+              <div class="voucher-finder-controls" id="voucher-finder-controls" hidden>
+                <label>Find a retailer or promoter<input type="search" id="voucher-retailer" placeholder="Search by name, e.g. SPAR" autocomplete="off"></label>
+                <label>Show<select id="voucher-intent"><option value="all">Codes, rewards and draws</option><option value="claim">Codes and rewards to claim</option><option value="draw">Competitions to enter</option></select></label>
+                <button type="button" class="btn btn--secondary" id="voucher-reset" hidden>Clear filters</button>
+                <p id="voucher-matches" role="status"></p>
+              </div>
               <nav class="voucher-route-grid" aria-label="Choose a voucher route">
                 ${routeLinks
                   .map(
@@ -4914,12 +4905,23 @@ function renderVoucherSections(competitions, voucherResources, voucherOpportunit
                   )
                   .join("\n                ")}
               </nav>
-          </div>
-        </section>`;
-
-  const details = `<section class="seo-copy-block seo-copy-block--category" aria-labelledby="voucher-shortlists-heading">
-          <h2 class="seo-copy-block__title" id="voucher-shortlists-heading">Voucher shortlists and entry requirements</h2>
-          <div class="seo-copy-block__content hub-editorial">
+              <section id="voucher-claim-results" aria-label="Codes and rewards to claim">
+                <section id="voucher-codes" aria-labelledby="voucher-codes-heading">
+                  <h3 id="voucher-codes-heading">Current voucher codes</h3>
+                  <div class="voucher-code-list">
+                    ${coupons.map(offer => {
+                      const validThrough = [offer.reviewDueAt, offer.expiresAt].filter(Boolean).sort()[0];
+                      return `<article class="voucher-code" data-voucher-claim data-valid-through="${escapeAttribute(validThrough)}">
+                        <h4><a href="${escapeAttribute(offerData.getOfferPath(offer))}" data-discovery-action="card" data-entity-kind="offer" data-content-type="coupon" data-content-id="${escapeAttribute(offer.id)}" data-page-type="voucher_hub" data-destination-path="${escapeAttribute(offerData.getOfferPath(offer))}">${escapeHtml(offer.title)}</a></h4>
+                        <p>Code <strong>${escapeHtml(offer.couponCode)}</strong> &middot; ${escapeHtml(offer.brand)}</p>
+                        <p>${escapeHtml(offer.terms)}</p>
+                        <small>Checked ${escapeHtml(shared.formatDate(offer.lastChecked))}${offer.expiresAt ? ` &middot; Ends ${escapeHtml(shared.formatDate(offer.expiresAt))}` : ""}${offer.sponsored ? " &middot; Sponsored" : ""}${offer.affiliate ? " &middot; Affiliate offer" : ""}</small>
+                      </article>`;
+                    }).join("\n")}
+                  </div>
+                  <p id="voucher-no-code"${coupons.length ? " hidden" : ""}>No checked voucher code is available here for this selection.</p>
+                  ${OFFERS_ENABLED ? '<p><a href="/coupons/">Browse coupon codes</a> &middot; <a href="/deals/">See offers that need no code</a></p>' : ""}
+                </section>
             ${voucherResources.length > 0
               ? `<div class="anchor-target" id="current-voucher-offers">
             ${freeResourceRenderer.renderFreeResourceSection({
@@ -4931,6 +4933,13 @@ function renderVoucherSections(competitions, voucherResources, voucherOpportunit
             })}
             </div>`
               : ""}
+              </section>
+          </div>
+        </section>`;
+
+  const details = `<section class="seo-copy-block seo-copy-block--category" data-voucher-shortlists aria-labelledby="voucher-shortlists-heading">
+          <h2 class="seo-copy-block__title" id="voucher-shortlists-heading">Voucher shortlists and entry requirements</h2>
+          <div class="seo-copy-block__content hub-editorial">
             <section class="hub-editorial__section voucher-free-picks" id="free-entry-vouchers">
               <div class="voucher-free-picks__header">
                 <div>
@@ -5733,7 +5742,7 @@ function renderPage(routeContext, competitions) {
     competitions = competitions.filter(shared.isVoucherPrizeCompetition);
   }
   const pageCopy = getRoutePageCopy(routeContext);
-  const canonicalUrl = routeContext.canonicalOverride || pageCopy.canonical;
+  const canonicalUrl = pageCopy.canonical;
   const robotsDirective = routeContext.noindex === true
     ? "noindex, follow"
     : "index, follow, max-image-preview:large";
@@ -5861,7 +5870,7 @@ function renderPage(routeContext, competitions) {
     ${breadcrumbScript}
     ${collectionFaqScript}${voucherStructuredDataScripts ? `\n    ${voucherStructuredDataScripts}` : ""}
     ${itemListScript}
-    <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref(RELATIVE_ASSET_PATH))}" />
+    <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref(RELATIVE_ASSET_PATH))}" />${isVoucherHub ? '\n    <link rel="stylesheet" href="/shared/voucher-finder.css" />' : ""}
     ${routeContext.noindex === true || (routeContext.type === "hub" && routeContext.slug === "paid-entry-competitions") ? "" : GUEST_ADS_SCRIPT}
     ${renderGoogleTagManagerHead(`{ page_type: '${routeContext.type}'${routeContext.type === "hub" ? `, hub_slug: '${routeContext.slug}'` : ""}${routeContext.type === "brand" ? `, brand_slug: '${routeContext.slug}'` : ""} }`)}
     ${renderMetaPixelHead()}
@@ -5882,8 +5891,8 @@ function renderPage(routeContext, competitions) {
 
         ${renderDurableInventoryNotice(routeContext, competitions)}${voucherSections ? `\n        ${voucherSections.quickAnswer}` : ""}
         ${isPrimaryCompetitionHub ? `<aside class="collection-review-link" aria-label="Unverified competition discovery"><a class="btn btn--secondary" href="${unverifiedCompetitionData.PUBLIC_PATH}">View all unverified competitions</a> <span>Unconfirmed leads, separate from verified listings.</span></aside>` : ""}
-        <section class="controls" aria-label="Competition filters">
-          <label class="search-field" for="searchInput">
+        ${isVoucherHub ? '<div id="voucher-draw-results"><h2>Voucher competitions to enter</h2>' : ""}<section class="controls" aria-label="Competition filters">
+          ${isVoucherHub ? "" : `<label class="search-field" for="searchInput">
             <span class="search-field__label">Search competitions</span>
             <input
               id="searchInput"
@@ -5892,7 +5901,7 @@ function renderPage(routeContext, competitions) {
               placeholder="Search by title or category"
               autocomplete="off"
             />
-          </label>
+          </label>`}
 
           <div class="filters">
             <p class="filters__label">Categories</p>
@@ -5914,7 +5923,7 @@ function renderPage(routeContext, competitions) {
           </div>
 
           ${renderCollectionEmptyState(routeContext, competitions)}
-        </section>${promotions.render(routeContext.path, { noindex: routeContext.noindex === true })}
+        </section>${isVoucherHub ? "</div>" : ""}${promotions.render(routeContext.path, { noindex: routeContext.noindex === true })}
         ${isPrimaryCompetitionHub ? renderUnderReviewCallout() : ""}
         ${!hasPromotionLayout && ["competitions", "free-competitions", "win-airtime-competitions-south-africa"].includes(routeContext.slug) ? renderAirtimeDashPromotion({ compact: true, placement: routeContext.slug }) : ""}
 ${confirmedResultsMarkup ? `\n        ${confirmedResultsMarkup}\n` : ""}
@@ -5982,7 +5991,7 @@ ${confirmedResultsMarkup ? `\n        ${confirmedResultsMarkup}\n` : ""}
 
     <script src="${RELATIVE_ASSET_PATH}shared/page-data.js" defer></script>${routeContext.type === "category" && routeContext.slug === "vouchers" ? `\n    <script src="${RELATIVE_ASSET_PATH}shared/discovery-analytics.js" defer></script>` : ""}
     <script src="${RELATIVE_ASSET_PATH}shared/responsive-images.js?v=${UI_ASSET_VERSION}" defer></script>
-    ${routeContext.type === "vertical" ? `<script>window.FreeHubVerticalCollection = ${escapeScript(JSON.stringify({ slug: routeContext.slug, heading: pageCopy.heading, recordIds: competitions.map(item => item.id) }))};</script>` : ""}
+    ${routeContext.type === "vertical" ? `<script>window.FreeHubVerticalCollection = ${escapeScript(JSON.stringify({ slug: routeContext.slug, heading: pageCopy.heading, recordIds: competitions.map(item => item.id) }))};</script>` : ""}${isVoucherHub ? `\n    <script src="${RELATIVE_ASSET_PATH}shared/voucher-finder.js" defer></script>` : ""}
     <script src="${RELATIVE_ASSET_PATH}app.js" defer></script>
     <script type="module" src="${RELATIVE_ASSET_PATH}shared/auth-ui.js?v=20260917-account-save-v2"></script>
   </body>
@@ -7514,7 +7523,7 @@ function renderHomepage(competitions) {
         logo: `${shared.CANONICAL_ORIGIN}/assets/responsive/fh-logo-640.webp`,
       sameAs: [FACEBOOK_PAGE_URL],
     }))}</script>
-    <script id="structured-data-itemlist" type="application/ld+json">${escapeScript(JSON.stringify(structuredData))}</script>
+    ${topPicks.length ? `<script id="structured-data-itemlist" type="application/ld+json">${escapeScript(JSON.stringify(structuredData))}</script>` : ""}
     <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref("/"))}" />
     ${GUEST_ADS_SCRIPT}
     ${renderGoogleTagManagerHead("{ page_type: 'home' }")}
@@ -8443,8 +8452,15 @@ function renderLegacyAccountBenefitsRedirect() {
 
 
 function writeCompetitionRedirect(alias, targetSlug, collection = "competition") {
-  const target = `/competition/${targetSlug}/`;
-  const directory = path.join(ROOT_DIR, collection, alias);
+  writeContentRedirect(path.join(collection, alias), `/competition/${targetSlug}/`, {
+    heading: "Competition listing moved",
+    linkLabel: "Continue to the competition details",
+    placement: "competition-redirect",
+  });
+}
+
+function writeContentRedirect(relativeDirectory, target, { heading, linkLabel, placement }) {
+  const directory = path.join(ROOT_DIR, relativeDirectory);
   fs.mkdirSync(directory, { recursive: true });
   writeGeneratedFile(path.join(directory, "index.html"), `<!DOCTYPE html>
 <html lang="en-ZA">
@@ -8452,15 +8468,15 @@ function writeCompetitionRedirect(alias, targetSlug, collection = "competition")
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, follow" />
-    <title>Competition listing moved | FreeHub</title>
+    <title>${escapeHtml(heading)} | FreeHub</title>
     <link rel="canonical" href="${escapeAttribute(shared.CANONICAL_ORIGIN + target)}" />
     <meta http-equiv="refresh" content="0; url=${escapeAttribute(target)}" />
     <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref("/"))}" />
   </head>
   <body>
     ${renderTopNavigation({ active: "competitions" })}
-    <main><h1>Competition listing moved</h1><p><a href="${escapeAttribute(target)}">Continue to the competition details</a>.</p></main>
-    ${renderWhatsAppChannelCta(null, { compact: true, placement: "competition-redirect" })}
+    <main><h1>${escapeHtml(heading)}</h1><p><a href="${escapeAttribute(target)}">${escapeHtml(linkLabel)}</a>.</p></main>
+    ${renderWhatsAppChannelCta(null, { compact: true, placement })}
     ${renderSiteFooter()}
     <script type="module" src="/shared/auth-ui.js?v=20260917-account-save-v2"></script>
   </body>
@@ -8469,6 +8485,11 @@ function writeCompetitionRedirect(alias, targetSlug, collection = "competition")
 }
 
 function writeLegacyRedirectPages() {
+  writeContentRedirect("blog", "/guides/", {
+    heading: "FreeHub guides have moved",
+    linkLabel: "Browse the South African savings and competition guides",
+    placement: "guides-redirect",
+  });
   const outputDirectory = path.join(ROOT_DIR, "freehub-account-benefits");
   fs.mkdirSync(outputDirectory, { recursive: true });
   writeGeneratedFile(path.join(outputDirectory, "index.html"), renderLegacyAccountBenefitsRedirect());
@@ -9170,11 +9191,9 @@ function renderStudentNotice(offer) {
 }
 
 function writeContentPages(activeCompetitions) {
-  CONTENT_INDEX_PAGES.forEach((page) => {
-    const outputDirectory = path.join(ROOT_DIR, page.slug);
-    fs.mkdirSync(outputDirectory, { recursive: true });
-    writeGeneratedFile(path.join(outputDirectory, "index.html"), renderContentIndexPage(page));
-  });
+  const guideDirectory = path.join(ROOT_DIR, GUIDE_INDEX.slug);
+  fs.mkdirSync(guideDirectory, { recursive: true });
+  writeGeneratedFile(path.join(guideDirectory, "index.html"), renderContentIndexPage(GUIDE_INDEX));
 
   const monthlyGuideDirectory = path.join(ROOT_DIR, MONTHLY_GUIDE_SLUG);
   fs.mkdirSync(monthlyGuideDirectory, { recursive: true });
@@ -9210,14 +9229,14 @@ function getGuideCards() {
       text: "A current, inventory-backed roundup of active listings worth opening first.",
     },
     {
-      title: "Win a car competitions in South Africa 2026",
+      title: "Win a car competitions in South Africa",
       href: "/win-a-car/",
-      text: "Vehicle prizes and car-focused promotions with official-source links.",
+      text: "Compare cars offered as prizes, the cost to enter and any licence or collection requirements.",
     },
     {
       title: "Free entry competitions South Africa",
       href: "/free-competitions/",
-      text: "No-purchase competitions where Freehub data does not show a required product purchase or paid ticket.",
+      text: "Browse competitions with a confirmed free entry route. Check the app, account or ordinary data requirements for each draw.",
     },
     {
       title: "How to enter competitions safely",
@@ -9268,7 +9287,7 @@ function renderContentIndexPage(page) {
     ${renderGoogleTagManagerNoScript()}
     ${renderMetaPixelNoScript()}
     <div class="site-shell">
-      ${renderTopNavigation({ active: page.slug === "guides" ? "competitions" : "home" })}
+      ${renderTopNavigation({ active: "competitions" })}
       ${renderModernHero({
         className: "hero--standard hero--no-preview",
         eyebrow: "Freehub guides",
@@ -9314,16 +9333,19 @@ function renderGuideCollectionCard(guide) {
 
 function renderMonthlyGuidePage(activeCompetitions) {
   const canonicalUrl = `${shared.CANONICAL_ORIGIN}/${MONTHLY_GUIDE_SLUG}/`;
-  const featuredCompetitions = getMonthlyGuideCompetitions(activeCompetitions);
+  const picks = getReviewedPicks("monthly", activeCompetitions);
+  const featuredCompetitions = getMonthlyGuideCompetitions(activeCompetitions, picks);
+  const lastPickReview = picks.map(pick => pick.reviewedAt).sort().at(-1);
+  const title = "South African Competitions This Month";
+  const description = "Compare competition prizes, closing dates and entry costs in South Africa. See which draws fit your shopping plans, location and account preferences.";
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
-    headline: "Competitions to Consider in South Africa This Month",
-    description: "A current Freehub roundup of active South African competitions with costs, entry methods and closing dates.",
-    datePublished: BUILD_DATE_ISO,
-    dateModified: BUILD_DATE_ISO,
-    author: { "@type": "Organization", name: "Freehub" },
-    publisher: { "@type": "Organization", name: "Freehub" },
+    headline: title,
+    description,
+    ...(lastPickReview ? { dateModified: lastPickReview } : {}),
+    author: { "@type": "Organization", name: "FreeHub", url: `${shared.CANONICAL_ORIGIN}/about/` },
+    publisher: { "@type": "Organization", name: "FreeHub" },
     mainEntityOfPage: canonicalUrl,
   };
 
@@ -9332,8 +9354,8 @@ function renderMonthlyGuidePage(activeCompetitions) {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Competitions to Consider in South Africa This Month | Freehub</title>
-    <meta name="description" content="Compare current South African competitions worth checking this month, with prize, cost, entry method and closing-date details from Freehub." />
+    <title>${escapeHtml(title)} | FreeHub</title>
+    <meta name="description" content="${escapeAttribute(description)}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${escapeAttribute(canonicalUrl)}" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -9353,16 +9375,18 @@ function renderMonthlyGuidePage(activeCompetitions) {
         className: "hero--standard hero--compact",
         eyebrow: "Monthly guide",
         mascotPose: "read",
-        heading: "Competitions to consider this month",
-        intro: "A current roundup of active Freehub listings with visible costs, closing dates and official-source paths.",
-        updatedMarkup: renderUpdatedNotice(),
+        heading: "South African competitions this month",
+        intro: "Check which draws fit your budget, where you live and how you want to enter. Compare closing dates and entry requirements below.",
+        updatedMarkup: lastPickReview
+          ? `<p class="hero__updated"><span>Picks reviewed by <a href="/about/">FreeHub</a> on ${escapeHtml(shared.formatDate(lastPickReview))}. Catalogue compiled ${escapeHtml(shared.formatDate(BUILD_DATE_ISO))}.</span></p>`
+          : renderUpdatedNotice(),
         actions: [],
         trustItems: [],
 
       })}
 
       <main id="main-content" class="main-content">
-        ${renderMonthlyDecisionGuide(featuredCompetitions)}
+        ${renderReviewedPicks(picks, "monthly")}
         ${renderMonthlyGuideTable(featuredCompetitions)}
         ${renderEditorialBanner(MONTHLY_GUIDE_SLUG)}
 
@@ -9391,8 +9415,8 @@ function renderMonthlyGuidePage(activeCompetitions) {
 `;
 }
 
-function getMonthlyGuideCompetitions(activeCompetitions) {
-  const reviewed = getReviewedPicks("monthly", activeCompetitions).map(pick => pick.record);
+function getMonthlyGuideCompetitions(activeCompetitions, picks) {
+  const reviewed = picks.map(pick => pick.record);
   const reviewedIds = new Set(reviewed.map(item => item.id));
   const catalogue = activeCompetitions
     .filter(hasHomepageReadyData)
@@ -9401,10 +9425,6 @@ function getMonthlyGuideCompetitions(activeCompetitions) {
     .sort(compareHomepageCandidateScore)
     .slice(0, 12 - reviewed.length);
   return [...reviewed, ...catalogue];
-}
-
-function renderMonthlyDecisionGuide(competitions) {
-  return renderReviewedPicks(getReviewedPicks("monthly", competitions), "monthly");
 }
 
 function renderMonthlyGuideTable(competitions) {
@@ -10871,7 +10891,7 @@ function getTrustPageUsefulLinks(page) {
     { label: "Browse competitions", href: "/" },
     { label: "Competitions ending soon", href: "/competitions-ending-soon/" },
     { label: "Car competitions", href: "/win-a-car/" },
-    { label: "Free entry listings", href: "/tag/free-entry/" },
+    { label: "Free entry listings", href: "/free-competitions/" },
     { label: "Report a competition", href: "/report-a-competition/" },
   ];
 }
@@ -10943,8 +10963,8 @@ function renderNotFoundPage() {
             <a class="internal-links__link" href="/win-a-car/">Car competitions</a>
             <a class="internal-links__link" href="/category/cash/">Cash competitions</a>
             <a class="internal-links__link" href="/category/vouchers/">Voucher competitions</a>
-            <a class="internal-links__link" href="/tag/free-entry/">Free entry listings</a>
-            <a class="internal-links__link" href="/tag/ending-soon/">Ending soon listings</a>
+            <a class="internal-links__link" href="/free-competitions/">Free entry listings</a>
+            <a class="internal-links__link" href="/competitions-ending-soon/">Ending soon listings</a>
           </div>
         </section>
 
@@ -11012,64 +11032,6 @@ function getEndingSoonCompetitions(competitions, n) {
     .slice(0, n);
 }
 
-function buildHowToEnterSteps(competition) {
-  const type = (competition.entryType || "").toLowerCase();
-  const brand = competition.brand || "the brand";
-  const date = shared.formatDate(competition.closingDate);
-  const tags = Array.isArray(competition.tags) ? competition.tags : [];
-  const purchaseRequired = competition.purchaseRequired === true || tags.includes("purchase-required");
-
-  if (type.includes("app")) {
-    return [
-      `Download or open the ${brand} app on your smartphone.`,
-      "Log in or create your account if you don't have one.",
-      `Navigate to the competition or promotions section and find this offer.`,
-      purchaseRequired
-        ? "Make the qualifying purchase or complete the required action to unlock your entry."
-        : "Tap the entry tile and follow the in-app prompts to submit your entry.",
-      "Confirm your entry has been submitted successfully.",
-      `Competition closes ${date}. Winners will be notified via the app or email.`,
-    ];
-  }
-
-  if (type.includes("sms")) {
-    return [
-      purchaseRequired
-        ? `Purchase the qualifying product(s) from a participating ${brand} store.`
-        : "Obtain your entry reference as per the competition terms.",
-      "Keep your till slip or entry reference number safe.",
-      "Compose an SMS with the required keyword and/or reference number as instructed.",
-      "Send your SMS to the competition shortcode displayed in-store or on promotional material.",
-      "Standard SMS rates apply. You will receive a confirmation SMS if your entry is valid.",
-      `Entries close ${date}.`,
-    ];
-  }
-
-  if (type.includes("in-store")) {
-    return [
-      `Visit a participating ${brand} store near you.`,
-      purchaseRequired
-        ? "Make the qualifying purchase as specified in the competition terms."
-        : "Pick up an entry form at the customer service desk or till point.",
-      "Complete the entry form with your details and, if required, attach your till slip.",
-      "Drop your entry into the competition box in-store or hand it to a cashier.",
-      "Keep a copy of your till slip as proof of your entry.",
-      `Competition closes ${date}.`,
-    ];
-  }
-
-  // Default: Online
-  return [
-    `Visit the official ${brand} competition page using the link below.`,
-    "Complete the online entry form with your personal details.",
-    purchaseRequired
-      ? "Ensure you have made the qualifying purchase and have your proof of purchase ready."
-      : "No purchase is necessary to enter — simply fill in and submit the form.",
-    "Submit your entry before the closing date.",
-    "Check your email for an entry confirmation.",
-    `Competition closes ${date}.`,
-  ];
-}
 
 function renderCompetitionDetailHero({ competition, heroTitle, heroSubline, formattedDate, expired, promotionEndedEarly }) {
   return `<header class="hero hero--competition-modern hero--compact"><h1 id="pageTitle">${escapeHtml(heroTitle)}</h1><p class="hero__text">${escapeHtml(heroSubline)}</p><p class="hero__closing">${promotionEndedEarly ? "Official terms date:" : expired ? "Closed" : "Closes"} ${escapeHtml(formattedDate)}</p>${renderUpdatedNotice()}</header>`;
@@ -11169,19 +11131,16 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
     formattedDate,
     officialSource,
     officialSourceUrl,
-    closingSoon,
     expired,
     termsUrl
   );
   const breadcrumbMarkup = renderCompetitionBreadcrumb(competition, categorySlug, categoryPath);
   const trustStripMarkup = renderCompetitionTrustStrip(competition, officialSource, lastChecked, expired);
-  const beforeYouEnterMarkup = expired ? "" : renderBeforeYouEnterBlock(competition);
   const brandPrizeContextMarkup = expired ? "" : renderBrandPrizeContextSection(competition);
-  const entryCostEligibilityMarkup = expired ? "" : renderEntryCostEligibilityNotes(competition);
   const officialEntryAccountsMarkup = expired ? "" : renderOfficialEntryAccounts(competition);
   const sourceBlockMarkup = renderCompetitionSourceBlock(officialSource, officialSourceUrl, termsUrl, lastChecked, expired, sourceReview);
   const resultConfirmationMarkup = renderCompetitionResultConfirmation(competition);
-  const faqItems = buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired, promotionEndedEarly);
+  const faqItems = buildCompetitionFaqItems(competition, officialSource, expired, promotionEndedEarly);
   const faqMarkup = renderCompetitionFaq(faqItems);
   const authPanelMarkup = expired ? "" : renderCompetitionAuthPanel(competition, slug, canonicalUrl);
 
@@ -11299,6 +11258,7 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
             <a class="btn btn--primary" href="/">See live competitions</a>
             <a class="btn btn--whatsapp" href="${escapeAttribute(WHATSAPP_CHANNEL_URL)}" target="_blank" rel="noopener noreferrer" data-whatsapp-placement="closed-competition">Follow on WhatsApp</a>
           </div>
+          <p class="state-card__text">Turn on the channel bell to receive alerts about new competitions.</p>
           ${promotionEndedEarly ? `<p class="state-card__text">The closing hour is ambiguous. FreeHub recommended entering by ${shared.formatDate(shared.getEffectiveCompetitionEndDate(competition))} and retains the official ${formattedDate} date as a reference. Check the promoter for confirmation.</p>` : confirmedResult ? '<p class="state-card__text">The promoter has published an official winner announcement, which Freehub has checked and summarised below.</p>' : ""}
         </section>` : ""}
 
@@ -11315,13 +11275,12 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
             ${entryStepsMarkup}
             ${expired ? "" : detailFactsMarkup}
             ${officialEntryAccountsMarkup}
-            ${beforeYouEnterMarkup}
-            ${authPanelMarkup}
-            ${!expired || competition.archiveSeoDescription ? `<div class="competition-detail__summary">
+            ${expired && competition.archiveSeoDescription && description !== competition.archiveQuickAnswer ? `<div class="competition-detail__summary">
               <p>${escapeHtml(description)}</p>
             </div>` : ""}
             ${brandPrizeContextMarkup}
             ${editorialSections.renderListingDetails(listingEditorialDetails[competition.id])}
+            ${authPanelMarkup}
             ${tagsMarkup}
             ${trustStripMarkup}
             ${sourceBlockMarkup}
@@ -11480,69 +11439,6 @@ function hasPaidEntrySignal(competition) {
   );
 }
 
-function renderBeforeYouEnterBlock(competition) {
-  const costLabel = shared.getEntryCostLabel(competition);
-  const entryCostType = String(competition.entryCostType || "").toLowerCase();
-  const entryChannel = String(competition.entryChannel || competition.entryType || "").toLowerCase();
-  const helpLinks = [
-    { label: "How to enter safely", href: "/how-to-enter-competitions-safely/" },
-    { label: "Spot scam competitions", href: "/how-to-spot-a-scam-competition/" },
-  ];
-  const items = [
-    "Read the official promoter terms before entering.",
-    "Make sure the page you enter on belongs to the official promoter.",
-    "Confirm the closing date on the official terms or promoter page.",
-    "Freehub lists this competition but does not run it or collect your entry.",
-  ];
-
-  if (hasPurchaseRequiredSignal(competition)) {
-    items.push("Keep your receipt or proof of purchase.");
-    helpLinks.push({ label: "Purchase required guide", href: "/purchase-required-competitions-explained/" });
-    if (competition.requiredProduct) {
-      items.push("Check the qualifying products and participating stores.");
-    }
-    if (competition.minimumSpend || competition.minimumSpendAmount) {
-      items.push("Confirm the minimum spend before buying.");
-    }
-  }
-
-  if (hasPaidEntrySignal(competition) || costLabel === "Paid entry") {
-    if (shared.isVerifiedPaidEntryCompetition(competition)) {
-      items.push("This listing passed Freehub's additional paid-entry evidence review.");
-    }
-    items.push("Check the ticket price and official payment flow.");
-    items.push("Only buy through the official promoter or ticketing page.");
-    if (competition.paidEntryRegulatoryReference) {
-      items.push(`Check the promoter's stated regulatory reference: ${competition.paidEntryRegulatoryReference}.`);
-    }
-    helpLinks.push({ label: "Paid entry guide", href: "/paid-entry-competitions-explained/" });
-  }
-
-  if (/sms|ussd|whatsapp/.test(entryChannel)) {
-    items.push("Use only the official number or code shown by the promoter.");
-    items.push("Standard network or data rates may apply.");
-  }
-
-  if (competition.category === "Cars" || competition.driverLicenceRequired) {
-    items.push("Check whether a valid driver's licence or nominated driver is required.");
-  }
-
-  return `<section class="detail-checklist" aria-label="Before you enter">
-              <p class="detail-section-title">Before you enter</p>
-              <p>Check the promoter's official terms, closing date and entry requirements before entering. Freehub summarises competitions to help users compare them, but the promoter's official page is the source of truth.</p>
-              <ul>
-                ${items.slice(0, 8).map((item) => `<li>${escapeHtml(item)}</li>`).join("\n                ")}
-              </ul>
-              <div class="internal-links__list">
-                ${helpLinks
-                  .map(
-                    (link) =>
-                      `<a class="internal-links__link" href="${escapeAttribute(link.href)}">${escapeHtml(link.label)}</a>`
-                  )
-                  .join("\n                ")}
-              </div>
-            </section>`;
-}
 
 function buildCompetitionSeoTitle(competition, expired) {
   if (expired && shared.hasVerifiedCompetitionResult(competition)) {
@@ -11592,7 +11488,7 @@ function buildCompetitionSeoDescription(competition, expired, fallbackDescriptio
 }
 
 function renderCompetitionQuickAnswer(competition, expired = false) {
-  const quickAnswer = expired ? competition.archiveQuickAnswer : competition.quickAnswer;
+  const quickAnswer = expired ? competition.archiveQuickAnswer : competition.quickAnswer || competition.summary;
 
   if (!quickAnswer) {
     return "";
@@ -11627,27 +11523,14 @@ function buildCompetitionImageAltText(competition, expired = false) {
   return parts.join(" - ");
 }
 
-function renderEntryCostEligibilityNotes(competition) {
-  const notes = [
-    competition.entryCostSummary ? { label: "Entry cost note", value: competition.entryCostSummary } : null,
-    competition.eligibilitySummary ? { label: "Eligibility note", value: competition.eligibilitySummary } : null,
-  ].filter(Boolean);
-
-  if (notes.length === 0) {
-    return "";
-  }
-
-  return `<section class="detail-context detail-context--notes" aria-labelledby="entry-notes-heading">
-              <h2 class="detail-section-title" id="entry-notes-heading">Entry cost and eligibility notes</h2>
-              ${notes.map((note) => `<p><strong>${escapeHtml(note.label)}:</strong> ${escapeHtml(note.value)}</p>`).join("\n              ")}
-            </section>`;
-}
 
 function renderBrandPrizeContextSection(competition) {
-  const paragraphs = [competition.brandContext, competition.prizeContext].filter(Boolean);
-  if (!paragraphs.length) return "";
+  const alreadyShown = new Set([competition.quickAnswer || competition.summary, competition.prizeName]);
+  const paragraphs = [...new Set([competition.brandContext, competition.prizeContext])].filter(text => text && !alreadyShown.has(text));
+  if (!paragraphs.length && !competition.requiredAccount) return "";
   return `<section class="detail-context" aria-label="Brand and competition context">
-    <h2 class="detail-section-title">About this competition</h2>
+    <h2 class="detail-section-title">Prize and entry conditions</h2>
+    ${competition.requiredAccount ? `<p><strong>Account or membership</strong> ${escapeHtml(competition.requiredAccount)}</p>` : ""}
     ${paragraphs.map((text) => `<p>${escapeHtml(text)}</p>`).join("\n")}
   </section>`;
 }
@@ -11698,9 +11581,8 @@ function renderCompetitionResultConfirmation(competition) {
             </section>`;
 }
 
-function buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired = false, promotionEndedEarly = false) {
+function buildCompetitionFaqItems(competition, officialSource, expired = false, promotionEndedEarly = false) {
   const items = [];
-  const costLabel = shared.getEntryCostLabel(competition);
   const automaticEntry = isAutomaticEntryCompetition(competition);
 
   if (promotionEndedEarly) return [
@@ -11739,17 +11621,11 @@ function buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired
     ];
   }
 
-  if (competition.entryCostType || typeof competition.purchaseRequired === "boolean" || competition.entryFeeLabel) {
-    items.push({
-      question: "Is this competition free to enter?",
-      answer: buildFreeEntryAnswer(competition, costLabel),
-    });
-  }
-
-  if (typeof competition.purchaseRequired === "boolean" || competition.requiredProduct || competition.minimumSpend) {
+  const purchaseAnswer = buildPurchaseRequirementAnswer(competition);
+  if (purchaseAnswer) {
     items.push({
       question: "Do I need to buy something to enter?",
-      answer: buildPurchaseRequirementAnswer(competition),
+      answer: purchaseAnswer,
     });
   }
 
@@ -11757,11 +11633,6 @@ function buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired
     items.push({
       question: "Is there a separate competition entry form?",
       answer: `No. Eligible participants are entered automatically after completing the qualifying action in the official terms. Use ${officialSource} to check the membership, benefit and competition conditions.`,
-    });
-  } else if (officialSource) {
-    items.push({
-      question: "Where do I enter?",
-      answer: `Use the official entry link on this page to enter on ${officialSource}.`,
     });
   }
 
@@ -11772,71 +11643,22 @@ function buildCompetitionFaqItems(competition, officialSource, ctaLabel, expired
     });
   }
 
-  items.push({
-    question: "Is this competition run by Freehub?",
-    answer: "No. Freehub lists the competition and links to the official promoter. Freehub does not run the competition or collect your entry.",
-  });
-
-  return items.slice(0, 5);
-}
-
-function buildFreeEntryAnswer(competition, costLabel) {
-  if (competition.entryCostSummary) return competition.entryCostSummary;
-
-  if (competition.purchaseRequired === true) {
-    return "No. This listing requires a qualifying purchase before entry. There may be no separate entry fee, but it is not a free-entry competition.";
-  }
-
-  if (costLabel === "Paid entry") {
-    return `No. This listing uses paid entry${competition.entryFeeLabel ? ` (${competition.entryFeeLabel})` : ""}.`;
-  }
-
-  if (costLabel === "SMS/data rates may apply") {
-    return "There may be no purchase requirement shown, but SMS, USSD or data rates may apply. Check the promoter's terms before entering.";
-  }
-
-  if (costLabel === "App required") {
-    return "Entry appears to require the official app. Check the app and promoter terms for any costs or account requirements.";
-  }
-
-  if (costLabel === "Account required") {
-    return "No unrestricted free entry. An eligible account, client relationship or qualifying account action is required; check the official terms for the exact conditions.";
-  }
-
-  if (costLabel === "Membership required") {
-    return "No unrestricted free entry. Eligible membership and the promoter's membership conditions are required.";
-  }
-
-  if (costLabel === "Free entry") {
-    return "This listing is marked as free entry based on the available Freehub data. Always confirm the latest terms on the official promoter page.";
-  }
-
-  return "The entry cost is unclear from the available data. Check the official promoter page before entering.";
+  return items;
 }
 
 function buildPurchaseRequirementAnswer(competition) {
-  if (competition.entryCostSummary) return competition.entryCostSummary;
-
   if (competition.purchaseRequired === true) {
-    const parts = ["Yes. This competition requires a qualifying purchase"];
-    if (competition.requiredProduct) {
-      parts.push(` involving ${competition.requiredProduct}`);
-    }
-    if (competition.minimumSpend) {
-      parts.push(` with ${competition.minimumSpend}`);
-    }
-    return `${parts.join("")}. Keep your proof of purchase for verification.`;
+    return "Yes. A qualifying purchase is required for this entry route.";
   }
 
-  if (competition.entryCostType === "account-required") {
-    return "This is not presented as a standard retail-purchase competition, but an eligible account, client relationship or qualifying account action is required. Check the official terms for any related transaction or service conditions.";
+  if (competition.purchaseRequired !== false) return "";
+
+  // Some records distinguish buying a product from paying for a ticket or using a paid service.
+  if (["free-entry", "app-required", "sms-rate"].includes(competition.entryCostType) && !hasPurchaseRequiredSignal(competition)) {
+    return "No. You can enter through the route described above without buying a product.";
   }
 
-  if (competition.entryCostType === "membership-required") {
-    return "Eligible membership is required. Check the official terms to confirm whether using the qualifying member benefit also involves a booking, transaction or purchase.";
-  }
-
-  return "The available Freehub data does not show a purchase requirement for this listing. Check the official promoter page before entering.";
+  return "";
 }
 
 function buildDriverLicenceAnswer(competition) {
@@ -12274,7 +12096,11 @@ function getRelatedCompetitions(competition, allCompetitions) {
   return scored.slice(0, 5).map((item) => item.competition);
 }
 
-function renderCompetitionDetailFacts(competition, formattedDate, officialSource, officialSourceUrl, closingSoon, expired, termsUrl) {
+function renderCompetitionDetailFacts(competition, formattedDate, officialSource, officialSourceUrl, expired, termsUrl) {
+  const decisionCost = competition.entryCostSummary || competition.entryFeeLabel;
+  const decisionEligibility = competition.eligibilitySummary || competition.eligibility;
+  const feeAlreadyShown = competition.entryFeeLabel === (expired ? competition.entryCostSummary : decisionCost);
+  const fullEligibility = expired ? competition.eligibility || competition.eligibilitySummary : competition.eligibility;
   const facts = [
     { label: "Prize", value: competition.prizeName || (expired ? competition.prize : shared.getPrizeCue(competition)) },
     { label: "Prize value", value: formatPrizeValue(competition) },
@@ -12284,15 +12110,15 @@ function renderCompetitionDetailFacts(competition, formattedDate, officialSource
     { label: "Category", value: competition.category },
     {
       label: "Closing date",
-      value: `${formattedDate}${expired && competition.closingTimeLabel ? ` · ${competition.closingTimeLabel}` : ""}${closingSoon && !expired ? " · ending soon" : ""}`,
-      urgent: closingSoon && !expired,
+      value: expired ? `${formattedDate}${competition.closingTimeLabel ? ` · ${competition.closingTimeLabel}` : ""}` : "",
     },
-    { label: "Entry cost", value: (expired && competition.entryCostSummary) || shared.getEntryCostLabel(competition) },
-    { label: "Entry fee", value: competition.entryFeeLabel },
+    { label: "Entry cost", value: expired ? competition.entryCostSummary || shared.getEntryCostLabel(competition) : "" },
+    { label: "Entry fee", value: feeAlreadyShown ? "" : competition.entryFeeLabel },
+    { label: "Paid-entry regulatory reference", value: shared.isVerifiedPaidEntryCompetition(competition) ? competition.paidEntryRegulatoryReference : "" },
     {
       label: "Purchase required",
       value:
-        typeof competition.purchaseRequired === "boolean"
+        expired && typeof competition.purchaseRequired === "boolean"
           ? competition.purchaseRequired
             ? "Yes"
             : ["account-required", "membership-required"].includes(competition.entryCostType)
@@ -12303,7 +12129,7 @@ function renderCompetitionDetailFacts(competition, formattedDate, officialSource
     { label: "Minimum spend", value: competition.minimumSpend },
     { label: "Product required", value: competition.requiredProduct },
     { label: "Entry channel", value: competition.entryChannel },
-    { label: "Eligibility", value: competition.eligibility || (expired && competition.eligibilitySummary) || "" },
+    { label: "Eligibility", value: !expired && fullEligibility === decisionEligibility ? "" : fullEligibility },
     { label: "Driver's licence requirement", value: formatDriverLicenceRequirement(competition.driverLicenceRequired) },
     { label: "Region", value: competition.region },
     {
@@ -12343,10 +12169,6 @@ function getDetailFactClassName(fact) {
 
   if (normalizedLabel) {
     classes.push(`competition-detail__fact--${normalizedLabel}`);
-  }
-
-  if (fact.urgent) {
-    classes.push("competition-detail__info--urgent");
   }
 
   return classes.join(" ");
@@ -12591,54 +12413,7 @@ function buildHowToEnterSteps(competition) {
     return renderHowToEnterList([competition.entrySteps.trim()]);
   }
 
-  const type = (competition.entryType || "").toLowerCase();
-  let steps;
-
-  if (type.includes("sms")) {
-    steps = [
-      "Buy a qualifying product from the participating retailer.",
-      "SMS the required keyword and your details to the competition number.",
-      "Keep your receipt as proof of purchase.",
-      "Winners are drawn at random and contacted directly.",
-    ];
-  } else if (type.includes("app")) {
-    steps = [
-      `Download or open the ${competition.brand || "brand"} app.`,
-      "Navigate to the competition or promotions section.",
-      "Follow the in-app entry instructions.",
-      "Submit your entry before the closing date.",
-    ];
-  } else if (type.includes("in-store") || type.includes("purchase")) {
-    steps = [
-      `Purchase a qualifying product at a participating ${competition.brand || "brand"} store.`,
-      "Collect your receipt or any on-pack promotional material.",
-      "Follow the in-store or on-pack entry instructions.",
-      "Submit your entry before the closing date.",
-    ];
-  } else if (type.includes("survey") || type.includes("form")) {
-    steps = [
-      "Visit the official competition page using the link below.",
-      "Complete the entry form with your details.",
-      "Submit the form before the closing date.",
-      "Check your email — winners are notified directly.",
-    ];
-  } else if (type.includes("social")) {
-    steps = [
-      "Follow the brand on their official social media account.",
-      "Like or share the competition post as instructed.",
-      "Tag any required friends in the comments.",
-      "Winners are selected and announced on the brand's social page.",
-    ];
-  } else {
-    steps = [
-      "Visit the official competition page using the link below.",
-      "Read the entry requirements and terms carefully.",
-      "Complete and submit your entry.",
-      "Winners are notified by the promoter — check back for results.",
-    ];
-  }
-
-  return renderHowToEnterList(steps);
+  return "";
 }
 
 function renderHowToEnterList(steps, historical = false, promotionEndedEarly = false) {
@@ -12806,7 +12581,7 @@ function getOpportunityLastmod(opportunity) {
 }
 
 function getContentSitemapEntries() {
-  return [...CONTENT_INDEX_PAGES, { slug: MONTHLY_GUIDE_SLUG }, { slug: SLANG_SLUG }];
+  return [GUIDE_INDEX, { slug: MONTHLY_GUIDE_SLUG }, { slug: SLANG_SLUG }];
 }
 
 function renderSitemapUrl({ loc, lastmod, images = [], video = null }) {
@@ -12839,6 +12614,7 @@ function getRouteLastmod(routeContext, competitions) {
     routeContext.type === "category" && routeContext.slug === "vouchers"
       ? [
           ...getCurrentVoucherResources().flatMap((resource) => [resource.dateModified, resource.lastReviewed]),
+          ...publicOffers.filter((offer) => offer.type === "coupon").map((offer) => offer.updatedAt || offer.lastChecked),
           ...getCurrentVoucherOpportunities().flatMap((opportunity) => [
             opportunity.lastVerifiedAt,
             opportunity.updatedAt,
@@ -13928,7 +13704,7 @@ function writeGroceryPreview() {
   };
   grocery.getGroceryPages({ preview: true }).forEach(page => write(page.slug, renderer.renderPage(page, prices)));
   prices.forEach(price => write(`deal/${price.offer.slug}`, renderer.renderOffer(price)));
-  for (const route of ["offers", "guides", "blog"]) {
+  for (const route of ["offers", "guides"]) {
     const file = path.join(ROOT_DIR, route, "index.html");
     if (!fs.existsSync(file)) continue;
     const html = fs.readFileSync(file, "utf8")
@@ -13940,4 +13716,4 @@ function writeGroceryPreview() {
 }
 
 if (require.main === module) main();
-module.exports = { writeGroceryPreview };
+module.exports = { renderCompetitionPage, writeGroceryPreview };
