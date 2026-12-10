@@ -160,6 +160,23 @@ test("discovery review requires the exact path and expected-to-actual hash pair"
   );
 });
 
+test("the December quality review pins both hashes for each changed existing page", (context) => {
+  const manifest = require("../baselines/quality-review-2026-12-10-generated-output.json");
+  assert.equal(manifest.buildDate, "2026-09-08");
+  for (const [file, pair] of Object.entries(manifest.files)) {
+    assert.match(file, /^(?:404\.html|sitemap\.xml|(?:[a-z0-9-]+\/)*index\.html)$/);
+    assert.match(pair.expected, /^[a-f0-9]{64}$/);
+    assert.match(pair.actual, /^[a-f0-9]{64}$/);
+    assert.notEqual(pair.expected, pair.actual);
+  }
+  const path = "competition/woolworths-mydifference-cash-boost/index.html";
+  const pair = manifest.files[path];
+  assert.ok(isExactReviewedDifference(manifest, path, { hash: pair.expected }, { hash: pair.actual }));
+  const tampered = createPair("<main>previous archive</main>", "<main>unreviewed archive change</main>", path);
+  context.after(() => fs.rmSync(tampered.root, { recursive: true, force: true }));
+  assert.notEqual(compare(tampered, ["--allow-december-2026-quality-review"]).status, 0);
+});
+
 test("Adsterra and evergreen output review is an exact, fixed-date hash manifest", () => {
   const manifest = JSON.parse(fs.readFileSync(ADSTERRA_EVERGREEN_MANIFEST, "utf8"));
   const entries = Object.entries(manifest.files);

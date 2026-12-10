@@ -250,6 +250,10 @@ async function checkResource(resource) {
       return { ok: true };
     }
 
+    if (fallback.status === 404 || fallback.status === 410) {
+      return { ok: false, name: resource.name, url, reason: `HTTP ${fallback.status}` };
+    }
+
     if (resource.manualOk) {
       return { ok: true, manualOk: true, name: resource.name, category: resource.category, url, reason: `manual-ok after HTTP ${fallback.status}` };
     }

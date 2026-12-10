@@ -524,12 +524,12 @@ MANIFEST.pages.forEach((expectedPage) => {
     { competition: COMPETITIONS, resource: readJson(path.join(ROOT_DIR, "data", "free-resources.json")), offer: ACTIVE_OFFERS },
     "home", LIFECYCLE_REFERENCE_DATE_ISO
   ).filter(pick => pick.kind === "competition").length === 0;
-  const expectedSchemaTypes = emptyReviewedHome ? expectedPage.schemaTypes.filter(type => type !== "ListItem") : expectedPage.schemaTypes;
+  const expectedSchemaTypes = emptyReviewedHome ? expectedPage.schemaTypes.filter(type => type !== "ListItem" && type !== "ItemList") : expectedPage.schemaTypes;
   if (emptyReviewedHome) {
     const itemList = page.jsonLd.find(item => item["@type"] === "ItemList");
-    check(itemList?.itemListElement?.length === 0, {
-      file: expectedPage.file, route, rule: "empty reviewed homepage has an empty ItemList",
-      expected: 0, actual: itemList?.itemListElement?.length,
+    check(!itemList, {
+      file: expectedPage.file, route, rule: "homepage omits the featured ItemList when no reviewed draw is visible",
+      expected: "absent", actual: itemList?.itemListElement,
     });
   }
   check(expectedSchemaTypes.every((type) => page.schemaTypes.includes(type)), {

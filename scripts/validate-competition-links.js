@@ -488,7 +488,8 @@ async function validateCompetitionLinks(competition) {
 
     const result = await fetchUrlField(competition, field, lifecycle);
     const removed = staticResults.some(check => check.reason === "archive-page-ok" && check.unlinkedReviewedUrls?.includes(field.url));
-    if (removed && isConfirmedArchiveRemoval(result)) {
+    const reviewedRedirect = archiveSourceReviews[competition.id]?.confirmedGoneRedirects?.[field.url];
+    if (removed && isConfirmedArchiveRemoval(result, reviewedRedirect)) {
       linkResults.push({ ...result, level: "removed", reason: "reviewed-unlinked-archive-source-gone" });
     } else {
       linkResults.push(result);
@@ -760,18 +761,18 @@ function validateActiveOutPage(competition) {
     : [makeStaticResult(competition, "active", "out", `/out/${slug}/`, "ok", "out-page-ok")];
 }
 
-// Keep probing the original URL. Only a direct, permanent-gone response can
-// confirm a reviewed removal. Throttling, access denial and redirects still alert.
-function isConfirmedArchiveRemoval(result) {
+// Probe the original URL on every run. A changed redirect needs a fresh review.
+function isConfirmedArchiveRemoval(result, reviewedRedirect) {
   return result.lifecycle === "expired-archive" && result.level === "warning" &&
-    [404, 410].includes(result.httpStatus) && result.finalUrl === result.url;
+    [404, 410].includes(result.httpStatus) &&
+    (result.finalUrl === result.url || Boolean(reviewedRedirect && result.finalUrl === reviewedRedirect));
 }
 
 function validateArchiveSourceDisclosure(html, review) {
   if (!isValidIsoDate(review.reviewedAt) || !review.evidence?.trim()) {
     return "archive-source-removal-missing-review";
   }
-  const disclosure = `FreeHub could not verify a working link to the original campaign rules on ${shared.formatDate(review.reviewedAt)}.`;
+  const disclosure = `FreeHub could not verify a working link to the ${review.unavailableSourceLabel || "original campaign rules"} on ${shared.formatDate(review.reviewedAt)}.`;
   if (!html.includes(disclosure)) return "archive-source-removal-missing-disclosure";
   const anchors = parseHtml(html).anchors;
   const destination = href => {
@@ -784,7 +785,8 @@ function validateArchiveSourceDisclosure(html, review) {
     }
   };
   const liveLinks = new Set(anchors.map(destination));
-  if (review.unavailableUrls.some(url => liveLinks.has(destination(url)))) return "archive-still-links-to-reviewed-unavailable-source";
+  const unavailable = [...review.unavailableUrls, ...Object.values(review.confirmedGoneRedirects || {})];
+  if (unavailable.some(url => liveLinks.has(destination(url)))) return "archive-still-links-to-reviewed-unavailable-source";
   return "";
 }
 

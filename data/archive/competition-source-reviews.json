@@ -21,7 +21,10 @@
       "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
       "https://lewisstores.co.za/Images/ls_social.pdf"
     ],
-    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF redirects to generic store terms."
+    "confirmedGoneRedirects": {
+      "https://lewisstores.co.za/Images/ls_social.pdf": "https://www.lewisstores.co.za/Images/ls_social.pdf"
+    },
+    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF originally redirected to generic store terms. On 10 December 2026 the hosted GET followed the redirect to the www version of the PDF URL and received HTTP 404."
   },
   "lewis-lg-cj44-hifi-2026": {
     "reviewedAt": "2026-11-14",
@@ -29,7 +32,10 @@
       "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
       "https://lewisstores.co.za/Images/ls_social.pdf"
     ],
-    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF redirects to generic store terms."
+    "confirmedGoneRedirects": {
+      "https://lewisstores.co.za/Images/ls_social.pdf": "https://www.lewisstores.co.za/Images/ls_social.pdf"
+    },
+    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF originally redirected to generic store terms. On 10 December 2026 the hosted GET followed the redirect to the www version of the PDF URL and received HTTP 404."
   },
   "penguin-random-house-art-of-hosting-2026": {
     "reviewedAt": "2026-11-14",
@@ -116,5 +122,97 @@
       "https://www.spar.co.za/SPARFreeShopping"
     ],
     "evidence": "The original campaign URL returned HTTP 404 and displayed the SPAR page-not-found message in the browser. No working campaign-specific replacement was verified."
+  },
+  "woolworths-mydifference-cash-boost": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://mtd.woolworths.co.za/mydifference-cash-boost-2026"
+    ],
+    "evidence": "The original Woolworths campaign URL could not be accessed. No campaign-specific official rules were located to verify the archived cash amount, entry costs or eligibility. The earlier listing described a R250,000 cash prize and smaller weekly draws. Those amounts were not independently confirmed."
+  },
+  "picknpay-voucher": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.pnp.co.za/"
+    ],
+    "evidence": "The saved source is the Pick n Pay shopping homepage, not campaign-specific terms. No official evidence for the original prize or entry requirements was located."
+  },
+  "pick-n-pay-smart-shopper-tech-treats": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.picknpay.co.za/campaigns/smartshopper-tech-treats-2026"
+    ],
+    "evidence": "The original campaign URL could not be accessed. No matching official terms were located to confirm a specific handset, prize count or purchase conditions. The original listing described ten Samsung Galaxy S25 handsets; no campaign-specific official documentation was found."
+  },
+  "nedbank-we-love-nedbank-cash": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://personal.nedbank.co.za/legal/terms-and-conditions/we-love-nedbank-t-and-c.html"
+    ],
+    "evidence": "The saved Nedbank page now describes an edition running 1–22 December 2026. It does not document the April edition. The earlier record described fifteen R1,000 prizes and a free social-media reply. The December rules cannot verify those April terms."
+  },
+  "game-store-gadget-giveaway": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.game.co.za/"
+    ],
+    "evidence": "The archive linked only to the Game homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "mtn-promo-giveaway": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.mtn.co.za/"
+    ],
+    "evidence": "The archive linked only to the MTN homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "vodacom-rewards": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.vodacom.co.za/"
+    ],
+    "evidence": "The archive linked only to the Vodacom homepage. It does not establish the campaign's entry costs, eligibility or precise prize; the earlier free-entry classification had no campaign-specific source."
+  },
+  "gummy-vites-back-to-school": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://gummyvites.co.za/landing/back-to-school-competition-terms-and-conditions/"
+    ],
+    "evidence": "The previously linked Gummy Vites rules concern a 2025 school-fees draw. Clicks confirms the R15,000 family travel voucher for the closed campaign but its campaign page no longer supplies full entry conditions."
+  },
+  "penguin-lottie-brooks-christmas-2026": {
+    "reviewedAt": "2026-12-10",
+    "unavailableSourceLabel": "original competition entry page",
+    "unavailableUrls": [
+      "https://www.penguinrandomhouse.co.za/competitions/win-lottie-brookss-twelve-disasters-of-christmas-competition/"
+    ],
+    "confirmedGoneRedirects": {
+      "https://www.penguinrandomhouse.co.za/competitions/win-lottie-brookss-twelve-disasters-of-christmas-competition/": "https://www.penguinrandomhouse.co.za/404/"
+    },
+    "evidence": "The publisher redirected the original entry page to its HTTP 404 page. Its separate campaign terms remain available and identify the original draw."
+  },
+  "penguin-starbucks-pick-a-drink-2026": {
+    "reviewedAt": "2026-12-10",
+    "unavailableSourceLabel": "original competition entry page",
+    "unavailableUrls": [
+      "https://www.penguinrandomhouse.co.za/competitions/win-pick-a-drink-get-a-book-rec/"
+    ],
+    "confirmedGoneRedirects": {
+      "https://www.penguinrandomhouse.co.za/competitions/win-pick-a-drink-get-a-book-rec/": "https://www.penguinrandomhouse.co.za/404/"
+    },
+    "evidence": "The current hosted GET followed the entry page to the publisher's HTTP 404 page. The earlier cached entry page identifies the campaign; the separate official terms remain available."
+  },
+  "vodacom-amazon-prime-summer-2026": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.vodacom.co.za/vodacom/terms/competition/amazon-prime-summer"
+    ],
+    "evidence": "The exact Vodacom campaign URL returned HTTP 404 after the November promotion. The indexed historical terms confirm the campaign dates; no separate working campaign-specific rules were found."
+  },
+  "vodacom-prepaid-fibre-r300-voucher-2026": {
+    "reviewedAt": "2026-12-10",
+    "unavailableUrls": [
+      "https://www.vodacom.co.za/vodacom/terms/competition/prepaid-fibre-r300-voucher"
+    ],
+    "evidence": "The exact Vodacom campaign URL returned HTTP 404 after the November promotion. The indexed historical terms confirm the voucher campaign and dates; no separate working campaign-specific rules were found."
   }
 }

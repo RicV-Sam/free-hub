@@ -123,6 +123,10 @@
           const url = item.url || item.item?.url || item.item?.["@id"];
           return !url || !removedPaths.has(new URL(url, location.origin).pathname);
         }).map((item, index) => ({ ...item, position: index + 1 }));
+        if (!data.itemListElement.length) {
+          script.remove();
+          return;
+        }
         data.numberOfItems = data.itemListElement.length;
         script.textContent = JSON.stringify(data);
       } catch { /* Preserve unrelated structured data. */ }

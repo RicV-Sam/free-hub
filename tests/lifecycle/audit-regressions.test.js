@@ -97,9 +97,15 @@ test("a reviewed archive removal still requires an exact permanent HTTP result a
   for (const httpStatus of [200, 403, 429, 500, null]) assert.equal(isConfirmedArchiveRemoval({ ...result, httpStatus }), false);
   assert.equal(isConfirmedArchiveRemoval({ ...result, lifecycle: "active" }), false);
   assert.equal(isConfirmedArchiveRemoval({ ...result, finalUrl: "https://example.org/error" }), false);
+  const gonePage = "https://example.org/404/";
+  assert.ok(isConfirmedArchiveRemoval({ ...result, finalUrl: gonePage }, gonePage));
+  assert.equal(isConfirmedArchiveRemoval({ ...result, finalUrl: gonePage, httpStatus: 200 }, gonePage), false);
+  assert.equal(isConfirmedArchiveRemoval({ ...result, finalUrl: "https://example.org/somewhere-else" }, gonePage), false);
   const review = { reviewedAt: "2026-01-01", evidence: "The original source returned 404.", unavailableUrls: [url] };
   const html = "<p>FreeHub could not verify a working link to the original campaign rules on 1 Jan 2026.</p>";
   assert.equal(validateArchiveSourceDisclosure(html, review), "");
+  const redirectReview = { ...review, confirmedGoneRedirects: { [url]: gonePage } };
+  assert.ok(validateArchiveSourceDisclosure(html + `<a href="${gonePage}">Source</a>`, redirectReview));
   assert.ok(validateArchiveSourceDisclosure(html, { ...review, evidence: "" }));
   assert.ok(validateArchiveSourceDisclosure("<h1>Closed</h1>", review));
   assert.ok(validateArchiveSourceDisclosure(html.replace("1 Jan", "2 Jan"), review));

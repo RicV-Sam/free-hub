@@ -13,6 +13,8 @@ const allowOpportunityDetailFlow = process.argv.includes("--allow-opportunity-de
 const allowPortfolioRecovery = process.argv.includes("--allow-portfolio-recovery");
 const allowNovemberLinkReview = process.argv.includes("--allow-november-2026-link-review");
 const NOVEMBER_LINK_REVIEW_BASELINE = require("../tests/baselines/live-link-review-2026-11-14-generated-output.json");
+const allowDecemberQualityReview = process.argv.includes("--allow-december-2026-quality-review");
+const DECEMBER_QUALITY_REVIEW = require("../tests/baselines/quality-review-2026-12-10-generated-output.json");
 const allowAirtimeDash = process.argv.includes("--allow-airtime-dash");
 if (!baseArg) {
   console.error("Usage: node scripts/compare-generated-output.js --base-dir=/path/to/built/base");
@@ -83,6 +85,10 @@ const differences = [...paths]
   .filter(Boolean);
 
 function classifyDifference(filePath, expectedEntry, actualEntry) {
+  if (allowDecemberQualityReview && isExactReviewedDifference(DECEMBER_QUALITY_REVIEW, filePath, expectedEntry, actualEntry)) {
+    approvedDifferences.push({ file: filePath, reason: "exact reviewed December content-quality output" });
+    return null;
+  }
   if (allowNovemberLinkReview && isExactReviewedDifference(NOVEMBER_LINK_REVIEW_BASELINE, filePath, expectedEntry, actualEntry)) {
     approvedDifferences.push({ file: filePath, reason: "exact reviewed November link-audit output" });
     return null;

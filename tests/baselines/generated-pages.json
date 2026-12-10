@@ -48,11 +48,11 @@
     {
       "route": "/category/vouchers/",
       "file": "category/vouchers/index.html",
-      "title": "Free Voucher Giveaways South Africa | Offers & Competitions",
-      "description": "Find current free vouchers, rewards and voucher competitions in South Africa. Compare eligibility, costs, expiry dates and official source links.",
+      "title": "Free Vouchers in South Africa | Codes, Rewards & Prize Draws",
+      "description": "Find voucher codes, check which rewards you can claim and compare voucher prize draws in South Africa. Search by retailer and see what each offer requires.",
       "canonical": "https://freehub.co.za/category/vouchers/",
       "robots": "index, follow, max-image-preview:large",
-      "h1": "Free Voucher Giveaways and Competitions in South Africa",
+      "h1": "Free vouchers, codes and prize draws in South Africa",
       "schemaTypes": ["Answer", "BreadcrumbList", "CollectionPage", "FAQPage", "ItemList", "ListItem", "Question", "WebSite"],
       "inSitemap": true
     },

@@ -8,6 +8,27 @@ const fixtures = JSON.parse(
   fs.readFileSync(path.join(__dirname, "..", "fixtures", "competition-lifecycle.json"), "utf8")
 );
 
+test("legacy tag URLs use the canonical hub eligibility and ordering even when stored flags disagree", () => {
+  try {
+    shared.setReferenceDate("2026-12-10");
+    const base = { ...fixtures.activePublic, closingDate: "2026-12-15" };
+    const records = [
+      { ...base, id: "current", isEndingSoon: false },
+      { ...base, id: "later", isEndingSoon: true, closingDate: "2026-12-28" },
+      { ...base, id: "sms", entryFeeAmount: 3, tags: ["sms-entry"] },
+    ];
+    for (const [tag, hub] of Object.entries(shared.TAG_HUB_SLUGS)) {
+      const aliasRoute = shared.getRouteContext(`/tag/${tag}/`);
+      const hubRoute = shared.getRouteContext(`/${hub}/`);
+      assert.equal(shared.getPageCopy(aliasRoute).canonical, shared.getPageCopy(hubRoute).canonical);
+      assert.deepEqual(shared.filterCompetitionsByRoute(records, aliasRoute), shared.filterCompetitionsByRoute(records, hubRoute));
+    }
+    assert.ok(shared.getTagFilteredCompetitions(records, "ending-soon").some(row => row.id === "current"));
+    assert.ok(!shared.getTagFilteredCompetitions(records, "ending-soon").some(row => row.id === "later"));
+    assert.ok(!shared.getTagFilteredCompetitions(records, "free-entry").some(row => row.id === "sms"));
+  } finally { shared.setReferenceDate(); }
+});
+
 test("international hub requires verified South African eligibility and strictly free active entry", () => {
   const valid = { ...fixtures.activePublic, region: "International", southAfricanEligibilityVerified: true };
   const variants = [
@@ -24,6 +45,13 @@ test("international hub requires verified South African eligibility and strictly
   ];
   assert.deepEqual(shared.getHubFilteredCompetitions(variants, "international-competitions").map(x => x.id), [valid.id]);
   assert.equal(shared.HUB_SLUGS.includes("international-competitions"), true);
+});
+
+test("prize card headings keep stated quantities without inserting an article", () => {
+  const headline = (prizeName) => shared.getCardHeadline({ prizeName, prizeType: "car" });
+  assert.equal(headline("One Suzuki Swift 1.2 GL Auto"), "Win one Suzuki Swift 1.2 GL Auto");
+  assert.equal(headline("1 of 2 Suzuki Swift cars"), "Win 1 of 2 Suzuki Swift cars");
+  assert.equal(headline("Audi Q3"), "Win an Audi Q3");
 });
 
 test("international prize amounts retain their currency without converting to rand", () => {
@@ -316,6 +344,27 @@ test("win-a-car discovery matches vehicle prizes rather than automotive entry co
     }),
     false
   );
+});
+
+test("car hub and its aliases show vehicles to keep, including mixed prizes", () => {
+  const base = fixtures.activePublic;
+  const records = [
+    { ...base, id: "travel", category: "Holidays", prizeName: "Getaway for two", prizeContext: "Includes flights, car hire and accommodation" },
+    { ...base, id: "fuel", category: "Cars", prizeType: "voucher", prizeName: "A R5,000 fuel voucher" },
+    { ...base, id: "shoes", title: "Win shoes with CAR magazine", prizeType: "product", prizeName: "A pair of shoes" },
+    { ...base, id: "seat", title: "Win a car seat", prizeName: "An infant car seat" },
+    { ...base, id: "rental", tags: ["cars"], prizeName: "A week's use of a new SUV" },
+    { ...base, id: "discount", prizeName: "R5,000 towards a car" },
+    { ...base, id: "toy", prizeName: "A remote-control car" },
+    { ...base, id: "mixed", category: "Holidays", prizeType: "car", prizeName: "Citroën Basalt and two travel vouchers", brand: "First Car Rental" },
+    { ...base, id: "secondary", category: "Cash", tags: ["vehicle-prize"], prizeName: "A cash prize or a Suzuki Swift" },
+    { ...base, id: "closed", prizeType: "car", closingDate: "2000-01-01" },
+    { ...base, id: "held", prizeType: "vehicle", publicationStatus: "held", verificationStatus: "held" },
+  ];
+  for (const url of ["/win-a-car/", "/category/cars/", "/tag/win-a-car/"]) {
+    const matches = shared.filterCompetitionsByRoute(records, shared.getRouteContext(url));
+    assert.deepEqual(matches.map((competition) => competition.id), ["mixed", "secondary"], url);
+  }
 });
 
 test("experience discovery uses explicit prize classification", () => {

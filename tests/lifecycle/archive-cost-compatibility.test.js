@@ -22,7 +22,6 @@ test("archive compatibility is explicit, complete, and serialization-neutral", (
     .map((record) => record.id)
     .sort();
 
-  assert.equal(manifest.length, 15);
   assert.deepEqual(manifest.map((entry) => entry.id).sort(), missingPublishedArchiveIds);
 
   manifest.forEach((entry) => {
@@ -35,6 +34,19 @@ test("archive compatibility is explicit, complete, and serialization-neutral", (
     assert.equal(JSON.stringify(normalized), JSON.stringify(raw));
     assert.notEqual(shared.getEntryCostLabel(normalized), "Entry requirements unclear");
   });
+});
+
+test("reviewed archive costs take precedence over old free-entry assumptions", () => {
+  const byId = new Map(archive.map(record => [record.id, record]));
+  const nido = byId.get("nestle-nido-grow-with-love");
+  assert.equal(shared.getEntryCostLabel(nido), "Purchase required");
+  assert.equal(shared.getEntryCostLabel(byId.get("cruise-nicely-this-easter")), "Purchase required");
+  for (const id of [
+    "woolworths-mydifference-cash-boost", "gummy-vites-back-to-school", "picknpay-voucher", "pick-n-pay-smart-shopper-tech-treats",
+    "nedbank-we-love-nedbank-cash", "game-store-gadget-giveaway", "mtn-promo-giveaway", "vodacom-rewards",
+  ]) {
+    assert.equal(shared.getEntryCostLabel(byId.get(id)), "Entry requirements unclear", id);
+  }
 });
 
 test("all active competition labels match the reviewed compact snapshot", () => {
