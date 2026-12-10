@@ -2142,7 +2142,7 @@
     },
     "guides/index.html": {
       "expected": "8763325d21b19ccbc1c792d26bb799468cd46a5ba2a7586be0e640302e849cda",
-      "actual": "21eb9547137f8548f5c075781a60799e98da53dd28e7bca0237a5defcf39e954"
+      "actual": "4cd474db0c8ee67150976832197c40072eb688f16a852f9183219da38e86e136"
     },
     "how-we-verify-competitions/index.html": {
       "expected": "0ef8c0cb40e64f376f59c535c0be1839723e3885cf8d8af80e3309a556477a13",

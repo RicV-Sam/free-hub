@@ -255,7 +255,7 @@ const VERTICAL_PAGE_SLUGS = [
 const VERTICAL_PAGE_SLUG_SET = new Set(VERTICAL_PAGE_SLUGS);
 const GUIDE_INDEX = {
   slug: "guides",
-  title: "South African Savings, Free Learning & Competition Guides | FreeHub",
+  title: "South African Savings, Free Learning & Competition Guides",
   description: "Compare grocery stores and fuel rewards, check which course certificates are free, and understand competition entry costs in South Africa.",
   heading: "FreeHub guides for South Africa",
   intro: "Plan a grocery shop, compare fuel rewards or choose a free course. For competitions, check the entry cost, the deadline and what the promoter asks you to share.",
@@ -9272,7 +9272,7 @@ function renderContentIndexPage(page) {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${escapeHtml(page.title)} | Freehub</title>
+    <title>${escapeHtml(page.title)} | FreeHub</title>
     <meta name="description" content="${escapeAttribute(page.description)}" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href="${escapeAttribute(canonicalUrl)}" />
