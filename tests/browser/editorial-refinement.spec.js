@@ -102,12 +102,24 @@ test("delayed regeneration removes overdue picks at South African midnight", asy
   const finalReviewDate = homePicks.map(pick => pick.validThrough).sort().at(-1) || "2026-10-21";
   await page.clock.setFixedTime(new Date(`${finalReviewDate}T21:59:30Z`));
   await page.goto("/");
-  await expect(page.locator("[data-editorial-pick]")).toHaveCount(homePicks.filter(pick => pick.validThrough >= finalReviewDate).length);
+  const survivingPicks = homePicks.filter(pick => pick.validThrough >= finalReviewDate);
+  await expect(page.locator("[data-editorial-pick]")).toHaveCount(survivingPicks.length);
+  const expectedCompetitions = survivingPicks.filter(pick => pick.kind === "competition");
+  const itemList = page.locator("#structured-data-itemlist");
+  await expect(itemList).toHaveCount(expectedCompetitions.length ? 1 : 0);
+  if (expectedCompetitions.length) {
+    const schema = JSON.parse(await itemList.textContent());
+    expect(schema.itemListElement.map(({ url, position }) => ({ url, position }))).toEqual(
+      expectedCompetitions.map((pick, index) => ({
+        url: getCompetitionAbsoluteUrl(pick.record), position: index + 1,
+      }))
+    );
+  }
   await page.clock.setFixedTime(new Date(`${finalReviewDate}T22:00:01Z`));
   await page.evaluate(() => window.dispatchEvent(new Event("pageshow")));
   await expect(page.locator("[data-editorial-pick]")).toHaveCount(0);
   await expect(page.locator("[data-editorial-fallback]")).toBeVisible();
-  expect(await page.locator("#structured-data-itemlist").evaluate(node => JSON.parse(node.textContent).itemListElement.length)).toBe(0);
+  await expect(itemList).toHaveCount(0);
   await page.goto("/best-competitions-south-africa-this-month/");
   await expect(page.locator("[data-editorial-pick]")).toHaveCount(0);
   await page.clock.setFixedTime(new Date("2026-10-31T10:00:00Z"));
@@ -123,7 +135,7 @@ test("delayed regeneration removes overdue picks at South African midnight", asy
 const dateOnlyDetail = require("../../app-data/browser-competitions.json").find(row =>
   row.closingDate && !row.closingAt && !row.closingTimeLabel && row.image?.includes("/assets/")
 );
-const { formatDate } = require("../../shared/page-data.js");
+const { formatDate, getCompetitionAbsoluteUrl } = require("../../shared/page-data.js");
 
 test("date-only detail stays open on closing day and becomes an archive on return", async ({ page }) => {
   expect(dateOnlyDetail, "The build must contain a date-only active detail").toBeTruthy();
@@ -159,7 +171,7 @@ test("JavaScript-disabled pages retain navigation, absolute dates, source checks
   for (const route of routes) {
     await page.goto(route);
     await expect(page.getByRole("navigation", { name: "Primary navigation", exact: true })).toBeVisible();
-    await expect(page.locator(".hero__updated")).toContainText("Compiled");
+    await expect(page.locator(".hero__updated")).toContainText(/compiled/i);
     await expect(page.locator("body")).not.toContainText("Ends today");
   }
   await context.close();

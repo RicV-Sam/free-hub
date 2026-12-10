@@ -130,7 +130,7 @@
     },
     "competition/ackermans-foneyam-tech-prizes/index.html": {
       "expected": "faeb755dab7bdbeba0275b1f8d822992676130e07520aea3872bfae72df3d4e9",
-      "actual": "6552bfdb2b224e00a43b944abd1817d1e458ab0600f12490c4ac268cc05998f5"
+      "actual": "8d083ebe32604b54276c7534a32a52a0fa1540f05a12e86beaaab5130e74db13"
     },
     "competition/ackermans-hisense-tech-vouchers-2026/index.html": {
       "expected": "95f022706fae28e78be9e78c6f8b1741101833ad6e6041b8ea81545e2133a77d",
@@ -142,11 +142,11 @@
     },
     "competition/ackermans-payat-xbox-series-s/index.html": {
       "expected": "69ce481227e84ea22ca9b44eba458dddd4f6e44093632ded7e495e8df9a98848",
-      "actual": "8c027e306a390e3128221428b879baabbbf1dd23be9c4f64806adadb853005af"
+      "actual": "4b28e1753cd357fa97a0527327f6037590d9ab898445dbbc5141be8377cb652a"
     },
     "competition/ackermans-samsung-device-cash-competition-2026/index.html": {
       "expected": "5ff5e2471e941b930903d0590f9fb42d3b39245baa71e34482fed770b5cf128e",
-      "actual": "cecc7504a88f623da6258f43cd76a715bd7ca4dcf7b075d06d336062368f336d"
+      "actual": "ee6f9ac3c28397b64f8c5935c5ad3d99f970638802653e3c5c8c0cb0f3f8573b"
     },
     "competition/admyt-park-more-win-more-2026/index.html": {
       "expected": "c93605e38047df069a222720c3cfc5bc4b35c1cce2cff4b58cb708a2f344d130",
@@ -154,15 +154,15 @@
     },
     "competition/afrisam-together-we-win-2026/index.html": {
       "expected": "5a12e5e07e4c763d5cd71949338388017e9e8a1f223450421ac2aa05a8f7a9fe",
-      "actual": "5d7d6f007f2898e6400fad55d71db668bb06491779c5d97a866644ab65df4f03"
+      "actual": "6a1d08962a9ba57627eac34e732018c1c4d2725e74bdc31932ab4a82d9c5328e"
     },
     "competition/alcolin-stanley-cabinet-competition-2026/index.html": {
       "expected": "2f4fadd0895c1ddf9066179df04c1e7778c16c6eb88ea8fe9563317c3d0703d4",
-      "actual": "20b17485518efd7c9285c632234a09af733dcf569b76c3a350687de82c2b2a14"
+      "actual": "6760585607d62fa65438cafe1b510c7c6b76a69ce0d972177ee16d44213e0f54"
     },
     "competition/aldo-football-club-competition-2026/index.html": {
       "expected": "1578c0e10d29bc54644c36fa1430be0df3757dc91f1f0670145686dc318d4539",
-      "actual": "75690d56181ab729057d46e1e443e51e090e42ba1214297f28f95cd3f420c17a"
+      "actual": "d42efbb61aee07cb44350dfc70b0eee14d45c5e1b8a0f3f2a2484f51c7bf7b29"
     },
     "competition/algoa-montego-radio-cash-2026/index.html": {
       "expected": "8c6d108196279455b7c796ca9def5e82917fd7b892155e07b5837a21e8200cdf",
@@ -186,11 +186,11 @@
     },
     "competition/aquelle-mzansi-mango/index.html": {
       "expected": "16fe434f35d15a054dba067d47a508b37a1c1c5c66f0ce850a9f172d9031e728",
-      "actual": "8864f2714553afa0e1bdc70ae0015157d7609dd23fe60720b7b1f282ae548fcd"
+      "actual": "1d2a5fec36d4e0d3ed15f4c3d573838ed78d9b651739573164dd6c79f656dde6"
     },
     "competition/aquelle-pause-and-win-2026/index.html": {
       "expected": "663e253c3095a4839290a7d5552416feba4be688ff2782f37a28cded26c1004c",
-      "actual": "362f7f5dcdc9131f37b7cda60a7fafe1974a002776617d9c81734bee94adf683"
+      "actual": "786fc699855eb003434feeff4b1d264464955124640a5f0d6d316fc701c98ca1"
     },
     "competition/astron-energy-own-golf-8-gti-2026/index.html": {
       "expected": "de95389d088ef056b717e88d13ef8b62753de6f72f461f7abffcbac4cbc1c76e",
@@ -254,11 +254,11 @@
     },
     "competition/beares-grandiose-kitchen-scheme-2026/index.html": {
       "expected": "495f48346d254ff3741f9dc1e0b4eb3110fa395f6fe4d7c6dc2916a64be93763",
-      "actual": "a28a808b6876c3c1da2e801f88060a2b91037669797ff03d9bb2099c178bfac1"
+      "actual": "ff3e2e1fa89dac5b399ecf913c55cf0974cd22d2b9069a5e3331f70b95c5ba07"
     },
     "competition/beares-hisense-50-tv-facebook-2026/index.html": {
       "expected": "c7cb99af4392138bb8317ee8fdf994c6a0bc50507d7fbd488f2f047fa059a7ae",
-      "actual": "64b7fe4319469b61e842c5eede9496f03eae02cd290e4d4186769ff4d2123ce1"
+      "actual": "5c2953771166c3f6d22beb6a4b124ddc96ea4b12098dd2b5843d72e3846b8147"
     },
     "competition/beares-instagram-ceramic-stove-november-2026/index.html": {
       "expected": "abfc9cec4b80dcc96546972421a14e32b04e2855c176dfc4e9525119222ca9cc",
@@ -270,7 +270,7 @@
     },
     "competition/beares-medispine-royal-crown-bed-set-2026/index.html": {
       "expected": "70b2938f7daf0b6fa7d27021631cfce373bc41701ab5741a8f40e9409d4bf5af",
-      "actual": "bc4cb31ba3682783090d96eaa2d0a53eca4a1eb1421c79f1497f9214ca1db836"
+      "actual": "c55a1e12de6c1c901f196a54a71365536ee497d0739100ba31c4ce457d35b468"
     },
     "competition/beares-russell-hobbs-fridge-2026/index.html": {
       "expected": "71be381d6dcbff8666923da1b4c41f5cb991519fa50c4749844c5358d7f32e7f",
@@ -278,7 +278,7 @@
     },
     "competition/beares-russell-hobbs-top-loader-facebook-2026/index.html": {
       "expected": "897c565f29ee6b41cdf2f34e82450600dd84bdd3d97b7894adece3d9dc156313",
-      "actual": "0e4677074b0596e8d60801ad97da90c8a2395011c7e586700d20b4054959281c"
+      "actual": "667935a01a5e2f156d223842fb248657a359140c3498fe53a5f39d0bac8acddb"
     },
     "competition/beauty-sa-brunel-oralink-2026/index.html": {
       "expected": "2334ddcb2ea56ecf628eb15e7b1bced53d43711b93167495f9a1a6f5a3f19a26",
@@ -318,7 +318,7 @@
     },
     "competition/best-home-electric-kelvinator-top-loader-2026/index.html": {
       "expected": "abf74a4510cea8297f3cc781ceac4fb43380de02a8adf5194a21a00789d1b8b9",
-      "actual": "3d16011eb4ac1fbde91fcc174bc33050523925bc956cb22345035d0e0b24a991"
+      "actual": "e41b7fa21376e232a102c608d43afc7a351ba0a753bf379f03d9670a843aaf16"
     },
     "competition/bic-summer-braai-2026/index.html": {
       "expected": "552056e217249bf5dee74013064b77bd849536f836c9102ebf610346059e4258",
@@ -342,7 +342,7 @@
     },
     "competition/boxer-celebrate-win-samsung-a06-2026/index.html": {
       "expected": "9d29be296eb313d36daeca16b31f4daf341f4694bc9d3381caa5d8987b452d7e",
-      "actual": "9797abb5df02e4c4124e2e12c560814c8c8363c53a87903e0077a6a534a2fc32"
+      "actual": "f7519dcbbef944b7a5e7cecaf5b6e3e954635297bc57485ec07cd54d44380560"
     },
     "competition/boxer-coca-cola-samsung-a06-october-2026/index.html": {
       "expected": "15618458fa89532cd7477fbd0b0e10d01b356a43a91cb06b5be1a7877a3ceff2",
@@ -350,11 +350,11 @@
     },
     "competition/boxer-coca-cola-tv-smartphone-2026/index.html": {
       "expected": "4a360bd7b978b1615ac615cdada7a27c3c6de0ef74c98177283a2f21641f83e9",
-      "actual": "81346d832ae6221f280187ff35643d8b834b86ca5ceb24f12f7b3c4701616593"
+      "actual": "cf63f5d86c6edc1885c183dd4065eac25cbda2775de2ce93d2edb7ade33024a4"
     },
     "competition/boxer-coca-cola-tv-smartphone-competition-2026/index.html": {
       "expected": "6dc35a976eeb860e3c279e43c4b8311279b743c4fb27ca3f0df8d4e3a66bff87",
-      "actual": "fdf1da87914658541858e9d50d7db37327eef8f41f1c17f6c1f105e5b8bd8998"
+      "actual": "4e8923da9b897ccca48440c828817b20c322f490ca6d0e2a9fe4c05f3ad4c927"
     },
     "competition/boxer-colgate-lenovo-tablets-2026/index.html": {
       "expected": "1f401431167a2604f699358f438e2f22749aaef6da796ba1722f7d69ccb9565a",
@@ -362,7 +362,7 @@
     },
     "competition/boxer-evolve-dream-wedding-2026/index.html": {
       "expected": "87cf92d4c31079b681d6e16d10c49b646538f0067dd120d9d28a988010240da4",
-      "actual": "17e18fa0565356e8cf18767657cb657f2b7ef2970ef0319385cb1b75650278b1"
+      "actual": "e244b9896a29a66066847ac91f5d7919f94a13fc6516f343e677ff77fc8e84ff"
     },
     "competition/boxer-glen-tea-b-rewards-2026/index.html": {
       "expected": "f27661112f18ffd110dc4c2ec14b134db6bb153f33fa91d67d4b7ca23eefd571",
@@ -374,7 +374,7 @@
     },
     "competition/boxer-nedbank-greenbacks/index.html": {
       "expected": "eeba2c92eabcca289ea467973316f70146b31aa0cc5ed23d62b33939a05dae7d",
-      "actual": "8f3a6f616d9f6c5a956ee2f3ad81ecadbe80c6dc1cdae71cb3a08247d8029329"
+      "actual": "acc49e72edd3f847ca2ddb4231e165209a0571b10d83a67bd5a5ff61eb9aef64"
     },
     "competition/boxer-nivea-b-rewards-2026/index.html": {
       "expected": "57512e782746dc62bc999db60ef91582d558e0cdbe0e85542c129e7a1ee6ce6d",
@@ -382,15 +382,15 @@
     },
     "competition/boxer-nyama-battle-food-trailers-2026/index.html": {
       "expected": "0e07f2dac0ea3d74ec865a07a1375b2dbab19b2648a2b03d9fe3bd8f7ccc0b17",
-      "actual": "6b571b91cda3f2ff57660967de5c5596e897e3531bbb5c49eedc923ee125ed2f"
+      "actual": "d54d21d63b58dcd927ce7e6e28417c56377878cff0ccf7594f478a72ae569d5b"
     },
     "competition/boxer-unilever-b-rewards-2026/index.html": {
       "expected": "2dc1eecd0c84d259a7aa5c8e649a78dcdd2cdc95e34715dada79c12d0e2a5948",
-      "actual": "494a68b50b3d2f4da082974b46302297faf6566cc21b9950692238c5b77df8a3"
+      "actual": "c4a52a5551f5cb38fd316f9215420908158be78eba53925e40d31b718a0aaff5"
     },
     "competition/bridgestone-toyota-corolla-cross-2026/index.html": {
       "expected": "ee51aff25e97a7e8622f52001395236d8c2b3301b47c9af543cc0b68c1b4e2d8",
-      "actual": "81fec0ee5d99b31657ba8c3732ea1835026831a94d0980e42c17c7556ba533c7"
+      "actual": "aa4680023568c9d2e2f0f3d50779a8b19c3e4f53c7dc5c0574f55312ab488f8c"
     },
     "competition/buco-festive-hilux-2026/index.html": {
       "expected": "4524cb396bbf1cd7dab2b7c7c271455500694a89eb6eb1fa5c8d23a686791e2d",
@@ -398,11 +398,11 @@
     },
     "competition/budget-insurance-bizbucks-bonanza-2026/index.html": {
       "expected": "dff73e544e5892a06586060f44b834085e5f81aafe3d488936f92423f8538dc6",
-      "actual": "2897a615d18b2099acbe9c56bcd02096f07a3a0f03ff89e5b968b3dcd3d00fc2"
+      "actual": "9cffb6aa9d3d7df12193d7adeb588500714404d360faad3208aff41b9d8288d1"
     },
     "competition/budget-refer-a-friend-cash-2026/index.html": {
       "expected": "52f82756ef4b265fa061d65e7ff9ee4abaf7aaa585d44fbb1f401af11178fa85",
-      "actual": "3f82ed0aaa34c5b24dd61e0a3d589270c8a095057bcd6262c32eb4d35db4d4d2"
+      "actual": "bd41c0709729eae8bdf302aff3e1793599726b76fb4b93dc67a680bef4ba5b5f"
     },
     "competition/builders-ratings-reviews-2026/index.html": {
       "expected": "2a6285e4a5fdf91264babadea1a89e1bdcabef04bc46a9efc089e7c8b4edbe51",
@@ -410,11 +410,11 @@
     },
     "competition/bulbs-of-the-fynbos-competition-2026/index.html": {
       "expected": "ebeb4c014f2714b8e51215daed903580d1ab09864ee82e624a11b3ddea681a5b",
-      "actual": "80eeaf6dac9d2c3d7e2c0cf35a9b2a759845fbf176adf24e56c268d0e859b540"
+      "actual": "b03740781ad8a989d568e60720e8a3cd3ee20aabda20aff02e8f5fd60eeba94a"
     },
     "competition/bull-brand-spar-inland-cash-competition-2026/index.html": {
       "expected": "60da73ff80450fd0570485ae1f40224a41d27e3238f86c93b03ca5fcedaeac78",
-      "actual": "9787bb11424152a934216597a5332931136565e3a4d6433b371b6d453072949f"
+      "actual": "839659d58c44828886f74f7a62d6328a85a3070bcc950fc3aa4acfd7bee6eca1"
     },
     "competition/burnt-horse-power-in-store-2026/index.html": {
       "expected": "bf3b917e5e7b3ae10880bca3f4a873d530af99f150819632b5a567c76f8277bf",
@@ -430,7 +430,7 @@
     },
     "competition/cameraland-68th-birthday-om-system-camera-2026/index.html": {
       "expected": "a587b4f8d6ecb2bbba09483ab85e7a2dc6a8632da258bf7164d3d8b2d775a31e",
-      "actual": "face2d8b1832e5ea57ac6ff861d3602e517cd57c25648298359f3d14a540e867"
+      "actual": "ca4ea3c5bbd4f20b37df966254e3f6382e617a35a5eea377a5a51bb4c148e5c4"
     },
     "competition/cape-town-move-with-melody-2026/index.html": {
       "expected": "e02da778328b290b9ac29ab30d08036830b1264d3441e4b48b4e64d8cf05e1c6",
@@ -438,7 +438,7 @@
     },
     "competition/capitec-moneyup-academy-competition-2026/index.html": {
       "expected": "0a2e9f264999763546c58b02de58f2ff05ae507ee56caa6968371fc03698b18a",
-      "actual": "3e17a03222558f7f127a92cae7f20652de4980ab60720722d81b57971d4cfae8"
+      "actual": "2fb5543e103530d62762a754e6c273d05d7d8e65770a95ac2553b5087c3901ce"
     },
     "competition/capitec-pay-canva-pro-november-2026/index.html": {
       "expected": "fb07a6d92a119c8967b3e164ebaf0ecc27065614d4119c783015b01cb0cd31da",
@@ -466,7 +466,7 @@
     },
     "competition/cashbuild-pimp-my-room-2026/index.html": {
       "expected": "62b269a6fb94494b0bb79016e247960e1eccc568f9bb200226a59f2ba9ffbb36",
-      "actual": "c7590c125c7bf80e209aced8652eedf801e9ad50941f6f5dfadabcf9ae540027"
+      "actual": "0e60d5abe72235e4f5f5fd320add9da6b0e8dd44cdeaa3c86ec7f82fe7d415b1"
     },
     "competition/cashbuild-protea-glen-tembisa-back-to-school-2026/index.html": {
       "expected": "3453fb6f4d73c81188a932977dab84e043fc80dfead74b197a220e35f50a7add",
@@ -482,11 +482,11 @@
     },
     "competition/castle-lager-fifa-world-cup-cans-2026/index.html": {
       "expected": "28d9d6132b8200338685587248a5e65eb3e9754fc514f2c83af90cdd5c0950a9",
-      "actual": "51d0c45231d60974e71ae7b084bd38295c04694d9b59784443e69f4c2ecc8a20"
+      "actual": "d8e3bb8fc43f929c91b3c110c2db43db9761bba375b9ac464391090250921727"
     },
     "competition/cell-c-comrades-cash-promo/index.html": {
       "expected": "615c19a75ecaa8124061cde9e3167cf74c0b448eec02a5c9deb515e17072f5b0",
-      "actual": "9b977a5ae84d671cc71d115846be45df5060807dc61c8f6f7e4506e310929f53"
+      "actual": "6c7d32e181b2e54dfd429f74205185c2bc8a9eaf74557670638096d09f90509d"
     },
     "competition/cell-c-rewards-platform/index.html": {
       "expected": "b085258067d45800942c816eba6234c50022cabc1691538702702e1e6b4ea19b",
@@ -494,7 +494,7 @@
     },
     "competition/centrum-takealot-womens-month-2026/index.html": {
       "expected": "c55a24f6c4964f25a9959d2d14f5ee1423e3bca37316fc323fa3b3916799dc88",
-      "actual": "ab831fc5d5bd92fe9e663156b9993a7ee8bc662e59ce8ba401abd4f1cab39c04"
+      "actual": "fb1250e2d86fb3eddd3de5953efe65a85d69266a96b0022c842d675b1ce64402"
     },
     "competition/chateau-gateaux-paris-2026/index.html": {
       "expected": "43367c01bbeb853972e2357cd8bbd1056bcb618e6a7a9ad9900562f5a463ac45",
@@ -502,7 +502,7 @@
     },
     "competition/checkers-vaseline-winter-shoprite-checkers-competition-2026/index.html": {
       "expected": "b989802c8e86d5064d603beae9aae71f9df6b27ec35062b771a6ee9edb0ae6be",
-      "actual": "bb83106adaa54e115cf89433104b951d72de1656e0802061f1ac8858cbfd7ef2"
+      "actual": "31f4271b430e4d622a6c34c184e012c96749f8baefccee1508a9c00b7e2dd165"
     },
     "competition/child-magazine-foord-investing-book-giveaway/index.html": {
       "expected": "568b366fb6fb0e12bee8a2f421648491a362026e6fcf05d17213053ddc26e59c",
@@ -510,11 +510,11 @@
     },
     "competition/clere-for-men-play-it-smooth-2026/index.html": {
       "expected": "cd6283e0ac2b6f2da93bb71fbb4438f9cc9fbe0de233d7e17f2a813b4400c94b",
-      "actual": "67a2df2f03df178ed39900c6225942d4fc275e8219972525092db6b0b3bde644"
+      "actual": "5933a5098f4bda3e7ab09594be224b9d40721384f611dff8cacd6cbd6967559a"
     },
     "competition/clere-share-of-r1-million-cash-2026/index.html": {
       "expected": "63b9252b62473a0f19bd94ee36954190cb1db42d248f04ab2a6d10608678e048",
-      "actual": "88b50211fe1f104eb5fdded828c4957ab7e53d09a6c4f664d2b6c8e71af14b6c"
+      "actual": "d8ad9516877d62b48ec4261bb9615a281f78f2161debb210bf7f0c6710dab53b"
     },
     "competition/clicks-amka-deo2rands-2026/index.html": {
       "expected": "df85602d4b8b552e641538aa89c85ea439d173dd5c679883901bcbdca96d1fa7",
@@ -526,7 +526,7 @@
     },
     "competition/clicks-babyclub-competition/index.html": {
       "expected": "aa6466a61083bf4eb2c672c4fb98b3c38a9d7dbe656a0c9c14b4a12ee5af4210",
-      "actual": "41aa3bc339719f2a93590a1cfee31919a6eee975062e79404bc52b223d992e2d"
+      "actual": "268e878272542f9bdeedf6cba4be5cdbd29c7953e1e60a1577f3cf04eefce11c"
     },
     "competition/clicks-bath-body-survey-cashback-2026/index.html": {
       "expected": "458737ce8eb68564ee0e2d041e4c82cf532ae7337e50633572d6d27000c1c926",
@@ -534,7 +534,7 @@
     },
     "competition/clicks-cashback-haul-competition/index.html": {
       "expected": "2a57f215c62c5f7b6d49ad4266686a252c53d17453036634a82eb27bf16bb8d1",
-      "actual": "e4167fc8dc8735d43a3a14783f47546e748893cc5d10bcfb7aee49ded24236cf"
+      "actual": "2074b375373bef693119dfb53d8679d059d550b29b0fa5a224779e5f498218fb"
     },
     "competition/clicks-catrice-setting-spray-2026/index.html": {
       "expected": "86c22b48fa74bf07b1bdb6f7e80057e6dba7945083d152fb6cf122b74564bf22",
@@ -542,23 +542,23 @@
     },
     "competition/clicks-clubcard-fragrance-giveaway-june-july-2026/index.html": {
       "expected": "b3a8d778450cfc7da5fac3badd68be532a96815db0ec8343ff15c2ec5e4a1503",
-      "actual": "01e3cedc3279efab41b0a7c5e06de76ff138c6da6932ca450f5802d4fbd17bfb"
+      "actual": "9376a8d92cc83378f70a8927986905707e7a2f14f39043577f7dd71053e3a56c"
     },
     "competition/clicks-clubcard-mens-wellness-hamper-june-july-2026/index.html": {
       "expected": "757208f21e801e948466b287d14de858f1ecbbaf1b486a5b46a2896d7c59765d",
-      "actual": "b3a563e7d9e38c12a574abeadcc4e35fa360b7067e9a86eee58abc5fe8937860"
+      "actual": "23004cefd69205698e90c464124da95028bb7f33faec7bf536ad3b8df19e21f3"
     },
     "competition/clicks-clubcard-newness-hamper-june-july-2026/index.html": {
       "expected": "910e436ca6b66984424ee7926dd85a42040002374289c22395377a45792a73a5",
-      "actual": "81d3e4755e4dd201edb717426a9e0638dda00a01fd17a90cb51a88a97a04e9cb"
+      "actual": "86d5a08d6893efdc7970df7c227b88c4af0f0998cf1438a0b00297c126607fb2"
     },
     "competition/clicks-clubcard-portia-m-hamper-june-july-2026/index.html": {
       "expected": "36e0b5b7395f4c4d148b2fd6716d6e58374ca38bab645f0a345f1d02dd3564c7",
-      "actual": "39ad26be603c8737539f91972d9f6e2d1218b0d077b1e2a9413a0acc1ce699f3"
+      "actual": "499cfc3119aaeeac45df9c6a96337cd5561188beda473d44c04290b6fa99a3fb"
     },
     "competition/clicks-dark-and-lovely-best-for-braids-2026/index.html": {
       "expected": "0e46b503abd11ca9e952e6250d3bae56b421a083be373d0bcd4c9458ad67132b",
-      "actual": "1a509ef8411bf25b0712f43020d6cd2a912f41e9df94508e9238816d0f17e08c"
+      "actual": "ece79ab91a7e114290ca8cccfb387c853df73ed7d5bea24515b9da4fe2d4b554"
     },
     "competition/clicks-dkny-ice-pop-october-november-2026/index.html": {
       "expected": "817e54eaa43c19cd1e6519ddfcb4113b0ece47ee7573d6f7b64ac0c46913a563",
@@ -582,7 +582,7 @@
     },
     "competition/clicks-nivea-men-broscape-cash-card-2026/index.html": {
       "expected": "3f592029f2b09c08c29a7a46a4c75bfaa98b4900167fb6b34f9c10a1d9b47d57",
-      "actual": "eca0f025a1370770fcfe2fa39cfca8e554b8d8a6007e9eeb17a0a1d973ecbfcc"
+      "actual": "7001dabaa7dc419830db091b7e4d6dd6916b6d695acca8ee9dc2f0d0353f2e8d"
     },
     "competition/clicks-october-november-beauty-box-2026/index.html": {
       "expected": "4758dc66cfb20589772c59b2c0d284ee1942314c2669c285580df030391fe2cd",
@@ -590,7 +590,7 @@
     },
     "competition/clicks-protex-protect-their-future-2026/index.html": {
       "expected": "5eff33ffb426c57996aa9b469573bccca84cb09703977b256fcb25a296a28d2d",
-      "actual": "4b33f701dc072d853e1c597c23e97cf914ce45e938c2e31cc29672415f7fe5c5"
+      "actual": "c58a48c29e2d1ce315ae4eb2a42a86483bc5e42c32ec5f74e9bf968fb1dc5423"
     },
     "competition/clicks-rimmel-hydration-hamper-2026/index.html": {
       "expected": "7abc33c522ec4576bfe2ef25396304f4b156527d02f338fd4fdf6b281aa6bd76",
@@ -602,11 +602,11 @@
     },
     "competition/clicks-sorbet-voucher-2026/index.html": {
       "expected": "20f767694c904c7038f32090f15af67df6acc9858fc2a7c6c2b925f8be2c499b",
-      "actual": "e0ec4f9662651c63aa0664e51f0134cb248a3c9e9ebfbfbde1cbe507196a2455"
+      "actual": "7377eb5d9128105396e7d619bdef5d40efb3b9297e67404242f629733d4304d6"
     },
     "competition/clicks-summer-sun-escape/index.html": {
       "expected": "e5c1038b447c55b229fc9f2113c95e002301d456ee8cf04fe85b1bc38a545d40",
-      "actual": "54ae2943455944e06e398896f60167d70716154d6e319347f4265f4f9897941a"
+      "actual": "2cebdc4b79eaefabf3d2aa1ab241f39b938bf673870caa991abdda7323a230d0"
     },
     "competition/clicks-tresemme-extraordinary-wins-2026/index.html": {
       "expected": "e3f35f4a0451a5055ac0b107c3f5257502be609fbedb6287fa10f6599ee23e3c",
@@ -614,15 +614,15 @@
     },
     "competition/clover-spar-rewards-stormers-jetour/index.html": {
       "expected": "a21ff4ca9b51142edca95f4f4a3afdb100c6eb376262995a82f7452fc308e0af",
-      "actual": "17c9307d63166eb12fbcbc4b476be60b10c8b3d1edf771e6ff301eaf99a28183"
+      "actual": "a239e1de94918fa61b8c3b3230765c2ff12a2c262713a9e118fddadae6358cb4"
     },
     "competition/clover-spar-rewards-voucher-competition-2026/index.html": {
       "expected": "6dce47af9787eb728f20453edc74e297097d698a6ea6adb8581cf76c5363eb27",
-      "actual": "5ef97c34528e195ba0f1a699f9781ac13d35656d866b04735cc778348c278539"
+      "actual": "77fa8edc4010ca2cf762610acd368818b71ac9c1317753904e32bf52229d84b9"
     },
     "competition/clover-tropika-ginger-beer-cash-2026/index.html": {
       "expected": "778a66500a9c907495e29e4c2ac20f36d22122b9668c493f13207cc2be256086",
-      "actual": "c4979ee9e0efceb1df6775858ef4e6d6b114e4a4164707e44cf4f0f97c9e92c4"
+      "actual": "8fe9ec919d4ad6346eab0f50f6b1ff331f1ea334cdc88bbfcd70a03a140e7d92"
     },
     "competition/coca-cola-400ml-social-media-competition-2026/index.html": {
       "expected": "4fa7b23b179a4ca2668306e4db1a27cec37f8df0acd529125b75497e256d2362",
@@ -634,15 +634,15 @@
     },
     "competition/coca-cola-fifa-world-cup-2026/index.html": {
       "expected": "32c66f167478e1c408316ae281bd536f48953f272d4b8a165f5b089f1772eaa4",
-      "actual": "2f42350bb7ea7b0e49aacf1182bf7515f415e3f27d32d2caaeff19af21c8136d"
+      "actual": "09950314907e32fd5783c603b565023449008905073cedc192055e86c90e00d1"
     },
     "competition/coca-cola-hisense-fifa-fan-hampers-2026/index.html": {
       "expected": "1e0691b8977ae73c31d271b2f0702fa1feb35c00c07162811d96a1cc8fedef25",
-      "actual": "3f7bd44fe891781e474cbc341dbbb7cbe3804b21555036b79f3d1b853a67b18d"
+      "actual": "7f2d62551c277589113ac040152b7e5376163f5c9e4ce2102cec3352df498704"
     },
     "competition/coca-cola-mzansi-football-promotion-2026/index.html": {
       "expected": "b95acd0a7892393ca2f1f11fb4d151b18c76191546afe031a834e7cf65d9b47a",
-      "actual": "f7f77d15c1127f904dbe08b2ffded8dd6688cf467b109f4dd2b0dc9a5b70637d"
+      "actual": "750c397819f08785b327d7a0f6e1c1230d94e17d8f5737cd0c0d03d034a67815"
     },
     "competition/coca-cola-returnables-2026/index.html": {
       "expected": "f4b678001d9f3631b110abf6217748ef2f334c32c44ef8ab4eb9913c952ed36b",
@@ -650,11 +650,11 @@
     },
     "competition/coca-cola-zwakala-neflava-2026/index.html": {
       "expected": "bb6dcef75922b07d1716c3d45bf5d098058181fa0d58a43712593800bc51f84a",
-      "actual": "8d039ac6f7c4975aaf4efc50fa100aaa689e4233184662fed786106d9d37c8e4"
+      "actual": "c60e8f6195cb6693c1f4b95c02eb8a1945c71594eb36a76ef16a92b9bd243322"
     },
     "competition/colcacchio-alva-winter-pizza-oven-2026/index.html": {
       "expected": "2774b1a380b34a566d23b7b21f2d07d136fbb1eb07ab4988e0eea46e7f98d25a",
-      "actual": "79c210a1f1077d228f9ebf92d265d354178f6ac60afb6cf547cdf8901584490e"
+      "actual": "432d95bd55041001cb05226bee7abf7207fbd4ca79a284f364c26fb8969416a4"
     },
     "competition/colgate-gauteng-dental-checkup-clean-2026/index.html": {
       "expected": "25dcd903c89bcbdd02a198cdc9e06b8e61241bbb9cc724fe4d79af44c4429027",
@@ -666,15 +666,15 @@
     },
     "competition/comrades-toyota-corolla-cross/index.html": {
       "expected": "256d14a77e3e407ac47136c9f6c1dcf62e9dc1ddd57697d045a6ee098611b9ce",
-      "actual": "d0105a54ddc37243ac8795f38758db816acb3bc55402c1231b589489e62d9dbd"
+      "actual": "f15d40c97b6447a865a4732aab6c4f76a625b7dcedcf7538a5690790472fe72f"
     },
     "competition/cremora-winter-campaign-competition-2026/index.html": {
       "expected": "b9d57a349aacf77ab81a27ccd03364058a5acd8bdc926c76fc11694022cb7ccc",
-      "actual": "7708d6f3913b9212560512cc1d55c9df81ce8e8752de3f7532b495b940f09acf"
+      "actual": "ceba9048f57e7ace3f6090c0c9504bff5510897972c4ae52391472835c257ee8"
     },
     "competition/cruise-nicely-this-easter/index.html": {
       "expected": "535620cd8674db4ab39b995bbdfe904f076d36487e67bdd741862f388b9e893a",
-      "actual": "3691b114d09ce3810d436a08c341852baa923bb4b8f8cb2c29e3deefac5fa124"
+      "actual": "24d2c1abc085de81727ac7bc98046ed0f005c29be878c1f8a83842db0fce3782"
     },
     "competition/ctm-australia-trip-competition-2026/index.html": {
       "expected": "e97baad33b5e9a14e8af006e4508140e697932db378a43f7c75aa6acb9d3ec4d",
@@ -682,7 +682,7 @@
     },
     "competition/ctm-pro-grip-win-toyota-hilux-2026/index.html": {
       "expected": "761712181bb8a633144702ea11281fe7cbefe8d868e128f2a114b3ac59719c38",
-      "actual": "30fbc6f8c4fd3a6cf63a349afc44f1f47e2b0fa6381486026ea29c31745a2b65"
+      "actual": "91ee9d32617bff5353f717165ab612de441c5e18606bbac2ec6c42b1cabd3a81"
     },
     "competition/curaprox-house-of-mouth-competition-2026/index.html": {
       "expected": "662a13333664142440ec00c8da1054e423a8621a28d15224be70032217a40636",
@@ -694,7 +694,7 @@
     },
     "competition/debtbusters-money-stress-tracker-takealot-vouchers/index.html": {
       "expected": "7cc1a487c40b669657cc6be0a86ce0344ed532687b5ca106667aca8fc5ca6711",
-      "actual": "d8742a41b3f14c651d624dcee8a8360e3544a8ce1a758dbac88a8fc030417b85"
+      "actual": "4180d7831c3fecc5fafe3e9cda834a07522a1d4985acf81e5bd3cf8cdae94e20"
     },
     "competition/degrendel-haus-wine-homeware-2026/index.html": {
       "expected": "4cdde729e0af2d01ae117d5a7a05eebb412fe876ca0d08e56c21faf938ceae7f",
@@ -718,7 +718,7 @@
     },
     "competition/dis-chem-garnier-pure-active-june-2026-competition/index.html": {
       "expected": "104291f46da4113b1d90ef4eea7f463fb56270e586c5acdc3dcf03690c6c79ae",
-      "actual": "ad86a415a6a325d98ab4cc3b03076f5a346a9656694446c969c1df9c443fca22"
+      "actual": "b50149e377163a771a5add3b258110c6999e43441f9af1da2b6488fa083e09c1"
     },
     "competition/dis-chem-garnier-soft-life-2026/index.html": {
       "expected": "d5342cbebc5ed1073039c1a485e03780498f09ec3f50956b2458cd9bf7130635",
@@ -730,7 +730,7 @@
     },
     "competition/dis-chem-protex-fund-the-future-2026/index.html": {
       "expected": "6365c22294e4ffb5799a88d131ad968ffa5cf676c7798da9de15032a16f2aa02",
-      "actual": "9dad9ab2e2eb0e118d7b7c42736e42f64018c89d996e9cf08b436fe62b064f2b"
+      "actual": "842c626242ff410e6c2320ad8355cb14b003c0557201c145e7e5b2bd1690272e"
     },
     "competition/dis-chem-vaseline-sun-city-2026/index.html": {
       "expected": "0fd999c0bdce7ec86d90e890800c6c6d65c4232703d8eec262ced78fc3a832f7",
@@ -738,27 +738,27 @@
     },
     "competition/dis-chem-wellness-cash-dash/index.html": {
       "expected": "7f9cad9b424a6209308ee2ddcbc9677a79ff4051f69ae9ca0c1aac074ffdddd5",
-      "actual": "f8114f52b13dd2c0f0e5d214b18691983fdc905d08f238c3aa2da9b073bb12af"
+      "actual": "fd5b6e2ed99ed029340e6edc819b0a50762e6e0097312fbd2035cf6bff060c9c"
     },
     "competition/discovery-bank-fifa-world-cup-2026/index.html": {
       "expected": "b3da7eed356ddc5c17848d15a308f8167f44c819b5ca42347775a140e288d32a",
-      "actual": "2030a8d649c4c1ffe2375e1906973f74783dc8e5676c7bc0278467f895d9d8d4"
+      "actual": "70f7c2ca4b4efaef69242abfefea5dd7441a7de9055bda5c6d464504fcf835ee"
     },
     "competition/discovery-bank-qantas-flights-2026/index.html": {
       "expected": "51587914ae61912fb6d529f7a8c320e9c939d92a5e9b55cba5c1dd1c3a8b478f",
-      "actual": "9df30cadb9753b686ab5484e7c8fa267166cfa22bbd0a8efb8febb7e590cd65d"
+      "actual": "335864a0e93d6510bf063c65958898676aeeeb6b9ce0346c0d08179b9f675982"
     },
     "competition/discovery-europcar-winter-adventure-2026/index.html": {
       "expected": "6924117f6bc8a3f0876e2d0d7b7ca17b051134d85ed06a06c9270d29af00e394",
-      "actual": "4d3f05a6e5a2d9104f8b2c50ebdf6eddcf55a1a6f671179a94fca3176eafc3bb"
+      "actual": "fb94878833ba072ad4dafb39aa0bc3ae835c544924791e74d6a493cc6b72cec8"
     },
     "competition/discovery-four-principles-book-launch-2026/index.html": {
       "expected": "d525b044e2bd2a6ad1b339104be0d0d4356ec5489626f8c15d7e5d5fd9c1a3dc",
-      "actual": "2d6d3e2433714dcdb08da816e70e42062053af87a06e5d139c93cee222127d0b"
+      "actual": "595907fcf53f37dfb6814ba2b8603bd9aef31c5e9ac1d7c85d3761512a0faa62"
     },
     "competition/discovery-vitality-oura-mothers-day-2026/index.html": {
       "expected": "139a360355a24e7c13257cf7c49cf1bd90d2c1b190478beb197e4301e217ad34",
-      "actual": "758a780cc0f8f43a5d5b06ff1669c2a8dd15600ca81594fb9150ea6a92a70865"
+      "actual": "2a3bde7d700dd44727e56d145c9a15594c4fad50da6ee5c27f3547de1991bc95"
     },
     "competition/doctalk-suzuki-s-presso-2027/index.html": {
       "expected": "dcd3ddf536c4d048bda39a03e05f66921b01434c49d24e79bda9eecb1d00a01c",
@@ -766,7 +766,7 @@
     },
     "competition/domestos-power-foam-win-suzuki-jimny-2026/index.html": {
       "expected": "36d00c4d5c151a83d819a6bf22de2f305bcff309755f04d0cb83b53a79771ea4",
-      "actual": "85271b6b789b9827962fd60df53ee9e25bec638dac82ee091f12cc30048c19dd"
+      "actual": "629b7b9946c874e8a48d6ae334a136b3be1fffc5bfd1d3932f8cbb0b68429be8"
     },
     "competition/dough-couture-christmas-giveaway-2026/index.html": {
       "expected": "d8cce900ec72535f7fb221fc7a4d564c5cb774691fc53d8cea174acd74ded931",
@@ -778,7 +778,7 @@
     },
     "competition/dr-oetker-taste-the-upgrade-2026/index.html": {
       "expected": "40ffab44aa5c085124aec331570a5f59f53dc61d1a51264c5871d3764be18cc6",
-      "actual": "a196fcdd6774535588801cafe5962d56168f441d78355076c027d2ab2fb24093"
+      "actual": "3689a824231ff6e67b84007164177e435877e52acfd9296ec57fd559dfc59ca9"
     },
     "competition/easy-build-dezemba-ready-2026/index.html": {
       "expected": "d49aa570849032e1757380a00899ed72472e757531c4c218dacc2ae67c2e45ae",
@@ -786,7 +786,7 @@
     },
     "competition/easylife-kitchens-smeg-coffee-hamper-giveaway-2026/index.html": {
       "expected": "cc1c050a8958f1b3a46c260deff394604cfd144af32da4ba27f318bf56d7df77",
-      "actual": "cf9eb416ddf5bb2b2b6a286d100c79f60dbf4cca501932cf47cb5f705cd60f40"
+      "actual": "c844762bc70d8d96a916c23cf1cd0e8ab2a94ec4a50a7986647c41c5025e7527"
     },
     "competition/ecr-takealot-30-boxes-black-friday-2026/index.html": {
       "expected": "18fd68ef42eab8df5ff6135b67621f8d18631d5d592dade451ca1cab8b06a1b8",
@@ -798,7 +798,7 @@
     },
     "competition/edgars-club-may-join-win-2026/index.html": {
       "expected": "094b55a55a8178ab16dd89185777874310d54cb3d7d2e8b66abade051fe125bd",
-      "actual": "c05c5890f48ef88d77e7b1160afea506cf0f681a64cda74512b6d4e735af8fea"
+      "actual": "ec999a648b813ed027547ec0af825c97307b9505acabd913d91063e23d15b22e"
     },
     "competition/edgars-win-jaecoo-j5-family-car-2026/index.html": {
       "expected": "194603997b62c956b5c76af18148d2a4a6829924de04809d340615b575b821b7",
@@ -822,7 +822,7 @@
     },
     "competition/etr-construction-bathroom-renovation-giveaway-2026/index.html": {
       "expected": "43ed2dffda4748d9b475fbbec418f806af715e6c23558beb94b10fd398fd7935",
-      "actual": "895bd738aa985d19adbf7510c059dc93f1221490f81774393a2b116a5b71d760"
+      "actual": "5ae4fe2db9979beb2df03e3eb05f5f1fe2dd0df6c166b36157f33b680aea7698"
     },
     "competition/everest-wealth-holiday-2026/index.html": {
       "expected": "c74b21b039d9ee779595eff4a4398109131d9db3031db23715814af7711ead53",
@@ -830,7 +830,7 @@
     },
     "competition/evetech-pulse-giveaway-2026/index.html": {
       "expected": "f92bc2c6dfbf4bd42ac6fd9ee1c5f1de8ef57e95a4b1fa7cfa95ccd0bfb40b61",
-      "actual": "1fbf6b17a7cad9fd08423d05d344efe9ef306163291b4a9725eebc34c5d4b770"
+      "actual": "c1c0b7b679e418feee68bccdc3eeeff9f23dd58fbf0fc09fdc726f15c8232870"
     },
     "competition/fao-world-food-day-poster-2026/index.html": {
       "expected": "cee859e8dacd3f91ae92a0c735b0ffff0e2d670299d29ca1990c9a789b17b90f",
@@ -838,11 +838,11 @@
     },
     "competition/fired-earth-mothers-day-room-makeover/index.html": {
       "expected": "592e8f6df2282f42c765841798cc28809a423bde1ebb169053d6c3415a5f5461",
-      "actual": "6f11534305a044c65a506e07306776e651de52588498bd7b6668dde7555c8665"
+      "actual": "fbc36f8592eea1cb3d77e496af7f0fc49f229078095c41648469b6ed9126ee16"
     },
     "competition/first-battery-centre-win-a-car-2026/index.html": {
       "expected": "c6a6bbb6221eaf4e0b29e0a1255bb884a49511d0dd5028003b5948f32c80d8c4",
-      "actual": "d1b2775dd2cca6c6df48fe3736a9c70444b66a330027b3b24e6fbcc3b72c2d25"
+      "actual": "ffaacd88d1075b372b35eb7d138c3c37a4ef4045bdde5603ba0c6a2277e0858f"
     },
     "competition/first-choice-moms-got-the-power-2026/index.html": {
       "expected": "18a567e8e8673bdbd2e241d66bf9f9fd14e2cd3c35349d1315bdf5a4b84e3ce4",
@@ -850,7 +850,7 @@
     },
     "competition/flash-mtn-national-airtime-vouchers/index.html": {
       "expected": "04dc8cdc8e6800473a4f2284bafe1e762b72f418dd959e36345c75c0ffab0229",
-      "actual": "c68462ab4f9153d41581bf28a1d411b9db9fdc8e8658185f044cd2ed09681577"
+      "actual": "7eb63bae4e39c227b90506c048e9db6739ed7cf4cd39dbe4d2435aea0a0e06c5"
     },
     "competition/flash-telkom-homemaker-airtime-competition/index.html": {
       "expected": "120c6f6af998891c06cbadfa0c88bc8855313ae6b86c2e0c48fa70ada79ab574",
@@ -878,11 +878,11 @@
     },
     "competition/fnb-lovefnb-social-media-competition/index.html": {
       "expected": "c3837e4ae4e78eb81cfe0159e4804461108944e2d572ffb7946cf2a93976c410",
-      "actual": "32321435d244e59b270c161c0682a847e5339dd1be8d1a98d921b9a952b70b87"
+      "actual": "beb256345ba5090784d968f861c42f4147af9146560f921f19a34d18129210d9"
     },
     "competition/fnb-scroll-to-score-springbok-gamification-2026/index.html": {
       "expected": "b17d1121f5d0f46e8e327b4d0e6d48d6a39a62bf21eec42e056db4348f27d0ea",
-      "actual": "6dbb8b0d2efc5ddd1e66328f3d452f53e570789058663232d0c4f9215036a1e0"
+      "actual": "d33929fe95fb6d7db20ca076c7864828ff64eb4646257b67a099440115327a9a"
     },
     "competition/food-lovers-market-supersport-heritage-day-2026/index.html": {
       "expected": "123a5919b3bb8b1fd312dd05def3586ae6e51676c7adba61d7844c7ce976fdb8",
@@ -902,7 +902,7 @@
     },
     "competition/freshstop-jojo-fuel-vouchers-2026/index.html": {
       "expected": "f3214ee0134f7184370b97868cac88e6148ae6b869a5d98d5116521aee7d3276",
-      "actual": "4a8da33e4bffceb55393e4605877d55868aa6d6cb3e37c6ae0b919a61ca1e98d"
+      "actual": "579225eed60e0fc172f694a4075c86317fb98bce8e283c66da92d51f2b39e3ea"
     },
     "competition/galitos-birthday-feast-2026/index.html": {
       "expected": "1f29df3d13a4a76fe1a77b207c6ca3ae3d5b11162996ed3fa241278aac7afeaa",
@@ -910,23 +910,23 @@
     },
     "competition/game-2026-birthday-competition/index.html": {
       "expected": "a4f040a7b99f90e08d3fe1f35f7859ff5dc2398c74080d72a9f080a074277334",
-      "actual": "7f98732694f6bc09d5cf87b649bc34b0bb99129c22a0dc335d1052079bc0a7fe"
+      "actual": "44b7bc0b92346feff2f4a60342f42b709a4b419f70ee928468eb35dbf4a16b83"
     },
     "competition/game-haier-play-with-the-number-ones-2026/index.html": {
       "expected": "1175607a78610065eab9a3678e25753e2765cf07833a171226b88f40bfeffc39",
-      "actual": "5c2a01e96a0841b12392a3147660595cb0c6cff76133ceeaa29de1674d939b4c"
+      "actual": "3e7b8be57ccf983b4410e9ef63249f420b9562dbe94b1db21d782e6ffc2370dc"
     },
     "competition/game-home-theatre-mega-upgrade/index.html": {
       "expected": "edfa52ed4a7387a292082e64f924b9b6595aa771e8f24ae38cc08d9c401e4066",
-      "actual": "a1ef3c55b7900633d105901ee933be2f1fdb1dc974a6b5008e63e8a28c91145a"
+      "actual": "ea9b5aece60e15e8162bd677957c412fee43ffa93640ce8c34b306435b48d970"
     },
     "competition/game-store-gadget-giveaway/index.html": {
       "expected": "edfd1a9a3aaf0331b7751444900d2091900e2dc21181999fd3df054f583c8d2b",
-      "actual": "e2b8979e2fdadffe8247b3ac305abc48d96871105fd5f5e2054b734af0a2820f"
+      "actual": "c5f80aa1884f55cf6d75099a05175f7ec0dd759585bb67192df6299cd4484e89"
     },
     "competition/gardena-winter-pruning-giveaway-2026/index.html": {
       "expected": "3b3425063851764f16cc9ba0b2cb9371c4c04154fe7a546be9c4a3dd39ccf7ba",
-      "actual": "8dd7d69e30d52d803a55940c6e470c3d650ef791909b52cc548a0e81b22788d0"
+      "actual": "e1381d60efd155f967d96b97a38ab18937f2fea64ad63c509046e36cee9d7719"
     },
     "competition/gelmar-birthdiy-october-2026/index.html": {
       "expected": "b7aacb88e4be4a23da67799d951c7b84e54ed0a6a4e8b62d4a371588e15f6124",
@@ -946,7 +946,7 @@
     },
     "competition/godfather-of-the-waves-competition-2026/index.html": {
       "expected": "aa0f6fe567427e9fa2e4fbd3eeae9c233196800d6e92dd1f1fd27be32176c00c",
-      "actual": "8b2adbec6254646f70b7e0d846ef2e16196e94fdb823b048feb3434c419186ee"
+      "actual": "bbdde75eabc2092a6c24914c8a41f0071007bc464ba96e91b003cbe60958db07"
     },
     "competition/goldi-flavours-of-the-nation-2026/index.html": {
       "expected": "75d3ec894eb426d934aeece1250eb8b533bfbc03e3443cef2f2d4a63fa1c906e",
@@ -954,11 +954,11 @@
     },
     "competition/gotyme-bafana-jersey-giveaway-2026/index.html": {
       "expected": "54179bc9b427120465613ff790eb1c69aac22eab331ae0536c41cf2cae342d1f",
-      "actual": "6599cb29ca5e44eb05f2dd8a1ae2ae2c9ea2168fd9517002436dd8f41130fab5"
+      "actual": "da7521dec989ad9968770da69a975c4c043363a322224e5105e7a8550e0fe938"
     },
     "competition/gotyme-bank-swipe-tap-to-win-2026/index.html": {
       "expected": "ebe6b284b2790360516a6528811fcce5e78cb522cfa9407c1233337fbeebb112",
-      "actual": "49e23aaba0d38a707382b6ff26e5e11d5131a1a7abc4b4a931f4f6f8b285c148"
+      "actual": "e59ea05b2b60c40293c6d3fcb11bd2c28061fee48d4fa7d10c6aa965539497c1"
     },
     "competition/gotyme-card-swipe-spend-2026/index.html": {
       "expected": "7c95faf089c9deafe37cf154fa83480fc562ad13ba13db160197d534f209c111",
@@ -974,7 +974,7 @@
     },
     "competition/gummy-vites-back-to-school/index.html": {
       "expected": "3fa4d042a9fdfbe1e176c73b6268a15d8e0f085278d32314c195c4848897530d",
-      "actual": "db638da6a549f1f225bf7cf4e3efa37fa5fdba7736997003daa0928802d8d163"
+      "actual": "c22c293198a2d368c42d77861063470942db57fd4f99d0838e04fce798736b37"
     },
     "competition/gwm-care-360-fuel-voucher/index.html": {
       "expected": "f813b047881e269ad8586c2d7c2ce1b23d310d0e03724487ad04ed35c704b428",
@@ -986,7 +986,7 @@
     },
     "competition/hadeco-80th-birthday-competition-2026/index.html": {
       "expected": "3fc953e07b4ef551b349d583d9724df27126945819db390bfa7323d691c2dc1c",
-      "actual": "f4427f7433391dd49b5e667ce046408b7f690f7edb5f57d687a827e377c878b3"
+      "actual": "6158714ee25964440abfe6f8ed1cdbca66a8743a5a81f1aa116cbd67b9de1a21"
     },
     "competition/haier-unlock-match-day-2026/index.html": {
       "expected": "99ef080e4adfcff7c5a0dc18d199d7839fc43d5cf5778fb651d13353e2900205",
@@ -1002,35 +1002,35 @@
     },
     "competition/himalaya-winter-colouring-competition-2026/index.html": {
       "expected": "da0fd7e08757fee63ba703f7bc8bf848f95e2318f4e3162d1414efa222ae464f",
-      "actual": "d0e4418a1173d688ae2acc0307b25b6d7ea88e8d2a3ed713d5ca7923c1dce23d"
+      "actual": "c96fdae2e19ccdc1b23351cb3f355a373566441cdd98d0846306745db6a7690d"
     },
     "competition/hinds-checkstar-suzuki-swift/index.html": {
       "expected": "4e409a2ffe0632c8a45a097422f992fe589848fc31f24ac8d16c6f008452326a",
-      "actual": "89e3ab7ccfef6db96d0351a9ea27086b5f8ae087121b13032be10511566e3a3e"
+      "actual": "cc8cf22e29e663c648de42ed9aee4ba42ffc0288f82cfc71a619f19ab42f103f"
     },
     "competition/hinds-pick-n-pay-suzuki-swift/index.html": {
       "expected": "e9d8af45ce4db264f9d5ed23165f6390fb8369f3ece56f5da8a0a80955a53105",
-      "actual": "9ca9793342454c061dc5ca7a3fa33e7608166ff0d7cb22def771df4c8f4d6447"
+      "actual": "43c9b97532d1f4a2479da97d5cb1356cc0a7ce8dececa06a333fec8bf97fb15a"
     },
     "competition/hinds-shoprite-checkers-win-a-car/index.html": {
       "expected": "481a7b1eedfe60581a195f38d9a2a778a297afbb91f03a74e200ff6bad3d68ab",
-      "actual": "e1b966fd7ef454926668119849a9d2c6f8bcf76a9f1fc9e18544913a613676cf"
+      "actual": "034c3d661a3a65b90fd27f1370f2b220c9d8fbb856375bd76d206da89f4c24d5"
     },
     "competition/hisense-big-wash-no-drama-2026/index.html": {
       "expected": "41eb2677553bccbc2fb94375a54e9b75544d7817353e6ed1229a05e4bba2f900",
-      "actual": "6e63a458a9a7478c325236e37e9edf6e1f6e8575ac6591e12c6cdd97c7c058d8"
+      "actual": "bcc0beec1eb7689dd642d4ffb3e2ef4edd84246cdf22397d7503043f31574507"
     },
     "competition/hisense-coca-cola-match-day-2026/index.html": {
       "expected": "6993f66769ce787ce8adfb5122eff47e1bd53d37c24f774d337dd6fc51eb622f",
-      "actual": "fba0596a5aa017fab8d811fd1339961ad8150c3fff8d3fd401d6cbea0ed0306b"
+      "actual": "7e336bf62b1ca6ddf250b572a0643110d14551ee4ffc98743bedac1092c947c7"
     },
     "competition/hisense-hirsch-foosball-activation-2026/index.html": {
       "expected": "b229f0d878c5d122cfe6722eca38c94f551dde6db48e182e3453157b33183192",
-      "actual": "5fa21d799e296f48e2b1d1042c9a4b846d92b9156c669a6054e1157e332bc66c"
+      "actual": "d90ed3ef221f3128ad2aabf477d5696434f7bd457e317989aab8268e5c98d773"
     },
     "competition/hisense-pepkor-match-ready-gallery-2026/index.html": {
       "expected": "aeef38d829451f67c982e84017ed5f6660c2ceeda499d33e8d162d55b88c96ec",
-      "actual": "3b7def5404b9dac4333f18770da833aef80dce7b1b4b42afd57864bb39268080"
+      "actual": "86559f5de94c5e113c86f9a11249796f6bf7e14f8298d2ea3b52d682e168b066"
     },
     "competition/home-assist-geyser-rewards-summer-2026/index.html": {
       "expected": "795d134505d59a51ef00091b85152c2344f620afa64246096b6fa86647c2e8fb",
@@ -1038,7 +1038,7 @@
     },
     "competition/honor-takealot-bafana-bafana-jersey-2026/index.html": {
       "expected": "432f2d08fda2dc67349d8abfd7d8e77bf5a1f4763cd0e2bb3209c124d2a15314",
-      "actual": "d149a2822c689c51851630ca29ced11f9d3e79306383b4d619bffcfd428ddd4e"
+      "actual": "93b645860b92368ba0aea10b4fd0dd64488257180fa5aa7bb45a54df9fb6b065"
     },
     "competition/hot-cares-schools-challenge-2026/index.html": {
       "expected": "0896c2eea787f96b726125c90fec26888d8855d133e07ffda8ff7ff0fdcdd2f7",
@@ -1050,7 +1050,7 @@
     },
     "competition/huggies-dry-comfort-buy-win-2026/index.html": {
       "expected": "a68be51c61d969f85e4fbe6525c256138b4884fdc5e56ab7423da18005016eae",
-      "actual": "7fd683f51ef446759cbdecfd37d3846f119a611f72b32d091ad498490db4b704"
+      "actual": "b669a57cede37183d5b6b6d8a1f0146a09f3b3fac15ef75d1d43bda532b90227"
     },
     "competition/huletts-heritage-2026/index.html": {
       "expected": "a366cd4b68eaf0760c4be31f46fd1f6b15343b9439d9a22c1c895ef61f36677f",
@@ -1066,7 +1066,7 @@
     },
     "competition/hyundai-host-a-bok-2026/index.html": {
       "expected": "380af35fe146dbd38f03cd821a3e33d7b6c00b94cd7216479244404889c93df4",
-      "actual": "0e875fa8f62f7c8f0572a627f97a813ed009f0732fe1fff6e6c534b66c34d0e1"
+      "actual": "0ed29293eaece9235632b9cffbfb153584f951aff5589a49b2507f2116117b9c"
     },
     "competition/icaw-poster-contest-2027/index.html": {
       "expected": "16e75bf70b65e6cd906ed1ced6ae1bb173a0f324981b0ca1e81e61813f7d76bf",
@@ -1094,19 +1094,19 @@
     },
     "competition/istore-apple50-macbook-neo/index.html": {
       "expected": "06dac0d454b59fb9b73c145e2fa8dbc8c640e80d5516325494c82b3118b9802d",
-      "actual": "e3bcbd6ea774c7bfda4d6254ca611d25980709f7ee7a8f514d0da14b3ecd919b"
+      "actual": "488d0f59f84aeacb370f12c985f8ef20413b51e9d6532d2485c6ca8d72faa861"
     },
     "competition/istore-find-and-win-gift-card/index.html": {
       "expected": "2b98edb4c40ae42183e745ac4a01cbd6d03a7b5b4dd04ff3e70a6d0fb26db3dd",
-      "actual": "b5edb7a1e4891f5be4791827d79c2a9db1e89939c272066a1e430eac3241ddf6"
+      "actual": "7c3169f2ebb4f73c1a1593aaede6969f9d4fe91bc4d75f105fb46231106bd9f5"
     },
     "competition/isuzu-win-a-new-x-rider-2026/index.html": {
       "expected": "ed4902b1f319f62c3e47a3aef01960fe6d1113bbe4a0a07b9f7774bd929b252b",
-      "actual": "59f2dbed8be335c47f43c600c484cea52756a3abcb2903c41ede88ecea247025"
+      "actual": "36028491aa6fd962cb18559f3d4e2662252d7d8722af736f0c3e38e7e5c07f41"
     },
     "competition/jacobs-national-promotion-2026/index.html": {
       "expected": "bf544e596ab3a686782ff04acf8bd9714cbb1b4c55061718053251d87b617459",
-      "actual": "681eeeac57c10f5d400857487c962f16562be6f189b6261c936c7f962c7f2afe"
+      "actual": "f3ce7295c5ba7ab834303b279f767c764d3929471b092817fb7a8bf3383cfad6"
     },
     "competition/jetour-win-your-way-to-brazil-2026/index.html": {
       "expected": "1ee5884b64bc44a5e4376ea626eea1ef90cadf75875f85bf5658673ed1e29e92",
@@ -1126,11 +1126,11 @@
     },
     "competition/kampi-refer-and-escape-2026/index.html": {
       "expected": "f36afdfe24f7001b4cafb9ec2f7c2843126318ab3ad0a8d1e806d32e5d10a082",
-      "actual": "a65217d367a8300654bb2097521746cefcde4888f902703029280381edc7d4bc"
+      "actual": "15ec8cd2523e573d23e7bd6385634e2784a92bcfe541478aed058546a1c76700"
     },
     "competition/kaufmann-rugga-supporter-competition-2026/index.html": {
       "expected": "2438c5f449e35b30290bf6702b910692778ec1364324e0c4436adbc6d5185db6",
-      "actual": "9ca4161c8e35702c894d0124b05ed0a11c60069090f718952626f399eebedbf1"
+      "actual": "ef4cb81ab3f7b1c09cbbfc3c23630a387fb9ed52e4f7a0ad6ad6c9cb441a9056"
     },
     "competition/kaya-959-festive-reading-treat-2026/index.html": {
       "expected": "edeb2d7a18d382badbe5a5c5e72e9821772036ae4f3ce9d6933f617502b5e40b",
@@ -1138,7 +1138,7 @@
     },
     "competition/kelloggs-big-bowl-energy-2026/index.html": {
       "expected": "08fb9fd38bfbdb250a8b921b7c466016152e1aac6fa7ea3c616a827d530b4df1",
-      "actual": "e7e506d31dea8b40d44dad262f03126ae08b5b0874a93e0d27a0e6d3839bdf29"
+      "actual": "fb0a8b6d34d895397d774e055fe7f0b92273e94f8ac1493395b3de0df75b817e"
     },
     "competition/king-price-win-the-fuel-2026/index.html": {
       "expected": "af8db38c3d9353423d9fe40fd9501d7a20b54a93bf91a3add81a728e123457f2",
@@ -1146,7 +1146,7 @@
     },
     "competition/kitkat-f1-monza-competition-2026/index.html": {
       "expected": "509b36145ec433644ab9c35fd68314d3142ee7e9641eed8545c27be2466c4789",
-      "actual": "7066a6d42b0a26f77cdf9b4687d569f62e387d7dba46d1e0f7200172e96d18fa"
+      "actual": "43b33bb091c97feb63c4ef6b3bd7a3a24a53427eaaedde0a4415b628e7766e31"
     },
     "competition/knorr-win-r5000-weekly-2026/index.html": {
       "expected": "1650eea8a2e8e8fd1e6fa86845c0710fb0d1a6aa807f181af9fa4d19e2ddaf49",
@@ -1162,15 +1162,15 @@
     },
     "competition/lewis-donna-mk2-sleigh-bed-2026/index.html": {
       "expected": "f0db114782f8458956a5f067396fe0badc6c5acdd78095a0471648af92d494bb",
-      "actual": "8c3924762d14ef545fbfa94da2224e05e9d921b71d0c1c933061d17cc71404ba"
+      "actual": "4c8c34fd625d507151ce073139423bbfecce2d48bba9c3992d894c3dad2bdeed"
     },
     "competition/lewis-lg-cj44-hifi-2026/index.html": {
       "expected": "1c2619bf931d3b821a9573c84e1420c83882bdc2970e9d2ad86306b47bc46ae3",
-      "actual": "826722e889c70ea57866601615be406e9a8c90d5e0756c44f93fb5b575fcc177"
+      "actual": "4b0bfd559c80fdbea69a03418f22e81f85c1839fca421b333efffd13ad6375b8"
     },
     "competition/lg-ultimate-fan-zone-ps5-competition-2026/index.html": {
       "expected": "09e80e8f03f58af81b6dd4a481bf84045d843232caaafa15312f0a8499668aaf",
-      "actual": "8d1a8a3a142a5aabb656a84fb22b56bc74111e57bbfa072313a6954c903e9f98"
+      "actual": "26c9d33a1caf44ea6923f13e28671b7d2059e0bb2a39534c423f23d3b2c35fe5"
     },
     "competition/limp-bizkit-workout-challenge-2026/index.html": {
       "expected": "b0d14b8652b0ef24bba4b5646eada5ef096e8cc063bddff9e401ac88a11fb89f",
@@ -1186,7 +1186,7 @@
     },
     "competition/looters-warehouse-toyota-vitz/index.html": {
       "expected": "376449717f75959dc4a7fdcbb5cfdf7efb7845fab2f9c36304c93bc2ddc6fbaa",
-      "actual": "2abb75ac4151e77119161b1cec47d650fc02d03d266cb0cef51fcc8fd3704b87"
+      "actual": "f1305eb9893baac449a322a7a29383185f037f4c89da24ca09f687eafe466ffb"
     },
     "competition/mahindra-fusion-fest-art-2027/index.html": {
       "expected": "fde36d4bf730e26e0072f81920890f8eeac3a9a771ab0017ed7067f51744ee66",
@@ -1194,11 +1194,11 @@
     },
     "competition/makro-aeg-win-this-winter-2026/index.html": {
       "expected": "cfadd928bb65cd4a38509a4fb02fc46f2a03eb77027f65ec82bea5b93a43b00e",
-      "actual": "aad3cb70d6f8e4929fd8ea643d86a1a04b80b1096880530bc881ef8925771968"
+      "actual": "13812cfa7701a6f418b6a1125cc66bb1c9782b9fbba366c6c4d84a3217cf1bdd"
     },
     "competition/makro-oscal-pad-100-tablet-2026/index.html": {
       "expected": "b4ac883c20b9f0b17bb8bf7a20333d2f610f3660e8d6ec42ff8d0db1d323be17",
-      "actual": "bdcf15fc4476604bd3746d830266e7f5fd046ad2b780b44b5dcffc3a66bcf05a"
+      "actual": "bdd524b98cb6561342274f48063186496bbff5cb0205b0e35f033d71a07fedb5"
     },
     "competition/makro-spring-trolley-dash-2026/index.html": {
       "expected": "9b02dc0aa4664227b517915dd9a9016f9fc2e2dea9be9b9d5b5d82218cfb1781",
@@ -1206,7 +1206,7 @@
     },
     "competition/makro-winter-competition-2026/index.html": {
       "expected": "b94742aa9cdfe1b974a2f488bb7ed806ec613608c19d2751966091aff2773661",
-      "actual": "561dd61f2df142e0a293cb4f631d8d667845509fff36b67c2560ccd914eeef19"
+      "actual": "29d62cefbc3b4cebadedd6b23e9ed094b7177dde66001fe9433d4d63b0b27b36"
     },
     "competition/mally-win-your-cart-november-2026/index.html": {
       "expected": "84f24c2e9f67ebcfbf3606d9ef928c34986966f9c5bd91e67a76e8235335b45a",
@@ -1222,7 +1222,7 @@
     },
     "competition/masterchef-sa-watch-and-win-competition-2026/index.html": {
       "expected": "a1f2e6efbc6460c23f9aa8906a72c4934e56dc2110b05f55f85a246390cbfe45",
-      "actual": "647c4b2a44e99a8fad23566cf7abeafc3612d23c628a860f7810961a1a224554"
+      "actual": "962b392f98b6a975d35f6d20ddee2dfce3e70112e03bca65868177cdb553f1ca"
     },
     "competition/maxi-cosi-baby-city-photo-2026/index.html": {
       "expected": "012ebacf5990ec9cc3b3f88fcfbbbf319bc50d19c37e76a44d38c5d31a21be12",
@@ -1238,7 +1238,7 @@
     },
     "competition/metro-fm-nandos-taaaste-monials-challenge/index.html": {
       "expected": "ec143ff5cf6e462bda75e75d7ca0401fadc4a78b2552765c5c96086dc3a3b771",
-      "actual": "e10c3867f8bb80eb0c4007275b6570547f900aec5a4feea7bff2f0b78eed3579"
+      "actual": "857253123229625c11e24d8f1e45be3fd0d05bf98bf36b8adb46af77ce49d5af"
     },
     "competition/milo-checkers-summer-2026/index.html": {
       "expected": "dabf42c59d66795e86e238dc49e41960a3f744dd36c3c50fabe9a40379038724",
@@ -1254,11 +1254,11 @@
     },
     "competition/miwaylife-sanlam-spl-fuel-vouchers/index.html": {
       "expected": "4ff8fe210284aae5f1e6257da2d4d1b2c7625bdf74ec5c9ca8ba7e146aa8285a",
-      "actual": "eee6d42df0d604766949025d3ff441790b4b723a3ac5ac1332e7ef3d663fc61f"
+      "actual": "2b8384811b44b0604e6b1803df7d4f244d03a85fa4c6a9180dfc2983d39eca3c"
     },
     "competition/mobile-world-live-satellite-ntn-survey-ipad-draw-2026/index.html": {
       "expected": "f8cec00a9b76823d8523959e8a295ac5e337e8a4a217f8b8b70d3812ce381da8",
-      "actual": "0d0c9b3a517aa30f5964fb7962d42092ab47982925e42a58c2ef815bbacaad81"
+      "actual": "eab3bac3d4431e604f31d207fbd6774ff8219ce11e7010190c0304deb4337ffb"
     },
     "competition/montego-classic-win-toyota-hilux-2026/index.html": {
       "expected": "10a69c6d2e1e9161cae67fe2eb10ac640f8dae99f7d2482eac96fb582353b8af",
@@ -1270,11 +1270,11 @@
     },
     "competition/mr-price-sphokuhle-chery-tiggo4cross-2026/index.html": {
       "expected": "ad951819441da824f0bbba0b17ad1a8eb2b74723f3d95d4e1b59fe2b0bfab664",
-      "actual": "4fb3cc72e7aaf7e9d0f2235b71f5583d616fae43b9c4ff4abbe1f01353cdb0eb"
+      "actual": "32268552108d71b7777645484ca84528506d31cb65624166a8c0c7037d6d4ebc"
     },
     "competition/mr-price-wardrobe-refresh-vouchers/index.html": {
       "expected": "d1a7caa5287db3b75ff27969de35359fa31a774a360489e2655c858276e0d2b8",
-      "actual": "1d305a21451b8d3dfecf93558fb8085677d84ae458d00b64f3fbab7c60886bc6"
+      "actual": "7710ca1ef7c2e1858e10896d645a9ed5dd717594e6b147076ec4cb4da115c226"
     },
     "competition/mtn-algoa-big-walk-for-cancer-2026/index.html": {
       "expected": "fc94514693475ae5af0b3b7f21babc89536ea0f29032d9e92d961b8e37695b31",
@@ -1282,15 +1282,15 @@
     },
     "competition/mtn-fc-world-cup-competition-2026/index.html": {
       "expected": "7d5e0912a864f0957a18d7839d58396346e7d9224335c89c47115da449c0e9db",
-      "actual": "b31066517c89411714b51c352223855c1ad5c16232a88cb2b83f450d9ef8c7a4"
+      "actual": "a9b8937d790e16652df0c50f9fdd3c2151e51b843d2237a5bc9c69bfd31c6b37"
     },
     "competition/mtn-momo-cash-sprint/index.html": {
       "expected": "836e929c7edddd3c67ad53e93d94f54bc3daf832158251c8d035ccc22eecab09",
-      "actual": "e603f57de2d41e7314e97437f51ae09911da77ca06b19e307296a9606f2ee63a"
+      "actual": "ce342787a98946dfb4edb651f8296593e107449432d8ad21f5f4cb5effac0cfd"
     },
     "competition/mtn-promo-giveaway/index.html": {
       "expected": "46a9b19f33f819b045d1282f09558ee4ff0d3c2247c3f9e1c65da1230ec9709a",
-      "actual": "d2c762a4427cea791dd36370316d424460954a63a1c1b4b5c9e8a48642f8e276"
+      "actual": "834df75225c49421082b6c9842c265bcf9b544ec6f43df2640a917ee87437cbd"
     },
     "competition/mtn-share-app-october-2026/index.html": {
       "expected": "d95a52ae1ecfc4e2cad8b1450d47e4f79856ef828d24b888d667509c5b8af504",
@@ -1298,7 +1298,7 @@
     },
     "competition/mtn-shift-gaming-experience-cash-2026/index.html": {
       "expected": "b9c45332840ff25b872da3443c49abd78cfb5dc1c5cd680e0bfc39e999dd19bf",
-      "actual": "ac1e791e248923a270110e9c6a77eb90ba570d263df62587c0ed04ebc0bf8528"
+      "actual": "7960e107956dfbabfb60e51c5574cd6af94262309604b127e646659750c1c1ba"
     },
     "competition/mtn-tfg-prepaid-win-your-share-2026/index.html": {
       "expected": "3eeb64330e9ff9a3836ed42d2defed292befafa7c5b076c201d5e723ad9d3c20",
@@ -1306,7 +1306,7 @@
     },
     "competition/mtn-world-cup-bafana-goal-1gb-data-2026/index.html": {
       "expected": "3acb24b28b9f78ffb153131b2593505d1d98c4ab2f3f5370f0e2b3af2a0960d1",
-      "actual": "407f96fd69b1a091b6db403c432bd464eec4d8159cb097a8c3d151f59d071885"
+      "actual": "bac138c714c62fec9ec8d469b360576e9eda5b99a7342f6a0b974a5c17f50b55"
     },
     "competition/mtn8-last-fan-standing-2026/index.html": {
       "expected": "120c365c392ec5cd1737bde9cad73eefd5795dfedd025754f1d3a2ca88e148a0",
@@ -1314,15 +1314,15 @@
     },
     "competition/mukango-safaris-kruger-living-nyati-giveaway-2026/index.html": {
       "expected": "c3eb010085a8b94b837926eadb6db731d09cc919be820f1deee24e95ba9c9442",
-      "actual": "173eb24f4fb4ea6760dc9e2cb2044c718ee9ac97e73ef9f1fba7b9080cdca287"
+      "actual": "933e86099f3b47b6a9ed117f5a19bf8f8f0718c701b3dcfaa36c1f5f46070dfe"
     },
     "competition/mybroadband-pre-black-friday-survey-r2000-2026/index.html": {
       "expected": "33bb748d8f455da1ce56328f301e8d543b53afbea6aa5c6f56e1a96aa279ee31",
-      "actual": "d6500c6d0e150edc8aed51d96e25cf02645505af926013ee8c549fd86185ff45"
+      "actual": "45ffff0157bf1a7eeb2857ff0d7f5e3cd10e8e6ebb295dc398b0e05707cd0cbd"
     },
     "competition/ncwsa-refurbished-dell-laptop-2026/index.html": {
       "expected": "3b6c6949fc7ae6cb0355306efc98467cecd5ffbb81c06de51067ee4c564cd02f",
-      "actual": "5b1df04f3c0c81f3e6f0cade2517573cae1a5baa99cfc9302a97116cfdbbce97"
+      "actual": "eb6572d3b02ec1bad7f636ea71527e1f070f4262361b4dc395d690f4dd969488"
     },
     "competition/nedbank-appventure-map-your-future-2026/index.html": {
       "expected": "683d4022f23ff4b28e6eb1cfb8dea1ac953520bcadce7d09443af1fff4462685",
@@ -1362,15 +1362,15 @@
     },
     "competition/nedbank-thank-greenbacks-friday-august-2026/index.html": {
       "expected": "de6939f9dd7a7f1f0cea054ae540c158c099cf0483db105955f0a1701b9a4dce",
-      "actual": "8dfd7a00b70edf4ed17568730d5c60c531079e76992296ce42aad622380ac42a"
+      "actual": "c29de6108f96804e362649a6f032b0ce3abbb39b5c1e651417180cf2f54d5458"
     },
     "competition/nedbank-we-love-nedbank-cash-2026/index.html": {
       "expected": "46a98b02e1f921c5ebe15acbfb331160088585051a5d15b49b031e6de02413b5",
-      "actual": "17d7ad499dcad19fa2a983285aa1f3d715de1e5a8b1c55c6a2b5655e2ca69653"
+      "actual": "e4a3429a682fac624fec72698a5bd62fa31e16e4729ce0c922119dc1be8b5be4"
     },
     "competition/nedbank-we-love-nedbank-cash/index.html": {
       "expected": "a956cb2bc15589a58497ea4dd16479c8674ba3f0db1d6809b5833fcde0cbcf23",
-      "actual": "da3435c28603b36b721eb808d51489e92aa99a562b94de6492bcb8e3c02e063f"
+      "actual": "dd7776bf9aa4fe9a498f8bc6773e5d81659e4b0ccc6bf64337378c4c3a45fa0f"
     },
     "competition/nedbank-youthx-awards-2026/index.html": {
       "expected": "f284c7156c0a35a466c81766abdd9f8d3be76a5ec4d48b82549cf0e5eb05cde4",
@@ -1382,7 +1382,7 @@
     },
     "competition/nescafe-stand-a-chance-to-be-a-millionaire-2026/index.html": {
       "expected": "e690a60df420f2a8dffb222366d3564021fe062ef6271729d41fc475cbcf6be5",
-      "actual": "dea6c982360020f56346075fc5f361b36555aeaec79f50dd0d520dcc1a8c2d2d"
+      "actual": "49762f0599063f2da4f39842b38cf5af18d5d02a35e88e87a32c5c4efce73d3f"
     },
     "competition/nespray-always-giving-more-2026/index.html": {
       "expected": "0dc59ad85317ca58aa09b7dcb33667b2517860b84a4331f0ac334e9ae72c19c8",
@@ -1390,11 +1390,11 @@
     },
     "competition/nestle-milo-meet-the-champ-2026/index.html": {
       "expected": "bcb6b4b20ffc9004d4376d52a59db4be0fadc954a79caeb45f76d8b7e2fc555a",
-      "actual": "b6d28608325d3b6ca290008a98ae544394d6efa9fba7f4bb4cedb320da00c33d"
+      "actual": "c7d54951cd39b0bfa14991cf81423e207d67e096e24bb53d6818770e9e955d0b"
     },
     "competition/nestle-nido-grow-with-love/index.html": {
       "expected": "db66d26e30d2540b8a4cad928cfd3a053fcca23e3917dd74e7face3d8a04246f",
-      "actual": "30941b19a968c315eee10d817900c4a117f085f84f21f7db985ecc8a8fda3e24"
+      "actual": "a83d51d080772b1d644be641af2a07340d9501e7db9ae97db85fb8822e53ea82"
     },
     "competition/netstar-hellopeter-takealot-voucher-2027/index.html": {
       "expected": "5e2d1a30ae9a9682e9582126d9e4903c0f0edff72168bc3d9b328b7b0092e9eb",
@@ -1406,19 +1406,19 @@
     },
     "competition/nivea-men-real-madrid-cash-2026/index.html": {
       "expected": "4d0b50d523d803db7044f0cf09360baa47b531ae2f31bc831824fc2c68692642",
-      "actual": "6f9e56b47be7b2bf85bfa630b75f63298fff9617a0452ab578869290ed6efe78"
+      "actual": "b9eea1dfc3fdadadbc881e86da226ebc67962dbc96b33e37e51e96ca6e81a182"
     },
     "competition/nu-metro-radisson-blu-durban-getaway-2026/index.html": {
       "expected": "9e0ce769183fd02042fb466f8a4661367368d6d734fb5f42a7ad2f68553a5419",
-      "actual": "41e068bcb26ff51748062ebaadfca455a56a9184d3acba2682a11f703be1d8c4"
+      "actual": "71248f9384ba52c07e03acc1b0213dbbe3423d87c464944731edc9d91ff21ac7"
     },
     "competition/ofm-emerald-resort-family-getaway-2026/index.html": {
       "expected": "ebc8d57d418bd985e90f6239e802bf40b0d6c6832ac58551afd3dfdbefbc5880",
-      "actual": "9d534540f0be7d549fbd18231fe76fdb53a484900996c1be8dfb30f9f059c4c6"
+      "actual": "f0f03dbf5d63f0447f69989546e356afef13d51b010a9198c93cc8c4a969e335"
     },
     "competition/ofm-show-us-your-ofm-cash-2026/index.html": {
       "expected": "1a3d74e9f8f47e767169495e3de20cb530d2a2568c49313df31e9e58c997b11a",
-      "actual": "a3bce051ebac13606d1ed1f48010fd0700cac30900a7a7491ab620e446669ceb"
+      "actual": "aff93bf20a726f0842525c7db9075ae5bde778eeae5d2a27d838dfa4f339fb40"
     },
     "competition/ofm-summerfull-cruise-2027/index.html": {
       "expected": "7b5483a7f191a73419f604221d023c42ab0965f42da81e6bb280660aa43cbbfa",
@@ -1426,7 +1426,7 @@
     },
     "competition/ok-furniture-big-brands-toyota-vitz/index.html": {
       "expected": "94dae95fd1357c2b8b0e27d5fb16838f96532b8dc419d6442f71b12dec770604",
-      "actual": "39df500fe9cdf0478a0a1009bb2e4e7c4a1e1c1d9b11fa9189235716c464bc5b"
+      "actual": "ed2f1ec9e0d3d66cbbd3c7e7c795c0037f60e77fa983fd4e9cdc0b4e494fd893"
     },
     "competition/old-mutual-ecr-jan-can-chill/index.html": {
       "expected": "caeb3537f4a0d1545fcf30fa70f263eb76b4a827b292832a527f5b96639bd869",
@@ -1442,7 +1442,7 @@
     },
     "competition/one-life-maize-meal-samsung-phones-2026/index.html": {
       "expected": "dd42e495c8f7f3804da6088c630080fa3f317cee9ef55f6e61e8ef1a92fc4db4",
-      "actual": "2d8fdd4072023764d1dbeeb5aa3d5daae20b9f7e45dcb8c926781e50558055ea"
+      "actual": "fe0217a590b1df4c928837a037bcd2ff65aaeed8ad4c0117d55fa8188b5800f5"
     },
     "competition/one-life-winning-wednesday-cash-2026/index.html": {
       "expected": "c842a48abcee37280fd177fdb8f2591e6b2c5cc29a1619f0b9001cdb84de64a3",
@@ -1450,7 +1450,7 @@
     },
     "competition/onedayonly-elephant-walk-tented-camp-getaway-2026/index.html": {
       "expected": "1427d455ecf6c8078b9843d56f76283b4841a1b260f62147807db9a844bf2397",
-      "actual": "1b649a55012c8b33848c2205ec861645f3895e7e377193211aed6b7db0e8062f"
+      "actual": "5befc7c088f4c2ac7d00bc450b131f5f0aaa5a6be3681b6eb305e9242fc95330"
     },
     "competition/onedayonly-november-wallet-credit-2026/index.html": {
       "expected": "b6bf53e1635dc3fb2fd4af2e591524423b4a2ab753ce7452a3882da5a86a4d32",
@@ -1466,7 +1466,7 @@
     },
     "competition/oxford-freshmarket-birthday-trolley-dash/index.html": {
       "expected": "7c9aa27335cf9d26b9a1376774d4f454c24d1817952960d43e8ea30d68c7f979",
-      "actual": "94f405c2abf50f11d8e0ede57a286b6e5c71e3b518c091fa01d6906242a72020"
+      "actual": "760fc3eec993081fe13ae36e8aa8653152a5b38b77ca8093feebda4cfb915b42"
     },
     "competition/oxford-half-million-october-december-2026/index.html": {
       "expected": "b2bcfb9e7f194c58b9b90bdc0f44777af5860b26e61f74ff9ccf3ac1e35409b9",
@@ -1478,7 +1478,7 @@
     },
     "competition/parmalat-everything-needs-cheese-2026/index.html": {
       "expected": "be6b25a12f64fb95feded0c5c2bf5dcb59b7d62e150748013606d504640cab7a",
-      "actual": "680ecd61f97159362c5518d17eaabab1b470b1e264c77b72223c654b5226de3e"
+      "actual": "b05d9aeabc716e3aba7064647ae556163e4ba934f14244226e12ffdf580af49e"
     },
     "competition/penguin-lottie-brooks-christmas-2026/index.html": {
       "expected": "209a82909043214419a51d0aec84b93f5adf4eb00d8facbb433cc88ee4d5dce9",
@@ -1494,7 +1494,7 @@
     },
     "competition/penguin-random-house-give-in-to-temptation-2026/index.html": {
       "expected": "7bd9c8b8c5d1fc6eb020ab030cedb1e24a1432ebd82a19adb09e340caea904ef",
-      "actual": "a8265b7720bafc436d2eb8998f49fab0eefca8356ea4859498be61275c6cddc9"
+      "actual": "e45b42d2b8edacbd27c866fe367ca7b766b068dd5a0ab73ebe1b7377acc24e62"
     },
     "competition/penguin-random-house-grandest-games-2026/index.html": {
       "expected": "336d7a9fc97ac3924f6948a33de6eb2ea140f74471f652ba520c5b06fd03eb48",
@@ -1506,11 +1506,11 @@
     },
     "competition/penguin-random-house-penguin-post-42-hamper/index.html": {
       "expected": "a1f558616caea858072c83de4a18814992416fb88018227c44c6971b6853aaf9",
-      "actual": "15a274e5d557fa3ac68cd86de56d3cc7c8bc21340c27e51c99953f492e817867"
+      "actual": "3359694dd71d1564399a6ef5cab6484682eddfd3cba90d5cfc318390d40661ec"
     },
     "competition/penguin-random-house-penguin-post-43-book-hampers-2026/index.html": {
       "expected": "4314806b8bb4bd2a16457d13e2879065456f1f3b5d659189239ffc093c35dac4",
-      "actual": "1f7448adadf9ec490e15718173ec05ada6027ef50981e0524626227a13187f19"
+      "actual": "67e19500a2332004b6855f53c7226b72915269b8236e23e9028487628640c8a8"
     },
     "competition/penguin-random-house-penguin-post-44-2026/index.html": {
       "expected": "ddb1dd24cbd020f7159075722470ef812c4aec1860077bd9ecf04c6ba4644dd5",
@@ -1518,7 +1518,7 @@
     },
     "competition/penguin-random-house-peppa-pig-hamper-2026/index.html": {
       "expected": "2f68c955a5e63d540515ae233ff92e45ec4d10e564aadf137b116f9e68e0cd05",
-      "actual": "b920ea0f45ea39c4c146ff979d5e187a3b5e4c50432012d51f68e95875b1c0ed"
+      "actual": "cfd31a24f181bed5475720d40e8d04186e2b01891d246f7111970fc1f4c39034"
     },
     "competition/penguin-random-house-roald-dahl-day-2026/index.html": {
       "expected": "1cfdb2d3e064fe23e0a9570efc05351afa3b40553830979aa1b34ba6e18bfaed",
@@ -1530,15 +1530,15 @@
     },
     "competition/penguin-random-house-vetplantjies-giveaway/index.html": {
       "expected": "2f3072427ea7c3bba59937fb688f926d293baa3ca80ab0b0b7be606fe889a688",
-      "actual": "c54299fbf6a04f81cb576e28c6215ab4a0ce5a5875ad35e630efb87c5580403e"
+      "actual": "7220ababd9abbf49c1bc9b9d7628621d1673cbdc7a1f22d6b62bc26b98b0013a"
     },
     "competition/pep-dstv-scan-play-win-2026/index.html": {
       "expected": "e14e636a1c6c0c470568bbe5ca66aa044fa15fa9c8b5eefc514031b44332b5cd",
-      "actual": "aa822efc7ac2096ea79d99b57b0d4a587c3922c0947e384d1ab042843ae3d4a4"
+      "actual": "c0fd636f646ad930c0be4f191256f4024d24f6f538bf2b83cd9027fa240908d1"
     },
     "competition/pep-plusmore-win-your-dream-2026/index.html": {
       "expected": "c52f4a4d8e0627ba6d9731fd715add8e1477f553709f2e25e84f2730506b4635",
-      "actual": "86151fec097139931bea6ec2afef92858fc0afb3bf1d0c8affb16f5d85d50b0f"
+      "actual": "dd9c16271f1881b5140d6cfa6a274d4f59f5f441e30cc4e4615a83103c975566"
     },
     "competition/pep-standard-bank-instant-money-metro-2026/index.html": {
       "expected": "e6e39fba92591f70549171aab6979027b81abe32116090209b6d3ad30d5ee800",
@@ -1546,11 +1546,11 @@
     },
     "competition/pick-n-pay-smart-shopper-tech-treats/index.html": {
       "expected": "c112ae9bfc4f1a470c6af0c4af1b18f9ecef88ae533a1555e02f09a3031b5fea",
-      "actual": "1555649c5b825f22418958bc6307efa919ba922971e26c3ed15a426ab8fb1f23"
+      "actual": "07e4a05d3b1a025abb78d8c59d195ef424290d20c8461f8cd46e08fb913289ed"
     },
     "competition/picknpay-voucher/index.html": {
       "expected": "ec21af8df2332971db7773c4aa7194e739f75665ba8c7db071ba7227542bd824",
-      "actual": "45f263fe33d328b77570c3e05726d5fe0e4531bbd7e45c7fe6b97671dd1ca7dc"
+      "actual": "a8d02c75310bbedfa89e0e2625265d155984affd2bac73b61d8139e6054b420f"
     },
     "competition/pizza-perfect-oom-freddy-legacy-2026/index.html": {
       "expected": "b224acd1711f9b2af006c052a372a7533ee4589a8ee5ffb0ff293696d712f4a6",
@@ -1562,7 +1562,7 @@
     },
     "competition/plush-more-foam-more-fun-2026/index.html": {
       "expected": "2c6fe09bbb6ce3d78d9f92667c443680f3152c2b084b1c0846d42eeef25e299b",
-      "actual": "eddaa054c0775200298768a50fb32477459cdcf9dac13f54e2cd7716f316ce9f"
+      "actual": "1f6e1563a7581db6331608acf67aa4ec64e26729ddedf8de4027d63fdc0be51c"
     },
     "competition/powerade-rwc-2026/index.html": {
       "expected": "baf337ea02939993010df5094e9836bac0c06907f2b26f85417fb6c55f044b45",
@@ -1582,7 +1582,7 @@
     },
     "competition/radio-2000-1life-win-at-life-2026/index.html": {
       "expected": "240a4e3ea2849be95d2ca9aaafc8d17863cb9058d990ecd3cece4fd4d869a769",
-      "actual": "e27939ce83c6bc241098f4e8992ceffde135af1902414a92146728f1203ad835"
+      "actual": "ff6c3e8eb5acfda038f69b35a15a3202cc089882b1ec902033510838e48203d2"
     },
     "competition/radio-2000-iyouth-endala-vip-tickets-2026/index.html": {
       "expected": "d790ec92faa4c39fd9d21c982eebe7a226262a858c091a3d496f22053bd5f6e6",
@@ -1598,7 +1598,7 @@
     },
     "competition/ram-couriers-vodacom-bulls/index.html": {
       "expected": "9b448a7f6df11dc75606ca00d2ad395f712b921b1c30b3ef583d9d5266c64253",
-      "actual": "f7d52810ffe74ffba1d3804b9d3fe96b1c4ecfab34db2f2843d5df7ad839f3e5"
+      "actual": "1546a71ad5d255323bb373c97018c75ad7db7bae795817bfd6502472ac54c40c"
     },
     "competition/real-beds-score-big-coupon-2026/index.html": {
       "expected": "fa95759e2fec02f8906788046487dcf4fdeb4e0794c6dcc7915170f59643aee7",
@@ -1606,11 +1606,11 @@
     },
     "competition/red-bull-symphonic-be-the-maestro/index.html": {
       "expected": "e49fafce10b2248b6c52dcdb02888fb91fe476be9f54cfed67811a7d4daaa82a",
-      "actual": "c164ac80c8d277e616b5b6301071ac96f546ec828ac3473213a6262aebc00681"
+      "actual": "b5e282bc6802602f2d2429357731dfaf61c6869a7c7edec1fdf55df6110637b1"
     },
     "competition/revlon-matric-dance-vouchers/index.html": {
       "expected": "7f33c24978e304350c03d2a7c9155916325c7a01d8f05f615a2417bcbf85a9fe",
-      "actual": "f85aa4dabd0794d7c041653b8a8c7d27989280590dc5a399a0264a6998f72e85"
+      "actual": "3323f99ed8f1e02864daef6dde8a497e3fc6315da2ba9defeb530e4237d5147a"
     },
     "competition/rhodes-quality-juice-quest-east-coast-radio-2026/index.html": {
       "expected": "d5d48a33568faade125ed64d4281be73478442799c02a655b5304223e7f3aa31",
@@ -1622,7 +1622,7 @@
     },
     "competition/rhodes-quality-win-your-share-of-r1-million-competition-2026/index.html": {
       "expected": "fdde13b8124c295ac3f6bea3f58162977c581731b914b77a34d9b1881806f681",
-      "actual": "01f48399cd75eeb44f63602d2004916a57288e6bd4b8c69f7d8ec70885c6a9a7"
+      "actual": "be90d41c1bd34535e4446e4f8f255d0edee68f50361947a3d600c56ca6c40a94"
     },
     "competition/sa-guide-dogs-suzuki-across-car-raffle-2026/index.html": {
       "expected": "4daa97d4d7dded1e87f17e4f3d30cba7988748c52ad45c31b7154ef68ecd8eb0",
@@ -1658,7 +1658,7 @@
     },
     "competition/sanlam-reality-lekkeslaap-voucher-2026/index.html": {
       "expected": "7af16f6df1f5e8a2936ce196e0eb31383e29b644d52d3a1e6703fd2817a22657",
-      "actual": "f80793ef3e445700777c0281f098a04fc572472f2071d260a905708265b537e1"
+      "actual": "94ceea3fff8af1c68f0ef85b24a52f5a2f7faadcdfbebc749c266b293a7760d3"
     },
     "competition/sasol-magpie-2026/index.html": {
       "expected": "b564889cc1249066d65971016cb8a6edf2bfc70cb99a437a0690e9e934f558ea",
@@ -1670,7 +1670,7 @@
     },
     "competition/schweppes-icon-reimagined-2026/index.html": {
       "expected": "be4977e26bf30e5151bf42ca449ba0170f98d23a6dc17856bc66e6c71e82585f",
-      "actual": "203140cdc80192eaeb3849f66babfef68680f618e38ad67633105713274faef6"
+      "actual": "febce24fae3c71bcc92559239460be7651c10c9d42c4d9b48aeb40b66c642fbf"
     },
     "competition/schweppes-made-social-2026/index.html": {
       "expected": "9fc96678a61abd4641e1ff4eaae0c292e4a05d70e412f160472372dfb41099d3",
@@ -1682,15 +1682,15 @@
     },
     "competition/shell-fuel-your-joy-2026/index.html": {
       "expected": "da0cece07dae7fb26b948f214797048846640cb8351fc6d6386ab2a19be05129",
-      "actual": "333151dfe459f44f007e42150210c1dbe0d07630c8c9f9846f44d4cfd5148ec2"
+      "actual": "3baf80808094fedad185cbd5a3e57b6026ee51290c4567448a3818cf0f35ba07"
     },
     "competition/shoprite-low-duma-competition-2026/index.html": {
       "expected": "50f7659d56f024a1b31755b7f98507b96f9e257ad222b40bd080c82b4dd05052",
-      "actual": "4107fe5839a6f3c949d2bf32d684876fecb6f60adf65e5f9a7f14511fe40c4f9"
+      "actual": "198d1fee62d66de84f581edaee9e9bb22726de33c376f3ba9e5a8ddcf395ca71"
     },
     "competition/silvercap-defy-6l-colour-airfryer-giveaway-2026/index.html": {
       "expected": "ebaa70195f69f3d47375717608a8e6ef6bd1a142aec2b4fbb4c0eae4d6e5af6e",
-      "actual": "b0b3b143e2661d50722a7d0b588f33274ab17df0db4a9e5119340d7c21c4a8db"
+      "actual": "d81f70da5ccad2c4f5fbf3407ac0e9733a4ddbe8b2b84a026b0ed6fa8a846201"
     },
     "competition/smousplek-november-fuel-voucher-2026/index.html": {
       "expected": "1c5cd76506999c2b919710138d8f7fc7322cd898449e8ba8e917bffa774895d1",
@@ -1714,7 +1714,7 @@
     },
     "competition/spar-clover-rewards-vouchers-2026/index.html": {
       "expected": "829909cc76668619c9c82666ca5067dfcfcca33fdb322d3ddab6ca016c15a254",
-      "actual": "48e3f6c5e018d03f454cf513ef5c2038167eda5d639cc87c41a6df38cafcb831"
+      "actual": "c4eb338abdb5578fb2255ecf66fcb0eab6a203d4bde1d57b2609191e1a6a2de1"
     },
     "competition/spar-colgate-palmolive-r150k-2026/index.html": {
       "expected": "3bf02d7c682ed39d0b9c1a9e6124e51cc349ddd3264ac54d3ac9b401047fdd24",
@@ -1726,7 +1726,7 @@
     },
     "competition/spar-melrose-back-to-school-vouchers-2026/index.html": {
       "expected": "9be63004e441b11dc55c94bed714dba99a0183f5387e884175c6abe3f3df8c3b",
-      "actual": "a7bf88d7ccd1cc1655ecc8e04cee683c66c4ca12e482e6f8102707161d2af6a2"
+      "actual": "aa64a26c986f5edb588ce0a658b6e2651e7432f41c5041a0f6feae1b3e688040"
     },
     "competition/spar-nutrifresh-spin-and-win-2026/index.html": {
       "expected": "7b6857514f9eaed483fe9828c8568af1b6867d5d8b6c5e2ac57817305760742e",
@@ -1738,11 +1738,11 @@
     },
     "competition/spar-rewards-vaseline-cera-glow-competition-2026/index.html": {
       "expected": "3819b9b351a1a6db383a8d637b8678d3b47b9bd2eebc2e723e35f14826bef36c",
-      "actual": "7e39946ae8b736c24c80f27bf1f8df5b1301cb290558984d9b317f051408f2a4"
+      "actual": "500faa59e91d46963cd7148453168986444d115d72399cb6530722bf82566501"
     },
     "competition/spar-rewards-vaseline-winter-drive-competition-2026/index.html": {
       "expected": "2819dd46ddf19c9be7404a16bac137ddea68caee7d75cc22395ee8de5abe6a53",
-      "actual": "bf8aa0b61ab99f8da2667deeee5993baa52cd6c803dfff25debcda956fa5ffb5"
+      "actual": "950efb06ff13147ac4c6221cabb64cf9e515d85db707daf6e1333fb04ef33da6"
     },
     "competition/spar-vaseline-cera-glow-summer-2026/index.html": {
       "expected": "e3c557e199088ca052b02492f2673f0a1ce8f54bffac74401b3d6bd8b19ad247",
@@ -1750,7 +1750,7 @@
     },
     "competition/spar-win-a-car/index.html": {
       "expected": "79724bb2cde3195431b29dddbc2cff1a16430d28387d36d1cc13317249cc7170",
-      "actual": "d8604b263e9e6183e0a36847cf42ba398e62d03bef1ede21ebce944df1e8d07b"
+      "actual": "bf1bf449148799e37bdf445fac040758e770dab46dd028b9d9216799957ff900"
     },
     "competition/spar-win-your-shopping-free-2026/index.html": {
       "expected": "b08ccf13f08807a5324bb3297b675c2ef79b6d60ef2b7ff191a122698963d973",
@@ -1766,11 +1766,11 @@
     },
     "competition/spur-family-cruises-with-spur-2026/index.html": {
       "expected": "fb506f0cff86bc4c367df0028adeb07bc57fe034043c480ac5bbe3b8264790d8",
-      "actual": "0eb9eba45373909a14478270e1116d6486c762955e49fab9b6fe58e1134b405e"
+      "actual": "1b06ddeab578d26f69666f693e66d9678c5658e6c279c33109d081eeaf825302"
     },
     "competition/spur-ultimate-springboks-match-day-experience-2026/index.html": {
       "expected": "6f82b9c963c01ee20fb456b404743b878f0b5adcc9e2cf7f56cc564d40bddd04",
-      "actual": "c1bc2c6e073a80acfb3e414642b49fb0a027f2b86817e563d4ab7febeee99cdc"
+      "actual": "9bf57b46eea469c972ea921c5af5ab3a6fcbdaabfab1e8317c83204a3b68b52a"
     },
     "competition/staedtler-creative-challenge-2026/index.html": {
       "expected": "191962b270cb33654dd5217c64224bae0f85b56d01e65a67c92d49dba4ce1aff",
@@ -1782,7 +1782,7 @@
     },
     "competition/standard-bank-credit-card-spend-back-april/index.html": {
       "expected": "dc437267004cfdb69060c1908a89fefd9925e8ba1f34054a51f408b853df93df",
-      "actual": "547d1731fabb1767c622ee185548a62c0bfd5fe82be51d6faa9db1ad7b1d5793"
+      "actual": "dd852c33a75bd15b2a1a0ddbea41a1606e8aaedbce8c639626f17ed7db55a2a0"
     },
     "competition/standard-bank-first-time-buyers-home-loans-2026/index.html": {
       "expected": "d7fd8930e465379224f687fbffe93bc44753ce24af8a6c67bc5fa9e3ccc8e939",
@@ -1790,7 +1790,7 @@
     },
     "competition/standard-bank-game-day-everyday/index.html": {
       "expected": "63be10506f8c296b325ef47c92ded30ab4eb6313c564341e99f263e767299ffd",
-      "actual": "3e4928eea4119cd5a9c371de77caad31d96ab990d5b9a4ad440fbbe71c8b0020"
+      "actual": "d8d5ee91eebbc925acc02749adb04432ddd38cdd5dbe7d95ab83b216fcae3f62"
     },
     "competition/standard-bank-gen-z-virtual-credit-card-2026/index.html": {
       "expected": "244bd1e9fd573dabc765132b0ed70bea7f0cc213eaa64f3a00eb565a25853452",
@@ -1798,7 +1798,7 @@
     },
     "competition/standard-bank-mastercard-grocery-fuel-vouchers-2026/index.html": {
       "expected": "624e35cff995e8275d7ba64384b9b7bbb2405601c46f9fdd97d576b1e3fc9a68",
-      "actual": "cc6f1573d090e26c3e70704dc10e50b495e5fccb836482db38c00ce94fec3ba3"
+      "actual": "d3f4934c918a667da90e91ecd7301f630a5490ff919ea5d71186909cd459f670"
     },
     "competition/standard-bank-savings-investments-scheduled-payments-2026/index.html": {
       "expected": "c382f8baf91c7d1a8583d0520c6ca6ac39b6eed0cefb7ea43f9c3fb59dd951ad",
@@ -1806,7 +1806,7 @@
     },
     "competition/standard-bank-ucount-astron-energy-2026/index.html": {
       "expected": "c32e279f394ad12dc623c02473577e948fa5291144aa225aa2a595f59e85b085",
-      "actual": "3c8fbebc47f4d6a4db820da311934268197ab8acef724e25376d23448b602bb1"
+      "actual": "acd360743f5bdac6704ad8176f48503595d55758783bb6158b07bdeea4415d4a"
     },
     "competition/starbaby-south-africa-january-2027/index.html": {
       "expected": "c30d9429051be362fe23aaa680169160d83ea3ac74fb7c0e81ccdf6bf924c6fb",
@@ -1814,11 +1814,11 @@
     },
     "competition/starbaby-south-africa-monthly-competition-2026/index.html": {
       "expected": "1c93f6db2905f3631db024db4371efd910f2f204a7f7ef73bd5877c7d13f61f1",
-      "actual": "d2c36e575c084778a9ea9f99c9fcd2110bd829f87c4d66f9f44ec1df7fd7922f"
+      "actual": "1c79fc46ae836de236576a3484a6674aec6ddbb84f3f188ac6e6a7c8a8efa915"
     },
     "competition/ster-kinekor-double-feature-combo-2026/index.html": {
       "expected": "07b712c6e3c67154c90661b4c08c5c72f332528f4b3483f73e1a44f4522742ce",
-      "actual": "ec8760d3dea4a30b8280b402ea997486712ae827870e7b168a1ad24524b7d0a2"
+      "actual": "9405259a673095a607a5e1000a193ef700eba9412615320acff6bb3d6af2dc1a"
     },
     "competition/ster-kinekor-silas-watch-and-win-2026/index.html": {
       "expected": "820b770d3ce2fe9746b0bed9e2188767d42ab468085827d38d3e7a5cc72e7584",
@@ -1826,7 +1826,7 @@
     },
     "competition/ster-kinekor-sk-club-acquisitions-drive-2026/index.html": {
       "expected": "1b9f322e619ee808fc8b2255f74de12610c2f6b9b06dcae056eac7e46e4fa0ce",
-      "actual": "d886a6647cfbd79145828ad463852c74296117c839fe4a78715888dec8999c15"
+      "actual": "cd324942e7402e432209926306f2d936caeb7da738acf576bdf4749645fb405a"
     },
     "competition/ster-kinekor-spa-weekend-watch-and-win-2026/index.html": {
       "expected": "81e5b47ed42956511c4cc9d904cea1a5b27191d077383694af21e6873e8b4ea2",
@@ -1850,7 +1850,7 @@
     },
     "competition/sunlight-kitchen-makeover-2026/index.html": {
       "expected": "16bea0b9c2037b918a4720ee216c234c8502d3ce82b500c4f90dee9e37827da9",
-      "actual": "c48b87b81417284e5ac73f007a1655d336698c70c73846a94e39f849c05e4a48"
+      "actual": "46413ad76a5a3330b512b3e7c5ab6811cb35f8ded052d475359dfe471f5a0ca6"
     },
     "competition/sunlight-spar-kitchen-makeover-2026/index.html": {
       "expected": "6ec07a6a63aa26711a86021feaa34e449c94eea00545984347685376aefab9e9",
@@ -1862,19 +1862,19 @@
     },
     "competition/supersport-nba-finals-2026/index.html": {
       "expected": "28b4120a360f812c994fc0cef861424e257a30ba1b305ab46a47af87c3da65bd",
-      "actual": "2f5cb0bef5b8244cfc1eea09b54a72a76dc817e33287a3a45f7fd87c933dacd1"
+      "actual": "df216d6963cc51334f722bc66d889409941597c4dc5bf32df17137d4ffc9b546"
     },
     "competition/supersport-samsung-multisport/index.html": {
       "expected": "0e7f5f5c22f5f1030be3f663cd57044d9b0fe53eb7fe9c01b506dc6858e496c9",
-      "actual": "cbe50fa13f501078a473159cc7faf32c22145e22c880ad09379afd4d6453e154"
+      "actual": "44cd0490afd5b9dfb6c9b01a95f2474aa4630ee77a574c8095ea7e4d062e0eb9"
     },
     "competition/supersport-sportybet-laliga-samsung-a26/index.html": {
       "expected": "42d5a2bf63e82ce104fa41260e202ff2e86726073f5143db7ea1b36a7f3a6046",
-      "actual": "b2ab50905891f7ab4a6aaf7a8989f652e81970e5f7ca8d222857f114146b2356"
+      "actual": "0c8b43b56851277e110d8518938eaed0165734f4c7959ae21ca1865816885d3d"
     },
     "competition/takealot-back-to-school-voucher-2026/index.html": {
       "expected": "9d9deff177531b0e39e5ae0ba438feeca75a97ad14b5da87188918658c043814",
-      "actual": "e686aae77c7cc2962b87397d9479d7ac3dacf484d3b3eb60242c380f9f6736df"
+      "actual": "8ffbc073c9e802fd5f9bcd7744826e4af4c50afd3214e79f7f0d659c6282e0ef"
     },
     "competition/takealot-delivered-in-your-language-2026/index.html": {
       "expected": "9021e1ff01f10291aacb678071010ebcfe5c2fd36bdedc928d4035c7dec22449",
@@ -1886,11 +1886,11 @@
     },
     "competition/takealot-shop-automotive-win-big-2026/index.html": {
       "expected": "0a501d3487b579249d27f5d9f264df0aa2f2dc00fd3e1dad900bd191b20d9bba",
-      "actual": "d518a9828f7a89186203b1a990a9175f100946a3cdc33c14e597c29463cad46c"
+      "actual": "35027055757adfa67d01cdc8d202fefc0101bb2e8f6a122e3f746ec3d753b268"
     },
     "competition/tekkie-town-football-frenzy-fifa-2026/index.html": {
       "expected": "86e6640dcfa6d23fcc4c2735f69b87c68de1c5e44deae77794b7b4647d5dee9c",
-      "actual": "11a08a6e18ed4db1c60ab990be5e80ae1193abdfbbbe15712fb3d59b13adb199"
+      "actual": "31af8bf321d5ebfeb75c4f443e2ff7d27a2e49c3f0e1aa61162382fc49b35a17"
     },
     "competition/telkom-datanaire-tap2win-summer-2026/index.html": {
       "expected": "ebd04bf40ff0bb9ac13adbe0dc7034e80d3083c45277e0783db533520369e4e3",
@@ -1906,7 +1906,7 @@
     },
     "competition/telkom-mothers-month-vacuum-cleaner-2026/index.html": {
       "expected": "9a5bcd3ffb94d2ca9369f1466a25fd6a75cba497c27a13b69cb73aca212d727d",
-      "actual": "9854532a32c14b22e10dc0b32d41546a8c5df0dafa1cee98c2856d5a44405305"
+      "actual": "9439c5f3a657d940f14d8c11d18be1d334ffdda28f16d77683e55d6ec0869025"
     },
     "competition/telkom-radio-awards-my-station-2026/index.html": {
       "expected": "40ee242d11c51c35ab08ac7e0479cdf3fc94af190431ec260082628ddaac405e",
@@ -1938,7 +1938,7 @@
     },
     "competition/toyota-hilux-world-record-nampo/index.html": {
       "expected": "009c716872c2d4e6bcae88e53e20774aa317574417ec318dedf6b120126be019",
-      "actual": "e783b2e1da97f9030f8e98ea934b6db3a4863773b53042357e443a923c96e478"
+      "actual": "3d556e25ecb7aee6250b8edd5214b61a54160561008b7fcac9150ecffb0a4d95"
     },
     "competition/toys-r-us-babies-r-us-christmas-wish-list-2026/index.html": {
       "expected": "0d8308d2ac6a9664433d1e907dddc2b74272e0345253ef05fedf29324f20fd92",
@@ -1958,11 +1958,11 @@
     },
     "competition/ultra-mel-christmas-in-july-2026/index.html": {
       "expected": "94f7bf6f84ef9b505741dc4a7549cc62fa4afb56835fecf914d49a93140bb5bf",
-      "actual": "293ab7465e5dfb7738246396df47716de6dd02ed55ed2622fb4b8d945d3afa83"
+      "actual": "e1200b59f45dd9b6c98991ef8a2e00c540994a1cad848b124fa08817bcce3ddc"
     },
     "competition/va-waterfront-mothers-day-winter-escape-2026/index.html": {
       "expected": "d44355cb2837d1db44c5f41285f18edd4cbeedeb4e23838d4d844a42b4eb6242",
-      "actual": "adde362dd2b9b86adfbdb5c1023d9bc69adbafe8badfdf79ca6f9b3949a1dfcb"
+      "actual": "e858aacfbbe4a832a388ec66f2424a7821dc962de7bd26f844d98fe1aeabc195"
     },
     "competition/verimark-road-to-200k-vouchers-2026/index.html": {
       "expected": "2654fecd0fce759e9223339c666497dec5a3097fc7cf2bfe82334e54bc8056c5",
@@ -1970,7 +1970,7 @@
     },
     "competition/virgin-active-springbok-partner-2026/index.html": {
       "expected": "4f1489db2bb066ae8143ca37cda772f32ecf13756270d03105263e96357ae50a",
-      "actual": "a3994fa1d9a95736341fa6a9544b5ec4569781f6d60591504c35051a2d8ff10a"
+      "actual": "da96839853faf2d59b0fbaa5be1771eab5a023ada268e67081be21c042b691bc"
     },
     "competition/virgin-active-ultimate-getaway-2026/index.html": {
       "expected": "7e784f8476f4a2863774d135701819f4e2f7b06a43d93d8b70e25fbb6180d6cd",
@@ -1982,11 +1982,11 @@
     },
     "competition/vodacom-core-fibre-soccer-jersey-2026/index.html": {
       "expected": "21403c89408cb710c33c475ed2cfaee2ccc7386520434d865e17d58154d0b317",
-      "actual": "d7bb39cde146e8d189bdca5e50fee153624642ada6d27b64d0a89ac51a26a404"
+      "actual": "a41c9ee6c1004939e69a7cf33d5961b6a138258707703beb5b8a985617f69667"
     },
     "competition/vodacom-dankovodacom-adidas-voucher-2026/index.html": {
       "expected": "876d680fb7b870936d047343cd3e38dacde0ad62cc4012ed8d47588fb9862cdf",
-      "actual": "0c53236fbf214fcff9a071d989139262680319709fbbf0c4c803cc095b597724"
+      "actual": "fb9b47dbd55f856920dabd29e688e53c46020b67b2663740da96be340c9d36bf"
     },
     "competition/vodacom-fibre-air-fryer-2026/index.html": {
       "expected": "0b765cac9c7a7a81885b111f0d86ac3373f78f042a67f1e2ab27d76a6e9e83d2",
@@ -1994,11 +1994,11 @@
     },
     "competition/vodacom-green-gold-fieldbar-cooler-competition/index.html": {
       "expected": "b44995d1ad0a6703c380bc7fb459dc119aa29abcfc543446344495062cb0b239",
-      "actual": "652974e90e9fbb79406ab8eb648b25935a10d03e83e8e25dedda808449483e87"
+      "actual": "5cf4229322ace51e312d6044333a8edd03730e36243a8628bc20301b5aa6a73e"
     },
     "competition/vodacom-mrp-gift-card-competition-2026/index.html": {
       "expected": "35f812b198501549010618b1439ab64d1ab811d78f075284ac1c46da84ad7f60",
-      "actual": "bbf6e6f3ec0aa4319907f43cc79884e1e7b9d51b886bc47e46f4ad3f1e9717d2"
+      "actual": "4c7a1454a4e0871b6b81dfe860fb91ec9e3109a6227a863c22bf2f5f1b4e539a"
     },
     "competition/vodacom-pirates-sundowns-mtn8-tickets-october-2026/index.html": {
       "expected": "e3b7f8e5452f5bd9d6231c1a8e20b65d18eb1018192a03ed865f6644c3933611",
@@ -2006,7 +2006,7 @@
     },
     "competition/vodacom-power-up-woolworths-vouchers-2026/index.html": {
       "expected": "8e800de601044e47fd9ee5ee33a06c8638a28df31f035a6990f2c64555c7b1b6",
-      "actual": "7de8ae315a3394d436510b0d271cc8262b5e7f7867145f453caaa1547b981f92"
+      "actual": "d9ed129433e12afd139c555d2da41ad5a865bb31f4106ad836b300f464105c71"
     },
     "competition/vodacom-prepaid-fibre-r300-voucher-2026/index.html": {
       "expected": "09b9f792a35298a06a89de84f4c40c90e89a70a50c525b7ea5523a4c2b4962ac",
@@ -2014,27 +2014,27 @@
     },
     "competition/vodacom-prepaid-fibre-soccer-jersey-2026/index.html": {
       "expected": "8bebc1d70fab932fb227f40b290185c7d25821d8890c5dd4889826c614b89903",
-      "actual": "a55cb5361fe9f9411b1cd154c49e589fb640deaa6ba5ddeb39d1a717f51aee0e"
+      "actual": "56b2ce8c208215fa3fb4438f65aed470a2a810c6ab84c9de5f24766a72d4b1d1"
     },
     "competition/vodacom-red-springboks-double-tickets-2026/index.html": {
       "expected": "f6dd4d9c1820e2547e99df811c798ea3879c5e1dd01b695f54e9d89362c78de9",
-      "actual": "ca02359034c91dd5459e10d7d96a3207373e02b9c4145b2cea769f813c70a864"
+      "actual": "6a96d6f5e66657121a5807288127871de4ef1ea4e741dc50631c830c3c48dce8"
     },
     "competition/vodacom-rewards/index.html": {
       "expected": "269c6b17c15d49b5c46eb55a82467936f27037b539293abd4a7eea477bb0cda6",
-      "actual": "9d0cb59b63f8b3781bd24f2a130fe1ce4b4cd481fccb355efeb761cfe8e4a639"
+      "actual": "3c076eb0c0627661a9993618dbc3ff89bd91c7aafe8d9778b2c6c1551ec9fc2d"
     },
     "competition/vodacom-spend-and-recharge-tfg-vouchers/index.html": {
       "expected": "53390724e9a339aeb2f6158bd4191958b69f7944ae2b1f2a15088ca331dacf1a",
-      "actual": "197b599a752ffb1b9a4966690a3b418e3e225de3739c4740b0aed1a59b2a2025"
+      "actual": "33225d039987dcc212343f9a892d4a28db5add5271b9d321ef73e7885b2cb934"
     },
     "competition/vodacom-spotify-premium-activate-rewarded-2026/index.html": {
       "expected": "5aeca7affbbbe3262b6c39dba5d94d49067d881fcad11a3988862ea616deaf1a",
-      "actual": "6ef225c465bc61ce2c475c1b86f18a0b0d2a00d9cbb311a73c791dea215acfb0"
+      "actual": "3c38d60c51aae67966f2eb113768e5d9caf6a7733b9a271e48c09d188b496ddb"
     },
     "competition/vodacom-tsamaya-pre-season-fan-tour-2026/index.html": {
       "expected": "04f26ef01e053fabbca75d8ca1da811a3e6118f70a28bf749a79dd23dba56be7",
-      "actual": "141dd9f01edf6b5a4a484e9ed24b6d4b3ed26e0fff087a521e8544c489dcaeca"
+      "actual": "bd4f4ff32db94b978ee4117b5e600257515dfa6417273a3e70510352a399934d"
     },
     "competition/vodacom-value-news-network-2026/index.html": {
       "expected": "e261a278275ac9a2f1e166ad4070ea5fcb491cde2138b6de64db50e1f253fb23",
@@ -2042,7 +2042,7 @@
     },
     "competition/vodacom4u-samsung-s26-tv-giveaway/index.html": {
       "expected": "d9299e05e25c61c89a54d5d30d6ad9ca567f0f5dbfde3064ced35396e4529d80",
-      "actual": "3f58bcb5fe75728dce4e0b6ed2acf04a993f7873334851fca2ddf0483ea5fa35"
+      "actual": "9cfdc83faae9a14c6bc36d5883f4fae9ba5ccdfe37ea4e910c8210cf312a71db"
     },
     "competition/volkswagen-easydrive-maintenance-plan-2026/index.html": {
       "expected": "4a65d3101fd66536416a20dc26fb78c3cfcb85c32e2bae66a880b5dfa9fb9c99",
@@ -2050,7 +2050,7 @@
     },
     "competition/volkswagen-group-africa-july-win-a-car-2026/index.html": {
       "expected": "cf79abb6ec68b07f2fbf4cc7e2da515142751800c4bedd5a53270b994d2f176f",
-      "actual": "42244313ca1bd94f1d62bc9b01ad0907aa623c4b5781b7cbc00c9658be82515e"
+      "actual": "082f65652a509933fc706eeccee2bbfce841f7ae859441de55a73876249e5128"
     },
     "competition/wanderlust-reader-travel-awards-prize-draw-2026/index.html": {
       "expected": "2f82e3ebcae3c688f3a645f3739ccbfee823a7d37d18e3168609afe07a7e34c9",
@@ -2062,7 +2062,7 @@
     },
     "competition/wanta-fanta-gaming-promotion-2026/index.html": {
       "expected": "eb0305adaa71df345a4a4863d97beb44314d7ba44bdb1e86b339fc245dee2731",
-      "actual": "8e03e245d50ff96aac3277bde355fe7e6b512e6c9426053adab727eb5f3b99e7"
+      "actual": "331871f98a00a779fdd9fb1645f869f0ff07e04af3bff76e3026fccdc7157f76"
     },
     "competition/water-filter-factory-october-2026/index.html": {
       "expected": "680b114eeb1576daedf48021d7116f069a32b2b9194bee0d37f499ca8e231e3e",
@@ -2090,7 +2090,7 @@
     },
     "competition/witness-cape-town-trip-2026/index.html": {
       "expected": "b56f4b4883dc33269794fcc2f9c94dd950b922afaea7dd8545fd06d4013a40d7",
-      "actual": "b7e349a9f67c171c37cec392086779817e2efc8a6c56a724d31ba9ff27a6c75d"
+      "actual": "e754dcd0612a2e7df9f120e5202784af4cd2f9b8a0e5c97ab88a05e0e5369332"
     },
     "competition/woman-home-husky-prime-cuts-2026/index.html": {
       "expected": "9ecb6e4a6f161cd2915a50e24839d91225d09ad4026c95b173d4029a237f5429",
@@ -2098,7 +2098,7 @@
     },
     "competition/woolworths-mydifference-cash-boost/index.html": {
       "expected": "4253681c65a6098ff6055db8f9318b3151f2b2851f2d130455800b649b0518a1",
-      "actual": "5d36ea3615f1bad2ccb025504b79dfc7f58975babdd60535503bf85a4f3de019"
+      "actual": "7d93a4efcc500cf5682f398d0fc14080411da55dd88c3908bea93bc0f1a7c650"
     },
     "competition/world-sports-photography-awards-2027/index.html": {
       "expected": "248af4d59e507ce51e313493ac91140e8e37d21d5b2afddae28490a5aae4697c",

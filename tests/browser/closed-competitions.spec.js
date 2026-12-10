@@ -28,7 +28,7 @@ test("all eligible closed pages have consistent indexing, closure, advertising a
     expect(feed, slug).not.toContain(`"${record.id}"`);
     const sourceReview = sourceReviews[record.id];
     if (sourceReview?.reviewedAt <= shared.getReferenceDate()) {
-      expect(html, slug).toContain("FreeHub could not verify a working link to the original campaign rules");
+      expect(html, slug).toContain(`FreeHub could not verify a working link to the ${sourceReview.unavailableSourceLabel || "original campaign rules"}`);
       for (const url of sourceReview.unavailableUrls) {
         expect(html, slug).not.toContain(`href="${url.replaceAll("&", "&amp;")}"`);
       }

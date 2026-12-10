@@ -11258,7 +11258,7 @@ function renderCompetitionPage(competition, allCompetitions, generatedBrandSlugs
             <a class="btn btn--primary" href="/">See live competitions</a>
             <a class="btn btn--whatsapp" href="${escapeAttribute(WHATSAPP_CHANNEL_URL)}" target="_blank" rel="noopener noreferrer" data-whatsapp-placement="closed-competition">Follow on WhatsApp</a>
           </div>
-          <p class="state-card__text">Turn on the channel bell to receive alerts about new competitions.</p>
+          <p class="state-card__text">Tap the channel bell to turn on notifications for new competitions.</p>
           ${promotionEndedEarly ? `<p class="state-card__text">The closing hour is ambiguous. FreeHub recommended entering by ${shared.formatDate(shared.getEffectiveCompetitionEndDate(competition))} and retains the official ${formattedDate} date as a reference. Check the promoter for confirmation.</p>` : confirmedResult ? '<p class="state-card__text">The promoter has published an official winner announcement, which Freehub has checked and summarised below.</p>' : ""}
         </section>` : ""}
 
@@ -11544,7 +11544,7 @@ function renderCompetitionSourceBlock(officialSource, officialSourceUrl, termsUr
     ? `<p><strong>Official source:</strong> <a href="${escapeAttribute(officialSourceUrl)}" rel="nofollow noopener" target="_blank">${escapeHtml(officialSource)}</a></p>`
     : `<p><strong>Original official source:</strong> ${escapeHtml(officialSource)}</p>`;
   const archiveNote = sourceReview
-    ? `<p>FreeHub could not verify a working link to the original campaign rules on ${escapeHtml(formatOptionalDate(sourceReview.reviewedAt))}.</p>`
+    ? `<p>FreeHub could not verify a working link to the ${escapeHtml(sourceReview.unavailableSourceLabel || "original campaign rules")} on ${escapeHtml(formatOptionalDate(sourceReview.reviewedAt))}.</p>`
     : "";
   const contextMarkup = sourceReview?.contextUrl
     ? `<p><a href="${escapeAttribute(sourceReview.contextUrl)}" rel="nofollow noopener" target="_blank">${escapeHtml(sourceReview.contextLabel)}</a></p>`
