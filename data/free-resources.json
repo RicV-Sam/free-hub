@@ -1962,5 +1962,24 @@
     "manualOkCheckedAt": "2026-12-07",
     "manualOkAllowedDomain": "www.microsoft.com",
     "manualOkEvidence": "The rendered Business Basic nonprofit card says Grant and Free up to 300 users, lists web/mobile apps, and links to eligibility. No signup or grant application was submitted. Existing eligibility and desktop-app exclusions remain."
+  },
+  {
+    "id": "petco-jikis-recycling-activity-book",
+    "detailSlug": "petco-jikis-recycling-activity-book",
+    "name": "Petco’s free Jikis recycling activity book and bedtime story",
+    "resourceType": "guide",
+    "category": "school-resources",
+    "categoryLabel": "Free school resources",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-10",
+    "lastReviewed": "2026-12-10",
+    "reviewDueAt": "2027-01-09",
+    "dateModified": "2026-12-10",
+    "officialUrl": "https://petco.co.za/jikis/",
+    "bestFor": "Parents and primary-school educators looking for a short recycling activity for children.",
+    "freeDetails": "Download a 12-page activity book and a separate one-page story from Petco. The activities include sorting packaging, a maze and a recycling word search.",
+    "requirements": "A browser or PDF reader. Both downloads open directly without registration. Printing is optional.",
+    "watchOut": "Data and printing costs are yours. Ask your local collector which materials it accepts before putting sorted packaging out."
   }
 ]

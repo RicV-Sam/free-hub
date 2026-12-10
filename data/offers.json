@@ -4422,5 +4422,30 @@
     "destinationUrl": "https://www.dreamsunlimited.co.za/package/446/victoria-beachcomber-30-honeymoon-discount-06-27-february-2027",
     "termsUrl": "https://www.dreamsunlimited.co.za/package/446/victoria-beachcomber-30-honeymoon-discount-06-27-february-2027",
     "expiresAt": "2026-12-15"
+  },
+  {
+    "id": "huawei-service-month-december-2026",
+    "slug": "huawei-service-month-december-2026",
+    "title": "Huawei Service Month repair savings and free screen protectors",
+    "summary": "From 10 December to 10 January, participating Huawei authorised centres in South Africa waive eligible repair labour and discount selected spare parts by up to 30%.",
+    "terms": "South African residents aged 18+ with a valid SA ID or smart card and a qualifying Huawei device. Ask the centre to check the model and quote for parts before approving a repair. The labour saving is up to R350 on an eligible first repair. Parts can still cost money. One protector per qualifying device while stocks last. Foldable inner films are excluded. SSS Cellular Boksburg excludes both the protector and promotional gift. Check the branch before travelling. Huawei also offers collection and return for eligible postal repairs.",
+    "brand": "Huawei",
+    "brandSlug": "huawei",
+    "type": "deal",
+    "category": "electronics-appliances",
+    "country": "ZA",
+    "affiliate": false,
+    "sponsored": false,
+    "startsAt": "2026-12-10",
+    "expiresAt": "2027-01-10",
+    "reviewDueAt": "2026-12-24",
+    "publishedAt": "2026-12-10",
+    "updatedAt": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "destinationUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+    "sourceUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+    "termsUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+    "publicationStatus": "published",
+    "verificationStatus": "verified"
   }
 ]

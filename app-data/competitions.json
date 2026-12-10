@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-10",
-  "count": 117,
+  "count": 118,
   "competitions": [
     {
       "id": "y-maq-festive-frenzy-2026",
@@ -2262,6 +2262,31 @@
       "officialUrl": "https://flash.co.za/news/telkom-airtime-competition-homemaker",
       "termsUrl": "https://flash.co.za/news/telkom-airtime-competition-homemaker",
       "lastChecked": "2026-12-09",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "fortress-disney-holiday-hamper-2026",
+      "title": "Win a R3,400 Disney holiday hamper with Fortress of Solitude",
+      "brand": "Fortress of Solitude",
+      "summary": "Two South African readers can each win a LEGO Avengers Quinjet, a radio-controlled Star Wars AT-AT and a Scarlet Spider figure. Entries close on 8 January 2027.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-10/fortress-disney-holiday-hamper-2026.webp",
+      "closingDate": "2027-01-08",
+      "category": "Entertainment",
+      "prizeName": "Two Disney holiday hampers worth R3,400 each",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "Open to readers who live in South Africa. One entry per person. The prize cannot be transferred or exchanged for cash.",
+      "entrySteps": [
+        "Open the Fortress giveaway article. Share it on Facebook, Instagram, X or Threads and tag Fortress of Solitude.",
+        "Leave a comment on the original Fortress article as well. A social share alone is incomplete.",
+        "Enter once by 8 January 2027 and watch the email address used for your comment."
+      ],
+      "officialUrl": "https://www.fortressofsolitude.co.za/win-avengers-doomsday-star-wars-hamper-south-africa/",
+      "termsUrl": "https://www.fortressofsolitude.co.za/privacy-site-disclaimer/",
+      "lastChecked": "2026-12-10",
       "isHighValue": true,
       "isClosingSoon": false
     },

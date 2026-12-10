@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-10",
-  "count": 83,
+  "count": 85,
   "counts": {
-    "freeStuff": 67,
-    "resources": 67,
+    "freeStuff": 68,
+    "resources": 68,
     "opportunities": 0,
-    "offers": 16
+    "offers": 17
   },
   "items": [
     {
@@ -1082,6 +1082,22 @@
       "lastChecked": "2026-12-04"
     },
     {
+      "id": "petco-jikis-recycling-activity-book",
+      "kind": "resource",
+      "title": "Petco’s free Jikis recycling activity book and bedtime story",
+      "provider": "Petco’s free Jikis recycling activity book and bedtime story",
+      "summary": "Download a 12-page activity book and a separate one-page story from Petco. The activities include sorting packaging, a maze and a recycling word search.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://petco.co.za/jikis/",
+      "bestFor": "Parents and primary-school educators looking for a short recycling activity for children.",
+      "requirements": [
+        "A browser or PDF reader. Both downloads open directly without registration. Printing is optional."
+      ],
+      "watchOut": "Data and printing costs are yours. Ask your local collector which materials it accepts before putting sorted packaging out.",
+      "lastChecked": "2026-12-10"
+    },
+    {
       "id": "makro-msenior-discount",
       "kind": "deal",
       "title": "Makro mSenior: savings on eligible food and general merchandise",
@@ -1371,6 +1387,25 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2026-12-15",
       "lastChecked": "2026-12-09",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "huawei-service-month-december-2026",
+      "kind": "deal",
+      "title": "Huawei Service Month repair savings and free screen protectors",
+      "provider": "Huawei",
+      "summary": "From 10 December to 10 January, participating Huawei authorised centres in South Africa waive eligible repair labour and discount selected spare parts by up to 30%.",
+      "category": "electronics-appliances",
+      "categoryLabel": "Electronics & Appliances",
+      "officialUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+      "termsUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+      "requirements": [
+        "South African residents aged 18+ with a valid SA ID or smart card and a qualifying Huawei device. Ask the centre to check the model and quote for parts before approving a repair. The labour saving is up to R350 on an eligible first repair. Parts can still cost money. One protector per qualifying device while stocks last. Foldable inner films are excluded. SSS Cellular Boksburg excludes both the protector and promotional gift. Check the branch before travelling. Huawei also offers collection and return for eligible postal repairs."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-10",
+      "lastChecked": "2026-12-10",
       "isAffiliate": false,
       "isSponsored": false
     }

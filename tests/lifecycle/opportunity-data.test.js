@@ -136,7 +136,7 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
   // Includes the Microsoft 365 nonprofit grant reviewed on 4 December.
-  assert.equal(legacyResources.length, 103);
+  assert.equal(legacyResources.length, 104);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

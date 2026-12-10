@@ -7834,5 +7834,51 @@
     "generationTool": "OpenAI image generation",
     "generationPrompt": "Create a 2-column by 4-row grid of eight independent editorial photographs, on a portrait canvas. Each tile is landscape, exactly half the width and one quarter the height. Perfectly straight edges, no margins or dividers. No letters, numbers, logos, or people. Row 1 left: wooden cricket wicket with red cricket ball and green outfield; row 1 right: four books with plain colourful covers and a reading lamp. Row 2 left: prepaid airtime till slip with no legible text and a basic phone on a South African convenience store counter; row 2 right: a refurbished graphite triple-camera smartphone face down in an open plain box. Row 3 left: an unmarked gift card with ribbon next to baby booties; row 3 right: Cape fynbos landscape with mountains at golden hour, no identifiable building. Row 4 left: close-up of a petrol pump nozzle with a convenience store softly out of focus; row 4 right: two sun loungers on a tropical Indian Ocean beach with calm sea, no identifiable resort. Each panel is a complete independent website hero illustration. Warm natural light. All subjects centered inside their own tile.",
     "provenance": "FreeHub editorial illustration. Panel 8 of an eight-panel commission."
+  },
+  "milton-everysun-school-fees-2027": {
+    "src": "/assets/listings/alerts-2026-12-10/milton-everysun-school-fees-2027.webp",
+    "width": 836,
+    "height": 470,
+    "alt": "A school backpack, pencil case and exercise books on a classroom desk.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-10",
+    "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/milton-and-everysun-back-to-school-competition.pdf",
+    "generationTool": "OpenAI image generation",
+    "generationPrompt": "Create a landscape editorial contact sheet with four distinct photographic illustrations arranged in an exact 2 by 2 grid, straight equal quadrants, no gutters, no text or logos anywhere. Each quarter is a separate landscape, high quality still life. Top left: a South African schoolchild's tidy school bag, pencil case and exercise books on a desk, natural sunlit classroom, no people. Top right: a small detailed generic model spaceship assembled from grey toy building bricks on a toy collector's wooden shelf with a holiday decoration in soft focus, no branded packaging, no characters, no text. Bottom left: warm coastal KwaZulu-Natal street and an everyday takeaway restaurant counter in the background with a folded unbranded paper food bag and receipt in the foreground, no identifiable people or logos. Bottom right: a professional repair technician's hands precisely fitting a clear screen protector to a smartphone at a clean repair bench. Each panel has its own full-width horizontal 16:9 composition, subject comfortably at centre. This art will be used as visibly labelled editorial illustrations, not official prize depictions. Overall canvas wide 16:9.",
+    "provenance": "Schoolbag illustration from the top-left panel. The published competition rules contained no campaign hero."
+  },
+  "fortress-disney-holiday-hamper-2026": {
+    "src": "/assets/listings/alerts-2026-12-10/fortress-disney-holiday-hamper-2026.webp",
+    "width": 1440,
+    "height": 960,
+    "alt": "Disney hamper artwork showing a LEGO Quinjet, AT-AT walker and figures.",
+    "kind": "official-source",
+    "caption": "Promoter artwork supplied by Fortress of Solitude. Image credit: Disney.",
+    "reviewedAt": "2026-12-10",
+    "sourcePage": "https://www.fortressofsolitude.co.za/win-avengers-doomsday-star-wars-hamper-south-africa/",
+    "sourceImage": "https://www.fortressofsolitude.co.za/wp-content/uploads/2026/12/Disney-Competition-Header.jpg"
+  },
+  "ecr-mcdonalds-fugitive-december-2026": {
+    "src": "/assets/listings/alerts-2026-12-10/ecr-mcdonalds-fugitive-december-2026.webp",
+    "width": 800,
+    "height": 600,
+    "alt": "East Coast Radio Fugitive campaign graphic with a silhouette and McDonald’s branding.",
+    "kind": "official-source",
+    "caption": "Official East Coast Radio campaign artwork.",
+    "reviewedAt": "2026-12-10",
+    "sourcePage": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
+    "sourceImage": "https://turntable.kagiso.io/images/1849_ECR_-_McDonalds_Fugitive_Camp.2e16d0ba.fill-800x600.jpg"
+  },
+  "huawei-service-month-december-2026": {
+    "src": "/assets/listings/alerts-2026-12-10/huawei-service-month-december-2026.webp",
+    "width": 1440,
+    "height": 390,
+    "alt": "Huawei service staff assisting two customers at a service centre.",
+    "kind": "official-source",
+    "caption": "Huawei South Africa Service Month artwork.",
+    "reviewedAt": "2026-12-10",
+    "sourcePage": "https://consumer.huawei.com/za/support/service-month-2026/",
+    "sourceImage": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/me-africa/za/support/service-month-2026/img/pc-kv-1-1920_v2.jpg"
   }
 }

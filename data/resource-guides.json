@@ -2553,5 +2553,52 @@
         "href": "https://www.microsoft.com/en-us/nonprofits/eligibility"
       }
     ]
+  },
+  {
+    "resourceId": "petco-jikis-recycling-activity-book",
+    "provider": "Petco",
+    "title": "Free Jikis recycling activity book and bedtime story | FreeHub",
+    "description": "Download Petco’s free 12-page recycling activity book and one-page Jikis story. Pick a page to use with children at home or in a South African classroom.",
+    "intro": "For a quick activity, open page 3 and ask a child which bag each item belongs in. For a read-aloud, use the separate one-page story about the five Jikis.",
+    "accessHeading": "What you need",
+    "accessNote": "View either PDF on a phone or computer. Print just the page you want if children will draw, circle or write on it.",
+    "steps": [
+      "Open Petco’s Jikis page or choose one of the direct PDF links below.",
+      "For a sorting exercise, use page 3. Page 5 has a maze, page 9 asks children to spot five mistakes, and page 11 has a word search.",
+      "For story time, open Once upon a landfill. You can read the whole story from a screen."
+    ],
+    "sections": [
+      {
+        "heading": "Try it with everyday packaging",
+        "paragraphs": [
+          "After the sorting exercise, give the child an empty carton and ask how they would prepare it for collection. Page 4 shows the flattening step. Check what your local collection service accepts before using real examples."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "Both Petco PDFs opened on 10 December 2026. The activity book has 12 pages and the bedtime story has one.",
+    "sourceLinks": [
+      {
+        "label": "Download the 12-page activity book (PDF)",
+        "href": "https://petco.co.za/wp-content/uploads/2026/10/Activity-Book-04.pdf"
+      },
+      {
+        "label": "Download the one-page bedtime story (PDF)",
+        "href": "https://petco.co.za/wp-content/uploads/2026/10/the-Jikis-Bedtime-Story-05.pdf"
+      }
+    ],
+    "ctaHeading": "Find both downloads at Petco",
+    "ctaText": "Petco also hosts the Jikis music video on its recycling resource page.",
+    "ctaLabel": "Open Petco’s Jikis resources",
+    "trustItems": [
+      "Two free PDFs",
+      "No account required",
+      "Optional printing"
+    ],
+    "exitTrustItems": [
+      "Official Petco website",
+      "Direct downloads"
+    ],
+    "exitNote": "Choose the bedtime story or activity book on Petco’s Jikis page."
   }
 ]
