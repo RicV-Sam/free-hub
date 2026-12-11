@@ -12,6 +12,7 @@ function featuredVideoSlugs(competitions) {
 function promotedDiscoverySlugs(active, archived) {
   const published = new Set([...active, ...archived].map(row => row.id));
   return [
+    "ok-furniture-win-more-this-christmas-2026",
     "penguin-starbucks-pick-a-drink-2026",
     "the-courier-guy-festive-locker-game-12-days-of-festive",
   ].filter(slug => published.has(slug));

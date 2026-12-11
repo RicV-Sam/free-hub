@@ -4447,5 +4447,31 @@
     "termsUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
     "publicationStatus": "published",
     "verificationStatus": "verified"
+  },
+  {
+    "id": "cathay-pacific-big-december-flight-codes-2026",
+    "slug": "cathay-pacific-big-december-flight-codes-2026",
+    "type": "coupon",
+    "brand": "Cathay Pacific",
+    "brandSlug": "cathay-pacific",
+    "title": "Cathay Pacific South Africa December flight discount codes",
+    "summary": "Signed-in Cathay members can save R2,000 on eligible flights, or R3,500 on eligible Mastercard return bookings to Hong Kong. Each code has a separate ticket limit.",
+    "couponCode": "ZADEC2K",
+    "destinationUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+    "sourceUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+    "termsUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+    "category": "travel",
+    "startsAt": "2026-12-01",
+    "expiresAt": "2026-12-31",
+    "lastChecked": "2026-12-11",
+    "reviewDueAt": "2026-12-14",
+    "terms": "Log in on the Cathay South Africa website and enter the code before checkout. ZADEC2K gives R2,000 off the first 100 eligible one-way or return tickets for travel by 31 March 2027. For Hong Kong return trips paid with Mastercard, use ZAMCDEC for R3,500 off the first 40 eligible tickets, for travel by 30 June 2027. Both require eligible Cathay-marketed and operated flights originating in South Africa. Taxes, fuel surcharges, packages, multi-city, app bookings and stopovers are excluded. Remaining ticket allocations are unpublished. Check the fare before paying.",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
+    "country": "ZA",
+    "affiliate": false,
+    "sponsored": false,
+    "publishedAt": "2026-12-11",
+    "updatedAt": "2026-12-11"
   }
 ]

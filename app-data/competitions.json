@@ -1,57 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-10",
-  "count": 118,
+  "asOfDate": "2026-12-11",
+  "count": 123,
   "competitions": [
-    {
-      "id": "y-maq-festive-frenzy-2026",
-      "title": "MAQ Festive Frenzy on Y",
-      "brand": "YFM / Bliss Brands",
-      "summary": "Air fryer, smoothie machine or one-pot appliance plus a MAQ hamper.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/y-maq-festive-frenzy-2026.webp",
-      "closingDate": "2026-12-10",
-      "category": "Lifestyle",
-      "prizeName": "Air fryer, smoothie machine or one-pot appliance plus a MAQ hamper",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "Y listeners, with parental consent for under-18s. Prior 90-day Y winners excluded.",
-      "entrySteps": [
-        "Post your funniest festive mess story on Y’s socials and listen to The Way Up or Home Run.",
-        "Selected entrants choose M, A or Q on air."
-      ],
-      "officialUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
-      "termsUrl": "https://www.yfm.co.za/2026/11/24/its-the-maq-festive-frenzy-competition-on-y/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "boksburg-hexadecagon-ebook-giveaway",
-      "title": "Win both Hexadecagon thriller e-books with the Boksburg Advertiser",
-      "brand": "Boksburg Advertiser",
-      "summary": "One Boksburg Advertiser reader will receive both books by Sean Towsen and Craig Palmer. Email the newspaper with your answer by 10 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/boksburg-hexadecagon-ebook-giveaway.webp",
-      "closingDate": "2026-12-10",
-      "category": "Entertainment",
-      "prizeName": "Both Hexadecagon crime thrillers as e-books",
-      "entryCostType": "unclear",
-      "entryCostLabel": "Entry requirements unclear",
-      "purchaseRequired": false,
-      "entryMethod": "Email the newspaper",
-      "eligibility": "The newspaper invites Boksburg Advertiser readers and asks where they live. It gives no age limit or further residence conditions.",
-      "entrySteps": [
-        "Answer the question asking who wrote the Hexadecagon series. The authors are Sean Towsen and Craig Palmer.",
-        "Email jani@caxton.co.za with Book as the subject. Include your answer, name, contact details and where you live.",
-        "Send the email by 10 December. The authors will contact the winner by email."
-      ],
-      "officialUrl": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/05/win-local-duo-release-another-thrilling-novel/",
-      "termsUrl": "https://www.citizen.co.za/boksburg-advertiser/news-headlines/2026/12/05/win-local-duo-release-another-thrilling-novel/",
-      "lastChecked": "2026-12-07",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "toys-r-us-babies-r-us-christmas-wish-list-2026",
       "title": "Win a Christmas toy wish list worth up to R20,000",
@@ -272,6 +223,56 @@
       "officialUrl": "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett",
       "termsUrl": "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett",
       "lastChecked": "2026-12-09",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "kaya-959-skhumba-big-banger-comedy-2026",
+      "title": "Kaya 959 Big Banger Comedy with Skhumba ticket giveaway",
+      "brand": "Kaya 959",
+      "summary": "Kaya is giving away 5 pairs of tickets to Big Banger Comedy with Skhumba at Emperors Palace. The promoter lists 11 December as the closing date without a closing hour.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/kaya-959-skhumba-big-banger-comedy-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Entertainment",
+      "prizeName": "5 pairs of show tickets",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Kaya’s general competition terms require entrants to be over 18. Station and sponsor staff and associated parties are excluded. You need to be able to attend the event.",
+      "entrySteps": [
+        "Finish the sentence about why you need a night at Big Banger Comedy.",
+        "Complete your contact details on the campaign page and submit while the form is accepting entries.",
+        "The event is on 12 December at 19:00 at Emperors Palace. Check your contact details so Kaya can reach you."
+      ],
+      "officialUrl": "https://www.kaya959.co.za/competitions/win-1-of-5-double-tickets-to-big-banger-comedy-with-skhumba/",
+      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
+      "lastChecked": "2026-12-11",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "kaya-959-kabelo-for-king-and-country-2026",
+      "title": "Kaya 959 Kabelo Mabalane For King and Country ticket giveaway",
+      "brand": "Kaya 959",
+      "summary": "Kaya is giving away 2 pairs of tickets to Kabelo Mabalane For King and Country at Teatro Montecasino, Fourways. The promoter lists 11 December as the closing date without a closing hour.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/kaya-959-kabelo-for-king-and-country-2026.webp",
+      "closingDate": "2026-12-11",
+      "category": "Entertainment",
+      "prizeName": "2 pairs of show tickets",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Kaya’s general competition terms require entrants to be over 18. Station and sponsor staff and associated parties are excluded. You need to be able to attend the event.",
+      "entrySteps": [
+        "Tell Kaya which Bouga Luv song takes you back and why. Select your preferred show date.",
+        "Complete your contact details on the campaign page and submit while the form is accepting entries.",
+        "The event is on 15 or 16 December at 19:00 at Teatro Montecasino, Fourways. Check your contact details so Kaya can reach you."
+      ],
+      "officialUrl": "https://www.kaya959.co.za/competitions/win-1-of-2-double-tickets-to-kabelo-mabalanes-for-king-and-country/",
+      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
+      "lastChecked": "2026-12-11",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -674,7 +675,7 @@
       "termsUrl": "https://www.sowetan.co.za/news/2026-12-02-xmas-gift-alert-win-a-tv-and-air-fryer-valued-at-r9998-with-sowetans-whatsapp-channel/",
       "lastChecked": "2026-12-03",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ackermans-a-plus-shop-spin-win-wardrobe-2026",
@@ -826,6 +827,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "1life-hellopeter-december-2026",
+      "title": "1Life Hellopeter December R2,000 review competition",
+      "brand": "1Life Insurance",
+      "summary": "A genuine review of your experience with 1Life can enter its December R2,000 draw. Include your name, surname and the campaign hashtag in the public review.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/1life-hellopeter-december-2026.webp",
+      "closingDate": "2026-12-24",
+      "category": "Cash",
+      "prizeName": "R2,000 prize",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "1Life’s Hellopeter review page",
+      "eligibility": "South African citizens or permanent residents over 18 with a valid South African ID. One entry per person. Staff, suppliers and associated parties are excluded under the rules.",
+      "entrySteps": [
+        "Open the December terms and review your own experience on 1Life’s Hellopeter page. The rules do not require a particular star rating.",
+        "Include your name, surname and #1LifeChangingLives. Submit once. The rules include marketing consent and winner publicity.",
+        "Look out for a phone call after the competition closes. After three failed attempts the promoter can redraw."
+      ],
+      "officialUrl": "https://www.1life.co.za/competitions/hellopeter-dec-26",
+      "termsUrl": "https://www.1life.co.za/competitions/hellopeter-dec-26",
+      "lastChecked": "2026-12-11",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "logitech-g-computer-mania-gaming-pc",
       "title": "Win a gaming PC with Logitech G and Computer Mania",
       "brand": "Logitech G and Computer Mania",
@@ -925,6 +951,32 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
       "lastChecked": "2026-12-08",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "ok-furniture-win-more-this-christmas-2026",
+      "title": "OK Furniture Christmas draw for R150,000 in products",
+      "brand": "OK Furniture",
+      "summary": "One qualifying R1,000 invoice can enter the festive draw. Ten shoppers receive R10,000 in products each and one receives R50,000 in products.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/ok-furniture-win-more-this-christmas-2026.webp",
+      "closingDate": "2026-12-29",
+      "closingAt": "2026-12-29T00:00:00+02:00",
+      "category": "Home",
+      "prizeName": "Ten R10,000 product prizes and one R50,000 product prize",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "People lawfully resident in South Africa with acceptable identity or residency documents. Under-18s need full guardian assistance. Promoter staff, agents and related parties are excluded.",
+      "entrySteps": [
+        "Keep your invoice for a single qualifying purchase. For collection or a normal in-store purchase, complete the official campaign form with your invoice details.",
+        "The rules say qualifying cash or credit purchases with paid delivery enter automatically. Qualifying purchases from 14 to 20 December earn two entries.",
+        "Check your phone and email in January. Winners must produce their letter and supporting documents at their nearest branch. Delivery of a prize can cost extra."
+      ],
+      "officialUrl": "https://www.okfurniture.co.za/christmas-competition",
+      "termsUrl": "https://www.okfurniture.co.za/documents/OKF-THE-CHRISTMAS-2026-MAKE-SPACE-FOR-MORE-COMPETITION-TsCs.pdf",
+      "lastChecked": "2026-12-11",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -2089,6 +2141,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "marc-anthony-grow-long-haircare-hamper-2026",
+      "title": "Win a Marc Anthony Grow Long haircare hamper",
+      "brand": "BeautySouthAfrica",
+      "summary": "One reader wins a five-product Grow Long hamper worth over R1,200. Answer the ingredient question and agree to the weekly BeautySouthAfrica newsletter.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/marc-anthony-grow-long-haircare-hamper-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T12:00:00+02:00",
+      "category": "Beauty",
+      "prizeName": "Five Marc Anthony Grow Long hair products",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents. One entry per person. Readers who won on BeautySouthAfrica in the last two months are ineligible.",
+      "entrySteps": [
+        "Read the product descriptions and name one Grow Long ingredient in the entry form.",
+        "Supply your details and agree to the weekly newsletter and publication of your name if you win.",
+        "Check your email after the draw. The winner has three days to respond."
+      ],
+      "officialUrl": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
+      "termsUrl": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
+      "lastChecked": "2026-12-11",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2467,6 +2545,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "road-to-sweat-africa-startup-pitch-2027",
+      "title": "Road to SWEAT Africa 2027 startup pitch competition",
+      "brand": "SWEAT Africa",
+      "summary": "South African startup founders can apply for the SWEAT 100 online heats. Three finalists will share a prize pool funded by festival ticket sales.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/road-to-sweat-africa-startup-pitch-2027.webp",
+      "closingDate": "2027-01-22",
+      "category": "Education",
+      "prizeName": "Share of a ticket-funded startup prize pool",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "Pre-seed or seed company with under US$1.2m in equity raised and under US$750,000 revenue in the last 12 months. Founders and team must own at least half. See the application for all criteria.",
+      "entrySteps": [
+        "Check that your company has evidence of traction, is raising within 12 months and has never placed in the top three of this competition.",
+        "Choose the appropriate cluster, answer the application questions and upload your pitch deck as a PDF by 22 January.",
+        "The online heats run 3–5 February. Fifteen founders advance to the live semi-finals at Boschendal in March, with five progressing to the final."
+      ],
+      "officialUrl": "https://sweat.africa/apply-to-pitch/",
+      "termsUrl": "https://sweat.africa/apply-to-pitch/",
+      "lastChecked": "2026-12-11",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "flysafair-first-car-rental-citroen-basalt",
       "title": "Win a Citroën Basalt Plus with FlySafair and First Car Rental",
       "brand": "FlySafair and First Car Rental",
@@ -2489,6 +2592,32 @@
       "officialUrl": "https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1",
       "termsUrl": "https://app.viralsweep.com/sweeps/full/ad14c7-243710?framed=1",
       "lastChecked": "2026-12-05",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "octotel-heart-fm-prepaid-fibre-r5000-2026",
+      "title": "Octotel and Heart FM R5,000 prepaid fibre draws",
+      "brand": "Octotel and Heart FM",
+      "summary": "Octotel puts qualifying prepaid fibre customers forward for six R5,000 draws on Heart FM. The December dates are 10, 17 and 24 December, followed by 14, 21 and 28 January.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/octotel-heart-fm-prepaid-fibre-r5000-2026.webp",
+      "closingDate": "2027-01-28",
+      "closingAt": "2027-01-28T08:40:00+02:00",
+      "category": "Cash",
+      "prizeName": "R5,000 per broadcast draw",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Octotel prepaid fibre service",
+      "eligibility": "Aged 18 or older and able to register, reconnect or upgrade a qualifying Octotel prepaid line. Anyone who won a Heart FM competition in the past three months is excluded.",
+      "entrySteps": [
+        "Use the prepaid fibre section of Octotel’s site or its WhatsApp number in the official terms. Check coverage and complete a qualifying registration, reconnection or upgrade.",
+        "Octotel supplies five finalists to Heart FM for each draw. Listen to Aden & Suga on the listed Thursdays at 08:40.",
+        "Complete your transaction ahead of the on-air draw you want to enter. The terms exclude entries after the competition moment."
+      ],
+      "officialUrl": "https://heartfm.co.za/octotel-10-year-anniversary-competition-terms-and-conditions/",
+      "termsUrl": "https://heartfm.co.za/octotel-10-year-anniversary-competition-terms-and-conditions/",
+      "lastChecked": "2026-12-11",
       "isHighValue": true,
       "isClosingSoon": false
     },

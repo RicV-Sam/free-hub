@@ -55,6 +55,13 @@ test("all active competition labels match the reviewed compact snapshot", () => 
   // Review new editorial additions separately while retaining the historical
   // cost-label hash unchanged for every record it originally covered.
   const additions = {
+    "ok-furniture-win-more-this-christmas-2026": "Purchase required",
+    "octotel-heart-fm-prepaid-fibre-r5000-2026": "Purchase required",
+    "marc-anthony-grow-long-haircare-hamper-2026": "Free entry",
+    "1life-hellopeter-december-2026": "Free entry",
+    "road-to-sweat-africa-startup-pitch-2027": "Free entry",
+    "kaya-959-skhumba-big-banger-comedy-2026": "Free entry",
+    "kaya-959-kabelo-for-king-and-country-2026": "Free entry",
     ...require("../baselines/discovery-cost-labels-2026-10-30.json"),
     ...require("../baselines/weekly-cost-labels-2026-11-01.json"),
     ...require("../baselines/discovery-cost-labels-2026-11-04.json"),

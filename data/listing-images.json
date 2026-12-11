@@ -6829,16 +6829,15 @@
     "provenance": "Created for FreeHub to illustrate the photo-entry concept. The campaign page supplied a generic Disney+ logo."
   },
   "ok-furniture-win-more-this-christmas-2026": {
-    "src": "/assets/listings/alerts-2026-12-03/ok-furniture-win-more-this-christmas-2026.webp",
+    "src": "/assets/listings/alerts-2026-12-11/ok-furniture-win-more-this-christmas-2026.webp",
     "width": 1170,
     "height": 560,
-    "alt": "OK Furniture’s Christmas promotion banner advertising R150,000 in products.",
+    "alt": "OK Furniture banner advertising a share of R150,000 in products.",
     "kind": "official-source",
-    "caption": "Official campaign artwork.",
-    "reviewedAt": "2026-12-03",
+    "caption": "OK Furniture banner advertising a share of R150,000 in products.",
+    "reviewedAt": "2026-12-11",
     "sourcePage": "https://www.okfurniture.co.za/christmas-competition",
-    "sourceImage": "https://www.okfurniture.co.za/media/wysiwyg/17810_OKF_Christmas_Competition_Form_Banner.png",
-    "provenance": "Official campaign artwork."
+    "sourceImage": "https://www.okfurniture.co.za/media/wysiwyg/17810_OKF_Christmas_Competition_Form_Banner.png"
   },
   "omoda-tyla-apop-tour-tickets-2027": {
     "src": "/assets/listings/alerts-2026-12-03/omoda-tyla-apop-tour-tickets-2027.webp",
@@ -7880,5 +7879,103 @@
     "reviewedAt": "2026-12-10",
     "sourcePage": "https://consumer.huawei.com/za/support/service-month-2026/",
     "sourceImage": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/me-africa/za/support/service-month-2026/img/pc-kv-1-1920_v2.jpg"
+  },
+  "marc-anthony-grow-long-haircare-hamper-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/marc-anthony-grow-long-haircare-hamper-2026.webp",
+    "width": 1440,
+    "height": 737,
+    "alt": "Pink bottles from the Marc Anthony Grow Long haircare range.",
+    "kind": "official-source",
+    "caption": "Pink bottles from the Marc Anthony Grow Long haircare range.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
+    "sourceImage": "https://beautysouthafrica.com/wp-content/uploads/2026/12/win-marc-anthony.jpg"
+  },
+  "octotel-heart-fm-prepaid-fibre-r5000-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/octotel-heart-fm-prepaid-fibre-r5000-2026.webp",
+    "width": 851,
+    "height": 314,
+    "alt": "Octotel FlexiConnect prepaid fibre service banner.",
+    "kind": "official-source",
+    "caption": "Octotel FlexiConnect prepaid fibre service banner.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://www.octotel.co.za/prepaid/",
+    "sourceImage": "https://octotel.co.za/wp-content/smush-webp/2026/11/Octotel-prepaid-banner-Nov-26.png.webp"
+  },
+  "1life-hellopeter-december-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/1life-hellopeter-december-2026.webp",
+    "width": 1250,
+    "height": 833,
+    "alt": "FreeHub editorial illustration of a customer writing a review on a phone.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-11",
+    "generationPrompt": "A hand holding a smartphone with a blank review form and speech bubble on a teal and cream desk. No stars, branding, lettering or cash."
+  },
+  "cathay-pacific-big-december-flight-codes-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/cathay-pacific-big-december-flight-codes-2026.webp",
+    "width": 900,
+    "height": 450,
+    "alt": "Cathay Pacific Big December Sale artwork featuring an aircraft and a South African fare discount.",
+    "kind": "official-source",
+    "caption": "Cathay Pacific Big December Sale artwork featuring an aircraft and a South African fare discount.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+    "sourceImage": "https://www.cathaypacific.com/content/dam/focal-point/cx/flights/in/BigDec26_ZA.renditionimage.900.450.jpg"
+  },
+  "road-to-sweat-africa-startup-pitch-2027": {
+    "src": "/assets/listings/alerts-2026-12-11/road-to-sweat-africa-startup-pitch-2027.webp",
+    "width": 815,
+    "height": 455,
+    "alt": "Participants at a SWEAT Africa startup event, pictured in the Cape Chamber announcement.",
+    "kind": "official-source",
+    "caption": "Participants at a SWEAT Africa startup event, pictured in the Cape Chamber announcement.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://capechamber.co.za/latest-news/calling-all-entrepreneurs-connect-global-investors-sweat-africa-pitch-competition",
+    "sourceImage": "https://capechamber.co.za/sites/default/files/styles/content_full_width/public/2026-12/SWEAT%20Africa%20main.jpg?itok=NXuVJwp9"
+  },
+  "kaya-959-skhumba-big-banger-comedy-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/kaya-959-skhumba-big-banger-comedy-2026.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Big Banger Comedy poster for the 12 December show at Emperors Palace.",
+    "kind": "official-source",
+    "caption": "Big Banger Comedy poster for the 12 December show at Emperors Palace.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://www.kaya959.co.za/competitions/win-1-of-5-double-tickets-to-big-banger-comedy-with-skhumba/",
+    "sourceImage": "https://www.kaya959.co.za/wp-content/uploads/2026/12/Big-Banger_1200x675.png"
+  },
+  "kaya-959-kabelo-for-king-and-country-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/kaya-959-kabelo-for-king-and-country-2026.webp",
+    "width": 1170,
+    "height": 658,
+    "alt": "Kabelo Mabalane pictured on the For King and Country show poster.",
+    "kind": "official-source",
+    "caption": "Kabelo Mabalane pictured on the For King and Country show poster.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://www.kaya959.co.za/competitions/win-1-of-2-double-tickets-to-kabelo-mabalanes-for-king-and-country/",
+    "sourceImage": "https://www.kaya959.co.za/wp-content/uploads/2026/11/Feature-Image_1200x675-1170x658.png"
+  },
+  "east-coast-radio-leroy-merlin-cornubia-2026": {
+    "src": "/assets/listings/alerts-2026-12-11/east-coast-radio-leroy-merlin-cornubia-2026.webp",
+    "width": 621,
+    "height": 191,
+    "alt": "Leroy Merlin Cornubia campaign artwork on East Coast Radio.",
+    "kind": "official-source",
+    "caption": "Leroy Merlin Cornubia campaign artwork on East Coast Radio.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://www.ecr.co.za/comps/win-your-share-of-r25-000-in-leroy-merlin-vouchers/",
+    "sourceImage": "https://turntable.kagiso.io/images/Website_banner_621x191px.original.png"
+  },
+  "sa-fashion-week-scouting-menswear-2027": {
+    "src": "/assets/listings/alerts-2026-12-11/sa-fashion-week-scouting-menswear-2027.webp",
+    "width": 1440,
+    "height": 960,
+    "alt": "A previous SA Fashion Week Scouting Menswear collection on the runway.",
+    "kind": "official-source",
+    "caption": "A previous SA Fashion Week Scouting Menswear collection on the runway.",
+    "reviewedAt": "2026-12-11",
+    "sourcePage": "https://www.safashionweek.co.za/competitions/scouting-menswear",
+    "sourceImage": "https://images.squarespace-cdn.com/content/v1/61b791ae926b6e7d7211446b/778f3d5c-aedc-49a3-b619-d029e9275677/SAFW+SS26+Emilia+D+Winner+2026-1.jpg"
   }
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-10",
-  "count": 85,
+  "asOfDate": "2026-12-11",
+  "count": 86,
   "counts": {
     "freeStuff": 68,
     "resources": 68,
     "opportunities": 0,
-    "offers": 17
+    "offers": 18
   },
   "items": [
     {
@@ -1406,6 +1406,26 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-01-10",
       "lastChecked": "2026-12-10",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "cathay-pacific-big-december-flight-codes-2026",
+      "kind": "coupon",
+      "title": "Cathay Pacific South Africa December flight discount codes",
+      "provider": "Cathay Pacific",
+      "summary": "Signed-in Cathay members can save R2,000 on eligible flights, or R3,500 on eligible Mastercard return bookings to Hong Kong. Each code has a separate ticket limit.",
+      "category": "travel",
+      "categoryLabel": "Travel",
+      "officialUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+      "termsUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
+      "couponCode": "ZADEC2K",
+      "requirements": [
+        "Log in on the Cathay South Africa website and enter the code before checkout. ZADEC2K gives R2,000 off the first 100 eligible one-way or return tickets for travel by 31 March 2027. For Hong Kong return trips paid with Mastercard, use ZAMCDEC for R3,500 off the first 40 eligible tickets, for travel by 30 June 2027. Both require eligible Cathay-marketed and operated flights originating in South Africa. Taxes, fuel surcharges, packages, multi-city, app bookings and stopovers are excluded. Remaining ticket allocations are unpublished. Check the fare before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-31",
+      "lastChecked": "2026-12-11",
       "isAffiliate": false,
       "isSponsored": false
     }
