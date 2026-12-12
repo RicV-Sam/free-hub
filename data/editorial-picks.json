@@ -11,11 +11,11 @@
   {
     "surface": "home",
     "kind": "resource",
-    "recordId": "sa-youth-work-learning-support",
-    "reason": "Young jobseekers can browse work and learning opportunities on SA Youth without using mobile data.",
-    "caution": "Registration asks for identity or work-permit details and a postal code. Following a link to another site may use data.",
-    "reviewedAt": "2026-12-10",
-    "reviewDueAt": "2026-12-13"
+    "recordId": "nsri-water-safety-puzzles-and-posters",
+    "reason": "Pick a water safety crossword in one of four languages for a school holiday activity. All four puzzles and six posters open without a login.",
+    "caution": "The files are free. Allow for data and printing, and keep the NSRI credit when sharing.",
+    "reviewedAt": "2026-12-12",
+    "reviewDueAt": "2026-12-19"
   },
   {
     "surface": "home",

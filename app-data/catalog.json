@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-11",
-  "count": 86,
+  "asOfDate": "2026-12-12",
+  "count": 89,
   "counts": {
-    "freeStuff": 68,
-    "resources": 68,
+    "freeStuff": 69,
+    "resources": 69,
     "opportunities": 0,
-    "offers": 18
+    "offers": 20
   },
   "items": [
     {
@@ -1098,6 +1098,22 @@
       "lastChecked": "2026-12-10"
     },
     {
+      "id": "nsri-water-safety-puzzles-and-posters",
+      "kind": "resource",
+      "title": "Free NSRI water safety puzzles and posters",
+      "provider": "Free NSRI water safety puzzles and posters",
+      "summary": "The NSRI provides four crossword downloads in English, Afrikaans, isiXhosa and isiZulu, plus six posters. You can open the PDFs without creating an account.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.nsri.org.za/water-safety/free-resources-guides",
+      "bestFor": "Parents, holiday clubs and teachers who need a printable water safety activity in a familiar language.",
+      "requirements": [
+        "Use a browser or PDF reader. Data and optional printing are your only costs. Credit the NSRI Drowning Prevention Department if you share the materials."
+      ],
+      "watchOut": "Choose the language on the puzzle link. The four language options apply to the crosswords. The posters have a separate download page.",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "id": "makro-msenior-discount",
       "kind": "deal",
       "title": "Makro mSenior: savings on eligible food and general merchandise",
@@ -1353,25 +1369,6 @@
       "isSponsored": false
     },
     {
-      "id": "ucook-groote-post-first-meal-kit-2026",
-      "kind": "coupon",
-      "title": "UCOOK and Groote Post 40% first Meal Kit order code",
-      "provider": "UCOOK / Groote Post",
-      "summary": "Groote Post advertises 40% off a first UCOOK Meal Kit order for eligible new customers. The partnership’s December newsletter prints the code with a leading #.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://www.ucook.co.za/meal-kit",
-      "termsUrl": "https://www.ucook.co.za/faq",
-      "couponCode": "#GROOTEPOST40",
-      "requirements": [
-        "Groote Post limits this code to eligible first-time UCOOK Meal Kit customers. Its announcement gives no expiry date, saving cap or stacking terms. FreeHub checked the code against the partner’s announcement. Checkout acceptance has not been tested. Check your delivery area, the order total and any ongoing Meal Kit plan before confirming."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-08",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "victoria-beachcomber-mauritius-honeymoon-february-2027",
       "kind": "deal",
       "title": "Victoria Beachcomber Mauritius honeymoon package from R25,890 per person",
@@ -1426,6 +1423,62 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2026-12-31",
       "lastChecked": "2026-12-11",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "johnsons-baby-doudou-xtra-savings-2026",
+      "kind": "deal",
+      "title": "Get a baby comfort blanket with R100 of qualifying JOHNSON’S Baby products",
+      "provider": "JOHNSON’S Baby",
+      "summary": "Choose a mystery doudou from the promotional display and take it to the till with your qualifying products. You need Xtra Savings and the blanket must be scanned.",
+      "category": "baby-kids",
+      "categoryLabel": "Baby & Kids",
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/johnsons-baby-free-gift-with-purchase-promotion.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/johnsons-baby-free-gift-with-purchase-promotion.pdf",
+      "requirements": [
+        "For SA residents aged 18+ in participating stores. Check the display for stock before shopping. Baby wipes do not count towards the R100. Present your Xtra Savings card, qualifying items and blanket in the same transaction. Check the blanket rings up free. Only the blanket is included as a gift. The five designs come in mystery packs and you cannot choose a particular one. Ends on 17 January 2027 or when stock runs out."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-17",
+      "lastChecked": "2026-12-12",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "checkers-outdoor-fan-price-beat-2027",
+      "kind": "deal",
+      "title": "Checkers Outdoor can beat a qualifying electric fan price by 10%",
+      "provider": "Checkers Outdoor",
+      "summary": "Bring an original printed competitor advert to the till before paying. A comparable fan must be in stock at a qualifying South African shop. Screenshots do not qualify.",
+      "category": "electronics-appliances",
+      "categoryLabel": "Electronics & Appliances",
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-outdoor-price-beat-campaign.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-outdoor-price-beat-campaign.pdf",
+      "requirements": [
+        "For customers aged 18+ at Checkers Outdoor stores in South Africa. Choose a Platinum, Ottimo, Ariete or Morphy Richards electric fan. Present the complete dated flyer from a physical VAT-registered retailer. The manager checks size, features, power and the price after all store discounts. Online-only offers, one-day specials, closing-down sales and copied adverts are excluded. The approved price is 10% below the competing price, limited to two of the same fan. No retrospective claims. Ends 28 February 2027, subject to stock or earlier withdrawal."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-02-28",
+      "lastChecked": "2026-12-12",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "cinecentre-budget-tuesday-rewards",
+      "kind": "deal",
+      "title": "CineCentre Budget Tuesday tickets and movie rewards",
+      "provider": "CineCentre",
+      "summary": "A standard Budget Tuesday ticket is R90 compared with the usual R130. Keep your ticket for its unique reward code. Partner vouchers may require a further spend.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://cinecentre.co.za/Rewards.aspx",
+      "termsUrl": "https://rewardscinecentre.co.za/tandcs.pdf",
+      "requirements": [
+        "For ticket rewards, SA citizens or permanent residents aged 18+ need a valid ID number. Buy a qualifying ticket at a participating CineCentre, follow the rewards link and enter the code printed on your ticket or in your confirmation. Select one available benefit per category. Check the minimum spend before choosing. Use one voucher per transaction and check the SMS for expiry, normally 30 days from redemption. Advertised totals combine multiple discounts and have no cash value. Bring 3D glasses or allow R15 for a pair. Rewards continue while available."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-12",
       "isAffiliate": false,
       "isSponsored": false
     }

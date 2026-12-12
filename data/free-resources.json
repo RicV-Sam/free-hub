@@ -1981,5 +1981,24 @@
     "freeDetails": "Download a 12-page activity book and a separate one-page story from Petco. The activities include sorting packaging, a maze and a recycling word search.",
     "requirements": "A browser or PDF reader. Both downloads open directly without registration. Printing is optional.",
     "watchOut": "Data and printing costs are yours. Ask your local collector which materials it accepts before putting sorted packaging out."
+  },
+  {
+    "id": "nsri-water-safety-puzzles-and-posters",
+    "detailSlug": "nsri-water-safety-puzzles-and-posters",
+    "name": "Free NSRI water safety puzzles and posters",
+    "resourceType": "guide",
+    "category": "school-resources",
+    "categoryLabel": "Free school resources",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-12",
+    "lastReviewed": "2026-12-12",
+    "reviewDueAt": "2027-01-11",
+    "dateModified": "2026-12-12",
+    "officialUrl": "https://www.nsri.org.za/water-safety/free-resources-guides",
+    "bestFor": "Parents, holiday clubs and teachers who need a printable water safety activity in a familiar language.",
+    "freeDetails": "The NSRI provides four crossword downloads in English, Afrikaans, isiXhosa and isiZulu, plus six posters. You can open the PDFs without creating an account.",
+    "requirements": "Use a browser or PDF reader. Data and optional printing are your only costs. Credit the NSRI Drowning Prevention Department if you share the materials.",
+    "watchOut": "Choose the language on the puzzle link. The four language options apply to the crosswords. The posters have a separate download page."
   }
 ]

@@ -55,6 +55,18 @@ test("all active competition labels match the reviewed compact snapshot", () => 
   // Review new editorial additions separately while retaining the historical
   // cost-label hash unchanged for every record it originally covered.
   const additions = {
+    "shoprite-nivea-back-to-school-2026": "Purchase required",
+    "mentos-find-your-fresh-2026": "Purchase required",
+    "checkers-outdoor-ultimate-setup-2026": "Purchase required",
+    "bic-back-to-school-vouchers-2027": "Purchase required",
+    "super-c-super-charge-your-squad-2026": "Purchase required",
+    "mccain-checkers-air-fryer-2026": "Purchase required",
+    "staedtler-back-to-school-quiz-2027": "Purchase required",
+    "autoforum-workshop-survey-2026": "Free entry",
+    "checkers-tinkies-levels-2-2026": "Purchase required",
+    "energizer-max-checkers-vouchers-2027": "Purchase required",
+    "aramex-checkers-store-to-door-2026": "Purchase required",
+    "checkers-hyper-eden-meander-groceries-2026": "Purchase required",
     "ok-furniture-win-more-this-christmas-2026": "Purchase required",
     "octotel-heart-fm-prepaid-fibre-r5000-2026": "Purchase required",
     "marc-anthony-grow-long-haircare-hamper-2026": "Free entry",

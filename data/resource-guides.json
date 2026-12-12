@@ -2600,5 +2600,74 @@
       "Direct downloads"
     ],
     "exitNote": "Choose the bedtime story or activity book on Petco’s Jikis page."
+  },
+  {
+    "resourceId": "nsri-water-safety-puzzles-and-posters",
+    "provider": "NSRI",
+    "title": "Free NSRI water safety crosswords and posters | FreeHub",
+    "description": "Pick a free NSRI crossword in English, Afrikaans, isiXhosa or isiZulu and choose from six printable water safety posters for home, school or a holiday club.",
+    "intro": "Planning a holiday activity for a mixed-language group? Choose a crossword for each reader and open a poster on one shared screen. The links below go directly to NSRI downloads.",
+    "accessHeading": "What you need",
+    "accessNote": "Open the files on a phone or computer. No login or payment is required. Printing is optional and normal data costs apply.",
+    "steps": [
+      "Choose a language from the four crossword links below. Each link opens a PDF from the NSRI.",
+      "Pick one poster for the group. The collection includes pool safety, rip currents and swimming between the flags.",
+      "Try one clue together, then let each reader find a word to explain to the group. If you have a printer, use print preview to check the grid fits the page."
+    ],
+    "sections": [
+      {
+        "heading": "One activity for two languages",
+        "paragraphs": [
+          "Open the English puzzle alongside one in another language. Ask the group to find a word on the same theme in each puzzle. The grid and clue numbers can differ, so compare the meanings of the words."
+        ]
+      },
+      {
+        "heading": "Sharing the handouts",
+        "paragraphs": [
+          "The NSRI allows free distribution with credit to the NSRI Drowning Prevention Department. Keep that credit with printed copies and add it to a message when sharing a file. These materials are for discussion and do not replace adult supervision or practical swimming instruction."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "On 12 December 2026, all four crossword files and six poster downloads opened as PDFs on the NSRI website.",
+    "sourceLinks": [
+      {
+        "label": "English crossword (PDF)",
+        "href": "https://www.nsri.org.za/assets/downloads/Crossword-Puzzle-English-2.pdf"
+      },
+      {
+        "label": "Afrikaans crossword (PDF)",
+        "href": "https://www.nsri.org.za/assets/downloads/Crossword-Puzzle-Afrikaans-1.pdf"
+      },
+      {
+        "label": "isiXhosa crossword (PDF)",
+        "href": "https://www.nsri.org.za/assets/downloads/Crossword-Puzzle-Xhosa-1.pdf"
+      },
+      {
+        "label": "isiZulu crossword (PDF)",
+        "href": "https://www.nsri.org.za/assets/downloads/Crossword-Puzzle-Zulu-2.pdf"
+      },
+      {
+        "label": "Choose from six NSRI posters",
+        "href": "https://www.nsri.org.za/water-safety/posters"
+      },
+      {
+        "label": "Browse NSRI educational games",
+        "href": "https://www.nsri.org.za/water-safety/educational-games"
+      }
+    ],
+    "ctaHeading": "More resources from the NSRI",
+    "ctaText": "Find the beach safety guide and more educational downloads in the same collection.",
+    "ctaLabel": "Open the NSRI resource collection",
+    "trustItems": [
+      "Four languages",
+      "Six posters",
+      "No account required"
+    ],
+    "exitTrustItems": [
+      "Official NSRI website",
+      "Free downloads"
+    ],
+    "exitNote": "Choose Educational Games for the puzzles or Download Posters for the poster collection."
   }
 ]
