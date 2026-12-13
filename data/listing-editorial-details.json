@@ -980,34 +980,31 @@
   "ofm-checkers-better-together-christmas-flights-2026": {
     "sections": [
       {
-        "heading": "Choose your breakfast show",
+        "heading": "How the breakfast-show draws worked",
         "table": {
           "caption": "Checkers radio entry routes, 7–11 December 2026",
           "headers": [
-            "Station and official instructions",
-            "How to enter"
+            "Station",
+            "Historical entry instructions"
           ],
           "rows": [
             [
-              {
-                "label": "OFM Good Morning Breakfast",
-                "href": "https://www.ofm.co.za/competition/3682/checkers-brings-families-together-this-christmas-?isclicked=False"
-              },
-              "Send fly by WhatsApp or Telegram to 084 222 9497. Follow the prompts and explain who you would like to see and why."
+              "OFM Good Morning Breakfast",
+              "Entrants sent fly by WhatsApp or Telegram and answered who they wanted to see and why. OFM’s original page and rules are unavailable."
             ],
             [
               {
                 "label": "East Coast Breakfast",
                 "href": "https://www.ecr.co.za/comps/this-christmas-let-checkers-bring-you-closer-to-the-o/"
               },
-              "WhatsApp CHECKERS to 061 700 0800, follow the prompts and listen for the daily call."
+              "Entrants sent CHECKERS by WhatsApp, followed the prompts and listened for the daily call."
             ],
             [
               {
                 "label": "Algoa FM Breakfast",
                 "href": "https://www.algoafm.co.za/competition/win-flights-with-checkers-this-christmas"
               },
-              "WhatsApp or Telegram CHECKERS to 061 794 0940 with your name, town and why you want to spend Christmas with your chosen person. Answer the live call between 06:00 and 09:00."
+              "Entrants sent CHECKERS by WhatsApp or Telegram with their name, town and reason for travelling. Selected entrants received a live call between 06:00 and 09:00."
             ]
           ]
         }

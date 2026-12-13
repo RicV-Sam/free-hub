@@ -38,7 +38,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 9
+- Matching active public competitions: 10
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -54,6 +54,7 @@ Recommended normalisation:
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 
 Recommended normalisation:
 - Preserve the practical guide when inventory falls; show only qualifying live listings and an honest availability notice.
@@ -118,6 +119,7 @@ Recommended normalisation:
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | 1Life Hellopeter December R2,000 review competition (1life-hellopeter-december-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag | none |
 | Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -139,8 +141,6 @@ Recommended normalisation:
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Beares Facebook draw: win a Washington seven-piece dining suite (beares-washington-dining-suite-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer (beares-russell-hobbs-microwave-air-fryer-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Best Home & Electric Facebook draw: win an Oryan TV stand (best-home-electric-oryan-tv-stand-december-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Best Home & Electric Instagram draw: win a Kelvinator 45L silver microwave (best-home-electric-kelvinator-microwave-december-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag | none |
 | Win a Marc Anthony Grow Long haircare hamper (marc-anthony-grow-long-haircare-hamper-2026) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
@@ -148,6 +148,7 @@ Recommended normalisation:
 | Win the Foord Teach Your Child to Invest books and tote (child-magazine-foord-investing-book-giveaway) | 2027-01-17 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
+| Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | SADC Media Awards 2027 for Southern African journalists (sadc-media-awards-2027) | 2027-02-28 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Online entry mentioned in entry text | none |

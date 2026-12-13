@@ -92,7 +92,8 @@ function renderDetailFixture({ timed = true } = {}) {
 
 async function serveFixture(page, html, time) {
   const externalRequests = [];
-  await page.clock.install({ time: new Date(time) });
+  // Leave room for setup before pausing at the exact deadline under test.
+  await page.clock.install({ time: new Date(time - 60_000) });
   await page.clock.pauseAt(new Date(time));
   await page.route("**/shared/guest-ads.js?expiry-fixture", route => route.fulfill({ contentType: "text/javascript", body: "/* Auth deliberately unresolved. */" }));
   await page.route("https://example.test/**", route => {

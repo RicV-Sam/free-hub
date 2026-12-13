@@ -30,7 +30,48 @@ const manualRecheckDays = 30;
 
 const USER_AGENT =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 FreeHubValidator/1.0";
+const REVIEWED_ARCHIVE_URLS = new Map([
+  ["algoa-fm-eastern-cape-motors-fuel-vouchers-2026", [
+    "https://www.algoafm.co.za/competition/win-a-fuel-voucher-with-eastern-cape-motors-ford-william-moffett"
+  ]],
+  ["algoa-montego-radio-cash-2026", [
+    "https://www.algoafm.co.za/competition/win-with-montego-pet-nutrition"
+  ]],
+  ["algoa-proteas-australia-tickets-october-2026", [
+    "https://www.algoafm.co.za/competition/win-10-tickets-to-see-the-proteas-take-on-australia"
+  ]],
+  ["mtn-algoa-big-walk-for-cancer-2026", [
+    "https://www.algoafm.co.za/competition/win-up-to-r6-000-with-mtn-proud-telecommunications-partner-to-the-big-walk-for-cancer",
+    "https://www.algoafm.co.za/assets/CompetitionTermsandConditions_%20MTN%20x%20Algoa%20FM.pdf"
+  ]],
+  ["ackermans-beauty-survey-december-2026", [
+    "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition"
+  ]],
+  ["bed-bath-home-november-voucher-signup-2026", [
+    "https://bedbathhome.co.za/pages/newsletter-signup"
+  ]],
+  ["dough-couture-christmas-giveaway-2026", [
+    "https://doughcouture.co.za/pages/christmas-giveaway"
+  ]],
+  ["himalaya-winter-colouring-competition-2026", [
+    "https://himalayawellness.co.za/pages/colour-and-win-with-himalaya"
+  ]],
+  ["lush-galactico-christmas-hunt-2026", [
+    "https://lush.co.za/pages/12-days-of-christmas"
+  ]],
+  ["mally-win-your-cart-november-2026", [
+    "https://mally.co.za/pages/win-your-cart-competition-terms-conditions"
+  ]],
+  ["water-filter-factory-october-2026", [
+    "https://thewaterfilterfactory.co.za/pages/competition"
+  ]]
+]);
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact existing campaign rules reviewed in connected Chrome on 13 December 2026.
+  ["computer-mania-festive-gift-guide-2026", "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide"],
+  ["techexchange-iphone-11-pro-256gb-draw", "https://techexchange.co.za/pages/competition-rules"],
+  // Exact combined campaign page and rules reviewed in connected Chrome on 13 December 2026.
+  ["algoa-pnp-care-like-champion-2026", "https://www.algoafm.co.za/care-like-a-champion-and-win-with-pick-n-pay"],
   // Official PDFs rendered in connected Chrome and read in full on 7 December 2026.
   ["capitec-connect-swiitchweek-recharge-2026", "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-capitec-connect-competition-tcs.pdf#page=1"],
   ["capitec-swiitchweek-jelly-bag-2026", "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/sw26-jelly-bag-giveaway-tcs.pdf#page=1"],
@@ -488,8 +529,10 @@ async function validateCompetitionLinks(competition) {
 
     const result = await fetchUrlField(competition, field, lifecycle);
     const removed = staticResults.some(check => check.reason === "archive-page-ok" && check.unlinkedReviewedUrls?.includes(field.url));
-    const reviewedRedirect = archiveSourceReviews[competition.id]?.confirmedGoneRedirects?.[field.url];
-    if (removed && isConfirmedArchiveRemoval(result, reviewedRedirect)) {
+    const review = archiveSourceReviews[competition.id];
+    const reviewedRedirect = review?.confirmedGoneRedirects?.[field.url];
+    const reviewedErrorPage = review?.confirmedGoneErrorPages?.[field.url];
+    if (removed && (isConfirmedArchiveRemoval(result, reviewedRedirect) || isConfirmedArchiveErrorPage(result, reviewedErrorPage))) {
       linkResults.push({ ...result, level: "removed", reason: "reviewed-unlinked-archive-source-gone" });
     } else {
       linkResults.push(result);
@@ -540,7 +583,11 @@ function createRunUrlProbe(readUrl) {
 const readPublicUrl = createRunUrlProbe(async url => {
   const response = await fetchWithRetry(url);
   const body = await response.text();
-  return { status: response.status, url: response.url, classification: classifyResult(response.status, response.url, body) };
+  const classification = classifyResult(response.status, response.url, body);
+  const pageTitle = classification.reason === "redirected-to-error-like-url"
+    ? body.match(/<title\b[^>]*>([^<]+)<\/title>/i)?.[1].trim()
+    : undefined;
+  return { status: response.status, url: response.url, classification, pageTitle };
 });
 
 async function fetchUrlField(competition, field, lifecycle) {
@@ -579,6 +626,7 @@ async function fetchUrlField(competition, field, lifecycle) {
       httpStatus: response.status,
       level: warningOnly && classification.level === "error" ? "warning" : classification.level,
       reason: classification.reason,
+      pageTitle: response.pageTitle,
     };
   } catch (error) {
     const inconclusiveReason = getCiNetworkInconclusiveReason(
@@ -638,7 +686,8 @@ function validateManualOkMetadata(competition, lifecycle) {
   }
 
   const errors = [];
-  const expectedUrl = APPROVED_MANUAL_OK_URLS.get(competition.id);
+  const archiveUrls = REVIEWED_ARCHIVE_URLS.get(competition.id);
+  const expectedUrl = archiveUrls?.[0] || APPROVED_MANUAL_OK_URLS.get(competition.id);
   const allowedDomains = getAllowedManualDomains(competition);
   const checkedAt = getManualCheckedAt(competition);
   const evidence = competition.linkValidationEvidence || competition.evidenceNotes || competition.verificationNote;
@@ -648,6 +697,9 @@ function validateManualOkMetadata(competition, lifecycle) {
     errors.push("missing approved manual-ok URL allowlist entry");
   } else if (normalizeUrl(competition.url) !== normalizeUrl(expectedUrl)) {
     errors.push(`manual-ok URL does not match allowlist URL: ${expectedUrl}`);
+  }
+  if (archiveUrls && lifecycle !== "expired-archive") {
+    errors.push("archive-only manual review cannot verify an active source");
   }
 
   if (!competition.linkValidationReason) {
@@ -710,6 +762,8 @@ function validateManualOkMetadata(competition, lifecycle) {
 }
 
 function isManualCoveredUrl(competition, url) {
+  const archiveUrls = REVIEWED_ARCHIVE_URLS.get(competition.id);
+  if (archiveUrls) return archiveUrls.includes(url);
   const expectedUrl = APPROVED_MANUAL_OK_URLS.get(competition.id);
 
   if (!expectedUrl) {
@@ -768,6 +822,14 @@ function isConfirmedArchiveRemoval(result, reviewedRedirect) {
     (result.finalUrl === result.url || Boolean(reviewedRedirect && result.finalUrl === reviewedRedirect));
 }
 
+function isConfirmedArchiveErrorPage(result, reviewedErrorPage) {
+  if (!reviewedErrorPage || result.lifecycle !== "expired-archive" || result.level !== "warning") return false;
+  if (result.httpStatus !== 200 || result.reason !== "redirected-to-error-like-url") return false;
+  return result.finalUrl === reviewedErrorPage.url && result.finalUrl !== result.url &&
+    result.pageTitle === reviewedErrorPage.title && /^page not found\b/i.test(result.pageTitle) &&
+    getHostname(result.finalUrl) === getHostname(result.url);
+}
+
 function validateArchiveSourceDisclosure(html, review) {
   if (!isValidIsoDate(review.reviewedAt) || !review.evidence?.trim()) {
     return "archive-source-removal-missing-review";
@@ -785,7 +847,11 @@ function validateArchiveSourceDisclosure(html, review) {
     }
   };
   const liveLinks = new Set(anchors.map(destination));
-  const unavailable = [...review.unavailableUrls, ...Object.values(review.confirmedGoneRedirects || {})];
+  const unavailable = [
+    ...review.unavailableUrls,
+    ...Object.values(review.confirmedGoneRedirects || {}),
+    ...Object.values(review.confirmedGoneErrorPages || {}).map(page => page.url)
+  ];
   if (unavailable.some(url => liveLinks.has(destination(url)))) return "archive-still-links-to-reviewed-unavailable-source";
   return "";
 }
@@ -1151,4 +1217,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { loadCompetitions, isConfirmedArchiveRemoval, validateArchiveSourceDisclosure, createRunUrlProbe };
+module.exports = { loadCompetitions, isConfirmedArchiveRemoval, isConfirmedArchiveErrorPage, validateArchiveSourceDisclosure, createRunUrlProbe };

@@ -4,6 +4,18 @@ const shared = require("../../shared/page-data.js");
 
 const MOBILE_FEED_SCHEMA_VERSION = 1;
 const MOBILE_CATALOG_SCHEMA_VERSION = 1;
+// Schema-v1 app clients validate every category before displaying any competition.
+const MOBILE_COMPETITION_CATEGORIES = new Set([
+  "Beauty", "Cars", "Cash", "Community", "Education", "Electronics", "Experiences",
+  "Food & Drink", "Groceries", "Holidays", "Home", "Lifestyle", "Other", "Shopping",
+  "Sports", "Tech", "Travel", "Vouchers",
+]);
+const MOBILE_CATEGORY_ALIASES = new Map([
+  ["Airtime", "Vouchers"],
+  ["Entertainment", "Lifestyle"],
+  ["Family", "Lifestyle"],
+  ["Technology", "Tech"],
+]);
 const ALLOWED_ITEM_KEYS = Object.freeze([
   "id",
   "title",
@@ -199,6 +211,7 @@ function capitalize(value) {
 
 function toMobileFeedItem(competition, referenceTime) {
   const officialUrl = getRequiredOfficialUrl(competition);
+  const category = requiredText(competition.category, "category", competition);
   const item = {
     id: shared.getCompetitionSlug(competition),
     title: requiredText(competition.title, "title", competition),
@@ -208,7 +221,7 @@ function toMobileFeedItem(competition, referenceTime) {
     closingDate: requiredText(competition.closingDate, "closingDate", competition),
     closingAt: competition.closingAt || "",
     editorialActiveUntil: competition.editorialActiveUntil || "",
-    category: requiredText(competition.category, "category", competition),
+    category: MOBILE_COMPETITION_CATEGORIES.has(category) ? category : MOBILE_CATEGORY_ALIASES.get(category) ?? "Other",
     prizeName: requiredText(competition.prizeName, "prizeName", competition),
     entryCostType: shared.getEntryCostClassification(competition),
     entryCostLabel: shared.getEntryCostLabel(competition),

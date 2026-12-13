@@ -8359,5 +8359,80 @@
     "reviewedAt": "2026-12-13",
     "generationPrompt": "Create a wide landscape FreeHub editorial illustration for a South African grocery competition under review. A single unbranded dark green child-sized ride-on toy 4x4 with a tiny seat, steering wheel and chunky toy wheels, parked indoors on a warm yellow floor, a brown bag of groceries off to the side to suggest scale. Cheerful teal and cream backdrop, clear simplified shapes, sophisticated retro screen-print texture. Keep the toy centred with generous margins for cropping. No children, no people, no text, no logos, no brand-specific vehicle features, no numbers or price claims.",
     "provenance": "FreeHub editorial illustration generated for the reported Bellville draw. No official campaign artwork was located."
+  },
+  "flight-centre-paradise-cove-mauritius-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/flight-centre-paradise-cove-mauritius-2026.webp",
+    "width": 1100,
+    "height": 643,
+    "kind": "official-source",
+    "sourcePage": "https://www.flightcentre.co.za/p/subscribe",
+    "sourceImage": "https://content.flightcentre.com/sites/default/files/FCZA%20_%20ONCE-OFF%20_%20SUBSCRIBER%20COMPETITION%20CAMPAIGN%20-%20DEC%202026-Rich%20page%20Banners-1266x740.jpg",
+    "alt": "Official Flight Centre banner advertising the seven-night Mauritius subscriber draw, with an aerial beach scene.",
+    "caption": "Official Flight Centre banner advertising the seven-night Mauritius subscriber draw, with an aerial beach scene.",
+    "reviewedAt": "2026-12-13"
+  },
+  "sale-hunter-december-cash-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/sale-hunter-december-cash-2026.webp",
+    "width": 1180,
+    "height": 664,
+    "kind": "editorial-generated",
+    "generationPrompt": "Landscape editorial illustration for a South African consumer website, about a small no-purchase cash prize draw for people who follow brands on a shopping website. A phone showing a generic abstract follow-state icon and simple unbranded shopping tiles, beside a sealed plain payout envelope, on a clean warm green tabletop. Sophisticated bold editorial colour blocking, flat ink texture, warm cream and dark forest green, clear silhouette, plenty of breathing room, composition good at small card size. No words, numbers, logos, banknotes, personal details, lottery imagery, slot machines or prize claims. It must not resemble an official screenshot or campaign graphic.",
+    "alt": "FreeHub editorial illustration. A phone with shopping tiles and a sealed envelope.",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-13"
+  },
+  "flight-centre-jumanji-bush-break-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/flight-centre-jumanji-bush-break-2026.webp",
+    "width": 780,
+    "height": 490,
+    "kind": "official-source",
+    "sourcePage": "https://www.flightcentre.co.za/deals/jumanji-open-world",
+    "sourceImage": "https://cloudinary.fclmedia.com/fctg/image/fetch/q_90,f_jpg,w_780,h_490,c_fill/https://content.flightcentre.com/sites/default/files/Jumanji%20Open%20World%202026_web_Mobile%20Banner_770x490.jpg",
+    "alt": "Official Flight Centre and Jumanji Open World promotion banner. The film characters are part of the campaign artwork.",
+    "caption": "Official Flight Centre and Jumanji Open World promotion banner. The film characters are part of the campaign artwork.",
+    "reviewedAt": "2026-12-13"
+  },
+  "acsa-festive-beyond-imagination-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/acsa-festive-beyond-imagination-2026.webp",
+    "width": 1180,
+    "height": 787,
+    "kind": "editorial-generated",
+    "generationPrompt": "Landscape editorial travel illustration for a South African consumer website. View of a civilian passenger jet at an airport terminal through large windows, with a rolling carry-on, a simple unprinted white shop receipt and a phone with its screen turned away on a nearby bench. Elegant contemporary screenprinted editorial poster, sky blue and ochre, strong silhouettes and uncluttered. No words, numbers, flags, logos, QR code, brand identifiers or depiction of specific destination or prize inclusions. This is an editorial illustration, not an airport advertisement.",
+    "alt": "FreeHub editorial illustration. A passenger jet beyond a terminal window, with a suitcase, receipt and phone in the foreground.",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-13"
+  },
+  "galleria-share-a-wish-wishmas-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/galleria-share-a-wish-wishmas-2026.webp",
+    "width": 800,
+    "height": 1000,
+    "kind": "official-source",
+    "sourcePage": "https://www.galleria.co.za/events/share-a-wish-this-wishmas/",
+    "sourceImage": "https://www.galleria.co.za/wp-content/uploads/2026/11/Galleria-Festive-2026-Share-A-Wish.webp",
+    "alt": "Official Galleria Mall Share a Wish This Wishmas poster with a festive garden and East Coast Radio branding.",
+    "caption": "Official Galleria Mall Share a Wish This Wishmas poster with a festive garden and East Coast Radio branding.",
+    "reviewedAt": "2026-12-13"
+  },
+  "coca-cola-tyla-onexp-tickets-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/coca-cola-tyla-onexp-tickets-2026.webp",
+    "width": 1100,
+    "height": 619,
+    "kind": "official-source",
+    "sourcePage": "https://www.coca-cola.com/za/en/offerings/rewards",
+    "sourceImage": "https://www.coca-cola.com/content/dam/onexp/za/en/offerings/rewards/tyla-tickets-desktop-hero.png",
+    "alt": "Official red Coca-Cola campaign art advertising Tyla A*POP World Tour tickets.",
+    "caption": "Official red Coca-Cola campaign art advertising Tyla A*POP World Tour tickets.",
+    "reviewedAt": "2026-12-13"
+  },
+  "suzuki-get-your-shine-on-jimny-2026": {
+    "src": "/assets/listings/weekly-2026-12-13/suzuki-get-your-shine-on-jimny-2026.webp",
+    "width": 1200,
+    "height": 486,
+    "kind": "official-source",
+    "sourcePage": "https://content.suzukiauto.co.za/get-your-shine-on",
+    "sourceImage": "https://content.suzukiauto.co.za/hubfs/Digital%20KV%20Jimny%20win%201920%20x%20778%20px%20(1).jpg",
+    "alt": "Official Suzuki Get Your Shine On promotional banner for the Jimny and Proteas cricket campaign.",
+    "caption": "Official Suzuki Get Your Shine On promotional banner for the Jimny and Proteas cricket campaign.",
+    "reviewedAt": "2026-12-13"
   }
 }

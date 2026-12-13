@@ -55,6 +55,9 @@ test("all active competition labels match the reviewed compact snapshot", () => 
   // Review new editorial additions separately while retaining the historical
   // cost-label hash unchanged for every record it originally covered.
   const additions = {
+    "flight-centre-paradise-cove-mauritius-2026": "Free entry",
+    "sale-hunter-december-cash-2026": "Account required",
+    "flight-centre-jumanji-bush-break-2026": "Purchase required",
     "shoprite-nivea-back-to-school-2026": "Purchase required",
     "mentos-find-your-fresh-2026": "Purchase required",
     "checkers-outdoor-ultimate-setup-2026": "Purchase required",

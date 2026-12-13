@@ -6439,7 +6439,6 @@
     "isHighValue": true,
     "url": "https://himalayawellness.co.za/pages/colour-and-win-with-himalaya",
     "sourceUrl": "https://himalayawellness.co.za/pages/colour-and-win-with-himalaya",
-    "termsUrl": "https://himalayawellness.co.za/pages/himalaya-competition-ts-cs",
     "sourceDomain": "himalayawellness.co.za",
     "lastChecked": "2026-07-06",
     "dateAdded": "2026-07-06",
@@ -6465,7 +6464,13 @@
     "imageReviewStatus": "neutral-fallback",
     "imageReviewCheckedAt": "2026-07-10",
     "archivedAt": "2026-08-01",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "verificationNote": "The exact historical promotion still displays the winter purchase route, colouring submission and R50,000 school-fees prize. The general terms URL now shows a separate BabyCare promotion and does not reproduce the original full rules.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "himalayawellness.co.za",
+    "linkValidationEvidence": "The exact historical promotion still displays the winter purchase route, colouring submission and R50,000 school-fees prize. The general terms URL now shows a separate BabyCare promotion and does not reproduce the original full rules."
   },
   {
     "id": "clicks-babyclub-competition",
@@ -7347,10 +7352,9 @@
       "facebook",
       "online-entry"
     ],
-    "url": "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-    "sourceUrl": "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-    "termsUrl": "https://lewisstores.co.za/Images/ls_social.pdf",
-    "sourceDomain": "lewisstores.co.za",
+    "url": "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+    "sourceUrl": "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+    "sourceDomain": "www.lewisstores.co.za",
     "lastChecked": "2026-07-13",
     "verificationStatus": "published",
     "publicationStatus": "published",
@@ -7404,10 +7408,9 @@
       "instagram",
       "online-entry"
     ],
-    "url": "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-    "sourceUrl": "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-    "termsUrl": "https://lewisstores.co.za/Images/ls_social.pdf",
-    "sourceDomain": "lewisstores.co.za",
+    "url": "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+    "sourceUrl": "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+    "sourceDomain": "www.lewisstores.co.za",
     "lastChecked": "2026-07-13",
     "verificationStatus": "published",
     "publicationStatus": "published",
@@ -16052,7 +16055,7 @@
     "proposedSlug": "algoa-proteas-australia-tickets-october-2026",
     "isHighValue": false,
     "isEndingSoon": true,
-    "verificationNote": "Official campaign rules and entry route reviewed on 14 October 2026. Publication authorised by the user. No entry submitted.",
+    "verificationNote": "The exact campaign now displays Algoa FM’s closed notice. The historical campaign rules are no longer on that page. FreeHub has not verified a winner.",
     "evidenceNotes": "Campaign-specific source and complete rules inspected; active, archived, held and other FreeHub record families checked for duplicates. Reviewed facts appear in the entry steps, eligibility, cost and prize context. Linked standard Algoa FM rules rechecked on 14 October 2026 at https://www.algoafm.co.za/competition-rules-and-terms; citizenship and own-name South African bank-account requirements are now explicit.",
     "image": "https://freehub.co.za/assets/listings/algoa-proteas-australia-tickets-october-2026.webp",
     "imageAlt": "Official Proteas–Australia Gqeberha Test artwork; match dates are separate from entry dates",
@@ -16061,7 +16064,12 @@
     "imageReviewCheckedAt": "2026-10-14",
     "imageReviewNote": "Official campaign/provider artwork; entry dates, prize limits and conditions are explained below.",
     "archivedAt": "2026-10-16",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "The automated request received HTTP 403. FreeHub reviewed the exact saved official source in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "www.algoafm.co.za",
+    "linkValidationEvidence": "The exact campaign now displays Algoa FM’s closed notice. The historical campaign rules are no longer on that page. FreeHub has not verified a winner."
   },
   {
     "id": "sunlight-dirty-dish-gagasi-2026",
@@ -16236,7 +16244,7 @@
     "proposedSlug": "algoa-montego-radio-cash-2026",
     "isHighValue": false,
     "isEndingSoon": true,
-    "verificationNote": "Official campaign rules and entry route reviewed on 14 October 2026. Publication authorised by the user. No entry submitted.",
+    "verificationNote": "The exact campaign now displays Algoa FM’s closed notice. The historical campaign rules are no longer on that page. FreeHub has not verified a winner.",
     "evidenceNotes": "Campaign-specific source and complete rules inspected; active, archived, held and other FreeHub record families checked for duplicates. Reviewed facts appear in the entry steps, eligibility, cost and prize context. Linked standard Algoa FM rules rechecked on 14 October 2026 at https://www.algoafm.co.za/competition-rules-and-terms; citizenship and own-name South African bank-account requirements are now explicit.",
     "image": "https://freehub.co.za/assets/listings/algoa-montego-radio-cash-2026.webp",
     "imageAlt": "FreeHub editorial illustration of a dog, mystery bowls and a radio",
@@ -16245,7 +16253,12 @@
     "imageReviewCheckedAt": "2026-10-14",
     "imageReviewNote": "FreeHub editorial illustration; symbolic subject image, not official campaign artwork.",
     "archivedAt": "2026-10-17",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "The automated request received HTTP 403. FreeHub reviewed the exact saved official source in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "www.algoafm.co.za",
+    "linkValidationEvidence": "The exact campaign now displays Algoa FM’s closed notice. The historical campaign rules are no longer on that page. FreeHub has not verified a winner."
   },
   {
     "id": "spar-colgate-palmolive-r150k-2026",
@@ -17239,9 +17252,8 @@
     "entryType": "Online radio-station vote",
     "purchaseRequired": false,
     "requiredAccount": "No account stated; voting form requires personal and contact details",
-    "url": "https://upload.radioawards.co.za/MyStation",
-    "sourceUrl": "https://upload.radioawards.co.za/MyStation",
-    "termsUrl": "https://upload.radioawards.co.za/MyStation/css/RA-My-Station-competiton_terms-and-conditions_2026.pdf",
+    "url": "https://www.sundaytimes.timeslive.co.za/news/2026-09-04-enter-now-telkom-radio-awards-return-with-refreshed-categories/",
+    "sourceUrl": "https://www.sundaytimes.timeslive.co.za/news/2026-09-04-enter-now-telkom-radio-awards-return-with-refreshed-categories/",
     "quickAnswer": "Vote for your favourite radio station through the official Telkom Radio Awards My Station form for a chance to win R40,000 cash. Voting closes on 23 October 2026.",
     "summary": "The My Station audience competition offers one R40,000 cash prize. Kaya 959 promoted the draw, but the official form lets you choose your favourite participating station.",
     "entrySteps": [
@@ -17279,7 +17291,7 @@
       "free-entry",
       "cash"
     ],
-    "sourceDomain": "upload.radioawards.co.za",
+    "sourceDomain": "www.sundaytimes.timeslive.co.za",
     "seoTitle": "Telkom Radio Awards My Station R40,000 Competition | Freehub",
     "seoDescription": "The My Station audience competition offers one R40,000 cash prize. Kaya 959 promoted the draw, but the official form lets you choose your favourite participating station.",
     "evidenceNotes": "Official voting form and 2026 My Station PDF checked on 18 September 2026, alongside Kaya’s campaign post. Closing day is confirmed; exact countdown timing differs. Reviewed against the Instagram expansion snapshot; no entry submitted.",
@@ -17685,7 +17697,12 @@
     "imageReviewCheckedAt": "2026-10-14",
     "imageReviewNote": "FreeHub editorial illustration; symbolic subject image, not official campaign artwork or a specific router model.",
     "archivedAt": "2026-10-31",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "The automated request received HTTP 403. FreeHub reviewed the exact saved official source in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "www.algoafm.co.za",
+    "linkValidationEvidence": "The exact Algoa FM campaign displays its closed notice. Chrome loaded all five pages of the promoter’s original MTN rules at the saved PDF URL, including dates, entry conditions and prize details."
   },
   {
     "id": "gelmar-pass-the-parcel-october-2026",
@@ -19430,16 +19447,17 @@
     "imageReviewNote": "FreeHub editorial illustration, not official promoter artwork.",
     "verificationNote": "Campaign, complete public rules and available entry route inspected on 21 October 2026. No entry, purchase, account creation or marketing consent submitted.",
     "evidenceNotes": "Reviewed for the broad discovery release. Campaign-specific mechanics, prize versus total pool, costs and limitations are recorded in entry steps, eligibility and prize context. Image provenance is in data/listing-images.json.",
-    "linkValidationCheckedAt": "2026-10-21",
+    "linkValidationCheckedAt": "2026-12-13",
     "linkValidationAllowedDomain": "thewaterfilterfactory.co.za",
-    "linkValidationReason": "Official campaign and linked public terms returned HTTP 200 and were inspected on 21 October 2026.",
-    "linkValidationEvidence": "Source and terms checked directly; release review records exceptions and held candidates.",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationEvidence": "The exact October campaign and rules rendered, including the 31 October cutoff, required paid filtration-system order and ten replacement filter-set prizes. The page did not display individual winners.",
     "tags": [
       "purchase-required",
       "online-entry"
     ],
     "archivedAt": "2026-11-01",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok"
   },
   {
     "id": "landscape-alliance-living-landscapes-2026",
@@ -21659,7 +21677,6 @@
     "entryChannel": "Official Whitehouse & Continental Linen newsletter signup",
     "url": "https://bedbathhome.co.za/pages/newsletter-signup",
     "sourceUrl": "https://bedbathhome.co.za/pages/newsletter-signup",
-    "termsUrl": "https://bedbathhome.co.za/pages/competitions-terms-conditions",
     "officialDestinationType": "entry-form",
     "tags": [
       "vouchers",
@@ -21667,10 +21684,10 @@
       "newsletter"
     ],
     "evidenceNotes": "The November terms specify 1–19 November, three R1,500 online vouchers, one entry per email and South African residency and age. The official signup form rendered in Chrome with its marketing consent notice and matching promotional artwork.",
-    "linkValidationReason": "Official signup and November terms were manually reviewed. Automated requests returned 429.",
-    "linkValidationCheckedAt": "2026-11-04",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
     "linkValidationAllowedDomain": "bedbathhome.co.za",
-    "linkValidationEvidence": "The campaign-specific terms identify the November signup draw and link the retailer newsletter. Chrome rendered the matching prize banner, name/email/phone fields and marketing consent notice at the exact signup URL. No form was submitted.",
+    "linkValidationEvidence": "The retailer’s exact newsletter signup still loads. The current terms page no longer displays the November competition rules. The signup is not a current entry route.",
     "quickAnswer": "Sign up for Whitehouse & Continental Linen marketing for a chance to win one of three R1,500 online gift vouchers. South African residents aged 18 or older. Staff of Little Whitehouse, Whitehouse and Continental Linen and their immediate families are excluded. One entry per valid email address.",
     "eligibilitySummary": "South African residents aged 18 or older. Staff of Little Whitehouse, Whitehouse and Continental Linen and their immediate families are excluded. One entry per valid email address.",
     "entryCostSummary": "Marketing signup required. The official rules and signup form list no purchase or payment step.",
@@ -21686,7 +21703,7 @@
     "proposedSlug": "bed-bath-home-november-voucher-signup-2026",
     "isHighValue": false,
     "isEndingSoon": false,
-    "verificationNote": "Official rules and entry instructions reviewed on 4 November 2026.",
+    "verificationNote": "The retailer’s exact newsletter signup still loads. The current terms page no longer displays the November competition rules. The signup is not a current entry route.",
     "seoTitle": "Bed Bath Home November Sign-Up and Win | Freehub",
     "seoDescription": "Sign up for Whitehouse & Continental Linen marketing for a chance to win one of three R1,500 online gift vouchers.",
     "image": "https://freehub.co.za/assets/listings/2026-11-04/bed-bath-home-november-voucher-signup-2026.webp",
@@ -21695,7 +21712,8 @@
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-11-04",
     "archivedAt": "2026-11-20",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok"
   },
   {
     "id": "time-out-sean-paul-pretoria-2026",
@@ -21843,7 +21861,7 @@
     ],
     "isHighValue": false,
     "isEndingSoon": false,
-    "url": "https://mally.co.za/",
+    "url": "https://mally.co.za/pages/win-your-cart-competition-terms-conditions",
     "sourceUrl": "https://mally.co.za/pages/win-your-cart-competition-terms-conditions",
     "termsUrl": "https://mally.co.za/pages/win-your-cart-competition-terms-conditions",
     "sourceDomain": "mally.co.za",
@@ -21871,7 +21889,12 @@
     "imageAlt": "Mally product photograph showing three people carrying leather backpacks; the cart prize is chosen from a qualifying checkout.",
     "imageLayout": "landscape",
     "archivedAt": "2026-11-23",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "mally.co.za",
+    "linkValidationEvidence": "The exact original rules still display the November dates, eligible abandoned checkout and R3,000 maximum prize. The store homepage is replaced by the decision-relevant rules on the archive."
   },
   {
     "id": "beauty-sa-clicks-spring-beauty-box-2026",
@@ -25646,7 +25669,12 @@
     "imageReviewCheckedAt": "2026-11-09",
     "imageReviewNote": "Official provider artwork reviewed on 9 November 2026.",
     "archivedAt": "2026-12-02",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "doughcouture.co.za",
+    "linkValidationEvidence": "The exact official page displayed the closed notice and the original rules, including the 1 December cutoff."
   },
   {
     "id": "one-teen-story-writing-contest-2027",
@@ -27029,7 +27057,7 @@
     "sourceReviewStatus": "publication-approved",
     "visibility": "public",
     "doNotPublish": false,
-    "verificationNote": "Reviewed the three broadcasters’ own campaign pages. The main entry button goes to OFM. East Coast Radio and Algoa FM have direct links in the station guide.",
+    "verificationNote": "The on-air draw closed on 11 December 2026. OFM’s original campaign page now leads to its page-not-found screen. A winner has not been verified.",
     "tags": [],
     "startDate": "2026-12-07",
     "opensAt": "2026-12-07T00:00:00+02:00",
@@ -27244,7 +27272,7 @@
     "seoTitle": "Win a R750 fuel voucher on Algoa FM with Eastern Cape Motors | FreeHub",
     "seoDescription": "Identify the location of the Ford Territory in Kaycee Rossouw’s daily photo for a chance to win a R750 fuel voucher, redeemable at Astron Energy on William Moffett.",
     "quickAnswer": "Identify the location of the Ford Territory in Kaycee Rossouw’s daily photo for a chance to win a R750 fuel voucher, redeemable at Astron Energy on William Moffett.",
-    "verificationNote": "Entry details and closing date checked against the official competition rules on 9 December 2026.",
+    "verificationNote": "Algoa FM’s campaign page and rules were readable. They advertise another radio round on 14 December. This archive covers the original published listing through 11 December. FreeHub has not separately verified the later round’s entry post.",
     "evidenceNotes": "Full-registry crawl 165. Verified against the linked official rules.",
     "image": "https://freehub.co.za/assets/listings/crawl-165-2026-12-09/algoa-fm-eastern-cape-motors-fuel-vouchers-2026.webp",
     "imageLayout": "landscape",
@@ -27252,7 +27280,12 @@
     "imageReviewCheckedAt": "2026-12-09",
     "imageReviewNote": "FreeHub editorial illustration.",
     "archivedAt": "2026-12-12",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "The automated request received HTTP 403. FreeHub reviewed the exact saved official source in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "www.algoafm.co.za",
+    "linkValidationEvidence": "Algoa FM’s campaign page and rules were readable. They advertise another radio round on 14 December. This archive covers the original published listing through 11 December. FreeHub has not separately verified the later round’s entry post."
   },
   {
     "id": "kaya-959-skhumba-big-banger-comedy-2026",
@@ -27581,7 +27614,12 @@
     "imageReviewCheckedAt": "2026-12-01",
     "imageReviewNote": "FreeHub editorial illustration.",
     "archivedAt": "2026-12-13",
-    "archiveReason": "expired"
+    "archiveReason": "expired",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "lush.co.za",
+    "linkValidationEvidence": "The exact Lush campaign and its original rules rendered. The daily hunts ended on 12 December. No result is inferred."
   },
   {
     "id": "parenting-hub-12-days-christmas-2026",
@@ -27683,6 +27721,70 @@
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-04",
     "imageReviewNote": "Official campaign artwork.",
+    "archivedAt": "2026-12-13",
+    "archiveReason": "expired"
+  },
+  {
+    "id": "ackermans-beauty-survey-december-2026",
+    "title": "Win an Ackermans R50 voucher in the December beauty survey",
+    "brand": "Ackermans",
+    "category": "Vouchers",
+    "prizeName": "One of ten R50 Ackermans virtual vouchers",
+    "prizeType": "voucher",
+    "prizeValueAmount": 50,
+    "prizeValueCurrency": "ZAR",
+    "numberOfPrizes": 10,
+    "summary": "Ackermans offered ten R50 virtual vouchers for its beauty survey. Entries through its Facebook or Instagram Stories closed on 11 December 2026.",
+    "prizeContext": "Ackermans plans to draw winners on 18 December and send each voucher by SMS to the number given in the survey. The voucher cannot be exchanged for cash.",
+    "startDate": "2026-12-08",
+    "closingDate": "2026-12-11",
+    "eligibility": "Open to participants in South Africa. Ackermans excludes people connected to the promotion and their listed relatives, partners and associates.",
+    "entryCostType": "free-entry",
+    "purchaseRequired": false,
+    "entryFeeLabel": "Free survey entry.",
+    "entryCostSummary": "There is no entry fee or purchase. You need internet access to reach the survey through Stories.",
+    "entryChannel": "Facebook or Instagram Stories survey",
+    "entrySteps": [
+      "Find the beauty survey in Ackermans’ official Facebook or Instagram Stories.",
+      "Complete the customer survey once and provide the mobile number on which you can receive your voucher.",
+      "Keep that number available on 18 December. Ackermans gives 10:00–15:00 as its winner-contact window."
+    ],
+    "officialDestinationType": "instructions",
+    "tags": [
+      "free-entry",
+      "voucher"
+    ],
+    "evidenceNotes": "The exact terms list 8–11 December as the entry period. The draw is scheduled for 18 December 2026.",
+    "opensAt": "2026-12-08T00:00:00+02:00",
+    "termsUrl": "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition",
+    "url": "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition",
+    "sourceUrl": "https://www.ackermans.co.za/blogs/blog/ackermans-beauty-survey-competition",
+    "sourceDomain": "www.ackermans.co.za",
+    "quickAnswer": "The free Ackermans beauty survey draw closed on 11 December 2026. The promoter lists 18 December as the draw date.",
+    "entryType": "Facebook or Instagram Stories survey",
+    "eligibilitySummary": "Open to participants in South Africa. Ackermans excludes people connected to the promotion and their listed relatives, partners and associates.",
+    "seoTitle": "Win an Ackermans R50 voucher in the December beauty survey | FreeHub",
+    "seoDescription": "Ackermans’ December beauty survey for ten R50 virtual vouchers closed on 11 December 2026. See the former entry route and announced draw date.",
+    "region": "South Africa",
+    "lastChecked": "2026-12-13",
+    "dateAdded": "2026-12-08",
+    "verificationStatus": "published",
+    "publicationStatus": "published",
+    "visibility": "public",
+    "sourceReviewStatus": "publication-approved",
+    "doNotPublish": false,
+    "image": "https://freehub.co.za/assets/listings/alerts-2026-12-08/ackermans-beauty-survey-december-2026.webp",
+    "imageAlt": "Ackermans beauty survey artwork showing cosmetics and the R50 voucher offer.",
+    "imageLayout": "landscape",
+    "imageReviewStatus": "official-source",
+    "imageReviewCheckedAt": "2026-12-08",
+    "imageReviewNote": "Campaign artwork from Ackermans.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationReason": "Automated access was rate-limited. FreeHub inspected the exact promoter page in connected Chrome.",
+    "linkValidationCheckedAt": "2026-12-13",
+    "linkValidationAllowedDomain": "www.ackermans.co.za",
+    "linkValidationEvidence": "The complete terms rendered. The entry period ended 11 December. The 18 December draw date is separate.",
+    "verificationNote": "The original 15 December listing date was corrected to 11 December after a fresh review of the official terms.",
     "archivedAt": "2026-12-13",
     "archiveReason": "expired"
   }

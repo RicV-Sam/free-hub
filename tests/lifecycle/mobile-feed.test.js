@@ -44,6 +44,24 @@ test("mobile feed rejects a Freehub redirect as an official entry URL", () => {
   );
 });
 
+test("mobile feed uses app-supported categories for editorial labels", () => {
+  const sample = competitions.find(record => record.id === "staedtler-creative-challenge-2026");
+  const cases = [
+    ["Airtime", "Vouchers"],
+    ["Entertainment", "Lifestyle"],
+    ["Family", "Lifestyle"],
+    ["Technology", "Tech"],
+    ["Travel", "Travel"],
+    ["New editorial label", "Other"],
+  ];
+
+  for (const [category, expected] of cases) {
+    const feed = buildMobileFeed([{ ...sample, category }], { asOfDate: "2026-10-30" });
+    assert.equal(feed.count, 1);
+    assert.equal(feed.competitions[0].category, expected, category);
+  }
+});
+
 test("mobile feed carries exact deadlines and excludes expired or invalid entries at that instant", () => {
   const shared = require("../../shared/page-data.js");
   const competition = {

@@ -16,26 +16,30 @@
     "contextLabel": "HOT 102.7FM’s Teddython 2026 recap"
   },
   "lewis-donna-mk2-sleigh-bed-2026": {
-    "reviewedAt": "2026-11-14",
+    "reviewedAt": "2026-12-13",
     "unavailableUrls": [
       "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-      "https://lewisstores.co.za/Images/ls_social.pdf"
+      "https://lewisstores.co.za/Images/ls_social.pdf",
+      "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+      "https://www.lewisstores.co.za/Images/ls_social.pdf"
     ],
     "confirmedGoneRedirects": {
       "https://lewisstores.co.za/Images/ls_social.pdf": "https://www.lewisstores.co.za/Images/ls_social.pdf"
     },
-    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF originally redirected to generic store terms. On 10 December 2026 the hosted GET followed the redirect to the www version of the PDF URL and received HTTP 404."
+    "evidence": "The canonical July campaign table returned HTTP 404 on GET on 13 December. The old general social rules PDF returned HTTP 404 on the 10 December hosted GET and the 13 December canonical HEAD. A fresh PDF GET timed out. The generic PDF is retained here as historical evidence only and does not supply the July campaign rules."
   },
   "lewis-lg-cj44-hifi-2026": {
-    "reviewedAt": "2026-11-14",
+    "reviewedAt": "2026-12-13",
     "unavailableUrls": [
       "https://lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
-      "https://lewisstores.co.za/Images/ls_social.pdf"
+      "https://lewisstores.co.za/Images/ls_social.pdf",
+      "https://www.lewisstores.co.za/ls-competition-landing.php?intshown=TF_facebook_Generic_Post_FreeGifts&invoke=facebook",
+      "https://www.lewisstores.co.za/Images/ls_social.pdf"
     ],
     "confirmedGoneRedirects": {
       "https://lewisstores.co.za/Images/ls_social.pdf": "https://www.lewisstores.co.za/Images/ls_social.pdf"
     },
-    "evidence": "The original link and the catalogue-tagged copy of the same July campaign table returned 404. The old general social rules PDF originally redirected to generic store terms. On 10 December 2026 the hosted GET followed the redirect to the www version of the PDF URL and received HTTP 404."
+    "evidence": "The canonical July campaign table returned HTTP 404 on GET on 13 December. The old general social rules PDF returned HTTP 404 on the 10 December hosted GET and the 13 December canonical HEAD. A fresh PDF GET timed out. The generic PDF is retained here as historical evidence only and does not supply the July campaign rules."
   },
   "penguin-random-house-art-of-hosting-2026": {
     "reviewedAt": "2026-11-14",
@@ -214,5 +218,66 @@
       "https://www.vodacom.co.za/vodacom/terms/competition/prepaid-fibre-r300-voucher"
     ],
     "evidence": "The exact Vodacom campaign URL returned HTTP 404 after the November promotion. The indexed historical terms confirm the voucher campaign and dates; no separate working campaign-specific rules were found."
+  },
+  "equisweet-summer-competition-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://www.hulettssugar.co.za/competition-rules/equisweet-summer-competition-rules/"
+    ],
+    "evidence": "The exact Huletts 2026 EquiSweet campaign URL returned HTTP 404 and the promoter showed its page-not-found screen in Chrome. The searchable 2025 rules cover a different campaign. No current replacement for the 2026 rules was verified."
+  },
+  "old-mutual-ecr-jan-can-chill": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://www.ecr.co.za/comps/januarys-coming-but-jan-can-chill/"
+    ],
+    "unavailableSourceLabel": "original campaign page",
+    "evidence": "The station’s exact Old Mutual campaign page returned HTTP 404. East Coast Radio’s general rules are separate and do not reproduce the campaign terms or confirm a result."
+  },
+  "rhodes-quality-juice-quest-east-coast-radio-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://www.ecr.co.za/comps/rhodes-quality-juice-quest/"
+    ],
+    "unavailableSourceLabel": "original campaign page",
+    "evidence": "The exact East Coast Radio campaign page returned HTTP 404 and displayed its error page in Chrome. The separately hosted campaign terms are distinct from the unavailable page."
+  },
+  "telkom-radio-awards-my-station-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://upload.radioawards.co.za/MyStation",
+      "https://upload.radioawards.co.za/MyStation/css/RA-My-Station-competiton_terms-and-conditions_2026.pdf"
+    ],
+    "unavailableSourceLabel": "original voting form and full campaign rules",
+    "evidence": "The original upload host’s HTTPS certificate had expired. Arena Holdings’ campaign announcement confirms the R40,000 draw and 23 October closing date, without reproducing the original full rules or confirming a cash winner."
+  },
+  "ofm-checkers-better-together-christmas-flights-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://www.ofm.co.za/competition/3682/checkers-brings-families-together-this-christmas-?isclicked=False",
+      "https://www.ofm.co.za/competition/3682/checkers-brings-families-together-this-christmas-"
+    ],
+    "unavailableSourceLabel": "original OFM campaign page and full rules",
+    "confirmedGoneErrorPages": {
+      "https://www.ofm.co.za/competition/3682/checkers-brings-families-together-this-christmas-?isclicked=False": {
+        "url": "https://www.ofm.co.za/content/15/page-not-found",
+        "title": "Page not found | OFM"
+      }
+    },
+    "evidence": "Both OFM campaign URLs redirect to its dedicated same-host Page not found screen, observed over HTTPS and confirmed in Chrome on 13 December. A historical indexed copy shows the closed on-air draw. FreeHub found no working replacement for the rules and has not verified a winner."
+  },
+  "bed-bath-home-november-voucher-signup-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://bedbathhome.co.za/pages/competitions-terms-conditions"
+    ],
+    "evidence": "The retailer’s exact newsletter signup still loads. The current terms page no longer displays the November competition rules. The signup is not a current entry route."
+  },
+  "himalaya-winter-colouring-competition-2026": {
+    "reviewedAt": "2026-12-13",
+    "unavailableUrls": [
+      "https://himalayawellness.co.za/pages/himalaya-competition-ts-cs"
+    ],
+    "evidence": "The exact historical promotion still displays the winter purchase route, colouring submission and R50,000 school-fees prize. The general terms URL now shows a separate BabyCare promotion and does not reproduce the original full rules."
   }
 }

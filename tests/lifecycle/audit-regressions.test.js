@@ -112,6 +112,31 @@ test("a reviewed archive removal still requires an exact permanent HTTP result a
   assert.ok(validateArchiveSourceDisclosure(html + '<a href="https://example.org/campaign?x=1&amp;y=2#artwork">Source</a>', review));
 });
 
+test("archive soft 404 removal requires the exact reviewed same-host error page and its title", () => {
+  const { isConfirmedArchiveErrorPage, validateArchiveSourceDisclosure } = require("../../scripts/validate-competition-links.js");
+  const url = "https://example.org/campaign";
+  const errorPage = { url: "https://example.org/page-not-found", title: "Page not found | Example" };
+  const result = {
+    url, finalUrl: errorPage.url, pageTitle: errorPage.title, httpStatus: 200,
+    lifecycle: "expired-archive", level: "warning", reason: "redirected-to-error-like-url"
+  };
+  assert.ok(isConfirmedArchiveErrorPage(result, errorPage));
+  for (const unexpected of [
+    { lifecycle: "active" }, { httpStatus: null }, { httpStatus: 403 },
+    { reason: "ok" }, { pageTitle: undefined }, { pageTitle: "New campaign" },
+    { finalUrl: url }, { finalUrl: "https://elsewhere.example.org/page-not-found" }
+  ]) {
+    assert.equal(isConfirmedArchiveErrorPage({ ...result, ...unexpected }, errorPage), false);
+  }
+  const review = {
+    reviewedAt: "2026-01-01", evidence: "The campaign redirects to the promoter's page-not-found screen.",
+    unavailableUrls: [url], confirmedGoneErrorPages: { [url]: errorPage }
+  };
+  const html = "<p>FreeHub could not verify a working link to the original campaign rules on 1 Jan 2026.</p>";
+  assert.equal(validateArchiveSourceDisclosure(html, review), "");
+  assert.ok(validateArchiveSourceDisclosure(html + `<a href="${errorPage.url}">Source</a>`, review));
+});
+
 test("live link probes share only exact results within a run and never overlap requests to one provider", async () => {
   const { createRunUrlProbe } = require("../../scripts/validate-competition-links.js");
   const calls = [];
