@@ -114,6 +114,14 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "the-courier-guy-festive-locker-game-12-days-of-festive": "Free entry",
     "link-cape-town-ride-credit-2026": "Purchase required",
     "imana-christmas-recipe-2026": "Free entry",
+    "club-zero-suzuki-swift-2027": "Free entry",
+    "ofm-checkers-dear-santa-2026": "Free entry",
+    "computer-mania-festive-gift-guide-2026": "Purchase required",
+    "canal-walk-fabulous-festive-gift-guide-2026": "Free entry",
+    "canal-walk-santas-shopping-cheat-sheet-2026": "Free entry",
+    "mall-of-africa-gingerbread-village-2026": "Free entry",
+    "bluff-meat-supply-win-your-shopping-back-2027": "Purchase required",
+    "bluff-meat-supply-mndeni-pension-draw-2027": "Purchase required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

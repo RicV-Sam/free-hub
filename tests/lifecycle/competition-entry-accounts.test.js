@@ -25,6 +25,13 @@ test("Vodacom VNN lists every terms-supported official entry account", () => {
     "utf8"
   );
 
+  const asOfDate = process.env.FREEHUB_BUILD_DATE || new Date().toISOString().slice(0, 10);
+  if (vodacom.closingDate < asOfDate) {
+    assert.ok(generatedPage.includes('aria-label="Competition closed"'));
+    assert.ok(!generatedPage.includes(`href="/out/${vodacom.id}/"`));
+    assert.doesNotMatch(generatedPage, />Official VNN accounts</);
+    return;
+  }
   assert.match(generatedPage, />Official VNN accounts</);
   vodacom.officialEntryAccounts.forEach((account) => {
     assert.match(generatedPage, new RegExp(`href="${escapeRegExp(account.url)}"`));

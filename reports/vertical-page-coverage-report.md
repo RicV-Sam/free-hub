@@ -1,13 +1,13 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-12
+Generated: 2026-12-13
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -26,6 +26,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Home Assist: win an installed smart geyser controller (home-assist-geyser-rewards-summer-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -45,10 +46,10 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarBaby South Africa January 2027 photo competition (starbaby-south-africa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
-| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarPet South Africa January 2027 photo competition (starpet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -61,7 +62,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 27
+- Matching active public competitions: 30
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -74,6 +75,7 @@ Recommended normalisation:
 | Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Easy Build Dezemba Ready: Win R2,000 or R4,000 Vouchers (easy-build-dezemba-ready-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
@@ -90,11 +92,13 @@ Recommended normalisation:
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Club Zero Suzuki Swift draw with a free email entry (club-zero-suzuki-swift-2027) | 2027-03-31 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
 Recommended normalisation:
 - Use explicit till-slip, receipt or proof-of-purchase tags instead of relying on broad purchase-required matching.
@@ -102,23 +106,25 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 37
+- Matching active public competitions: 38
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| 12 Days of Christmas getaways and LIFT Wallet funds (lift-12-days-christmas-getaways-2026) | 2026-12-12 | account-required | yes | yes | Online entry tag | none |
-| 12 Days of Christmas Galactico hunt (lush-galactico-christmas-hunt-2026) | 2026-12-12 | free-entry | yes | yes | Online entry tag | none |
-| Parenting Hub’s 12 Days of Christmas (parenting-hub-12-days-christmas-2026) | 2026-12-12 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Play Smile FM’s Hot or Cold radio competition (sunbet-smile-fm-hot-or-cold-2026) | 2026-12-14 | conditional | yes | yes | Online entry mentioned in entry text | none |
+| Win four Gingerbread Village tickets at Mall of Africa (mall-of-africa-gingerbread-village-2026) | 2026-12-14 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | 1Life Hellopeter December R2,000 review competition (1life-hellopeter-december-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag | none |
+| Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
+| Win a R5,000 Canal Walk gift card in the Fabulous Festive Gift Guide (canal-walk-fabulous-festive-gift-guide-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Win a R2,500 Canal Walk gift card with Santa's Shopping Cheat Sheet (canal-walk-santas-shopping-cheat-sheet-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
+| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Builders Ratings and Reviews Competition 2026 (builders-ratings-reviews-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag | none |
@@ -131,7 +137,6 @@ Recommended normalisation:
 | Win a Bio Sculpture nail care set worth over R1,090 (beautysouthafrica-bio-sculpture-festive-nail-care-2026) | 2026-12-31 | account-required | yes | yes | Online entry mentioned in entry text | none |
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
-| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Beares Facebook draw: win a Washington seven-piece dining suite (beares-washington-dining-suite-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer (beares-russell-hobbs-microwave-air-fryer-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Best Home & Electric Facebook draw: win an Oryan TV stand (best-home-electric-oryan-tv-stand-december-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |

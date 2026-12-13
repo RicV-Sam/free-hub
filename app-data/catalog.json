@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-12",
-  "count": 89,
+  "asOfDate": "2026-12-13",
+  "count": 91,
   "counts": {
-    "freeStuff": 69,
-    "resources": 69,
+    "freeStuff": 70,
+    "resources": 70,
     "opportunities": 0,
-    "offers": 20
+    "offers": 21
   },
   "items": [
     {
@@ -1114,6 +1114,22 @@
       "lastChecked": "2026-12-12"
     },
     {
+      "id": "wesolve4x-first-in-math-school-sponsorship",
+      "kind": "resource",
+      "title": "WeSolve4X First In Math school sponsorship",
+      "provider": "WeSolve4X First In Math school sponsorship",
+      "summary": "WeSolve4X offers sponsored annual First In Math licences to selected South African schools and registered organisations.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://wesolve4x.co.za/maths-games",
+      "bestFor": "Teachers and community members looking for maths practice for learners in Grades 1 to 12.",
+      "requirements": [
+        "The institution must have working computers and internet access. Anyone can nominate an eligible institution."
+      ],
+      "watchOut": "This is a nomination for sponsorship. Places are limited and the programme does not supply computers or pay for connectivity.",
+      "lastChecked": "2026-12-13"
+    },
+    {
       "id": "makro-msenior-discount",
       "kind": "deal",
       "title": "Makro mSenior: savings on eligible food and general merchandise",
@@ -1241,24 +1257,6 @@
       "isSponsored": false
     },
     {
-      "id": "foto-discount-world-bower-85mm-sony-a-mount",
-      "kind": "deal",
-      "title": "Bower 85mm f/1.4 Sony A-mount lens for R999",
-      "provider": "Foto Discount World",
-      "summary": "Foto Discount World lists the Bower 85mm f/1.4 manual-focus portrait lens at R999, down from its displayed R1,140. It fits Sony A-mount DSLR and SLT cameras.",
-      "category": "electronics-appliances",
-      "categoryLabel": "Electronics & Appliances",
-      "officialUrl": "https://www.fotodiscountworld.co.za/products/bower-85mm-f1-4-portrait-lens-sony?variant=52184578130218",
-      "termsUrl": "https://www.fotodiscountworld.co.za/products/bower-85mm-f1-4-portrait-lens-sony?variant=52184578130218",
-      "requirements": [
-        "Save R141 against the retailer’s displayed comparison price. This is a manual-focus A-mount lens. Sony E-mount mirrorless cameras need a compatible adapter. Check stock and delivery costs at checkout. The shop does not give a sale end date."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-05",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "steam-dragons-dogma-2-dark-arisen-expansion",
       "kind": "deal",
       "title": "Dragon’s Dogma 2 Dark Arisen Expansion for R283.14 on Steam",
@@ -1311,24 +1309,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-07",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "nintendo-south-africa-festive-deals-2026",
-      "kind": "deal",
-      "title": "Nintendo South Africa festive sale on Switch games and accessories",
-      "provider": "Nintendo Online Store South Africa",
-      "summary": "Pokémon Violet is R899, down from R1,299, in Nintendo South Africa’s festive sale. The store also lists discounts on selected games and Switch 2 accessories.",
-      "category": "electronics-appliances",
-      "categoryLabel": "Electronics & Appliances",
-      "officialUrl": "https://www.nintendo.co.za/collections/festive-deals-26",
-      "termsUrl": "https://www.nintendo.co.za/collections/festive-deals-26/products/pokemon-violet",
-      "requirements": [
-        "The Pokémon Violet product page showed R899 and an Add to cart button on 8 December. That is a R400 saving on the displayed R1,299 price. Prices and stock vary by item. Check the console edition and delivery charge before ordering. The retailer advertises free shipping on orders over R999. No end date was shown on the collection."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-08",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1479,6 +1459,61 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-12",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "lego-certified-stores-christmas-gifts-2026",
+      "kind": "deal",
+      "title": "LEGO Christmas gifts with purchases from R500",
+      "provider": "LEGO Certified Stores South Africa",
+      "summary": "Spend R500 on qualifying full-price LEGO sets for a Christmas bauble while stocks last. A festive lantern and mini poinsettias have higher spend requirements.",
+      "category": "baby-kids",
+      "categoryLabel": "Baby & Kids",
+      "officialUrl": "https://lego-gybc.co.za/pages/offers",
+      "termsUrl": "https://lego-gybc.co.za/pages/offers",
+      "requirements": [
+        "Check gift stock at LEGO Certified Stores South Africa before paying. One gift per customer per qualifying transaction. Only full-price sets count. You cannot combine promotions or use a Brick Rewards voucher. The store cannot add a gift after checkout. If you return or exchange the qualifying purchase, return the gift too. No fixed end date is shown for these gifts."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-13",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "va-waterfront-free-family-events-2026",
+      "kind": "deal",
+      "title": "Free family events at the V&A Waterfront this December and January",
+      "provider": "V&A Waterfront",
+      "summary": "Plan a Cape Town outing around free Zip Zap Circus shows and Santa’s visit. Check the dates and see which extra savings need Mini Explorers registration.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://explore.waterfront.co.za/kids/events/",
+      "termsUrl": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
+      "requirements": [
+        "The free events run on selected dates in Cape Town. Check the venue timetable before travelling. Allow for travel, parking and any food or extra attractions. The last listed circus shows are on 6 January 2027. Mini Explorers discounts have separate conditions and apply during school holidays."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-06",
+      "lastChecked": "2026-12-13",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "bluff-meat-supply-pensioner-discount",
+      "kind": "deal",
+      "title": "Bluff Meat Supply pensioner discount of 10% from age 60",
+      "provider": "Bluff Meat Supply",
+      "summary": "Meat Your Rewards members aged 60 and older save 10% on qualifying purchases. The monthly limit is R3,000 of spending, so you can save up to R300.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://bluffmeatsupply.co.za/pensioner-discount/",
+      "termsUrl": "https://bluffmeatsupply.co.za/pensioner-discount/",
+      "requirements": [
+        "Join Meat Your Rewards for free. Ask staff to verify your date of birth and take proof of age. The discount starts on your 60th birthday. Check it at the till as staff cannot apply it later. Full-price items only. Specials, marked-down products and other offers do not qualify. The limit resets each calendar month. Unused savings expire and the store can withdraw the benefit."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-13",
       "isAffiliate": false,
       "isSponsored": false
     }

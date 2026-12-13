@@ -6577,28 +6577,26 @@
     "provenance": "Generated for FreeHub from a subject-specific brief and cropped for this listing."
   },
   "canal-walk-fabulous-festive-gift-guide-2026": {
-    "src": "/assets/listings/discovery-2026-12-01/canal-walk-fabulous-festive-gift-guide-2026.webp",
-    "width": 1536,
-    "height": 508,
-    "alt": "A festive gift guide and wrapped gifts beside a plain gift card.",
-    "kind": "editorial-generated",
-    "caption": "FreeHub editorial illustration.",
-    "reviewedAt": "2026-12-01",
-    "sourcePage": "https://canalwalk.co.za/blog/the-fabulous-festive-gift-guide",
-    "generationPrompt": "A festive gift guide and wrapped gifts beside a plain gift card. Warm lighting, no brands, amounts or labels.",
-    "provenance": "Generated for this editorial listing."
+    "src": "/assets/listings/alerts-2026-12-13/canal-walk-fabulous-festive-gift-guide-2026.webp",
+    "width": 1160,
+    "height": 653,
+    "kind": "official-source",
+    "sourcePage": "https://canalwalk.co.za/competition/the-fabulous-festive-gift-guide",
+    "sourceImage": "https://cdn.hyprop.co.za/image/2026/11/25/bd971d7f-85a9-4632-a8c3-036963c54e8e/261f8436-d604-4953-85e2-6706b32f0340.jpg?w=1160&h=653&webp",
+    "alt": "A hand balances four ribbon-tied presents in Canal Walk's Fabulous Festive Gift Guide.",
+    "caption": "A hand balances four ribbon-tied presents in Canal Walk's Fabulous Festive Gift Guide.",
+    "reviewedAt": "2026-12-13"
   },
   "canal-walk-santas-shopping-cheat-sheet-2026": {
-    "src": "/assets/listings/discovery-2026-12-01/canal-walk-santas-shopping-cheat-sheet-2026.webp",
-    "width": 1536,
-    "height": 508,
-    "alt": "A shopper holding a gift list beside a voucher in a decorated mall.",
-    "kind": "editorial-generated",
-    "caption": "FreeHub editorial illustration.",
-    "reviewedAt": "2026-12-01",
-    "sourcePage": "https://canalwalk.co.za/blog/santas-shopping-cheat-sheet",
-    "generationPrompt": "A shopper holding a gift list beside a voucher in a decorated mall. Warm lighting, no brands, amounts or labels.",
-    "provenance": "Generated for this editorial listing."
+    "src": "/assets/listings/alerts-2026-12-13/canal-walk-santas-shopping-cheat-sheet-2026.webp",
+    "width": 1160,
+    "height": 653,
+    "kind": "official-source",
+    "sourcePage": "https://canalwalk.co.za/competition/santas-shopping-cheat-sheet",
+    "sourceImage": "https://cdn.hyprop.co.za/image/2026/11/25/b77bfbe8-2ca3-4d5d-9c8f-8835cd6e7814/ad5c58aa-f805-4800-9117-804c5511e7e5.jpg?w=1160&h=653&webp",
+    "alt": "A child holds a giant striped candy cane beside wrapped gifts in Canal Walk's Christmas guide.",
+    "caption": "A child holds a giant striped candy cane beside wrapped gifts in Canal Walk's Christmas guide.",
+    "reviewedAt": "2026-12-13"
   },
   "ofm-summerfull-cruise-2027": {
     "src": "/assets/listings/alerts-2026-12-02/ofm-summerfull-cruise-2027.webp",
@@ -8185,5 +8183,181 @@
     "alt": "FreeHub editorial illustration. A milk carton and a tub of cream at a supermarket till.",
     "caption": "FreeHub editorial illustration.",
     "reviewedAt": "2026-12-12"
+  },
+  "club-zero-suzuki-swift-2027": {
+    "src": "/assets/listings/alerts-2026-12-13/club-zero-suzuki-swift-2027.webp",
+    "kind": "official-source",
+    "reviewedAt": "2026-12-13",
+    "width": 592,
+    "height": 456,
+    "sourcePage": "https://clubzero.co.za/",
+    "sourceImage": "https://clubzero.co.za/assets/swift-coastal-DwaKyNZj.jpg",
+    "alt": "White Suzuki Swift with Club Zero branding parked beside a rocky coastline.",
+    "caption": "Club Zero’s campaign photograph of the branded Suzuki Swift."
+  },
+  "ofm-checkers-dear-santa-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/ofm-checkers-dear-santa-2026.webp",
+    "kind": "official-source",
+    "reviewedAt": "2026-12-13",
+    "width": 639,
+    "height": 359,
+    "sourcePage": "https://www.ofm.co.za/competition/3687/dear-santa-gifting-but-better-with-checkers-",
+    "sourceImage": "https://oscar.ofm.co.za/img/fr_20261210154850719_0a9d254d.jpg",
+    "alt": "A child wearing a Santa hat writes a letter in OFM and Checkers’ Dear Santa artwork for 14 to 18 December 2026.",
+    "caption": "OFM and Checkers’ Dear Santa campaign artwork."
+  },
+  "computer-mania-festive-gift-guide-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/computer-mania-festive-gift-guide-2026.webp",
+    "width": 400,
+    "height": 481,
+    "kind": "official-source",
+    "sourcePage": "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide",
+    "sourceImage": "https://computermania.co.za/cdn/shop/files/R100000_Bauble_Lockup_400_971de739-1761-40de-8e35-cb10a432c356.png?v=1796982879&width=800",
+    "alt": "Computer Mania festive baubles advertising the chance to win R100,000 in cash.",
+    "caption": "Computer Mania festive baubles advertising the chance to win R100,000 in cash.",
+    "reviewedAt": "2026-12-13"
+  },
+  "mall-of-africa-gingerbread-village-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/mall-of-africa-gingerbread-village-2026.webp",
+    "width": 1280,
+    "height": 720,
+    "kind": "official-source",
+    "sourcePage": "https://thingstodowithkids.co.za/mall-of-africa-gingerbread-village-giveaway-2026/",
+    "sourceImage": "https://thingstodowithkids.co.za/wp-content/uploads/2026/12/MOA_Things-to-do-with-Kids_3200x1800_MOA-Festive-Giveaway-Web-Newsletter-1-scaled.jpg",
+    "alt": "A gingerbread house beneath a candy cane arch on the Mall of Africa giveaway poster.",
+    "caption": "Mall of Africa’s Gingerbread Village giveaway artwork from Things to Do With Kids.",
+    "reviewedAt": "2026-12-13"
+  },
+  "lego-certified-stores-christmas-gifts-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/lego-certified-stores-christmas-gifts-2026.webp",
+    "width": 684,
+    "height": 1000,
+    "kind": "official-source",
+    "sourcePage": "https://lego-gybc.co.za/pages/offers",
+    "sourceImage": "https://lego-gybc.co.za/cdn/shop/files/Bauble_Front.png?v=1796114195&width=684",
+    "alt": "Red LEGO Christmas bauble with a green ribbon and a festive tree design.",
+    "caption": "The R500 qualifying spend applies to the Christmas bauble pictured by LEGO Certified Stores South Africa.",
+    "reviewedAt": "2026-12-13"
+  },
+  "va-waterfront-free-family-events-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/va-waterfront-free-family-events-2026.webp",
+    "width": 1280,
+    "height": 854,
+    "kind": "official-source",
+    "sourcePage": "https://explore.waterfront.co.za/kids/events/",
+    "sourceImage": "https://explore.waterfront.co.za/kids/wp-content/uploads/sites/3/2026/12/ZipZag-18-scaled.jpg",
+    "alt": "Two Zip Zap aerial performers above the stage at the V&A Waterfront Amphitheatre.",
+    "caption": "Zip Zap Circus at the Amphitheatre, photographed for the V&A Waterfront events programme.",
+    "reviewedAt": "2026-12-13"
+  },
+  "bluff-meat-supply-win-your-shopping-back-2027": {
+    "src": "/assets/listings/alerts-2026-12-13/bluff-meat-supply-win-your-shopping-back-2027.webp",
+    "width": 1080,
+    "height": 540,
+    "kind": "official-source",
+    "sourcePage": "https://bluffmeatsupply.co.za/win-your-shopping-back/",
+    "sourceImage": "https://bluffmeatsupply.co.za/wp-content/uploads/2026/10/Win-You-Shopping-Back.jpg",
+    "alt": "A shopper holding two branded bags in the Bluff Meat Supply monthly shopping draw advert.",
+    "caption": "Swipe your Meat Your Rewards card at the till. Each monthly prize covers one transaction up to R3,000.",
+    "reviewedAt": "2026-12-13"
+  },
+  "bluff-meat-supply-mndeni-pension-draw-2027": {
+    "src": "/assets/listings/alerts-2026-12-13/bluff-meat-supply-mndeni-pension-draw-2027.webp",
+    "width": 1080,
+    "height": 540,
+    "kind": "official-source",
+    "sourcePage": "https://bluffmeatsupply.co.za/pension-draw/",
+    "sourceImage": "https://bluffmeatsupply.co.za/wp-content/uploads/2026/10/Pension-Competition.jpg",
+    "alt": "Bluff Meat Supply and Mndeni Meats advert showing a shopper with a card and shopping bags.",
+    "caption": "The retailer loads the prize onto a Loyalty or Stokvel card.",
+    "reviewedAt": "2026-12-13"
+  },
+  "bluff-meat-supply-pensioner-discount": {
+    "src": "/assets/listings/alerts-2026-12-13/bluff-meat-supply-pensioner-discount.webp",
+    "width": 1080,
+    "height": 540,
+    "kind": "official-source",
+    "sourcePage": "https://bluffmeatsupply.co.za/pensioner-discount/",
+    "sourceImage": "https://bluffmeatsupply.co.za/wp-content/uploads/2026/10/Pensioners-Discount-1.jpg",
+    "alt": "Bluff Meat Supply and Mndeni Meats pensioner discount banner with portraits of older shoppers.",
+    "caption": "The discount applies from the day you turn 60 if your rewards profile confirms your age.",
+    "reviewedAt": "2026-12-13"
+  },
+  "wesolve4x-first-in-math-school-sponsorship": {
+    "src": "/assets/listings/alerts-2026-12-13/wesolve4x-first-in-math-school-sponsorship.webp",
+    "width": 1280,
+    "height": 576,
+    "kind": "official-source",
+    "sourcePage": "https://wesolve4x.co.za/maths-games",
+    "sourceImage": "https://res2.yourwebsite.life/res/600ec6c4eb5e17002142266f/618307cef40875002383be00_optimized_1699",
+    "alt": "Learners using First In Math on desktop computers during a WeSolve4X classroom session.",
+    "caption": "A classroom session from the WeSolve4X maths games gallery. Schools need their own computers and internet access.",
+    "reviewedAt": "2026-12-13"
+  },
+  "sahuc-guides-umrah-for-two-2027": {
+    "src": "/assets/listings/alerts-2026-12-13/sahuc-guides-umrah-for-two-2027.webp",
+    "width": 1152,
+    "height": 1440,
+    "alt": "SAHUC Guides poster for two pilgrims showing the March travel dates and hotels in Makkah and Madinah.",
+    "kind": "official-source",
+    "caption": "Promoter artwork. Campaign details remain under review.",
+    "reviewedAt": "2026-12-13",
+    "sourcePage": "https://www.sahuc.co.za/umrah-competition/",
+    "sourceImage": "https://www.sahuc.co.za/wp-content/uploads/2026/12/SG-Shawwal-Competition3.jpg"
+  },
+  "go-south-africa-tourism-awards-holidays-2027": {
+    "src": "/assets/listings/alerts-2026-12-13/go-south-africa-tourism-awards-holidays-2027.webp",
+    "width": 1200,
+    "height": 291,
+    "alt": "Elephants by a waterhole on Go South Africa’s Explore More, Win More holiday giveaway banner.",
+    "kind": "official-source",
+    "caption": "Promoter artwork. Campaign details remain under review.",
+    "reviewedAt": "2026-12-13",
+    "sourcePage": "https://gosouthafrica.co.za/comp/exploresa-1793547724088",
+    "sourceImage": "https://gosouthafrica.co.za/uploads/competitions/3/hero-9f9f2553116bdd0c01d4a399.jpg"
+  },
+  "acrobranch-unwrap-an-adventure-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/acrobranch-unwrap-an-adventure-2026.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Friends cheering as a harnessed participant rides a zip line in the Acrobranch giveaway banner.",
+    "kind": "official-source",
+    "caption": "Promoter artwork. Campaign details remain under review.",
+    "reviewedAt": "2026-12-13",
+    "sourcePage": "https://thingstodowithkids.co.za/acrobranch-giveaway-2026-unwrap-an-adventure/",
+    "sourceImage": "https://thingstodowithkids.co.za/wp-content/uploads/2026/12/TTDWK-Giveaway-3200-x-1800-px-scaled.png"
+  },
+  "canal-walk-disney-mickey-plush-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/canal-walk-disney-mickey-plush-2026.webp",
+    "width": 1160,
+    "height": 652,
+    "alt": "Canal Walk’s red Disney giveaway banner showing a large Mickey Mouse plush next to a decorated tree.",
+    "kind": "official-source",
+    "caption": "Promoter artwork. Campaign details remain under review.",
+    "reviewedAt": "2026-12-13",
+    "sourcePage": "https://canalwalk.co.za/competition/disney-win-a-plush-competition",
+    "sourceImage": "https://cdn.hyprop.co.za/image/2026/12/1/f30de154-2c52-491b-aa47-22eccff2c36b/889b5dbb-9ed4-4cf4-8629-70940e3fdfaf.png?w=1160&webp"
+  },
+  "lego-certified-store-santa-wishlist-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/lego-certified-store-santa-wishlist-2026.webp",
+    "width": 1160,
+    "height": 653,
+    "alt": "LEGO Santa and an elf sorting letters beside a red postbox and a Christmas tree in the store competition artwork.",
+    "kind": "official-source",
+    "caption": "Promoter artwork. Campaign details remain under review.",
+    "reviewedAt": "2026-12-13",
+    "sourcePage": "https://canalwalk.co.za/competition/write-a-letter-to-santa-stand-a-chance-to-win-with-lego",
+    "sourceImage": "https://cdn.hyprop.co.za/image/2026/12/9/851ff5a2-13e5-4acb-b095-7c8e312c56be/4f79cba5-c9d0-472f-9916-8fe9d2164102.jpeg?w=1160&webp"
+  },
+  "tyger-manor-kwikspar-ride-on-4x4-2026": {
+    "src": "/assets/listings/alerts-2026-12-13/tyger-manor-kwikspar-ride-on-4x4-2026.webp",
+    "width": 960,
+    "height": 540,
+    "alt": "FreeHub editorial illustration of a dark green ride-on toy 4x4 beside a paper bag of groceries.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "reviewedAt": "2026-12-13",
+    "generationPrompt": "Create a wide landscape FreeHub editorial illustration for a South African grocery competition under review. A single unbranded dark green child-sized ride-on toy 4x4 with a tiny seat, steering wheel and chunky toy wheels, parked indoors on a warm yellow floor, a brown bag of groceries off to the side to suggest scale. Cheerful teal and cream backdrop, clear simplified shapes, sophisticated retro screen-print texture. Keep the toy centred with generous margins for cropping. No children, no people, no text, no logos, no brand-specific vehicle features, no numbers or price claims.",
+    "provenance": "FreeHub editorial illustration generated for the reported Bellville draw. No official campaign artwork was located."
   }
 }

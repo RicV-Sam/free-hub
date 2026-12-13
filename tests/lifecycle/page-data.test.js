@@ -3,10 +3,36 @@ const fs = require("node:fs");
 const path = require("node:path");
 const test = require("node:test");
 const shared = require("../../shared/page-data.js");
+const winners = require("../../scripts/lib/competition-winners.js");
 
 const fixtures = JSON.parse(
   fs.readFileSync(path.join(__dirname, "..", "fixtures", "competition-lifecycle.json"), "utf8")
 );
+
+test("previous winners include only closed public draws with reviewed organiser evidence", () => {
+  try {
+    shared.setReferenceDate("2026-12-13");
+    const base = { ...fixtures.expiredConfirmedResult, brand: "Example", visibility: "public" };
+    const newer = { ...base, id: "recent-draw", closingDate: "2026-11-02", resultCheckedAt: "2026-12-13" };
+    const excluded = [
+      { doNotPublish: true }, { visibility: "noindex" }, { visibility: "club_only" },
+      { verificationStatus: "held" }, { resultStatus: "" }, { resultSourceUrl: "https://unrelated.invalid/draw" },
+      { resultCheckedAt: "2026-12-14" }, { closingDate: "2026-12-19" }, { winnerDisplayName: "" },
+    ].map((patch, index) => ({ ...base, id: "excluded-" + index, ...patch }));
+    const results = winners.getResults([base, ...excluded, newer]);
+    assert.deepEqual(results, [newer, base]);
+    assert.equal(winners.definition([]).noindex, true);
+    assert.equal(winners.structuredList([]), undefined);
+    assert.equal(winners.definition(results).dateModified, "2026-12-13");
+    const list = winners.structuredList(results);
+    assert.equal(list.numberOfItems, 2);
+    assert.equal(list.itemListElement[0].url, shared.CANONICAL_ORIGIN + "/competition/" + shared.getCompetitionSlug(newer) + "/");
+    const html = winners.renderResults(results, { escapeHtml: String, escapeAttribute: String });
+    assert.equal((html.match(/<li class="winner-entry">/g) || []).length, 2);
+    assert.ok(html.includes(base.resultSourceUrl) && html.includes(base.winnerDisplayName));
+    assert.doesNotMatch(html, /\/out\/|excluded-/);
+  } finally { shared.setReferenceDate(); }
+});
 
 test("legacy tag URLs use the canonical hub eligibility and ordering even when stored flags disagree", () => {
   try {

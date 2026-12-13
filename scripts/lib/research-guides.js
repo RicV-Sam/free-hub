@@ -17,7 +17,10 @@ function upcomingPreviews(asOfDate) {
       { heading: "Who can take part", paragraphs: [row.eligibility, row.entryCostSummary] },
       { heading: "What you can win", paragraphs: [row.prizeContext] },
       { heading: "How entry will work", paragraphs: row.entrySteps,
-        sources: [{ label: "Official competition rules", href: row.termsUrl }] },
+        sources: [
+          ...(row.url && row.url !== row.termsUrl ? [{ label: "Official competition announcement", href: row.url }] : []),
+          { label: "Official competition rules", href: row.termsUrl },
+        ] },
     ],
     links: [{ label: "Browse current competitions", href: "/competitions/" }],
   }));

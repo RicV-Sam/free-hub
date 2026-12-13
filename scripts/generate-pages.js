@@ -3,6 +3,7 @@ const { renderAirtimeDash, renderAirtimeDashAdmin } = require("./lib/airtime-das
 const airtimeDashSettings = require("../data/airtime-dash.json");
 const { featuredVideoSlugs, promotedDiscoverySlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
 const whatsappChannel = require("./lib/whatsapp-channel.js");
+const winners = require("./lib/competition-winners.js");
 const path = require("path");
 const { createLocalImageDimensionWriter } = require("./lib/local-image-dimensions.js");
 const shared = require("../shared/page-data.js");
@@ -18,6 +19,7 @@ const responsiveImages = require("../data/responsive-images.json");
 const listingEditorialDetails = {
   ...require("../data/listing-editorial-details.json"),
   ...require("../data/listing-discovery-details.json"),
+  ...require("../data/listing-family-holidays.json"),
 };
 const { getReviewedGuides } = require("./lib/research-guides.js");
 const grocery = require("./lib/grocery-savings.js");
@@ -2573,9 +2575,7 @@ function main() {
   const expiredArchiveCompetitions = uniqueCompetitionsBySlug(
     shared.getExpiredArchiveCompetitions([...validCompetitions, ...validArchiveCompetitions])
   );
-  confirmedResultCompetitionsForLinks = expiredArchiveCompetitions.filter(
-    shared.isIndexableConfirmedResultCompetition
-  );
+  confirmedResultCompetitionsForLinks = winners.getResults(expiredArchiveCompetitions);
   closedCompetitionsForLinks = expiredArchiveCompetitions.filter(shared.isIndexableClosedCompetition);
   const expiredLowValueCompetitions = shared.getArchivedLowValueCompetitions(validCompetitions);
   const detailCompetitions = shared.sortCompetitions([
@@ -2815,7 +2815,7 @@ function uniqueCompetitionsBySlug(competitions) {
 }
 
 function getPublicTrustPageDefinitions() {
-  return TRUST_PAGE_DEFINITIONS.filter((page) => (
+  return [...TRUST_PAGE_DEFINITIONS, winners.definition(confirmedResultCompetitionsForLinks)].filter((page) => (
     !VERTICAL_PAGE_SLUG_SET.has(page.slug)
     && (page.requiresOffers !== true || OFFERS_ENABLED)
   ));
@@ -3326,6 +3326,7 @@ function renderSiteFooter(options = {}) {
             <p class="site-footer__title">Trust &amp; Safety</p>
             <nav class="site-footer__links" aria-label="Trust and safety links">
               <a href="/how-we-verify-competitions/">How we check listings</a>
+              <a href="/competition-winners/">Previous competition winners</a>
               <a href="/how-to-enter-competitions-safely/">Enter safely</a>
               <a href="/how-to-spot-a-scam-competition/">Spot scam competitions</a>
               <a href="/legit-competitions-south-africa/">Legit competition guide</a>
@@ -5690,9 +5691,7 @@ function getCollectionFaqTitle(routeContext) {
 }
 
 function renderConfirmedCompetitionResults(competitions) {
-  const results = [...competitions]
-    .sort((a, b) => String(b.resultCheckedAt || "").localeCompare(String(a.resultCheckedAt || "")))
-    .slice(0, 6);
+  const results = competitions.slice(0, 3);
 
   if (results.length === 0) {
     return "";
@@ -5700,9 +5699,9 @@ function renderConfirmedCompetitionResults(competitions) {
 
   return `<section class="detail-context" aria-labelledby="confirmed-results-heading">
           <h2 class="detail-section-title" id="confirmed-results-heading">Recently confirmed competition results</h2>
-          <p>These closed competitions have a winner announcement on the promoter's official website. Freehub checks the announcement before linking it here.</p>
+          <p>See who won and check the organiser’s announcement. <a href="/competition-winners/">Browse all previous winners and prizes</a>.</p>
           <div class="internal-links__list">
-            ${results.map((competition) => `<a class="internal-links__link" href="/competition/${escapeAttribute(shared.getCompetitionSlug(competition))}/"><strong>${escapeHtml(competition.title)}</strong> — ${escapeHtml(competition.winnerDisplayName)} won ${escapeHtml(competition.resultPrize)}</a>`).join("\n            ")}
+            ${results.map((competition) => `<a class="internal-links__link" href="/competition/${escapeAttribute(shared.getCompetitionSlug(competition))}/"><span><strong>${escapeHtml(competition.resultTitle || competition.title)}</strong> · ${escapeHtml(competition.winnerDisplayName)}</span></a>`).join("\n            ")}
           </div>
         </section>`;
 }
@@ -8910,6 +8909,7 @@ function writeVideoPages(activeCompetitions = []) {
 }
 
 function renderTrustPage(page) {
+  const isWinners = page.slug === winners.slug;
   if (page.groceryPage) return getGroceryRenderer().renderPage(page, grocery.getGroceryPrices(publicOffers, { asOfDate: LIFECYCLE_REFERENCE_DATE_ISO }));
   if (page.slug === whatsappChannel.page.slug) {
     return whatsappChannel.render({
@@ -8979,7 +8979,8 @@ function renderTrustPage(page) {
     : null;
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": isWinners ? "CollectionPage" : "WebPage",
+    ...(isWinners ? { mainEntity: winners.structuredList(confirmedResultCompetitionsForLinks) } : {}),
     name: page.heading,
     description: page.description,
     url: canonicalUrl,
@@ -9048,6 +9049,7 @@ function renderTrustPage(page) {
     ${serviceStructuredDataScript}
     <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref("/"))}" />
     ${renderEditorialAdStyles(page.slug)}
+    ${isWinners ? '<link rel="stylesheet" href="/assets/competition-winners.css" />' : ""}
     ${page.fuelRewards ? '<link rel="stylesheet" href="/assets/fuel-rewards.css?v=20261011-fuel-v1" />' : ""}
     ${(isStudentGuide || page.studentOffer) ? '<link rel="stylesheet" href="/assets/student-guide.css?v=20260907-ads" />\n    ' : ""}${page.adsAllowed === false ? "" : GUEST_ADS_SCRIPT}
     ${renderGoogleTagManagerHead(`{ page_type: 'trust', trust_page: ${escapeScript(JSON.stringify(page.slug))} }`)}
@@ -9078,7 +9080,8 @@ function renderTrustPage(page) {
 
         ${page.slug === "submit-an-offer" ? renderOfferSubmissionForm() : ""}
 
-        ${page.studentOffer ? renderStudentNotice(page.studentOffer) : page.slug === STUDENT_GUIDE.slug ? renderStudentGuide(STUDENT_GUIDE) : `<section class="trust-page__content${page.sections.some((section) => section.table) ? " trust-page__content--tables" : ""}" aria-label="${escapeAttribute(page.heading)}">
+        ${isWinners ? winners.renderResults(confirmedResultCompetitionsForLinks, { escapeHtml, escapeAttribute }) :
+          page.studentOffer ? renderStudentNotice(page.studentOffer) : page.slug === STUDENT_GUIDE.slug ? renderStudentGuide(STUDENT_GUIDE) : `<section class="trust-page__content${page.sections.some((section) => section.table) ? " trust-page__content--tables" : ""}" aria-label="${escapeAttribute(page.heading)}">
           ${editorialSections.renderSections(page.sections)}
         </section>`}
 
@@ -9120,7 +9123,7 @@ function renderTrustPage(page) {
         ${renderEditorialBanner(page.slug)}
         ${renderTrustChecklist(page)}
         ${renderTrustFaqSection(faqItems)}
-        ${page.studentOffer || promotions.replacesLegacy(`/${page.slug}/`) ? "" : renderDatacostPromo({
+        ${isWinners || page.studentOffer || promotions.replacesLegacy(`/${page.slug}/`) ? "" : renderDatacostPromo({
           placement: `trust-${page.slug}`,
           compact: true,
           ussd: ["free-data-south-africa", "free-stuff-south-africa", "app-competitions-south-africa"].includes(page.slug),
@@ -11568,16 +11571,17 @@ function renderCompetitionResultConfirmation(competition) {
 
   const fulfilmentCopy = competition.resultFulfilmentStatus === "fulfilled"
     ? "The promoter's announcement confirms that prize fulfilment was completed."
-    : "The promoter confirms the winner and prize; it does not confirm completed prize fulfilment.";
+    : "The organiser has announced the result. FreeHub has no confirmation of delivery.";
 
   return `<section class="detail-context" aria-labelledby="winner-result-heading">
               <h2 class="detail-section-title" id="winner-result-heading">Winner confirmed</h2>
               <p>${escapeHtml(competition.resultSummary)}</p>
-              <p><strong>Winner named by the promoter:</strong> ${escapeHtml(competition.winnerDisplayName)}</p>
+              <p><strong>Winner details</strong> · ${escapeHtml(competition.winnerDisplayName)}</p>
               <p><strong>Confirmed prize:</strong> ${escapeHtml(competition.resultPrize)}</p>
               <p><strong>Fulfilment status:</strong> ${escapeHtml(fulfilmentCopy)}</p>
               <p><a href="${escapeAttribute(competition.resultSourceUrl)}" rel="nofollow noopener" target="_blank">Read the official winner announcement</a></p>
               <p><strong>Result checked:</strong> ${escapeHtml(formatOptionalDate(competition.resultCheckedAt))}</p>
+              <p><a href="/competition-winners/">Browse previous winners and prizes</a></p>
             </section>`;
 }
 
@@ -11601,7 +11605,7 @@ function buildCompetitionFaqItems(competition, officialSource, expired = false, 
       ? [
           {
             question: `Who won the ${competition.title}?`,
-            answer: `${competition.winnerDisplayName} was named as the winner by the official promoter. The confirmed prize was ${competition.resultPrize}.`,
+            answer: `${competition.winnerDisplayName} — ${competition.resultPrize}. See the organiser’s announcement for the published names.`,
           },
           {
             question: "Has Freehub confirmed that the prize was delivered?",

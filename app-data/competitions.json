@@ -1,135 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-12",
-  "count": 124,
+  "asOfDate": "2026-12-13",
+  "count": 126,
   "competitions": [
-    {
-      "id": "vodacom-value-news-network-2026",
-      "title": "Vodacom Value News Network Competition",
-      "brand": "Vodacom",
-      "summary": "Follow Vodacom Value News Network on an official social channel and answer each current episode question with #VNN for chances to win smartphones, earbuds, powerbanks and smartwatches.",
-      "imageUrl": "https://freehub.co.za/assets/competitions/vodacom-logo-2026.png",
-      "closingDate": "2026-12-12",
-      "category": "Tech",
-      "prizeName": "iPhone 17, earbuds, powerbanks, fitness tracker and smartwatches",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "Entrants must reside in South Africa, hold qualifying identity or residence documentation, use a RICA-registered SIM and comply with the current episode rules; minors need guardian consent on request.",
-      "entrySteps": [
-        "Open Vodacom's official social feed and find the latest Value News Network episode and its accompanying competition post.",
-        "Follow the Vodacom Value News Network on the social platform you use and remain a follower until the episode winner is selected and validated.",
-        "Answer the question related to the current episode and include #VNN in your entry.",
-        "Enter within the episode-specific period shown in that episode or post; the overall campaign ends on 12 December 2026."
-      ],
-      "officialUrl": "https://www.vodacom.co.za/vodacom/terms/competition/value-news-network",
-      "termsUrl": "https://www.vodacom.co.za/vodacom/terms/competition/value-news-network",
-      "lastChecked": "2026-08-10",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "lift-12-days-christmas-getaways-2026",
-      "title": "12 Days of Christmas getaways and LIFT Wallet funds",
-      "brand": "LIFT",
-      "summary": "A daily getaway for two and up to R500 total promotional wallet credit across 12 days.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/lift-12-days-christmas-getaways-2026.webp",
-      "closingDate": "2026-12-12",
-      "closingAt": "2026-12-12T23:59:00+02:00",
-      "category": "Holidays",
-      "prizeName": "A daily getaway for two and up to R500 total promotional wallet credit across 12 days",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "SA citizens with an active LIFT profile and matching email",
-      "entrySteps": [
-        "Register with LIFT.",
-        "Open the emailed door between 09:00 and 23:59 SAST daily.",
-        "Claim the credit, then complete the separate getaway entry."
-      ],
-      "officialUrl": "https://www.lift.co.za/lift-promos/12-days-of-christmas",
-      "termsUrl": "https://www.lift.co.za/lift-promos/12-days-of-christmas",
-      "lastChecked": "2026-12-01",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "lush-galactico-christmas-hunt-2026",
-      "title": "12 Days of Christmas Galactico hunt",
-      "brand": "Lush South Africa",
-      "summary": "Limited Lush prizes for the first eligible finders each day.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/lush-galactico-christmas-hunt-2026.webp",
-      "closingDate": "2026-12-12",
-      "category": "Lifestyle",
-      "prizeName": "Limited Lush prizes for the first eligible finders each day",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Eligible finders with a physical SA delivery address. Lush staff excluded.",
-      "entrySteps": [
-        "Read the 09:00 SAST clue, find Galactico on the site and tap to enter.",
-        "Complete the short claim before the hold expires."
-      ],
-      "officialUrl": "https://lush.co.za/pages/12-days-of-christmas",
-      "termsUrl": "https://lush.co.za/pages/12-days-of-christmas",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "parenting-hub-12-days-christmas-2026",
-      "title": "Parenting Hub’s 12 Days of Christmas",
-      "brand": "Parenting Hub",
-      "summary": "Daily family prizes. Day 1 Bennetts hamper advertised at over R1,000.",
-      "imageUrl": "https://freehub.co.za/assets/listings/discovery-2026-12-01/parenting-hub-12-days-christmas-2026.webp",
-      "closingDate": "2026-12-12",
-      "closingAt": "2026-12-12T23:59:00+02:00",
-      "category": "Lifestyle",
-      "prizeName": "Daily family prizes. Day 1 Bennetts hamper advertised at over R1,000.",
-      "entryCostType": "membership_required",
-      "entryCostLabel": "Membership required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Newsletter subscribers residing in SA. Entry enrols new subscribers.",
-      "entrySteps": [
-        "Open the daily card from 09:00, complete the form and select the prize days.",
-        "Use an email address you check."
-      ],
-      "officialUrl": "https://parentinghub.co.za/12-days-of-christmas/",
-      "termsUrl": "https://parentinghub.co.za/12-days-of-christmas/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "the-courier-guy-festive-locker-game-12-days-of-festive",
-      "title": "The Courier Guy festive locker game: R9,000 daily cash draw",
-      "brand": "The Courier Guy",
-      "summary": "Open the daily locker and play in your browser. One cash winner gets R9,000 each day, alongside eight locker vouchers. The daily cash cutoff is 23:00 SAST.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/the-courier-guy-festive-locker-game-12-days-of-festive.webp",
-      "closingDate": "2026-12-12",
-      "closingAt": "2026-12-12T23:59:00+02:00",
-      "category": "Cash",
-      "prizeName": "Daily R9,000 cash prize and eight locker vouchers totalling R1,000",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Browser game",
-      "eligibility": "Entrants must be 18+, live in South Africa, hold a valid SA ID and have an email address and an SA cellphone number registered in their own name. Promoter-related employees, suppliers and immediate families are excluded.",
-      "entrySteps": [
-        "Open today’s locker on the official game site and finish a round. Enter your own details and accept the rules when prompted.",
-        "Your first three completed rounds each day qualify for the instant voucher draw. Further completed rounds before 23:00 can improve your cash ranking.",
-        "The cash winner is drawn from the three highest-ranked finalists. From 23:00 to 23:59 only eligible voucher entries count."
-      ],
-      "officialUrl": "https://12daysoffestive.thecourierguy.co.za/v2/",
-      "termsUrl": "https://12daysoffestive.thecourierguy.co.za/v2/terms/",
-      "lastChecked": "2026-12-04",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
     {
       "id": "capitec-sw26-survey-2026",
       "title": "Capitec and swiitchbeauty: win a Samsung Z Flip8 at SBSW26",
@@ -301,6 +174,31 @@
       "termsUrl": "https://hot1027.co.za/wp-content/uploads/2026/12/SUNBET-HOT-OR-COLD-COMPETITION-TsCs.pdf",
       "lastChecked": "2026-12-04",
       "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "mall-of-africa-gingerbread-village-2026",
+      "title": "Win four Gingerbread Village tickets at Mall of Africa",
+      "brand": "Things to Do With Kids and Mall of Africa",
+      "summary": "Two families can each win a 50-minute session for four in Midrand. Each set of tickets is worth R260 and includes biscuit decorating and festive games.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/mall-of-africa-gingerbread-village-2026.webp",
+      "closingDate": "2026-12-14",
+      "category": "Experiences",
+      "prizeName": "four tickets to Mall of Africa’s Gingerbread Village",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "For families who can visit Mall of Africa in Midrand by 24 December. The activities suit ages 2 to 10, but other ages can take part. A parent or guardian must supervise children throughout. The organiser gives no separate minimum age for the entrant.",
+      "entrySteps": [
+        "Open the giveaway page and use its Facebook and Instagram links to like the competition post on both platforms.",
+        "Like and follow both Things to Do With Kids and Mall of Africa on Facebook and Instagram. Tag at least three friends who would enjoy the outing.",
+        "Return to the giveaway page. Enter your first and last name and email address in the Gingerbread Village form. Review the marketing email consent box before submitting your entry."
+      ],
+      "officialUrl": "https://thingstodowithkids.co.za/mall-of-africa-gingerbread-village-giveaway-2026/",
+      "termsUrl": "https://thingstodowithkids.co.za/mall-of-africa-gingerbread-village-giveaway-2026/",
+      "lastChecked": "2026-12-13",
+      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -479,7 +377,7 @@
       "termsUrl": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
       "lastChecked": "2026-11-26",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "kaya-959-festive-reading-treat-2026",
@@ -503,7 +401,7 @@
       "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
       "lastChecked": "2026-12-09",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "mccain-checkers-air-fryer-2026",
@@ -528,7 +426,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/mccain-air-fryer-giveaway-competition.pdf",
       "lastChecked": "2026-12-12",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "spar2u-kzn-find-the-elf-2026",
@@ -708,6 +606,84 @@
       "isClosingSoon": false
     },
     {
+      "id": "computer-mania-festive-gift-guide-2026",
+      "title": "Win R100,000 cash in the Computer Mania Festive Gift Guide draw",
+      "brand": "Computer Mania",
+      "summary": "Any purchase at Computer Mania can put you in the R100,000 draw. One invoice gives you one entry, regardless of how many items you buy.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/computer-mania-festive-gift-guide-2026.webp",
+      "closingDate": "2026-12-24",
+      "closingAt": "2026-12-24T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "One R100,000 cash prize",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older. Computer Mania employees, suppliers and advertising agencies, plus their spouses, partners and immediate family, cannot enter.",
+      "entrySteps": [
+        "Buy any product in store or online between 8 and 24 December. Keep your original invoice. A refund before the draw or an invoice that cannot be matched to the sales record invalidates the entry.",
+        "A purchase on your CM Flex profile enters you automatically. If you shop without CM Flex, scroll to the non-member form below the rules. Enter your name, email address, cellphone number and invoice number by the deadline.",
+        "Use each invoice once. If Computer Mania contacts you by phone or email, have your ID and original invoice ready. You have 14 days from first contact to claim."
+      ],
+      "officialUrl": "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide",
+      "termsUrl": "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide",
+      "lastChecked": "2026-12-13",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "canal-walk-fabulous-festive-gift-guide-2026",
+      "title": "Win a R5,000 Canal Walk gift card in the Fabulous Festive Gift Guide",
+      "brand": "Canal Walk Shopping Centre",
+      "summary": "Greater Cape Town residents can enter the R5,000 gift card draw online. Enter by 24 December. The January date at the top of the guide conflicts with the official rules.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/canal-walk-fabulous-festive-gift-guide-2026.webp",
+      "closingDate": "2026-12-24",
+      "closingAt": "2026-12-24T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "One R5,000 Canal Walk gift card",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "You must be 18 or older, a South African citizen or legal resident and live in Cape Town or greater Cape Town. Promoter staff, connected suppliers and agents, their listed relatives and associates, and anyone who won a promoter competition in the three months before 1 December are excluded.",
+      "entrySteps": [
+        "Open the Fabulous Festive Gift Guide and scroll past the shopping ideas to Competition. Check that the form is for the R5,000 gift card.",
+        "Fill in your own contact details, confirm your age and select your communication preference. Review and accept the terms and privacy notices. Submit once with a unique email address by 23:59 on 24 December.",
+        "Watch your phone and email. The winner must collect the card in person with original identification within three months of the draw."
+      ],
+      "officialUrl": "https://canalwalk.co.za/competition/the-fabulous-festive-gift-guide",
+      "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/30/79250cc1-cc31-4fce-95f7-66b3a7ced65b/af71340a-16ec-422e-a7cc-a2e3aa6ea4c9.pdf",
+      "lastChecked": "2026-12-13",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "canal-walk-santas-shopping-cheat-sheet-2026",
+      "title": "Win a R2,500 Canal Walk gift card with Santa's Shopping Cheat Sheet",
+      "brand": "Canal Walk Shopping Centre",
+      "summary": "Canal Walk has a separate R2,500 gift card draw in its children's gift guide. Adults in greater Cape Town can enter online without buying any of the featured gifts.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/canal-walk-santas-shopping-cheat-sheet-2026.webp",
+      "closingDate": "2026-12-24",
+      "closingAt": "2026-12-24T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "One R2,500 Canal Walk gift card",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Open to South African citizens and legal residents aged 18 or older living in Cape Town or greater Cape Town. The rules exclude promoter staff, connected agents and suppliers, their listed relatives and associates, and anyone who won a promoter competition in the three months before 1 December.",
+      "entrySteps": [
+        "Find the Competition section below the children's gift ideas. Use the R2,500 form even if you have already entered Canal Walk's separate R5,000 draw.",
+        "Enter your own details and confirm your age. Choose your Kids Club communication preference. Only parents and legal guardians can sign up for the club.",
+        "Read and accept the competition terms and privacy notices, then submit once using your own unique email address. Check your email and phone for a message from Canal Walk."
+      ],
+      "officialUrl": "https://canalwalk.co.za/competition/santas-shopping-cheat-sheet",
+      "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/30/46723092-4fb2-41c2-950f-94bf6979f614/90085343-6aa7-4ae9-b3b0-089052b078a3.pdf",
+      "lastChecked": "2026-12-13",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "logitech-g-computer-mania-gaming-pc",
       "title": "Win a gaming PC with Logitech G and Computer Mania",
       "brand": "Logitech G and Computer Mania",
@@ -806,6 +782,31 @@
       "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
       "lastChecked": "2026-12-08",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "cute-kid-sa-january-2027",
+      "title": "Cute Kid SA January 2027 photo competition",
+      "brand": "Cute Kid SA",
+      "summary": "South African parents can enter a child aged 0–9 for the January vote. Online entry is free. The highest vote total wins R5,000 from the R20,000 monthly pool.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/cute-kid-sa-january-2027.webp",
+      "closingDate": "2026-12-28",
+      "category": "Cash",
+      "prizeName": "A share of R20,000 in cash prizes, with R5,000 for the most votes",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "A South African resident aged 18 or older who is the participating child’s parent and legal guardian. Children must be aged 0–9. The promoter may check guardianship before paying a winner.",
+      "entrySteps": [
+        "Check the form says January. The organiser closes entries three days before month-end, so aim to enter before 28 December. Enter your child’s first name, upload a photo and complete the form.",
+        "Create an account or sign in to finish entering. The organiser checks submissions before a voting ID is issued.",
+        "January voting runs from 1 to 31 January. The top three vote totals earn R5,000, R3,000 and R2,000 respectively."
+      ],
+      "officialUrl": "https://www.cutekid.co.za/competition-entry",
+      "termsUrl": "https://www.cutekid.co.za/rules",
+      "lastChecked": "2026-12-13",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -1796,31 +1797,6 @@
       "isClosingSoon": false
     },
     {
-      "id": "cute-kid-sa-january-2027",
-      "title": "Cute Kid SA January 2027 photo competition",
-      "brand": "Cute Kid SA",
-      "summary": "South African parents can enter a child aged 0–9 for the January vote. Online entry is free. The highest vote total wins R5,000 from the R20,000 monthly pool.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/cute-kid-sa-january-2027.webp",
-      "closingDate": "2026-12-31",
-      "category": "Cash",
-      "prizeName": "A share of R20,000 in cash prizes, with R5,000 for the most votes",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "A South African resident aged 18 or older who is the participating child’s parent and legal guardian. Children must be aged 0–9. The promoter may check guardianship before paying a winner.",
-      "entrySteps": [
-        "Open the official entry form and check that it names the January round. Enter your child’s first name, upload a suitable photo and complete the requested details.",
-        "Create an account or sign in to finish entering. The organiser checks submissions before a voting ID is issued.",
-        "January voting runs from 1 to 31 January. The top three vote totals earn R5,000, R3,000 and R2,000 respectively."
-      ],
-      "officialUrl": "https://www.cutekid.co.za/competition-entry",
-      "termsUrl": "https://www.cutekid.co.za/rules",
-      "lastChecked": "2026-12-07",
-      "isHighValue": true,
-      "isClosingSoon": false
-    },
-    {
       "id": "starpet-sa-january-2027",
       "title": "StarPet South Africa January 2027 photo competition",
       "brand": "StarPet South Africa / Absolute Pets",
@@ -2578,6 +2554,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "bluff-meat-supply-mndeni-pension-draw-2027",
+      "title": "Bluff Meat Supply and Mndeni pension draw",
+      "brand": "Bluff Meat Supply and Mndeni",
+      "summary": "Draw your SASSA grant in store and spend at least R150 for a chance to win up to R1,000 on a store card. Existing members can get an extra R200.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/bluff-meat-supply-mndeni-pension-draw-2027.webp",
+      "closingDate": "2027-01-30",
+      "category": "Shopping",
+      "prizeName": "Up to R1,000 in store credit plus R200 for existing members",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "For South African residents who withdraw their grant at Bluff Meat Supply or Mndeni and make a qualifying purchase. Staff, organisers, sponsors and connected people and relatives are excluded under Bluff Meat Supply’s competition rules.",
+      "entrySteps": [
+        "Check the current pension draw with your branch before withdrawing your grant. The retailer draws winners after pension pay dates and gives no separate monthly entry hour.",
+        "Withdraw the grant at the store and spend at least R150 there. Write your name on the till slip. The rules mention a contact number on the slip, so confirm with staff how they will contact you.",
+        "Use the WhatsApp number on the official campaign page to send a photo of your shopping slip. One entry per slip. Keep your grant card, PIN, withdrawal receipt and bank details private."
+      ],
+      "officialUrl": "https://bluffmeatsupply.co.za/pension-draw/",
+      "termsUrl": "https://bluffmeatsupply.co.za/competitions-policy/",
+      "lastChecked": "2026-12-13",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "home-assist-geyser-rewards-summer-2026",
       "title": "Home Assist: win an installed smart geyser controller",
       "brand": "HomeAssist",
@@ -3035,6 +3036,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "bluff-meat-supply-win-your-shopping-back-2027",
+      "title": "Bluff Meat Supply Win Your Shopping Back",
+      "brand": "Bluff Meat Supply",
+      "summary": "One shopper a month gets the value of one transaction back on their Meat Your Rewards card, up to R3,000. Swipe when you pay.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/bluff-meat-supply-win-your-shopping-back-2027.webp",
+      "closingDate": "2027-02-28",
+      "category": "Shopping",
+      "prizeName": "Up to R3,000 in Meat Your Rewards card credit",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "For South African residents shopping at Bluff Meat Supply with a Meat Your Rewards card. Staff, organisers, sponsors and connected people and relatives are excluded under Bluff Meat Supply’s competition rules.",
+      "entrySteps": [
+        "Join Meat Your Rewards free at a Bluff Meat Supply till if you are not yet a member. Check that the phone number on your profile is current.",
+        "Shop at Bluff Meat Supply and swipe your own Meat Your Rewards card at the till. Keep the slip so you can match the transaction if selected.",
+        "Check your rewards balance if you win. The credit covers one transaction up to R3,000 and cannot be collected as a cash refund."
+      ],
+      "officialUrl": "https://bluffmeatsupply.co.za/win-your-shopping-back/",
+      "termsUrl": "https://bluffmeatsupply.co.za/competitions-policy/",
+      "lastChecked": "2026-12-13",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "sa-guide-dogs-suzuki-across-car-raffle-2026",
       "title": "SA Guide-Dogs Suzuki Across Car Raffle 2026",
       "brand": "South African Guide-Dogs Association",
@@ -3107,6 +3133,33 @@
       "officialUrl": "https://personal.nedbank.co.za/promotions/money-appventure.html",
       "termsUrl": "https://personal.nedbank.co.za/legal/terms-and-conditions/appventure-with-us-competition.html",
       "lastChecked": "2026-11-26",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "club-zero-suzuki-swift-2027",
+      "title": "Club Zero Suzuki Swift draw with a free email entry",
+      "brand": "Club Zero",
+      "summary": "You can enter the draw for a 2021 Suzuki Swift by email without buying a drink. Your free entry goes into the same draw as entries earned from bottles.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/club-zero-suzuki-swift-2027.webp",
+      "closingDate": "2027-03-31",
+      "closingAt": "2027-03-31T23:59:59+02:00",
+      "category": "Cars",
+      "prizeName": "A 2021 Suzuki Swift hatchback with a Club Zero vinyl wrap",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Email or optional bottle purchase",
+      "eligibility": "Legal South African residents older than 18 must hold a driving licence valid in South Africa for this car both at entry and at the draw. The form says 18 or older, but clause 5.1.1 says older than 18. If you are 18, check with Club Zero first. Staff, organisers, suppliers, sponsors and specified relatives and associates are excluded.",
+      "entrySteps": [
+        "For the free entry, email info@clubzero.co.za with the subject KEYS TO THE CLUB. Include your full name and surname, cellphone number and email address. Clause 6.15 allows one free entry per person. The receipt form on the campaign page is for shoppers.",
+        "If you choose the purchase route, follow @clubzeroza on Instagram. Orders from the Club Zero website earn passes automatically. For a shop purchase, scan the store QR code, register your details, upload a clear photo of the till slip and keep the original.",
+        "Each qualifying bottle normally earns one pass. Purchases from 25 to 31 January and 22 to 28 February 2027 earn two per bottle. Check the order date online or the date on the till slip in store.",
+        "Club Zero plans to draw the winner live on Instagram on 8 April 2027 at 11:00 SAST. Be reachable within three calendar days and ready to collect the car within 21 calendar days of the announcement."
+      ],
+      "officialUrl": "https://win.clubzero.co.za/",
+      "termsUrl": "https://win.clubzero.co.za/terms.pdf",
+      "lastChecked": "2026-12-13",
       "isHighValue": true,
       "isClosingSoon": false
     },

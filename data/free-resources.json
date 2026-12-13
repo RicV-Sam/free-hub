@@ -2000,5 +2000,24 @@
     "freeDetails": "The NSRI provides four crossword downloads in English, Afrikaans, isiXhosa and isiZulu, plus six posters. You can open the PDFs without creating an account.",
     "requirements": "Use a browser or PDF reader. Data and optional printing are your only costs. Credit the NSRI Drowning Prevention Department if you share the materials.",
     "watchOut": "Choose the language on the puzzle link. The four language options apply to the crosswords. The posters have a separate download page."
+  },
+  {
+    "id": "wesolve4x-first-in-math-school-sponsorship",
+    "detailSlug": "wesolve4x-first-in-math-school-sponsorship",
+    "name": "WeSolve4X First In Math school sponsorship",
+    "resourceType": "guide",
+    "category": "school-resources",
+    "categoryLabel": "Free school resources",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-13",
+    "lastReviewed": "2026-12-13",
+    "dateModified": "2026-12-13",
+    "reviewDueAt": "2027-01-12",
+    "officialUrl": "https://wesolve4x.co.za/maths-games",
+    "bestFor": "Teachers and community members looking for maths practice for learners in Grades 1 to 12.",
+    "freeDetails": "WeSolve4X offers sponsored annual First In Math licences to selected South African schools and registered organisations.",
+    "requirements": "The institution must have working computers and internet access. Anyone can nominate an eligible institution.",
+    "watchOut": "This is a nomination for sponsorship. Places are limited and the programme does not supply computers or pay for connectivity."
   }
 ]

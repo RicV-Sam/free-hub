@@ -142,6 +142,7 @@ const sitemapRoutes = sitemapUrls.map((url) => normalizeRoute(url));
 const sitemapSet = new Set(sitemapRoutes);
 
 const expectedSitemapUrlCount = CONFIG.staticSitemapUrlCount
+  + Number([...COMPETITIONS, ...ARCHIVED_COMPETITIONS].some(shared.isIndexableConfirmedResultCompetition))
   + getPublicResourceGuides(readJson(path.join(ROOT_DIR, "data", "free-resources.json"))).length
   + (OFFERS_ENABLED ? getGroceryPages({ asOfDate: LIFECYCLE_REFERENCE_DATE_ISO }).filter(page => !page.noindex).length : 0)
   + getReviewedGuides(LIFECYCLE_REFERENCE_DATE_ISO).filter((page) => !page.noindex).length

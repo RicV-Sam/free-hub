@@ -2669,5 +2669,52 @@
       "Free downloads"
     ],
     "exitNote": "Choose Educational Games for the puzzles or Download Posters for the poster collection."
+  },
+  {
+    "resourceId": "wesolve4x-first-in-math-school-sponsorship",
+    "provider": "WeSolve4X",
+    "title": "First In Math sponsorship for South African schools | FreeHub",
+    "description": "Nominate a South African school or registered organisation for sponsored First In Math licences. Check the computer requirements and find the WeSolve4X form.",
+    "intro": "Parents, teachers and community members can nominate a school or organisation that works with learners in Grades 1 to 12. WeSolve4X considers nominations for annual First In Math licences.",
+    "accessHeading": "What the school needs",
+    "accessNote": "The school or organisation must be registered in South Africa and provide working computers with internet access. A nomination does not guarantee selection.",
+    "steps": [
+      "Check whether the school already uses First In Math and who will manage access. Ask how many working computers the learners can use.",
+      "Confirm the official institution name, school registration or EMIS number if available and an appropriate school contact.",
+      "Follow the sponsorship link on WeSolve4X and complete the nomination with the provider. Ask the school to check for a response before making lesson plans."
+    ],
+    "sections": [
+      {
+        "heading": "What the sponsorship covers",
+        "paragraphs": [
+          "Selected schools and organisations receive annual licences for online maths games. The school still needs to provide the devices, connectivity and time for learners to practise.",
+          "Anyone can suggest a school. Parents looking for a personal login should first ask the school whether it has places for their child’s grade."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "FreeHub checked the programme and nomination form on 13 December 2026. No fixed closing date is shown.",
+    "sourceLinks": [
+      {
+        "label": "WeSolve4X sponsorship programme",
+        "href": "https://wesolve4x.co.za/maths-games"
+      },
+      {
+        "label": "School nomination form",
+        "href": "https://docs.google.com/forms/d/e/1FAIpQLSekT6RDD_NW8MEbTSDNio7MupK6W7sJAT6rh_kyENCDHktAfw/viewform"
+      }
+    ],
+    "ctaHeading": "Nominate a school",
+    "ctaText": "Check the programme details and use the nomination form linked by WeSolve4X.",
+    "ctaLabel": "Visit WeSolve4X",
+    "trustItems": [
+      "School nominations",
+      "Grades 1 to 12"
+    ],
+    "exitTrustItems": [
+      "WeSolve4X website",
+      "School sponsorship"
+    ],
+    "exitNote": "Look for the school sponsorship form on the provider’s maths games page."
   }
 ]

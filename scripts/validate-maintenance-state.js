@@ -252,7 +252,7 @@ function validateMaintenanceState(options = {}) {
           && html.includes(`<link rel="canonical" href="${shared.CANONICAL_ORIGIN}${target}" />`);
         if (isPromotedArchiveRedirect) return;
         const confirmedResult = shared.isIndexableConfirmedResultCompetition(archiveById.get(competition.id) || competition);
-        if (confirmedResult && relativePath === "competitions/index.html") {
+        if (confirmedResult && (relativePath === "competitions/index.html" || relativePath === "competition-winners/index.html")) {
           return;
         }
         summary.expiredInPublicListings.push({ page: relativePath, slug });

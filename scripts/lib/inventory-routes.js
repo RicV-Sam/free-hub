@@ -15,6 +15,8 @@ function promotedDiscoverySlugs(active, archived) {
     "ok-furniture-win-more-this-christmas-2026",
     "penguin-starbucks-pick-a-drink-2026",
     "the-courier-guy-festive-locker-game-12-days-of-festive",
+    "canal-walk-fabulous-festive-gift-guide-2026",
+    "canal-walk-santas-shopping-cheat-sheet-2026",
   ].filter(slug => published.has(slug));
 }
 

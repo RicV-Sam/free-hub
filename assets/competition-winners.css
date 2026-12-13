@@ -1,0 +1,66 @@
+.winner-index {
+  color: var(--text);
+  min-width: 0;
+  padding-top: 1.25rem;
+  overflow-wrap: anywhere;
+}
+.winner-index__tools, .winner-entry__meta, .winner-entry__source {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .45rem 1rem;
+}
+.winner-index h2, .winner-index h3, .winner-index p { margin: 0; }
+.winner-index h2 { font-size: clamp(1.35rem, 2.5vw, 1.8rem); letter-spacing: -.025em; }
+.winner-index__tools { margin-bottom: 1rem; gap: 1rem; }
+.winner-index__tools p, .winner-entry__source span { color: var(--muted); font-size: .875rem; }
+.winner-index__tools label { flex: 0 1 25rem; min-width: 0; font-weight: 700; font-size: .9rem; }
+.winner-index__tools input {
+  display: block;
+  margin-top: .4rem;
+  border: 1px solid #899e9e;
+  border-radius: .65rem;
+  color: var(--text);
+  font-weight: 400;
+  line-height: 1.4;
+  font-family: inherit;
+  font-size: 1rem;
+  min-height: 46px;
+  width: 100%;
+  background: white;
+  padding: .65rem .9rem;
+}
+.winner-index :focus-visible { outline: 3px solid #0a716a; outline-offset: 3px; }
+.winner-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+.winner-entry, .winner-notes {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-strong);
+  padding: clamp(1rem, 2vw, 1.5rem);
+  line-height: 1.55;
+}
+.winner-index [hidden] { display: none; }
+.winner-entry__meta { color: #465b66; font-size: .83rem; }
+.winner-entry__meta span:first-child { color: #106760; font-weight: 750; }
+.winner-entry h3 { font-size: 1.22rem; line-height: 1.28; }
+.winner-index a { color: #075f58; text-decoration: underline; text-underline-offset: .18em; }
+.winner-entry h3 a { color: var(--text); text-decoration-color: #a3c6c4; }
+.winner-index a:hover { color: #084440; text-decoration-thickness: 2px; }
+.winner-entry__names { color: #17364a; font-size: 1.08rem; font-weight: 750; }
+.winner-entry__source { margin-top: auto; padding-top: .85rem; border-top: 1px solid var(--border); font-size: .9rem; }
+.winner-entry__source a { font-weight: 700; }
+.winner-notes { margin-top: 1.25rem; background: #edf7f5; border-color: #badbd5; }
+.winner-notes p { max-width: 78ch; }

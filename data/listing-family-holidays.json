@@ -1,0 +1,119 @@
+{
+  "mall-of-africa-gingerbread-village-2026": {
+    "sections": [
+      {
+        "heading": "Plan for a short booking window",
+        "paragraphs": [
+          "The winners are due to be announced on 15 December, leaving at most ten calendar days to use the tickets. Check your inbox and junk folder and have a second date in mind when you reply.",
+          "The village is in Crystal Court on the upper level between Lacoste and Boss. Children can decorate a gingerbread biscuit to take home. Any extra prizes from the games depend on how you play."
+        ]
+      }
+    ]
+  },
+  "lego-certified-stores-christmas-gifts-2026": {
+    "sections": [
+      {
+        "heading": "Which gift does your basket qualify for?",
+        "paragraphs": [
+          "Check the total for eligible sets on their own. For example, a R450 full-price set and a R100 sale item cost R550 together, but only R450 counts towards the gift."
+        ],
+        "table": {
+          "caption": "LEGO Christmas gifts while stocks last",
+          "headers": [
+            "Spend on eligible sets",
+            "Promotional gift"
+          ],
+          "rows": [
+            [
+              "R500 or more",
+              "Merry Christmas Bauble, a metal ornament that opens into two halves."
+            ],
+            [
+              "R1,500 or more",
+              "Festive Gingerbread Lantern, set 40904, with 126 pieces."
+            ],
+            [
+              "R3,000 or more",
+              "Mini Poinsettias, set 40903, with two small plants to build."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "va-waterfront-free-family-events-2026": {
+    "sections": [
+      {
+        "heading": "When to see Santa and the circus",
+        "paragraphs": [
+          "For both on one trip, visit from 21 to 24 December. Aim for Centre Court before the 15:00 circus show or leave time to walk to the Amphitheatre for the 18:00 performance."
+        ],
+        "table": {
+          "caption": "Free activities at the V&A Waterfront, Cape Town. All times are local.",
+          "headers": [
+            "Dates",
+            "Where and when"
+          ],
+          "rows": [
+            [
+              "12–24 December 2026",
+              "The festive display at Centre Court in Victoria Wharf runs from 10:00 to 18:00. Santa arrives on 15 December at 14:00. For photos with Santa, visit from his arrival until 17:00 that day or from 10:00 to 17:00 on 16–24 December."
+            ],
+            [
+              "21–24 December 2026 and 3–6 January 2027",
+              "Zip Zap Circus performs twice daily at the Amphitheatre, from 15:00 to 15:45 and from 18:00 to 18:45."
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Check the Waterfront’s family events timetable",
+            "href": "https://explore.waterfront.co.za/kids/events/"
+          }
+        ]
+      },
+      {
+        "heading": "How to get a Mini Explorers passport",
+        "paragraphs": [
+          "A parent or guardian can register children on the Waterfront’s website. Save a screenshot of the confirmation before closing the page. Collect the free passport from the Information Desk next to Expresso in the mall. The Waterfront announced 200 passports for summer. Ask about remaining stock before making a special trip."
+        ],
+        "sources": [
+          {
+            "label": "Register for Mini Explorers with the V&A Waterfront",
+            "href": "https://explore.waterfront.co.za/kids/"
+          },
+          {
+            "label": "Check passport collection details and the stock limit",
+            "href": "https://www.waterfront.co.za/articles/va-mini-explorers-a-summer-of-discovery-awaits"
+          }
+        ]
+      },
+      {
+        "heading": "Two optional extras that still cost money",
+        "table": {
+          "caption": "School holiday savings for registered Mini Explorers at the Waterfront",
+          "headers": [
+            "Participating venue",
+            "How to claim"
+          ],
+          "rows": [
+            [
+              {
+                "label": "Cape Wheel",
+                "href": "https://www.waterfront.co.za/attractions/cape-wheel"
+              },
+              "Show your registration screenshot at the Cape Wheel kiosk for a once-off 50% discount on a ticket. Check which ticket qualifies before buying."
+            ],
+            [
+              {
+                "label": "Krispy Kreme",
+                "href": "https://www.waterfront.co.za/eat-and-drink/krispy-kreme"
+              },
+              "Buy one Original Glazed doughnut and get a second one free. Limited to one transaction per user at the V&A Waterfront branch."
+            ]
+          ]
+        }
+      }
+    ]
+  }
+}
