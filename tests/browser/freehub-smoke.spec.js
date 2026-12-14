@@ -12,7 +12,9 @@ const offersEnabled = process.env.FREEHUB_ENABLE_OFFERS === "true";
 const offerData = require('../../shared/offer-data.js');
 const activeOffers = offersEnabled ? require('../../data/offers.json').filter(row => offerData.isPublicOffer(row, { asOfDate: process.env.FREEHUB_AS_OF_DATE || process.env.FREEHUB_BUILD_DATE || new Date().toISOString().slice(0, 10) })) : [];
 const activeCoupon = activeOffers.find(row => row.type === 'coupon');
-const activeOffer = activeOffers[0];
+// Grocery price checks use a retailer handoff instead of the standard offer feedback form.
+const groceryPriceIds = new Set(require('../../data/grocery-savings.json').priceChecks.map(price => price.offerId));
+const activeOffer = activeCoupon || activeOffers.find(row => !groceryPriceIds.has(row.id));
 const sharedData = require("../../shared/page-data.js");
 const { homePicks } = require('./editorial-source-fixture.js');
 const hasReviewedHome = homePicks.length > 0;
