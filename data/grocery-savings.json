@@ -1,7 +1,7 @@
 {
   "publicationStatus": "published",
-  "lastReviewed": "2026-12-07",
-  "reviewDueAt": "2026-12-14",
+  "lastReviewed": "2026-12-14",
+  "reviewDueAt": "2026-12-21",
   "pages": [
     {
       "slug": "grocery-savings",
@@ -12,7 +12,7 @@
       "intro": "Find discount grocery stores that serve your area, then compare delivery and collection before you shop.",
       "imageId": "grocery-best-before-store",
       "sections": [],
-      "contentUpdatedAt": "2026-12-10"
+      "contentUpdatedAt": "2026-12-14"
     },
     {
       "slug": "discount-grocery-stores-south-africa",
@@ -50,12 +50,12 @@
           "id": "our-checks",
           "heading": "What FreeHub checked",
           "paragraphs": [
-            "We reviewed the retailers' own websites on 7 December 2026 for locations, shopping options and stated conditions. This is a desk-researched guide, not a report of store visits or test purchases. The selection is a starting point, not a complete national directory or a ranking of the cheapest retailers.",
+            "We reviewed the retailers' own websites on 14 December 2026 for locations, shopping options and stated conditions. This is a desk-researched guide, not a report of store visits or test purchases. The selection is a starting point, not a complete national directory or a ranking of the cheapest retailers.",
             "Our linked price checks record the product, pack size and amount shown online. They do not establish in-store stock, delivery to every address or a saving against another supermarket. Retailers change stock and prices; open the source before travelling or ordering."
           ]
         }
       ],
-      "contentUpdatedAt": "2026-12-07"
+      "contentUpdatedAt": "2026-12-14"
     },
     {
       "slug": "best-before-south-africa-explained",
@@ -102,7 +102,7 @@
             "The branch directory advertises collection from any of its nine Gauteng branches. Collection is free; choose the available branch at checkout and allow up to five working days for preparation or transfers. Wait for the ready-to-collect notification before travelling.",
             "The retailer warns that products can sell out even after an order is placed. It says it will contact shoppers about an alternative or refund. An online ordering signal is a snapshot, not a reservation.",
             "Best Before's online rewards and in-store loyalty card are separate. Its online guide states that one point equals R1 and points can be used towards product costs, but not shipping. The prices shown here exclude rewards.",
-            "Best Before's online terms require buyers to be 18 or older."
+            "Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention ordering with help from a parent or guardian. If you are under 18, confirm the rule with Best Before before ordering."
           ],
           "sources": [
             {
@@ -128,7 +128,7 @@
           "heading": "Best-before is not the same as use-by",
           "paragraphs": [
             "The Department of Health distinguishes a best-before date, which concerns optimum quality and freshness, from a use-by date. Best Before states that it does not sell products past their use-by date; that is the retailer's policy, not an independent inspection of its stock.",
-            "Check the printed label and storage instructions on the actual pack. Do not assume an item is fresh-dated because the website has no date field. The Farmgirl baked beans page checked on 7 December did not display the earlier \"Future Dated\" label or a confirmed date for the supplied batch. Ask for that date before ordering if it affects your decision."
+            "Check the printed label and storage instructions on the actual pack. Do not assume an item is fresh-dated because the website has no date field. The Farmgirl baked beans page checked on 14 December did not display the earlier \"Future Dated\" label or a confirmed date for the supplied batch. Ask for that date before ordering if it affects your decision."
           ],
           "sources": [
             {
@@ -164,7 +164,7 @@
           ]
         }
       ],
-      "contentUpdatedAt": "2026-12-07"
+      "contentUpdatedAt": "2026-12-14"
     }
   ],
   "stores": [
@@ -195,7 +195,7 @@
       "area": "Western Cape stores",
       "summary": "Discount groceries including pantry foods and selected chilled or frozen products. Its official site describes a changing, availability-dependent range.",
       "locations": "The locator lists Diep River, Brackenfell, Parklands, Strand and Imhoff. Some navigation menus omit Imhoff; use the locator for addresses.",
-      "delivery": "No delivery tariff or nationwide service verified from the official pages reviewed. Confirm shopping and collection options with your chosen branch.",
+      "delivery": "Foodeez links to an app that advertises delivery from nearby stores. Check the app or ask your branch about your address, fees and minimum spend. We could not confirm nationwide coverage.",
       "dates": "No detailed date-label policy found in the reviewed pages. Check the actual product; do not assume all stock is short-dated.",
       "links": [
         {
@@ -209,6 +209,10 @@
         {
           "label": "Official specials",
           "href": "https://www.foodeez.co.za/specials"
+        },
+        {
+          "label": "Foodeez app links",
+          "href": "https://www.foodeez.co.za/follow-us"
         }
       ]
     },
@@ -218,7 +222,7 @@
       "summary": "Discount food and household products. The retailer says its range can include surplus goods and items near or past their best-before dates.",
       "locations": "The contact page lists Retreat, Somerset West, Durban North and Ballito. Check the branch address before travelling.",
       "delivery": "Collection or paid delivery, selected by province. The charge depends on order weight and area. Its policy states a 10% cancellation/handling fee after packing and processing.",
-      "dates": "Says it does not sell past-use-by products. The inspected grocery pages omit the batch's best-before date.",
+      "dates": "Looters says products should not be sold or consumed after their use-by date. The product pages we checked do not confirm the best-before date of the batch you’ll receive. Check the pack before buying.",
       "links": [
         {
           "label": "Store directory",
@@ -242,10 +246,10 @@
       "priceCents": 1400,
       "quantity": 410,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:22.684Z",
+      "checkedAt": "2026-12-14T09:32:25.241Z",
       "bestBefore": null,
-      "dateNote": "No confirmed date for the batch supplied. The earlier Future Dated label was not visible on the product page checked on 7 December; this does not establish the date of the stock.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The page checked on 14 December did not show the earlier “Future Dated” label or confirm a date for the batch supplied.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/farmgirl-baked-beans-410g/"
@@ -256,10 +260,10 @@
       "priceCents": 990,
       "quantity": 410,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:24.981Z",
+      "checkedAt": "2026-12-14T09:32:28.558Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/"
@@ -284,10 +288,10 @@
       "priceCents": 2990,
       "quantity": 450,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:25.506Z",
+      "checkedAt": "2026-12-14T09:32:31.326Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/bokomo-weet-bix-450g-ooters/"
@@ -298,10 +302,10 @@
       "priceCents": 1690,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:25.985Z",
+      "checkedAt": "2026-12-14T09:32:32.822Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/la-italiana-butter-beans-400g-looters/"
@@ -326,10 +330,10 @@
       "priceCents": 2190,
       "quantity": 325,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:26.445Z",
+      "checkedAt": "2026-12-14T09:32:35.743Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/eezee-noodles-assorted-value-pack/"
@@ -354,10 +358,10 @@
       "priceCents": 1400,
       "quantity": 500,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:28.825Z",
+      "checkedAt": "2026-12-14T09:32:38.048Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/donna-zeina-macaroni-500g/"
@@ -368,24 +372,24 @@
       "priceCents": 2200,
       "quantity": 500,
       "unit": "g",
-      "checkedAt": "2026-10-26T09:45:33.981Z",
+      "checkedAt": "2026-12-14T09:32:39.270Z",
       "bestBefore": null,
-      "dateNote": "No actual batch date or Future Dated tag observed.",
-      "availability": "12 in stock; main Add to basket button visible and enabled. Branch stock and checkout availability were not verified.",
-      "delivery": "No flat courier tariff or address-specific total verified. Free store collection is advertised in the buying guide. Courier service to supported South African addresses; no P.O. boxes and some farms, remote/outlying areas excluded. Collection at selected Gauteng locations.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
+      "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/pride-brown-lentils-500g/"
     },
     {
       "offerId": "looters-craft-coconut-milk-400ml",
       "product": "Craft coconut milk, choice grade",
-      "priceCents": 2390,
+      "priceCents": 2990,
       "quantity": 400,
       "unit": "ml",
-      "checkedAt": "2026-12-07T10:56:29.564Z",
+      "checkedAt": "2026-12-14T09:32:40.996Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/craft-coconut-milk-choice-grade/"
@@ -396,10 +400,10 @@
       "priceCents": 4690,
       "quantity": 2000,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:30.182Z",
+      "checkedAt": "2026-12-14T09:32:42.334Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/noodle-king-assorted-pasta-2kg-looters/"
@@ -425,10 +429,10 @@
       "priceCents": 1300,
       "quantity": 410,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:31.158Z",
+      "checkedAt": "2026-12-14T09:32:43.588Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/liberty-select-baked-beans-410g/"
@@ -442,7 +446,7 @@
       "checkedAt": "2026-12-07T10:56:32.469Z",
       "bestBefore": null,
       "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "availability": "Sold out online on 14 December 2026. No enabled order button for this five-pack. Branch stock unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/hommi-chicken-noodles-5x73g/"
@@ -453,10 +457,10 @@
       "priceCents": 2500,
       "quantity": 1200,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:59:01.633Z",
+      "checkedAt": "2026-12-14T09:32:46.665Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Buy 3 For R25 selected; R25 total rendered with enabled Add to cart. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "With Buy 3 For R25 selected, the site showed R25 and an enabled Add to cart button. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/melvit-instant-oat-flakes-400g/"
@@ -467,10 +471,10 @@
       "priceCents": 1290,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:33.831Z",
+      "checkedAt": "2026-12-14T09:32:48.100Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/yummy-macaroni-pasta-400g-looters/"
@@ -481,10 +485,10 @@
       "priceCents": 1590,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:34.361Z",
+      "checkedAt": "2026-12-14T09:32:49.429Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/la-italiana-processed-peas/"
@@ -495,10 +499,10 @@
       "priceCents": 6500,
       "quantity": 2000,
       "unit": "ml",
-      "checkedAt": "2026-12-07T10:56:35.637Z",
+      "checkedAt": "2026-12-14T09:32:51.132Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/"
@@ -509,10 +513,10 @@
       "priceCents": 1800,
       "quantity": 325,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:36.422Z",
+      "checkedAt": "2026-12-14T09:32:52.284Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/"
@@ -523,10 +527,10 @@
       "priceCents": 1990,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:37.199Z",
+      "checkedAt": "2026-12-14T09:32:54.191Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to cart; no numeric stock count shown. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
       "deliveryUrl": "https://looters.co.za/collection-delivery/",
       "sourceUrl": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/"
@@ -537,10 +541,10 @@
       "priceCents": 3200,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:38.179Z",
+      "checkedAt": "2026-12-14T09:32:55.348Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-400g/"
@@ -551,10 +555,10 @@
       "priceCents": 1900,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:38.925Z",
+      "checkedAt": "2026-12-14T09:32:56.512Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/la-italiana-whole-peeled-tomato-400g/"
@@ -565,10 +569,10 @@
       "priceCents": 1800,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:39.782Z",
+      "checkedAt": "2026-12-14T09:32:57.661Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/la-italiana-sugar-beans-400g/"
@@ -579,15 +583,57 @@
       "priceCents": 1800,
       "quantity": 400,
       "unit": "g",
-      "checkedAt": "2026-12-07T10:56:40.647Z",
+      "checkedAt": "2026-12-14T09:32:58.809Z",
       "bestBefore": null,
-      "dateNote": "No confirmed best-before/use-by date for the batch supplied. Product photographs do not establish the current batch date; check the actual pack.",
-      "availability": "Visible enabled Add to basket; no numeric stock count. Branch stock and checkout availability were not verified.",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
       "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
       "deliveryUrl": "https://www.best-before.co.za/shipping-information/",
       "sourceUrl": "https://www.best-before.co.za/product/liberty-select-chick-peas-400g/"
+    },
+    {
+      "offerId": "best-before-epic-foods-mayo-750g",
+      "product": "Epic Foods Mayo creamy dressing",
+      "priceCents": 2900,
+      "quantity": 750,
+      "unit": "g",
+      "checkedAt": "2026-12-14T09:33:00.036Z",
+      "bestBefore": null,
+      "sourceUrl": "https://www.best-before.co.za/product/epic-foods-mayo-750g/",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
+      "delivery": "Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification.",
+      "deliveryUrl": "https://www.best-before.co.za/shipping-information/"
+    },
+    {
+      "offerId": "looters-housebrand-cornflakes-1kg",
+      "product": "Looters Housebrand Cornflakes",
+      "priceCents": 2690,
+      "quantity": 1000,
+      "unit": "g",
+      "checkedAt": "2026-12-14T09:33:01.781Z",
+      "bestBefore": null,
+      "sourceUrl": "https://looters.co.za/products/looters-housebrand-cornflakes/",
+      "dateNote": "The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack.",
+      "availability": "With 1kg selected, the site showed R26.90 and an enabled Add to cart button. Branch stock and checkout availability are unconfirmed.",
+      "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
+      "deliveryUrl": "https://looters.co.za/collection-delivery/"
+    },
+    {
+      "offerId": "looters-truda-my-life-original-instant-porridge-500g",
+      "product": "Truda My Life Original Instant Porridge",
+      "priceCents": 1490,
+      "quantity": 500,
+      "unit": "g",
+      "checkedAt": "2026-12-14T09:33:03.206Z",
+      "bestBefore": null,
+      "sourceUrl": "https://looters.co.za/products/truda-my-life-original-instant-porridge/",
+      "dateNote": "The retailer’s photo shows a best-before date of 2 July 2026, which has passed. Ask Looters for the date on the batch you’ll receive before ordering.",
+      "availability": "The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed.",
+      "delivery": "Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing.",
+      "deliveryUrl": "https://looters.co.za/collection-delivery/"
     }
   ],
   "publishedAt": "2026-10-18",
-  "contentUpdatedAt": "2026-12-07"
+  "contentUpdatedAt": "2026-12-14"
 }

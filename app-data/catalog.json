@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-13",
-  "count": 91,
+  "asOfDate": "2026-12-14",
+  "count": 95,
   "counts": {
-    "freeStuff": 70,
-    "resources": 70,
+    "freeStuff": 52,
+    "resources": 52,
     "opportunities": 0,
-    "offers": 21
+    "offers": 43
   },
   "items": [
     {
@@ -186,70 +186,6 @@
       "lastChecked": "2026-07-31"
     },
     {
-      "id": "sa-youth-work-learning-support",
-      "kind": "resource",
-      "title": "SA Youth work and learning support",
-      "provider": "SA Youth work and learning support",
-      "summary": "Free work and learning opportunity network with advertised zero-data access on the SA Youth platform.",
-      "category": "family-support",
-      "categoryLabel": "Work and learning support",
-      "officialUrl": "https://www.sayouth.mobi/Join",
-      "bestFor": "Young unemployed South Africans seeking work and learning opportunities",
-      "requirements": [
-        "Register with the accepted South African identity, residency, refugee or valid work-permit documentation, and check each opportunity’s age and qualification requirements."
-      ],
-      "watchOut": "Linked external websites may use data. Registering does not guarantee a job, interview or place on a programme.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "siyavula-free-maths-science-practice",
-      "kind": "resource",
-      "title": "Siyavula free Mathematics and Physical Sciences practice",
-      "provider": "Siyavula free Mathematics and Physical Sciences practice",
-      "summary": "Siyavula advertises free online Mathematics and Physical Sciences practice.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.siyavula.com/products/learners",
-      "bestFor": "South African learners and parents",
-      "requirements": [
-        "Register a free learner account to use the practice tools; parents can register to track work. Internet access is required."
-      ],
-      "watchOut": "Official July 2026 help specifies zero-rated access on MTN and Cell C; leaving Siyavula can incur data charges. Some networks need a small balance to begin access. Do not promise zero-rating on all networks.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "vodacom-free-school-elearning-content",
-      "kind": "resource",
-      "title": "Vodacom free school eLearning content",
-      "provider": "Vodacom free school eLearning content",
-      "summary": "The platform labels school content from grades R–12 as FREE; Vodacom states content and data on the service are free for its customers.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://elearning.vodacom.co.za/",
-      "bestFor": "School learners in grades R–12",
-      "requirements": [
-        "Register/sign in and select the free school-grade sections. A compatible device and internet connection are needed."
-      ],
-      "watchOut": "The platform also advertises premium learning subscriptions. This listing covers only the sections labelled FREE; external links and other networks can incur data costs. Do not sign up to premium content assuming it is free.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "hp-life-free-business-digital-courses",
-      "kind": "resource",
-      "title": "HP LIFE free business and digital courses",
-      "provider": "HP LIFE free business and digital courses",
-      "summary": "HP LIFE advertises free business/digital-skills courses in eight languages and free course-completion certificates.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.life-global.org/",
-      "bestFor": "Jobseekers, learners and small-business owners",
-      "requirements": [
-        "Join HP LIFE for free and select a course from the official catalogue. Device and internet/data costs remain your responsibility."
-      ],
-      "watchOut": "A completion certificate is not a university qualification, professional licence or guaranteed job. Check each course language and content before starting.",
-      "lastChecked": "2026-11-13"
-    },
-    {
       "id": "stellenbosch-ai-literacy-access",
       "kind": "resource",
       "title": "Free AI Literacy Learning for SU Staff and Students",
@@ -264,230 +200,6 @@
       ],
       "watchOut": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
       "lastChecked": "2026-11-30"
-    },
-    {
-      "id": "sap-learning-hub-student-edition",
-      "kind": "resource",
-      "title": "SAP Learning Hub student edition",
-      "provider": "SAP Learning Hub student edition",
-      "summary": "A renewable 12-month student subscription with SAP learning journeys, practice systems, live sessions and two certification exam attempts.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://learning.sap.com/free-student-edition",
-      "bestFor": "University students and faculty learning SAP skills",
-      "requirements": [
-        "Verify active university enrolment or faculty status with SAP. An SAP Universal ID, university email and an internet-connected device are needed."
-      ],
-      "watchOut": "Only eligible academic users qualify. The two exam attempts are an allowance, not a guaranteed pass or unlimited examinations. Renew only while you remain eligible.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "aws-educate-free-cloud-learning",
-      "kind": "resource",
-      "title": "AWS Educate free cloud learning",
-      "provider": "AWS Educate free cloud learning",
-      "summary": "Free self-paced learning, selected hands-on cloud labs and digital badges without a credit card.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://aws.amazon.com/education/awseducate/",
-      "bestFor": "Beginners aged 13 and over exploring cloud and AI skills",
-      "requirements": [
-        "Create an AWS Educate account with an email address. Learners must be at least 13; the jobs board is for people aged 18 and over."
-      ],
-      "watchOut": "AWS Educate badges are separate from paid AWS professional certification examinations. Internet and device costs remain.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "cisco-networking-academy-free-courses",
-      "kind": "resource",
-      "title": "Cisco Networking Academy free courses",
-      "provider": "Cisco Networking Academy free courses",
-      "summary": "A selection of free self-paced technology courses through Cisco Networking Academy.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.cisco.com/site/us/en/learn/training-certifications/training/netacad/index.html",
-      "bestFor": "Beginners interested in cybersecurity, networks, Python or AI",
-      "requirements": [
-        "Choose a course marked free and self-paced, then create a Networking Academy learner account."
-      ],
-      "watchOut": "Instructor-led courses and professional certification exams have separate conditions and may cost money. A course badge or completion record is not a Cisco professional certification.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "salb-free-accessible-library",
-      "kind": "resource",
-      "title": "South African Library for the Blind",
-      "provider": "South African Library for the Blind",
-      "summary": "Free accessible-library membership with audio and Braille reading resources for eligible members.",
-      "category": "family-support",
-      "categoryLabel": "Accessible reading support",
-      "officialUrl": "https://salb.org.za/library/",
-      "bestFor": "People who are blind, have low vision or another qualifying print disability",
-      "requirements": [
-        "Apply to SALB and have the eligibility section completed or certified by a competent authority. Ask the library which accessible formats and services suit your needs."
-      ],
-      "watchOut": "Membership is for people with qualifying print disabilities. Device, connectivity and equipment arrangements depend on the service; check them with SALB.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "cape-town-free-library-membership",
-      "kind": "resource",
-      "title": "City of Cape Town free library membership",
-      "provider": "City of Cape Town free library membership",
-      "summary": "Free public-library membership, borrowing and access to facilities including SmartCape computers and internet where available.",
-      "category": "family-support",
-      "categoryLabel": "Free libraries and public resources",
-      "officialUrl": "https://www.capetown.gov.za/media-and-news/city-libraries-open-doors-to-learning-jobs-and-opportunity/",
-      "bestFor": "Cape Town residents needing books, study space or computer access",
-      "requirements": [
-        "Visit a City library with your identity document and proof of address. An adult must assist with a child’s registration."
-      ],
-      "watchOut": "Borrowing rules, opening hours and computer availability vary by branch. Return items on time and check charges for lost or overdue materials.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "essa-free-job-matching",
-      "kind": "resource",
-      "title": "ESSA free public employment services",
-      "provider": "ESSA free public employment services",
-      "summary": "Free individual registration, job-search and matching support, with a CV compiled from your profile.",
-      "category": "family-support",
-      "categoryLabel": "Work and learning support",
-      "officialUrl": "https://essa.labour.gov.za/EssaOnline/WebBeans/",
-      "bestFor": "Jobseekers registering their skills with public employment services",
-      "requirements": [
-        "Register as an individual on the Department of Employment and Labour’s ESSA portal and supply the requested identity or work-authorisation details."
-      ],
-      "watchOut": "Registration does not guarantee an interview, placement or job. Keep your profile accurate and check the requirements of each vacancy.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "khetha-free-career-guidance",
-      "kind": "resource",
-      "title": "Khetha free career guidance",
-      "provider": "Khetha free career guidance",
-      "summary": "Free public career information, advice and guidance, including online self-help resources.",
-      "category": "family-support",
-      "categoryLabel": "Work and learning support",
-      "officialUrl": "https://ncap.careerhelp.org.za/",
-      "bestFor": "South Africans choosing subjects, further study or a career direction",
-      "requirements": [
-        "Use CareerHelp or the National Career Advice Portal, or contact the official career-advice team. Have your question and relevant study or work background ready."
-      ],
-      "watchOut": "Advice is free; phone, SMS, internet and travel costs can apply. Guidance does not guarantee admission, funding or employment.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "hubspot-academy-free-certifications",
-      "kind": "resource",
-      "title": "HubSpot Academy free certifications",
-      "provider": "HubSpot Academy free certifications",
-      "summary": "Free online courses and selected certifications, including broadly useful marketing and sales subjects.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://academy.hubspot.com/",
-      "bestFor": "People learning marketing, sales and customer-service skills",
-      "requirements": [
-        "Create a free Academy account and complete the lessons, assessment and any practical exercises for your chosen certification."
-      ],
-      "watchOut": "Some software-specific certifications require access to paid HubSpot features for practical work. Check the full course requirements before starting.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "forage-free-job-simulations",
-      "kind": "resource",
-      "title": "Forage free job simulations",
-      "provider": "Forage free job simulations",
-      "summary": "Free self-paced employer-designed job simulations, with completion certificates for finished programmes.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.theforage.com/",
-      "bestFor": "Students and jobseekers exploring what different roles involve",
-      "requirements": [
-        "Create an account, choose a simulation and complete its tasks. Use the programme’s own instructions to compare your work with example answers."
-      ],
-      "watchOut": "A simulation is educational practice, not employment, an internship placement or a professional qualification.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "fao-elearning-free-courses",
-      "kind": "resource",
-      "title": "FAO elearning Academy",
-      "provider": "FAO elearning Academy",
-      "summary": "Free multilingual self-paced courses; selected certified courses offer digital badges after assessment.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://elearning.fao.org/",
-      "bestFor": "Learners working in agriculture, food systems, nutrition or sustainability",
-      "requirements": [
-        "Create a free account for tracked learning and assessment. Choose a course and check its language, download options and certification label."
-      ],
-      "watchOut": "Not every course offers a badge. Certified-course assessments normally require at least 75%; a badge is not a professional licence.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "disasterready-core-humanitarian-certification",
-      "kind": "resource",
-      "title": "DisasterReady Core Humanitarian Certification",
-      "provider": "DisasterReady Core Humanitarian Certification",
-      "summary": "Free preparation material and the Core Humanitarian Certification assessment.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.disasterready.org/free-core-humanitarian-certification",
-      "bestFor": "People entering humanitarian work or refreshing core knowledge",
-      "requirements": [
-        "Create a DisasterReady account with an email address, verify it and follow the certification instructions."
-      ],
-      "watchOut": "The credential is not a job offer, professional licence or guarantee of deployment. Data and device costs remain.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "nwu-ai-academic-career-success",
-      "kind": "resource",
-      "title": "NWU AI for Academic and Career Success",
-      "provider": "NWU AI for Academic and Career Success",
-      "summary": "A free two-hour self-paced AI course, with an NWU AI certificate and a personal career plan after successful completion.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://services.nwu.ac.za/artificial-intelligence-ainwu/ai-training",
-      "bestFor": "NWU students with access to the university’s eFundi learning system",
-      "requirements": [
-        "Use the graduate-student course link on NWU’s AI training page and sign in through the university learning system."
-      ],
-      "watchOut": "This guide is for eligible NWU institutional users. It does not promise public enrolment for people outside NWU or the separate lecturer incentive.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "digify-pro-foundations",
-      "kind": "resource",
-      "title": "Digify PRO Foundations",
-      "provider": "Digify PRO Foundations",
-      "summary": "Free introductory digital-skills learning through the Digify PRO Foundations route.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://digifyafrica.com/digify-pro-online-applications/",
-      "bestFor": "South Africans aged 18–35 building introductory digital-marketing skills",
-      "requirements": [
-        "Be aged 18–35 in South Africa, complete the official interest/application form and follow the programme’s access instructions."
-      ],
-      "watchOut": "Foundations applications are described as year-round. Progression to later phases requires completing the preceding phase and meeting selection requirements.",
-      "lastChecked": "2026-11-13"
-    },
-    {
-      "id": "second-chance-matric-resources",
-      "kind": "resource",
-      "title": "Second Chance Matric revision resources",
-      "provider": "Second Chance Matric revision resources",
-      "summary": "Official study guides, revision material and other learning support for matric preparation.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.education.gov.za/programmes/secondchanceprogramme.aspx",
-      "bestFor": "Learners preparing to improve or complete eligible matric subjects",
-      "requirements": [
-        "Use the DBE’s Second Chance resources and confirm your separate examination eligibility and registration with the education authorities."
-      ],
-      "watchOut": "Access to revision material does not register you for an exam. The August–October 2026 teaching period has ended; check current dates before seeking a class.",
-      "lastChecked": "2026-11-13"
     },
     {
       "id": "freecodecamp-free-coding",
@@ -1130,6 +842,168 @@
       "lastChecked": "2026-12-13"
     },
     {
+      "id": "best-before-farmgirl-baked-beans-410g",
+      "kind": "deal",
+      "title": "Farmgirl baked beans 410g for R14.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 410g of Farmgirl baked beans online for R14.00 (R34.15/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/farmgirl-baked-beans-410g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The page checked on 14 December did not show the earlier “Future Dated” label or confirm a date for the batch supplied. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-koo-mixed-vegetables-410g",
+      "kind": "deal",
+      "title": "Koo mixed vegetables in brine 410g for R9.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 410g of Koo mixed vegetables in brine online for R9.90 (R24.15/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-bokomo-weet-bix-450g",
+      "kind": "deal",
+      "title": "Bokomo Weet-Bix 450g for R29.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 450g of Bokomo Weet-Bix online for R29.90 (R66.44/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/bokomo-weet-bix-450g-ooters/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-la-italiana-butter-beans-400g",
+      "kind": "deal",
+      "title": "La Italiana butter beans 400g for R16.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 400g of La Italiana butter beans online for R16.90 (R42.25/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/la-italiana-butter-beans-400g-looters/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-eezee-assorted-noodles-5x65g",
+      "kind": "deal",
+      "title": "Eezee assorted noodles 5 x 65g for R21.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 5 × 65g of Eezee assorted noodles online for R21.90 (R67.38/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/eezee-noodles-assorted-value-pack/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The price is for one pack of five 65g portions. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-donna-zeina-macaroni-500g",
+      "kind": "deal",
+      "title": "Donna Zeina macaroni 500g for R14.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 500g of Donna Zeina macaroni online for R14.00 (R28.00/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/donna-zeina-macaroni-500g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-pride-brown-lentils-500g",
+      "kind": "deal",
+      "title": "Pride brown lentils 500g for R22.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 500g of Pride brown lentils online for R22.00 (R44.00/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/pride-brown-lentils-500g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-craft-coconut-milk-400ml",
+      "kind": "deal",
+      "title": "Craft coconut milk, choice grade 400ml for R29.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 400ml of Craft coconut milk, choice grade online for R29.90 (R74.75/litre). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/craft-coconut-milk-choice-grade/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-noodle-king-assorted-pasta-2kg",
+      "kind": "deal",
+      "title": "Noodle King assorted pasta 2kg for R46.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 2kg of Noodle King assorted pasta online for R46.90 (R23.45/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/noodle-king-assorted-pasta-2kg-looters/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "makro-msenior-discount",
       "kind": "deal",
       "title": "Makro mSenior: savings on eligible food and general merchandise",
@@ -1143,7 +1017,134 @@
         "Requires a valid mSenior Citizens Card/profile and South African ID or passport. Current October 2026 terms allow at most 5% on selected food and 10% on selected general merchandise, subject to Makro’s approved cost floor; these are not guaranteed flat reductions. Personal purchases only. Excludes promotions, Marketplace sellers, delivery, liquor, tobacco, cellular, gift/prepaid and financial products, LPG, motor oil, pool chemicals, copier paper and baby formula."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-liberty-select-baked-beans-410g",
+      "kind": "deal",
+      "title": "Liberty Select baked beans in tomato sauce 410g for R13.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 410g of Liberty Select baked beans in tomato sauce online for R13.00 (R31.71/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/liberty-select-baked-beans-410g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-melvit-instant-oat-flakes-3x400g",
+      "kind": "deal",
+      "title": "Melvit instant oat flakes 3 × 400g for R25.00 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 3 × 400g of Melvit instant oat flakes online for R25.00 (R20.83/kg). Select Buy 3 For R25 for all three packs. Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/melvit-instant-oat-flakes-400g/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. Select Buy 3 For R25. The full three-pack purchase is required. A single 400g pack is listed at R12.90. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. With Buy 3 For R25 selected, the site showed R25 and an enabled Add to cart button. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-yummy-macaroni-pasta-400g",
+      "kind": "deal",
+      "title": "Yummy macaroni pasta 400g for R12.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 400g of Yummy macaroni pasta online for R12.90 (R32.25/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/yummy-macaroni-pasta-400g-looters/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-la-italiana-processed-peas-400g",
+      "kind": "deal",
+      "title": "La Italiana processed peas 400g for R15.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 400g of La Italiana processed peas online for R15.90 (R39.75/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/la-italiana-processed-peas/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-epic-sunflower-oil-2l",
+      "kind": "deal",
+      "title": "Epic sunflower oil 2L for R65 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 2L of Epic pure sunflower oil online for R65.00 (R32.50/litre). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. Best Before lists this price in its weekly deals for 10–16 December 2026, subject to availability. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-16",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-noody-durban-curry-noodles-5x65g",
+      "kind": "deal",
+      "title": "Noody Durban Curry noodles 5x65g for R18 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 5 × 65g of Noody Instant Noodles, Durban Curry flavour online for R18.00 (R55.38/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The price is for one pack of five 65g portions. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-craft-red-kidney-beans-400g",
+      "kind": "deal",
+      "title": "Craft red kidney beans 400g for R19.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 400g of Craft Red Kidney Beans in Brine, Choice Grade online for R19.90 (R49.75/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1161,7 +1162,7 @@
         "Registered South African shoppers need a free account, a booked eligible offer and a qualifying purchase. Book, buy the exact product and upload a readable till slip within 48 hours, subject to the individual offer. Standard first cash-out requires at least R50 and five cashback deals, excluding the dummy R5 slip; subsequent standard cash-outs require R25. Partner-club rules can differ. Check the app for pack, retailer, expiry and cash-out terms. Receipt approval and payouts are not guaranteed by FreeHub."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-07",
+      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1257,21 +1258,74 @@
       "isSponsored": false
     },
     {
-      "id": "steam-dragons-dogma-2-dark-arisen-expansion",
+      "id": "best-before-la-italiana-smooth-peanut-butter-400g",
       "kind": "deal",
-      "title": "Dragon’s Dogma 2 Dark Arisen Expansion for R283.14 on Steam",
-      "provider": "Steam",
-      "summary": "Steam South Africa lists the PC expansion at R283.14, down from R429. You need Dragon’s Dogma 2 in your Steam library to play it.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/?cc=za",
-      "termsUrl": "https://store.steampowered.com/app/2593290/Dragons_Dogma_2_Dark_Arisen_Expansion/?cc=za",
+      "title": "La Italiana smooth peanut butter 400g for R32 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 400g of La Italiana Smooth Peanut Butter online for R32.00 (R80.00/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-400g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
-        "Save R145.86 (34%) on the expansion. The base game is sold separately. The sale ends on 17 December, and the price is for the South African Steam store. Sign in to the correct regional account and check the rand price before purchase."
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-17",
-      "lastChecked": "2026-12-06",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-la-italiana-whole-peeled-tomato-400g",
+      "kind": "deal",
+      "title": "La Italiana whole peeled tomatoes 400g for R19 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 400g of La Italiana Whole Peeled Tomatoes in Tomato Juice online for R19.00 (R47.50/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/la-italiana-whole-peeled-tomato-400g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-la-italiana-sugar-beans-400g",
+      "kind": "deal",
+      "title": "La Italiana sugar beans 400g for R18 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 400g of La Italiana Italian Sugar Beans online for R18.00 (R45.00/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/la-italiana-sugar-beans-400g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-liberty-select-chick-peas-400g",
+      "kind": "deal",
+      "title": "Liberty Select chickpeas 400g for R18 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 400g of Liberty Select Chick Peas in Brine online for R18.00 (R45.00/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/liberty-select-chick-peas-400g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1335,16 +1389,16 @@
       "kind": "deal",
       "title": "Groote Post festive wine offer on 12 bottles or more",
       "provider": "Groote Post Vineyards",
-      "summary": "Order at least 12 bottles from Groote Post’s online wine shop for 10% off and free nationwide delivery. The estate says the discount applies at checkout.",
+      "summary": "Groote Post’s December newsletter advertises 10% off 12 or more bottles and free nationwide delivery. Confirm both at checkout.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://grootepost.shop/",
       "termsUrl": "https://grootepost.shop/pages/terms-conditions",
       "requirements": [
-        "For South African orders from the estate’s shop. Customers must be 18 or older to buy alcohol. The offer applies to orders of at least 12 bottles. Check the basket for both the 10% saving and the delivery charge before paying. The estate’s December newsletter gives no closing date."
+        "For South African orders from the estate’s shop. Customers must be 18 or older to buy alcohol. The offer applies to orders of at least 12 bottles. Check the basket for both the 10% saving and the delivery charge before paying. The estate’s December newsletter gives no closing date. The shop’s terms state that customer cancellations incur a 40% administration fee."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1514,6 +1568,61 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-13",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-epic-foods-mayo-750g",
+      "kind": "deal",
+      "title": "Epic Foods Mayo creamy dressing 750g for R29.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 14 December, Best Before listed 750g of Epic Foods Mayo creamy dressing online for R29.00 (R38.67/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/epic-foods-mayo-750g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Purchase required. Best Before’s summary says buyers must be 18 or older. Its detailed terms also mention help from a parent or guardian. Confirm with the retailer if this affects you. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to basket button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Courier via Bob Go to supported South African addresses, normally 2-5 working days excluding public holidays. Cost shown at checkout; no flat tariff verified. Parcels over 17kg may incur an extra courier charge, confirmed before dispatch; alternatives are reducing the order, free branch collection or cancellation for a refund. Some farms/remote areas and PO boxes excluded. Orders after 14:00 processed next working day. Free Gauteng branch collection, ready within five working days; wait for notification. Best Before lists this price in its weekly deals for 10–16 December 2026, subject to availability. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-16",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-housebrand-cornflakes-1kg",
+      "kind": "deal",
+      "title": "Looters Housebrand Cornflakes 1kg for R26.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 1kg of Looters Housebrand Cornflakes online for R26.90 (R26.90/kg). Delivery costs extra. Check the date on the pack before buying.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/looters-housebrand-cornflakes/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. Select the 1kg pack. No multi-buy is shown. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. With 1kg selected, the site showed R26.90 and an enabled Add to cart button. Branch stock and checkout availability are unconfirmed. The retailer does not confirm the date of the batch you’ll receive. Check the label on the pack. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "looters-truda-my-life-original-instant-porridge-500g",
+      "kind": "deal",
+      "title": "Truda My Life Original instant porridge 500g for R14.90 at Looters",
+      "provider": "Looters",
+      "summary": "On 14 December, Looters listed 500g of Truda My Life Original Instant Porridge online for R14.90 (R29.80/kg). The photo shows a past best-before date of 2 July 2026. Confirm the current batch date before paying. Delivery costs extra.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://looters.co.za/products/truda-my-life-original-instant-porridge/",
+      "termsUrl": "https://looters.co.za/collection-delivery/",
+      "requirements": [
+        "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer’s photo shows a best-before date of 2 July 2026, which has passed. Ask Looters for the date on the batch you’ll receive before ordering. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     }
