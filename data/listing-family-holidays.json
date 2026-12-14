@@ -115,5 +115,121 @@
         }
       }
     ]
+  },
+  "cape-wheel-pensioner-discount": {
+    "sections": [
+      {
+        "heading": "How much would a family ride cost?",
+        "paragraphs": [
+          "Children aged 4 to 17 pay R95 each and children under four ride free. Two qualifying grandparents taking a six-year-old and a three-year-old would pay R285 altogether, saving R170."
+        ],
+        "table": {
+          "caption": "Standard Cape Wheel fares for South African visitors with ID",
+          "headers": [
+            "Who is riding?",
+            "With pensioner fare",
+            "At regular adult and child fares"
+          ],
+          "rows": [
+            [
+              "One pensioner",
+              "R95",
+              "R180"
+            ],
+            [
+              "Two pensioners",
+              "R190",
+              "R360"
+            ],
+            [
+              "Two pensioners and children aged six and three",
+              "R285",
+              "R455"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Before you travel to the Waterfront",
+        "paragraphs": [
+          "The wheel is on Breakwater Boulevard. From September to April the published hours are 10:00 to 22:00 daily, subject to the weather. If you are unsure whether you qualify, call 087 470 0696 before making the trip."
+        ],
+        "sources": [
+          {
+            "label": "Cape Wheel directions and contact details",
+            "href": "https://capewheel.co.za/"
+          }
+        ]
+      }
+    ]
+  },
+  "durban-festive-lights-2026": {
+    "sections": [
+      {
+        "heading": "Which Durban light display costs less?",
+        "paragraphs": [
+          "Compare the ticket price for your date before choosing a venue. At R50 a Trail ticket costs R20 less than the lowest Lights in the Park fare. At R95 it costs R15 more than the highest Park fare."
+        ],
+        "table": {
+          "caption": "Online prices per paying visitor and final dates for the 2026 festive season",
+          "headers": [
+            "Event and venue",
+            "Price",
+            "Last night"
+          ],
+          "rows": [
+            [
+              "Trail of Lights, Durban Botanic Gardens",
+              "R50 to R95",
+              "2 January 2027"
+            ],
+            [
+              "Lights in the Park, Camp Orchards, Hillcrest",
+              "R70 to R80",
+              "22 December 2026"
+            ],
+            [
+              "Lights in the Park, Chris Saunders Park, Umhlanga",
+              "R70 to R80",
+              "28 December 2026"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Trail of Lights online and door prices",
+            "href": "https://trailoflights.co.za/"
+          },
+          {
+            "label": "Lights in the Park prices and entry rules",
+            "href": "https://www.webtickets.co.za/V2/EventCategories.aspx?itemid=1606335840"
+          }
+        ]
+      },
+      {
+        "heading": "Budget for parking at the Botanic Gardens",
+        "paragraphs": [
+          "For two adults, a six-year-old and a two-year-old, budget for three tickets. With online tickets and R40 to park one car, the outing costs R190 to R325. Buying at the door would bring that to R400 if tickets were available. Parking at uMphafa field and the Visitors Complex entrance is limited.",
+          "Choose the 18:00 or 19:30 start. You can enter from that time on your ticket date and stay until 22:00. The Trail goes ahead in light rain. Webtickets only offers refunds for officially cancelled nights."
+        ]
+      },
+      {
+        "heading": "When to visit Lights in the Park",
+        "paragraphs": [
+          "Camp Orchards runs from 11 to 22 December. Chris Saunders Park runs from 12 to 28 December and shows no Christmas Day booking. Both open from 18:00 to 22:00 on event nights. Check the calendar for your venue before you travel. Children aged two and under get in free.",
+          "Both the Trail and Lights in the Park prohibit outside food and drinks. Allow extra for refreshments and check parking separately for Hillcrest or Umhlanga."
+        ],
+        "sources": [
+          {
+            "label": "Hillcrest dates and tickets",
+            "href": "https://www.webtickets.co.za/V2/EventCategory.aspx?itemid=1606348167"
+          },
+          {
+            "label": "Umhlanga dates and tickets",
+            "href": "https://www.webtickets.co.za/V2/EventCategory.aspx?itemid=1606347988"
+          }
+        ]
+      }
+    ]
   }
 }

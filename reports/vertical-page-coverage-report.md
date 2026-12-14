@@ -109,7 +109,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 38
+- Matching active public competitions: 42
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -120,6 +120,7 @@ Recommended normalisation:
 | Win four Gingerbread Village tickets at Mall of Africa (mall-of-africa-gingerbread-village-2026) | 2026-12-14 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Move with MyCiTi festive quiz in Cape Town (myciti-festive-quiz-2026) | 2026-12-17 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -129,6 +130,7 @@ Recommended normalisation:
 | Win a R2,500 Canal Walk gift card with Santa's Shopping Cheat Sheet (canal-walk-santas-shopping-cheat-sheet-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |
 | OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Builders Ratings and Reviews Competition 2026 (builders-ratings-reviews-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag | none |
@@ -154,6 +156,8 @@ Recommended normalisation:
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | SADC Media Awards 2027 for Southern African journalists (sadc-media-awards-2027) | 2027-02-28 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
+| SuperSport LaLiga SportyHero Samsung A27 competition (supersport-sportybet-laliga-samsung-a27-2027) | 2027-05-21 | free-entry | yes | yes | Online entry tag | none |
+| SuperSport and Swiffy R5,000 Premier League quiz (supersport-swiffy-premier-league-2027) | 2027-05-30 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.

@@ -61,13 +61,14 @@ test("offer routes and exact feature flag are safe", () => {
 test("registry rejects duplicate identifiers and production records are validated", () => {
   assert.equal(offerData.validateOfferRegistry([fixture(), fixture()]).valid, false);
   const registry = require("../../data/offers.json");
-  assert.equal(registry.length, 199);
+  assert.equal(registry.length, 202);
   assert.equal(offerData.validateOfferRegistry(registry).valid, true);
   assert.deepEqual(
     registry.reduce((counts, offer) => ({ ...counts, [offer.type]: counts[offer.type] + 1 }), { coupon: 0, deal: 0 }),
-    { coupon: 22, deal: 177 }
+    { coupon: 22, deal: 180 }
   );
   const allowedSourceHosts = new Set([
+    "www.melonmobile.co.za", "capewheel.co.za", "trailoflights.co.za",
     "lego-gybc.co.za", "explore.waterfront.co.za", "bluffmeatsupply.co.za",
     "www.termsconditions.co.za", "cinecentre.co.za",
     "flights.cathaypacific.com",

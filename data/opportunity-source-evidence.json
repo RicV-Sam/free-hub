@@ -2008,5 +2008,45 @@
     "verifiedAt": "2026-12-10",
     "expiresAt": "2026-12-17",
     "evidenceSummary": "TILT limits physical samples to architects, interior designers, developers and contractors working on a project. Delivery is at cost. Homeowners can view colours online or visit the showroom."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "sourceUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-14",
+    "expiresAt": "2026-12-21",
+    "evidenceSummary": "The Aquarium offers one free admission during the calendar birthday month to South African citizens and permanent residents aged 4 or older. Under-4s already enter free. The visitor collects and uses the ticket in person on the day of the visit."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "termsUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-14",
+    "expiresAt": "2026-12-21",
+    "evidenceSummary": "The terms require a visible SA identification number and adult photo ID or accepted child documents. An adult ticket holder must accompany children aged 13 and under. No advance booking, exchange of paid tickets, pre-booked groups, combined specials or extra experiences."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "sourceUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-14",
+    "expiresAt": "2026-12-21",
+    "evidenceSummary": "The live Birthday Club registration form asks for a name, email address and birth date. Cape Wheel sends a voucher by email on the birthday. The offer advertises 30 days to ride and specifies that members without a printout may use ID on the birthday itself only."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "termsUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-14",
+    "expiresAt": "2026-12-21",
+    "evidenceSummary": "Club terms require membership before the birthday, age over 12, proof of birth date, a printed email for later visits and adult supervision for children. The terms describe one month of validity, so check the voucher expiry. VIP, Sky Dining and other offers are excluded. The birthday photo requires a separate purchase."
   }
 ]

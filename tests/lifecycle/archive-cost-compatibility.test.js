@@ -125,6 +125,10 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "mall-of-africa-gingerbread-village-2026": "Free entry",
     "bluff-meat-supply-win-your-shopping-back-2027": "Purchase required",
     "bluff-meat-supply-mndeni-pension-draw-2027": "Purchase required",
+    "myciti-festive-quiz-2026": "Free entry",
+    "supersport-swiffy-premier-league-2027": "Free entry",
+    "supersport-multisport-moment-2026": "Free entry",
+    "supersport-sportybet-laliga-samsung-a27-2027": "Free entry",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

@@ -2019,5 +2019,43 @@
     "freeDetails": "WeSolve4X offers sponsored annual First In Math licences to selected South African schools and registered organisations.",
     "requirements": "The institution must have working computers and internet access. Anyone can nominate an eligible institution.",
     "watchOut": "This is a nomination for sponsorship. Places are limited and the programme does not supply computers or pay for connectivity."
+  },
+  {
+    "id": "nsri-drowning-prevention-parents-caregivers",
+    "detailSlug": "nsri-drowning-prevention-parents-caregivers",
+    "name": "NSRI's free drowning prevention course for parents and caregivers",
+    "resourceType": "programme",
+    "category": "online-courses",
+    "categoryLabel": "Free online courses",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-14",
+    "lastReviewed": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "reviewDueAt": "2027-01-13",
+    "officialUrl": "https://bravobravo.co.za/course/index.php?mycourses=1",
+    "bestFor": "Parents, childminders and relatives who look after babies or children around water.",
+    "freeDetails": "The National Sea Rescue Institute (NSRI) offers a short online course with demonstrations and quizzes. Topics include risks around water, choking and CPR for babies and children.",
+    "requirements": "Use a web browser and sign in to Bravo Bravo. You can create a free account with an email address. Normal data costs apply.",
+    "watchOut": "Bravo Bravo describes its courses as learning tools. They do not provide registered certification."
+  },
+  {
+    "id": "nsri-safetrx-app",
+    "detailSlug": "nsri-safetrx-app",
+    "name": "NSRI SafeTrx free trip tracking app",
+    "resourceType": "public_service",
+    "category": "consumer-support",
+    "categoryLabel": "Free mobile tools",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-14",
+    "lastReviewed": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "reviewDueAt": "2027-01-13",
+    "officialUrl": "https://www.nsri.org.za/water-safety/safetrx/",
+    "bestFor": "South African boaters, sea kayakers and paddlers who want to share trip details with someone on shore.",
+    "freeDetails": "The National Sea Rescue Institute (NSRI) offers SafeTrx for Android and iPhone. You can record a route, file a trip plan and nominate contacts for overdue alerts.",
+    "requirements": "A compatible smartphone with GPS and mobile connectivity. Register in the app and add vessel and emergency contact details for a Sail Plan.",
+    "watchOut": "Normal data charges apply. Background GPS uses battery power. A loss of signal can interrupt location updates."
   }
 ]

@@ -204,5 +204,12 @@
     "device": "A phone, tablet or computer with a web browser. The workbook can also be printed.",
     "assessmentFee": "R0 for the exercises and self-checks.",
     "award": "Optional progress ticks in your browser. Spinnit lists no completion certificate."
+  },
+  "nsri-drowning-prevention-parents-caregivers": {
+    "language": "The NSRI lists English and Afrikaans. Bravo Bravo also has isiXhosa and isiZulu modules.",
+    "device": "Use a browser with an internet connection and a Bravo Bravo account.",
+    "assessmentFee": "The course includes short quizzes at no charge.",
+    "award": "For personal learning. Bravo Bravo does not issue registered certification.",
+    "sourceUrl": "https://www.nsri.org.za/2025/11/free-online-cpr-course-available-now/"
   }
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-14",
-  "count": 95,
+  "count": 102,
   "counts": {
-    "freeStuff": 52,
-    "resources": 52,
-    "opportunities": 0,
-    "offers": 43
+    "freeStuff": 56,
+    "resources": 54,
+    "opportunities": 2,
+    "offers": 46
   },
   "items": [
     {
@@ -842,6 +842,76 @@
       "lastChecked": "2026-12-13"
     },
     {
+      "id": "nsri-drowning-prevention-parents-caregivers",
+      "kind": "resource",
+      "title": "NSRI's free drowning prevention course for parents and caregivers",
+      "provider": "NSRI's free drowning prevention course for parents and caregivers",
+      "summary": "The National Sea Rescue Institute (NSRI) offers a short online course with demonstrations and quizzes. Topics include risks around water, choking and CPR for babies and children.",
+      "category": "online-courses",
+      "categoryLabel": "Free online courses",
+      "officialUrl": "https://bravobravo.co.za/course/index.php?mycourses=1",
+      "bestFor": "Parents, childminders and relatives who look after babies or children around water.",
+      "requirements": [
+        "Use a web browser and sign in to Bravo Bravo. You can create a free account with an email address. Normal data costs apply."
+      ],
+      "watchOut": "Bravo Bravo describes its courses as learning tools. They do not provide registered certification.",
+      "lastChecked": "2026-12-14"
+    },
+    {
+      "id": "nsri-safetrx-app",
+      "kind": "resource",
+      "title": "NSRI SafeTrx free trip tracking app",
+      "provider": "NSRI SafeTrx free trip tracking app",
+      "summary": "The National Sea Rescue Institute (NSRI) offers SafeTrx for Android and iPhone. You can record a route, file a trip plan and nominate contacts for overdue alerts.",
+      "category": "consumer-support",
+      "categoryLabel": "Free mobile tools",
+      "officialUrl": "https://www.nsri.org.za/water-safety/safetrx/",
+      "bestFor": "South African boaters, sea kayakers and paddlers who want to share trip details with someone on shore.",
+      "requirements": [
+        "A compatible smartphone with GPS and mobile connectivity. Register in the app and add vessel and emergency contact details for a Sail Plan."
+      ],
+      "watchOut": "Normal data charges apply. Background GPS uses battery power. A loss of signal can interrupt location updates.",
+      "lastChecked": "2026-12-14"
+    },
+    {
+      "id": "two-oceans-aquarium-birthday-entry",
+      "kind": "opportunity",
+      "title": "Two Oceans Aquarium free birthday-month entry",
+      "provider": "Two Oceans Aquarium",
+      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+      "requirements": [
+        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
+        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
+        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
+        "Children aged 13 and under need an adult ticket holder with them",
+        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-14"
+    },
+    {
+      "id": "cape-wheel-birthday-club-ride",
+      "kind": "opportunity",
+      "title": "Cape Wheel Birthday Club Free Ride",
+      "provider": "Cape Wheel",
+      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://capewheel.co.za/clubs/",
+      "requirements": [
+        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
+        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
+        "Bring the printed voucher within 30 days and check its expiry date. Without a printout, claim with ID on your birthday only",
+        "Children must be with a parent or guardian",
+        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-14"
+    },
+    {
       "id": "best-before-farmgirl-baked-beans-410g",
       "kind": "deal",
       "title": "Farmgirl baked beans 410g for R14.00 at Best Before",
@@ -1622,6 +1692,61 @@
         "Purchase required. The listed price is for one pack. No coupon or membership condition was shown for this price. Rewards are excluded. Account and checkout requirements are untested. The Add to cart button was enabled. No stock count was shown. Branch stock and checkout availability are unconfirmed. The retailer’s photo shows a best-before date of 2 July 2026, which has passed. Ask Looters for the date on the batch you’ll receive before ordering. Click & Collect or delivery selected by province. Charge depends on order weight and area; no fixed tariff verified. Orders checked and packed within 72 hours; wait for collection notification. Bring proof of payment or ID/driving licence. The policy states a 10% cancellation/handling fee after packing and processing. No promotional end date was stated. Confirm the batch date and final total before paying. No like-for-like supermarket saving has been verified."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "melon-mobile-5gb-trial",
+      "kind": "deal",
+      "title": "Melon Mobile 30-day 5GB trial from R5",
+      "provider": "Melon Mobile",
+      "summary": "New customers pay R5 for activation, plus R30 for a delivered SIM. After 30 days you automatically move to the 5GB plan, currently R199 a month, unless you cancel or switch.",
+      "category": "mobile-data",
+      "categoryLabel": "Mobile & Data",
+      "officialUrl": "https://www.melonmobile.co.za/personal/promotions/30-day-free-trial",
+      "termsUrl": "https://www.melonmobile.co.za/personal/legal/30-day-free-trial-terms-and-conditions",
+      "requirements": [
+        "One trial per South African resident who has never activated a Melon SIM or eSIM. You must be 18 or older to open an account. Sign up with Melon and complete RICA online or in the app. Your 30 days start on activation. You get 5GB of anytime data and unlimited national calls and SMS for personal use, subject to fair use and MTN coverage. International calls, international SMS and data roaming are excluded. Cancel before the trial ends to avoid the monthly charge. Melon gives no fixed closing date and may withdraw the offer."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "cape-wheel-pensioner-discount",
+      "kind": "deal",
+      "title": "Cape Wheel tickets for South African pensioners at R95",
+      "provider": "Cape Wheel",
+      "summary": "South African pensioners save R85 on a standard ride at the V&A Waterfront in Cape Town. Bring a valid South African ID to pay R95 instead of the R180 local adult fare.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://capewheel.co.za/tickets-prices/",
+      "termsUrl": "https://capewheel.co.za/tickets-prices/",
+      "requirements": [
+        "Ask for the pensioner fare at the Cape Wheel ticket office and show your valid South African ID. The R95 rate applies every day, weather permitting. Standard rides need no advance booking. Sky Dining and VIP rides have separate prices. The operator lists no minimum pensioner age or closing date for this discount."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "durban-festive-lights-2026",
+      "kind": "deal",
+      "title": "Durban festive lights 2026 — save R25 to R70 on the Trail of Lights",
+      "provider": "Durban Botanic Gardens",
+      "summary": "Trail of Lights tickets cost R50 to R95 online and R120 at the door. Compare those prices with Lights in the Park in Hillcrest and Umhlanga at R70 to R80.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1603559142",
+      "termsUrl": "https://trailoflights.co.za/contact-us/#faq",
+      "requirements": [
+        "The Trail of Lights runs at Durban Botanic Gardens from 9 December 2026 to 2 January 2027, except 25 and 31 December. Book the date and entry time you want on Webtickets. Prices depend on ticket type and time. Nightly capacity is limited and the door accepts cards only. Children aged two and under enter free with a full-paying adult. Everyone else needs a ticket. Lights in the Park has separate dates and tickets."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-02",
       "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false

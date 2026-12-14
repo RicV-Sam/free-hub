@@ -1504,36 +1504,46 @@
     "slug": "two-oceans-aquarium-birthday-entry",
     "type": "birthday_freebie",
     "title": "Two Oceans Aquarium free birthday-month entry",
-    "summary": "South African citizens and permanent residents aged four or older can claim one complimentary Aquarium visit during their birthday month at the onsite ticket office.",
+    "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
     "provider": "Two Oceans Aquarium",
     "sourceUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-    "publicationStatus": "withdrawn",
-    "verificationStatus": "withdrawn",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
     ],
-    "lastVerifiedAt": "2026-11-13",
-    "reviewDueAt": "2026-11-20",
+    "lastVerifiedAt": "2026-12-14",
+    "reviewDueAt": "2026-12-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-14",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
       {
-        "kind": "identity",
-        "required": true,
-        "label": "Accepted identification showing a South African ID number and birth date required"
-      },
-      {
         "kind": "location",
         "required": true,
-        "label": "Collect and use the ticket in person on the same day during your birthday month"
+        "label": "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges"
+      },
+      {
+        "kind": "identity",
+        "required": true,
+        "label": "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence"
+      },
+      {
+        "kind": "identity",
+        "required": true,
+        "label": "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number"
+      },
+      {
+        "kind": "age",
+        "required": true,
+        "label": "Children aged 13 and under need an adult ticket holder with them"
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Children aged 13 or younger must be accompanied by an adult ticket-holder"
+        "label": "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
       }
     ],
     "categories": [
@@ -1558,50 +1568,53 @@
       "recurrence": "annual",
       "voucherDelivery": "in_store"
     },
-    "termsUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-    "withdrawnAt": "2026-12-07",
-    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
+    "termsUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday"
   },
   {
     "id": "cape-wheel-birthday-club-ride",
     "slug": "cape-wheel-birthday-club-ride",
     "type": "birthday_freebie",
     "title": "Cape Wheel Birthday Club Free Ride",
-    "summary": "Cape Wheel Birthday Club members over 12 receive a free standard ride after signing up before their birthday. VIP and Sky Dining are excluded; any photo-pack purchase is separate.",
+    "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
     "provider": "Cape Wheel",
     "sourceUrl": "https://capewheel.co.za/clubs/",
-    "publicationStatus": "withdrawn",
-    "verificationStatus": "withdrawn",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
     ],
-    "lastVerifiedAt": "2026-11-13",
-    "reviewDueAt": "2026-11-20",
+    "lastVerifiedAt": "2026-12-14",
+    "reviewDueAt": "2026-12-21",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-14",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
       {
         "kind": "membership",
         "required": true,
-        "label": "Free Birthday Club registration before the birthday required"
+        "label": "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice"
       },
       {
         "kind": "identity",
         "required": true,
-        "label": "Identification showing date of birth required"
+        "label": "Show ID with your birth date at the ticket booth. Only the named member can ride free"
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Printed emailed voucher required for redemption after the actual birthday"
+        "label": "Bring the printed voucher within 30 days and check its expiry date. Without a printout, claim with ID on your birthday only"
       },
       {
         "kind": "age",
         "required": true,
-        "label": "Birthday Club is for people over 12; younger children have a separate Kids Club"
+        "label": "Children must be with a parent or guardian"
+      },
+      {
+        "kind": "other",
+        "required": true,
+        "label": "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
       }
     ],
     "categories": [
@@ -1627,9 +1640,7 @@
       "recurrence": "annual",
       "voucherDelivery": "email"
     },
-    "termsUrl": "https://capewheel.co.za/clubs/",
-    "withdrawnAt": "2026-12-07",
-    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
+    "termsUrl": "https://capewheel.co.za/clubs/"
   },
   {
     "id": "zeitz-mocaa-free-access",

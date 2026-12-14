@@ -2716,5 +2716,119 @@
       "School sponsorship"
     ],
     "exitNote": "Look for the school sponsorship form on the provider’s maths games page."
+  },
+  {
+    "resourceId": "nsri-drowning-prevention-parents-caregivers",
+    "provider": "Bravo Bravo",
+    "title": "Free NSRI water safety and CPR course for parents | FreeHub",
+    "description": "Find the NSRI's free drowning prevention course for parents and caregivers on Bravo Bravo. Check language options, sign-up steps and certificate limits.",
+    "intro": "Look for Drowning Prevention for Parents and Caregivers in the NSRI's Bravo Bravo catalogue. You can compare the language options before you sign in.",
+    "accessHeading": "Which course should I open?",
+    "accessNote": "The catalogue has three entries with the same starting words. Choose the entry marked isiXhosa or isiZulu for that language. The NSRI also lists English and Afrikaans in its course announcement. Start with the entry without a language label for those options.",
+    "steps": [
+      "Open the Bravo Bravo course catalogue and use your browser's Find option to search for Drowning Prevention.",
+      "Select the beginner module for parents and caregivers. The course link takes you to the login page.",
+      "Sign in or choose Create new account. If you land back in the catalogue, select the same course title and language again."
+    ],
+    "sections": [
+      {
+        "heading": "What the module covers",
+        "paragraphs": [
+          "The online examples cover water hazards in the home, at a pool, on the beach and near rivers. Demonstrations introduce responses to choking and cardiopulmonary resuscitation (CPR) for children and infants. Short quizzes let you check what you remember."
+        ]
+      },
+      {
+        "heading": "If you need proof of training",
+        "paragraphs": [
+          "A childminder who needs a first aid qualification for work should check which certificate the employer accepts before enrolling. The Bravo Bravo registration form explicitly rules out registered certification."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "On 14 December 2026, FreeHub checked the NSRI course outline, all three public catalogue links and the account conditions. The lessons behind the login were not assessed.",
+    "sourceLinks": [
+      {
+        "label": "NSRI course outline",
+        "href": "https://www.nsri.org.za/2025/11/free-online-cpr-course-available-now/"
+      },
+      {
+        "label": "Bravo Bravo course catalogue",
+        "href": "https://bravobravo.co.za/course/index.php?mycourses=1"
+      },
+      {
+        "label": "Bravo Bravo registration and certification conditions",
+        "href": "https://bravobravo.co.za/login/signup.php"
+      }
+    ],
+    "ctaHeading": "Find the caregiver module",
+    "ctaText": "Search for Drowning Prevention in the catalogue and select your language.",
+    "ctaLabel": "Browse Bravo Bravo courses",
+    "trustItems": [
+      "Beginner level",
+      "Free registration",
+      "Data costs apply"
+    ],
+    "exitTrustItems": [
+      "NSRI learning platform",
+      "Sign-in for lessons"
+    ],
+    "exitNote": "Choose Drowning Prevention for Parents and Caregivers in the course catalogue."
+  },
+  {
+    "resourceId": "nsri-safetrx-app",
+    "provider": "NSRI SafeTrx",
+    "title": "NSRI SafeTrx South Africa | Free trip tracking app | FreeHub",
+    "description": "Find the official NSRI SafeTrx app for Android or iPhone. Compare Sail Plan and Track Only, see what registration requires and check data and GPS limits.",
+    "intro": "Heading out on a boat or kayak? SafeTrx lets you log the journey on your phone. Its Sail Plan feature adds an expected arrival time so the app can alert your chosen contacts if the trip runs late.",
+    "accessHeading": "Sail Plan or Track Only?",
+    "accessNote": "Sail Plan records where you expect to finish and when. The app uses that information for overdue alerts. Track Only starts a route recording without filing the full plan. Choose the mode that matches what you expect the app to share.",
+    "steps": [
+      "Open the NSRI download page and follow the Google Play or App Store link for your phone. Check that the listing says NSRI SafeTrx.",
+      "Register with the app and review its location permissions. For a Sail Plan, add your vessel and the people you want alerted.",
+      "Select the start and end points on the map, then enter the activity, number of people and expected arrival time. The app lets you update the plan or mark the journey complete."
+    ],
+    "sections": [
+      {
+        "heading": "What gets shared",
+        "paragraphs": [
+          "Starting a Sail Plan sends the trip details to the NSRI. The app then sends position reports during the journey. Discuss the expected return time with the people you nominate so they know what an overdue message refers to."
+        ]
+      },
+      {
+        "heading": "What the app can and cannot do",
+        "paragraphs": [
+          "A saved route on your phone does not confirm that the latest position reached the NSRI. The provider describes SafeTrx as an additional tracking aid. It cannot guarantee continuous contact or replace marine communication equipment."
+        ]
+      }
+    ],
+    "faq": [],
+    "sourceSummary": "FreeHub checked the NSRI download page and both app store listings on 14 December 2026. The review covered the listed features and requirements. FreeHub did not test tracking or emergency alerts on the water.",
+    "sourceLinks": [
+      {
+        "label": "NSRI SafeTrx features and downloads",
+        "href": "https://www.nsri.org.za/water-safety/safetrx/"
+      },
+      {
+        "label": "NSRI SafeTrx on Google Play",
+        "href": "https://play.google.com/store/apps/details?id=safetrx.nsri&hl=en"
+      },
+      {
+        "label": "NSRI SafeTrx on the South African App Store",
+        "href": "https://apps.apple.com/za/app/nsri-safetrx/id953494702"
+      }
+    ],
+    "ctaHeading": "Choose your phone's app store",
+    "ctaText": "The NSRI has both download links on one page. Registration takes place in the app.",
+    "ctaLabel": "Get SafeTrx from the NSRI",
+    "trustItems": [
+      "Android and iPhone",
+      "Free download",
+      "Data costs apply"
+    ],
+    "exitTrustItems": [
+      "Official NSRI website",
+      "App store links"
+    ],
+    "exitNote": "Look for the Google Play and App Store buttons on the NSRI SafeTrx page."
   }
 ]

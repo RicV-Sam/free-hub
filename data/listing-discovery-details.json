@@ -924,5 +924,179 @@
         ]
       }
     ]
+  },
+  "myciti-festive-quiz-2026": {
+    "sections": [
+      {
+        "heading": "Which date matters for your entry?",
+        "table": {
+          "caption": "Final MyCiTi quiz and prize dates",
+          "headers": [
+            "Date",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "17 December 2026",
+              "The online quiz closes. MyCiTi gives no closing hour, so allow time to finish the quiz before the last day ends."
+            ],
+            [
+              "18 December 2026",
+              "MyCiTi selects the last five winners and announces them on social media. Check the email address you used to enter."
+            ],
+            [
+              "30 January 2027",
+              "MyCiTi forfeits unclaimed prizes. Winners need an address in Cape Town for delivery, proof of identity and a written receipt."
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Read the City of Cape Town’s competition rules (PDF)",
+            "href": "https://www.myciti.org.za/userdocs/file/Terms%20%20Conditions_Move%20with%20MyCiTi%20Campaign%20Competition_FN.pdf"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Cape Wheel pensioner fares",
+        "href": "/deal/cape-wheel-pensioner-discount/"
+      },
+      {
+        "label": "Two Oceans Aquarium birthday entry",
+        "href": "/opportunity/two-oceans-aquarium-birthday-entry/"
+      }
+    ]
+  },
+  "supersport-swiffy-premier-league-2027": {
+    "sections": [
+      {
+        "heading": "What will SuperSport ask for?",
+        "paragraphs": [
+          "The entry form asks for your contact details, town and ID or passport number. Check the SuperSport address before sharing them. A bank letter is only part of the later prize check for a provisional winner.",
+          "If someone contacts you about a prize, go back to SuperSport independently to check the request before sending documents. FreeHub does not collect entry forms or prize documents."
+        ],
+        "sources": [
+          {
+            "label": "MultiChoice competition rules, including recent winners and exclusions",
+            "href": "https://supersport.com/competitions/terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "How to check a winner message",
+        "href": "/fake-competition-winner-messages/"
+      },
+      {
+        "label": "SuperSport sporting moment vote",
+        "href": "/competition/supersport-multisport-moment-2026/"
+      }
+    ]
+  },
+  "supersport-multisport-moment-2026": {
+    "sections": [
+      {
+        "heading": "Which votes go into the R5,000 draw?",
+        "paragraphs": [
+          "Suppose a football result receives the most votes for the week and you picked a rugby result. Your vote still counts towards the poll, but only people who chose the top result go into the prize draw. Picking the most popular moment gives you a chance in that draw.",
+          "The rules describe a weekly prize and several draws held at different times. A week without an announcement does not tell you whether your entry was selected."
+        ],
+        "sources": [
+          {
+            "label": "MultiChoice competition rules, including recent winners and exclusions",
+            "href": "https://supersport.com/competitions/terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the LaLiga phone vote",
+        "href": "/competition/supersport-sportybet-laliga-samsung-a27-2027/"
+      },
+      {
+        "label": "SuperSport Premier League quiz",
+        "href": "/competition/supersport-swiffy-premier-league-2027/"
+      }
+    ]
+  },
+  "supersport-sportybet-laliga-samsung-a27-2027": {
+    "sections": [
+      {
+        "heading": "Does your player have to win the vote?",
+        "paragraphs": [
+          "SuperSport draws the phone winner at random from all the votes it receives for that active match week. You can choose the player whose performance impressed you, even if you think someone else will top the poll.",
+          "The organisers cover courier delivery and allow six to eight weeks after notifying a winner. Customs can take longer."
+        ],
+        "sources": [
+          {
+            "label": "MultiChoice competition rules, including recent winners and exclusions",
+            "href": "https://supersport.com/competitions/terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "How the sporting moment vote differs",
+        "href": "/competition/supersport-multisport-moment-2026/"
+      },
+      {
+        "label": "SuperSport Premier League quiz",
+        "href": "/competition/supersport-swiffy-premier-league-2027/"
+      }
+    ]
+  },
+  "melon-mobile-5gb-trial": {
+    "sections": [
+      {
+        "heading": "What will the trial cost you?",
+        "paragraphs": [
+          "Check whether your phone supports eSIM before you order. Using an eSIM saves the R30 delivery fee. The totals below include the R5 activation fee and exclude any top-ups."
+        ],
+        "table": {
+          "caption": "What you pay if you cancel in time or keep the 5GB Unlimited plan for one paid month",
+          "headers": [
+            "SIM choice",
+            "Trial only",
+            "Trial plus first paid month"
+          ],
+          "rows": [
+            [
+              "eSIM",
+              "R5",
+              "R204"
+            ],
+            [
+              "Physical SIM delivered to you",
+              "R35",
+              "R234"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Melon Mobile monthly plan prices",
+            "href": "https://www.melonmobile.co.za/personal/plans/unlimited-plans"
+          }
+        ]
+      },
+      {
+        "heading": "How to avoid the R199 renewal",
+        "paragraphs": [
+          "Set a reminder for a few days before the end of the trial. Count from the day you activate your SIM. Cancel in the Melon app or contact Melon before renewal. The service continues until the end of your current plan period.",
+          "Melon accepts credit and debit cards and charges renewals to the same card. If you select a higher plan during the trial, that plan takes effect when the trial ends. Check its price before switching."
+        ],
+        "sources": [
+          {
+            "label": "Melon Mobile account, payment and cancellation terms",
+            "href": "https://www.melonmobile.co.za/personal/legal/terms-of-use"
+          }
+        ]
+      }
+    ]
   }
 }

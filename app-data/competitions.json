@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-14",
-  "count": 121,
+  "count": 125,
   "competitions": [
     {
       "id": "sunbet-smile-fm-hot-or-cold-2026",
@@ -129,6 +129,32 @@
       "termsUrl": "https://www.mentos.co.za/competitions",
       "lastChecked": "2026-12-12",
       "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "myciti-festive-quiz-2026",
+      "title": "Move with MyCiTi festive quiz in Cape Town",
+      "brand": "City of Cape Town / MyCiTi",
+      "summary": "Five Cape Town residents can each win R500 in MyCiTi travel credit and a hamper in the final quiz. Complete it online by 17 December 2026.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/myciti-festive-quiz-2026.webp",
+      "closingDate": "2026-12-17",
+      "category": "Vouchers",
+      "prizeName": "A new myconnect card with R500 in Mover points and MyCiTi gifts",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older who live within the City of Cape Town municipal boundaries. A MyCiTi win in the last three months rules you out. City directors, employees, sponsors, agents, consultants and close relatives of City officials are excluded.",
+      "entrySteps": [
+        "Choose Take the Quiz on the Move with MyCiTi page. Enter your full name, cellphone number and email address in the embedded form and review the terms before starting.",
+        "Complete the questions and submit once for the current week. MyCiTi counts completed quizzes only. The rules give no closing hour on 17 December, so allow time to finish.",
+        "MyCiTi draws the final five winners on 18 December, publishes their names on social media and contacts them by email. Check for a message from myciti.news@capetown.gov.za.",
+        "Arrange delivery to a Cape Town home or business address. Show a valid ID and sign for the prize. Unclaimed hampers are forfeited after 30 January 2027."
+      ],
+      "officialUrl": "https://www.myciti.org.za/en/campaigns/move-with-myciti-festive-season-2026/",
+      "termsUrl": "https://www.myciti.org.za/userdocs/file/Terms%20%20Conditions_Move%20with%20MyCiTi%20Campaign%20Competition_FN.pdf",
+      "lastChecked": "2026-12-14",
+      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -686,6 +712,31 @@
       "officialUrl": "https://www.cutekid.co.za/competition-entry",
       "termsUrl": "https://www.cutekid.co.za/rules",
       "lastChecked": "2026-12-13",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "supersport-multisport-moment-2026",
+      "title": "SuperSport Multisport R5,000 sporting moment vote",
+      "brand": "SuperSport and World Sports Betting",
+      "summary": "Vote for your sporting moment of the week by 28 December. SuperSport draws the R5,000 winners from people who picked the most popular moment.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/supersport-multisport-moment-2026.webp",
+      "closingDate": "2026-12-28",
+      "category": "Cash",
+      "prizeName": "R5,000 cash for the sporting moment of the week",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South Africa only, age 18 or older. MultiChoice excludes its personnel, competition suppliers and their listed relatives and associates. A MultiChoice win in the past three months normally disqualifies you, with an exception for Rewards members.",
+      "entrySteps": [
+        "Find World Sports Betting – Multisport on SuperSport. Read the week’s shortlist and select your favourite sporting moment.",
+        "Use the SuperSport competition form for the R5,000 draw. Enter your contact details, ID or passport number, town and country. Read the terms and submit your vote.",
+        "Keep to one entry per person each day across SuperSport and DStv Rewards. If your choice wins the poll, your entry goes into the electronic draw. Watch for an email or call from SuperSport."
+      ],
+      "officialUrl": "https://campaigns.supersport.com/competitions/3534",
+      "termsUrl": "https://supersport.com/competitions/terms-and-conditions",
+      "lastChecked": "2026-12-14",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -3039,6 +3090,56 @@
       "officialUrl": "https://win.clubzero.co.za/",
       "termsUrl": "https://win.clubzero.co.za/terms.pdf",
       "lastChecked": "2026-12-13",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "supersport-sportybet-laliga-samsung-a27-2027",
+      "title": "SuperSport LaLiga SportyHero Samsung A27 competition",
+      "brand": "SuperSport and SportyBet",
+      "summary": "Choose your LaLiga SportyHero on SuperSport for a chance to win a Samsung A27. The phone draw is open to South African fans each active match week.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/supersport-sportybet-laliga-samsung-a27-2027.webp",
+      "closingDate": "2027-05-21",
+      "category": "Tech",
+      "prizeName": "A Samsung A27 smartphone",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African fans can take part. SportyBet is a betting sponsor. SuperSport’s standard rules require a parent or guardian’s permission for under-18s entering the phone vote. MultiChoice excludes its personnel, competition suppliers and their listed relatives and associates. A MultiChoice win in the past three months normally disqualifies you, with an exception for Rewards members.",
+      "entrySteps": [
+        "Open the SportyBet – LaLiga competition on SuperSport during an active match week. Read the nominated performances and choose your SportyHero.",
+        "Use the voting form on SuperSport. Fill in your contact details, ID or passport number, town and country. Review the terms and your marketing choices before submitting.",
+        "Enter once per day through either SuperSport or DStv Rewards. Check the winners list and keep your phone and email reachable for delivery arrangements."
+      ],
+      "officialUrl": "https://campaigns.supersport.com/competitions/3564",
+      "termsUrl": "https://supersport.com/competitions/terms-and-conditions",
+      "lastChecked": "2026-12-14",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "supersport-swiffy-premier-league-2027",
+      "title": "SuperSport and Swiffy R5,000 Premier League quiz",
+      "brand": "SuperSport and Swiffy",
+      "summary": "Answer SuperSport’s daily Premier League question for a chance to win R5,000. Swiffy offers a cash prize for each week, with draws after the campaign.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/supersport-swiffy-premier-league-2027.webp",
+      "closingDate": "2027-05-30",
+      "category": "Cash",
+      "prizeName": "R5,000 cash per week",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South Africa only, age 18 or older. MultiChoice excludes its personnel, competition suppliers and their listed relatives and associates. A MultiChoice win in the past three months normally disqualifies you, with an exception for Rewards members.",
+      "entrySteps": [
+        "Open Swiffy – Premier League on SuperSport. Read the current question and select one of the listed answers. Check it again if you return on another day.",
+        "Provide your name, email address, contact number, ID or passport number, town and country on the official form. Review the terms and choose whether to receive marketing.",
+        "Submit one answer per day across SuperSport and DStv Rewards. Keep your email address and phone number active after 30 May so SuperSport can reach you."
+      ],
+      "officialUrl": "https://campaigns.supersport.com/competitions/3594",
+      "termsUrl": "https://supersport.com/competitions/terms-and-conditions",
+      "lastChecked": "2026-12-14",
       "isHighValue": true,
       "isClosingSoon": false
     },

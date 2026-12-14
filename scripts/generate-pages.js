@@ -11776,12 +11776,15 @@ function renderOpportunityDetailPage(opportunity, lifecycleState) {
   const structuredData = opportunityRouteRenderer.buildStructuredData(opportunity, lifecycleState);
   const active = lifecycleState === "active";
   const robots = active ? "index, follow, max-image-preview:large" : "noindex, follow";
-  const eyebrow = active ? "Verified opportunity" : "Opportunity status";
+  const birthdayOffer = active && opportunity.type === "birthday_freebie";
+  const eyebrow = active ? (birthdayOffer ? "Birthday freebie" : "Verified opportunity") : "Opportunity status";
   const productTesting = opportunity.type === "product_testing";
   const opportunityParent = opportunity.type === "birthday_freebie"
     ? { label: "Birthday Freebies", href: "/birthday-freebies/" }
     : { label: "Free Samples", href: "/free-samples-south-africa/" };
-  const detailTrustItems = productTesting
+  const detailTrustItems = birthdayOffer
+    ? ["Verified official source", "Birthday offer", ...(opportunity.details.identityRequired ? ["Bring proof of identity"] : [])]
+    : productTesting
     ? ["Verified official source", "Selection required", "Creator tasks stated"]
     : ["Verified official source", "Costs stated clearly", "Provider approval required"];
 
@@ -11820,7 +11823,11 @@ function renderOpportunityDetailPage(opportunity, lifecycleState) {
         className: "hero--utility hero--trust",
         eyebrow,
         heading: opportunity.title,
-        intro: active
+        intro: birthdayOffer
+          ? (opportunity.details.membershipRequired
+            ? "Check when to join the club and what to bring to redeem your birthday voucher."
+            : "Check when you can visit, who qualifies and which documents to bring on the day.")
+          : active
           ? "Check the provider, selection rules, required tasks, privacy and current verification facts before continuing to the official application."
           : "This noindex trust page records why the opportunity is not currently available.",
         actions: [
