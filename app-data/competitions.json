@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-14",
-  "count": 122,
+  "count": 121,
   "competitions": [
     {
       "id": "sunbet-smile-fm-hot-or-cold-2026",
@@ -303,32 +303,6 @@
       "officialUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
       "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
       "lastChecked": "2026-12-10",
-      "isHighValue": false,
-      "isClosingSoon": false
-    },
-    {
-      "id": "autoforum-workshop-survey-2026",
-      "title": "AutoForum workshop survey for a R350 Woolworths voucher",
-      "brand": "AutoForum",
-      "summary": "One South African motor-trade business can win a R350 Woolworths e-voucher. The three-minute survey takes one response per business, even if several staff members qualify.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-12/autoforum-workshop-survey-2026.webp",
-      "closingDate": "2026-12-22",
-      "closingAt": "2026-12-22T23:59:00+02:00",
-      "category": "Vouchers",
-      "prizeName": "One R350 Woolworths e-voucher",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Owners, managers or staff of South African motor-trade businesses, aged 18+. The promoter, competition team and their partners or close family are excluded.",
-      "entrySteps": [
-        "Check whether anyone at your business has entered. Duplicate or incomplete entries do not qualify.",
-        "Complete the survey about your business and trading conditions and enter your contact details for the draw.",
-        "The draw takes place on 23 December. The promoter uses phone or WhatsApp and may redraw after five working days without contact."
-      ],
-      "officialUrl": "https://grow.autoforum.co.za/survey",
-      "termsUrl": "https://grow.autoforum.co.za/survey-rules",
-      "lastChecked": "2026-12-12",
       "isHighValue": false,
       "isClosingSoon": false
     },

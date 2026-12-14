@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 19
+- Matching active public competitions: 18
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -17,7 +17,6 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Mentos Find Your Fresh weekly vouchers and cash draw (mentos-find-your-fresh-2026) | 2026-12-15 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | OFM and Checkers Dear Santa toy competition (ofm-checkers-dear-santa-2026) | 2026-12-18 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
-| AutoForum workshop survey for a R350 Woolworths voucher (autoforum-workshop-survey-2026) | 2026-12-22 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
