@@ -279,5 +279,12 @@
       "https://himalayawellness.co.za/pages/himalaya-competition-ts-cs"
     ],
     "evidence": "The exact historical promotion still displays the winter purchase route, colouring submission and R50,000 school-fees prize. The general terms URL now shows a separate BabyCare promotion and does not reproduce the original full rules."
+  },
+  "kaya-959-skhumba-big-banger-comedy-2026": {
+    "reviewedAt": "2026-12-14",
+    "unavailableUrls": [
+      "https://www.kaya959.co.za/competitions/win-1-of-5-double-tickets-to-big-banger-comedy-with-skhumba/"
+    ],
+    "evidence": "The original Kaya 959 competition page returned HTTP 404 and displayed Page not found on 14 December 2026. The general competition terms remain available. The event article does not replace the closed ticket giveaway."
   }
 }
