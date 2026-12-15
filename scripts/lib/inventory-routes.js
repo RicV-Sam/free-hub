@@ -17,6 +17,14 @@ function promotedDiscoverySlugs(active, archived) {
     "the-courier-guy-festive-locker-game-12-days-of-festive",
     "canal-walk-fabulous-festive-gift-guide-2026",
     "canal-walk-santas-shopping-cheat-sheet-2026",
+    "clicks-play-to-win-2026",
+    "penguin-isibindi-wild-escape-2026",
+    "clicks-new-at-clicks-hamper-december-january-clubcard-magazine",
+    "clicks-cookbook-december-january-clubcard-magazine",
+    "clicks-fragrances-december-january-clubcard-magazine",
+    "clicks-purity-december-january-clubcard-magazine",
+    "clicks-extreme-hamper-december-january-clubcard-magazine",
+    "clicks-read-and-win-december-january-clubcard-magazine",
   ].filter(slug => published.has(slug));
 }
 

@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes the NSRI caregiver course and SafeTrx app reviewed on 14 December.
-  assert.equal(legacyResources.length, 108);
+  // Includes the SABC+ streaming guide and TEPA motorist resource reviewed on 15 December.
+  assert.equal(legacyResources.length, 110);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

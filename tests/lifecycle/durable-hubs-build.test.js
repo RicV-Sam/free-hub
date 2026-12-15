@@ -24,7 +24,12 @@ test("durable guides survive a real generator build with zero qualifying publish
   const slugs = ["sms-competitions-south-africa", "win-airtime-competitions-south-africa", "win-data-competitions-south-africa"];
   const qualifyingIds = new Set(slugs.flatMap(slug => {
     const html = fs.readFileSync(path.join(root, slug, "index.html"), "utf8");
-    return JSON.parse(html.match(/window.FreeHubVerticalCollection = (\{.*?\});/)[1]).recordIds;
+    const ids = JSON.parse(html.match(/window.FreeHubVerticalCollection = (\{.*?\});/)[1]).recordIds;
+    if (slug === "sms-competitions-south-africa") {
+      assert.ok(!ids.includes("pullman-cape-town-food-and-home-2027"), "Web form data costs are not SMS entry");
+      assert.ok(!ids.includes("clicks-play-to-win-2026"), "A winner notification is not SMS entry");
+    }
+    return ids;
   }));
   const withhold = record => qualifyingIds.has(record.id) ? { ...record, verificationStatus: "held", publicationStatus: "held", doNotPublish: true } : record;
   fs.writeFileSync(path.join(fixture, "data/competitions.json"), JSON.stringify(records.map(withhold)));

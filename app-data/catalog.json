@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-15",
-  "count": 99,
+  "count": 105,
   "counts": {
-    "freeStuff": 54,
-    "resources": 54,
-    "opportunities": 0,
-    "offers": 45
+    "freeStuff": 58,
+    "resources": 56,
+    "opportunities": 2,
+    "offers": 47
   },
   "items": [
     {
@@ -874,6 +874,95 @@
       "lastChecked": "2026-12-14"
     },
     {
+      "id": "sabc-plus-free-streaming",
+      "kind": "resource",
+      "title": "SABC+ free TV and radio streaming",
+      "provider": "SABC+ free TV and radio streaming",
+      "summary": "SABC+ offers free registration and a selection of live channels, radio and on-demand programmes. The catalogue also includes paid content.",
+      "category": "consumer-support",
+      "categoryLabel": "Free TV and radio",
+      "officialUrl": "https://sabc-plus.com/",
+      "bestFor": "Viewers and listeners in South Africa looking for local TV, radio or catch-up programmes on a connected device.",
+      "requirements": [
+        "Use a compatible device and an internet connection in South Africa. Register with your mobile number and a password on SABC+. Minors need a parent or guardian."
+      ],
+      "watchOut": "Streaming uses your own data. Check the individual programme before you pay for a package or rely on a live sports listing.",
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "id": "tepa-right-to-repair",
+      "kind": "resource",
+      "title": "TEPA Right 2 Repair guide for motorists",
+      "provider": "TEPA Right 2 Repair guide for motorists",
+      "summary": "Read the motorist questions and download the automotive FAQ. TEPA also links to a guide explaining changes to the automotive aftermarket guidelines.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer guides",
+      "officialUrl": "https://tepa.org.za/right-to-repair-faqs/",
+      "bestFor": "South African motorists comparing dealer and independent workshop quotes, especially while a car is under warranty.",
+      "requirements": [
+        "An internet connection and a browser or PDF reader. The public documents opened without registration or payment."
+      ],
+      "watchOut": "The guides are free to read. You may have to pay for work you commission. Damage linked to parts or workmanship can affect the relevant warranty cover.",
+      "lastChecked": "2026-12-15"
+    },
+    {
+      "id": "two-oceans-aquarium-birthday-entry",
+      "kind": "opportunity",
+      "title": "Two Oceans Aquarium free birthday-month entry",
+      "provider": "Two Oceans Aquarium",
+      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+      "requirements": [
+        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
+        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
+        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
+        "Children aged 13 and under need an adult ticket holder with them",
+        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-14"
+    },
+    {
+      "id": "cape-wheel-birthday-club-ride",
+      "kind": "opportunity",
+      "title": "Cape Wheel Birthday Club Free Ride",
+      "provider": "Cape Wheel",
+      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://capewheel.co.za/clubs/",
+      "requirements": [
+        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
+        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
+        "Bring the printed voucher within 30 days and check its expiry date. Without a printout, claim with ID on your birthday only",
+        "Children must be with a parent or guardian",
+        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-14"
+    },
+    {
+      "id": "vodacom-summer-scratch-win-2026",
+      "kind": "deal",
+      "title": "Vodacom Summer Scratch & Win with up to three free plays a day",
+      "provider": "Vodacom",
+      "summary": "Eligible Vodacom customers who opt into VodaBucks get up to three free plays a day across VodaPay and USSD combined. A USSD play uses one of those three. Rewards vary and a win is never guaranteed.",
+      "category": "mobile-data",
+      "categoryLabel": "Mobile & Data",
+      "officialUrl": "https://www.vodacom.co.za/vodacom/shopping/summer",
+      "termsUrl": "https://www.vodacom.co.za/vodacom/terms/promotions/summer-2026",
+      "requirements": [
+        "Eligible prepaid, hybrid, contract and qualifying business customers need a registered Vodacom SIM and VodaBucks membership. Open VodaPay or dial *133# or *135#. You can take up to one free USSD play daily. That leaves up to two free app plays before 23:59 that day. Unused free plays expire. Up to five extra plays a day cost one VodaBuck each. Upsize offers cost extra and are optional. Keep your original reward if you decline. Check the SMS or app for the reward expiry and conditions. Claim and bank any VodaBucks that require it by midnight on Friday of the same week. Normal connectivity and out-of-bundle charges may apply. Rewards are for use in South Africa. Review how the programme processes your usage information and manages marketing preferences before opting in."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2026-12-15",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "best-before-farmgirl-baked-beans-410g",
       "kind": "deal",
       "title": "Farmgirl baked beans 410g for R14.00 at Best Before",
@@ -1050,6 +1139,25 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-14",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "dstv-open-time-2026",
+      "kind": "deal",
+      "title": "DStv Open Time extended to 3 January 2027",
+      "provider": "DStv",
+      "summary": "Paid-up South African Starter, Select, Sports and Movies & Series customers get all live DStv channels at their usual subscription price from 25 November 2026 to 3 January 2027.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.dstv.com/en-za/news/152272/dstv-open-time-2026/",
+      "termsUrl": "https://www.dstv.com/en-za/news/152272/dstv-open-time-2026/",
+      "requirements": [
+        "DStv activates extra live channels automatically for eligible satellite and DStv Stream subscribers. Keep your qualifying package paid up. EasyView and customers who downgrade during the promotion are excluded. Catch Up follows your usual package and streaming uses data. DStv’s 12 December update extends Open Time to 3 January. Some older FAQ text still mentions a return to normal channels on 26 December. Check the live guide before relying on a specific programme."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-03",
+      "lastChecked": "2026-12-15",
       "isAffiliate": false,
       "isSponsored": false
     },

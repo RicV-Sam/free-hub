@@ -1,13 +1,13 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-14
+Generated: 2026-12-15
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 19
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -32,6 +32,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
+| Milton and Everysun school fees and cash competition (milton-everysun-school-fees-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.
@@ -109,15 +110,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 42
+- Matching active public competitions: 54
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Play Smile FM’s Hot or Cold radio competition (sunbet-smile-fm-hot-or-cold-2026) | 2026-12-14 | conditional | yes | yes | Online entry mentioned in entry text | none |
-| Win four Gingerbread Village tickets at Mall of Africa (mall-of-africa-gingerbread-village-2026) | 2026-12-14 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Move with MyCiTi festive quiz in Cape Town (myciti-festive-quiz-2026) | 2026-12-17 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -128,6 +127,7 @@ Recommended normalisation:
 | Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | Win a R5,000 Canal Walk gift card in the Fabulous Festive Gift Guide (canal-walk-fabulous-festive-gift-guide-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a R2,500 Canal Walk gift card with Santa's Shopping Cheat Sheet (canal-walk-santas-shopping-cheat-sheet-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Clicks Trolley Dash worth up to R5,000 for six shoppers (clicks-trolley-dash-december-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |
@@ -146,18 +146,31 @@ Recommended normalisation:
 | Beares Facebook draw: win a Washington seven-piece dining suite (beares-washington-dining-suite-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer (beares-russell-hobbs-microwave-air-fryer-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a Marc Anthony Grow Long haircare hamper (marc-anthony-grow-long-haircare-hamper-2026) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
+| Win two Breedekloof Camino vouchers and Making Healthy Happen (penguin-breedekloof-camino-making-healthy-happen-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag | none |
+| Pick Your Wild Escape with Food Safari with Isibindi (penguin-isibindi-wild-escape-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
+| Food&Home two-night stay at Pullman Cape Town (pullman-cape-town-food-and-home-2027) | 2027-01-15 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win the Foord Teach Your Child to Invest books and tote (child-magazine-foord-investing-book-giveaway) | 2027-01-17 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Win a R500 Wanderflower hamper with Clicks (clicks-new-at-clicks-hamper-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Clicks Read and Win R5,000 cashback with the blue gift tag (clicks-read-and-win-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Win one of three R1,000 Sorbet vouchers with Clicks (clicks-sorbet-voucher-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Clicks Calvin Klein Euphoria perfume competition (clicks-fragrances-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Clicks Purity baby activity centre giveaway (clicks-purity-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Clicks Xtreme Power cleaning hamper competition (clicks-extreme-hamper-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Clicks R1,300 back-to-school hamper competition (clicks-back-to-school-hamper-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
+| Win Onezwa Mbola’s A Food Love Story with Clicks (clicks-cookbook-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | SADC Media Awards 2027 for Southern African journalists (sadc-media-awards-2027) | 2027-02-28 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | SuperSport LaLiga SportyHero Samsung A27 competition (supersport-sportybet-laliga-samsung-a27-2027) | 2027-05-21 | free-entry | yes | yes | Online entry tag | none |
 | SuperSport and Swiffy R5,000 Premier League quiz (supersport-swiffy-premier-league-2027) | 2027-05-30 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| SuperSport Predictor Premier League smartphone competition (supersport-predictor-premier-league-2027) | 2027-05-30 | account-required | yes | yes | Online entry tag | none |
+| Clicks Play to Win R1,000 ClubCard cashback (clicks-play-to-win-2026) | 2027-08-23 | membership-required | yes | yes | Online entry tag | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.

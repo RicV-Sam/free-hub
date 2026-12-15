@@ -2830,5 +2830,159 @@
       "App store links"
     ],
     "exitNote": "Look for the Google Play and App Store buttons on the NSRI SafeTrx page."
+  },
+  {
+    "resourceId": "sabc-plus-free-streaming",
+    "provider": "SABC+",
+    "title": "SABC+ South Africa | How to watch free TV and listen to radio",
+    "description": "Find the official SABC+ sign-up page, free TV and radio options and catch-up limits. Check mobile data and paid content before pressing play.",
+    "intro": "Start in Live if a programme is on now, Radio if you want a station, or Catchup if you missed a broadcast. SABC+ groups free and paid choices in the same service. Check the individual title before accepting a subscription.",
+    "accessHeading": "How to try the free selection",
+    "accessNote": "Use the official SABC+ site for your account and playback. FreeHub has no access to your mobile number or password.",
+    "steps": [
+      "Open SABC+ and choose Sign Up, or Log In if you already have an account. Use your mobile number and follow the registration prompts.",
+      "Pick Live or Radio and select a channel. For a particular series, search for the episode and open its details.",
+      "Check the playback screen. If it asks you to choose a paid package, go back to browse the free selection unless you intend to subscribe."
+    ],
+    "sections": [
+      {
+        "heading": "Can you watch the match online?",
+        "paragraphs": [
+          "Start with the broadcaster’s schedule to find the channel and kick-off time. Then open that channel on SABC+ and look for the specific event. A TV listing alone cannot confirm internet streaming rights.",
+          "Check again shortly before the start. A live stream and a catch-up replay can have different availability, even on the same channel."
+        ]
+      },
+      {
+        "heading": "How to check your data use",
+        "paragraphs": [
+          "If you are on a capped bundle, note the data remaining before and after a short viewing test. Video quality and programme length affect usage. Use Wi-Fi where available and close the player when you finish."
+        ]
+      },
+      {
+        "heading": "Who can use the service?",
+        "paragraphs": [
+          "SABC+ offers personal viewing in South Africa. Keep your login details private. A parent or guardian should supervise younger viewers and check the age rating of each programme."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a free SABC+ account include every programme?",
+        "answer": "No. Registration is free. Some titles and packages have their own charges. Check the selected stream or episode before confirming any payment."
+      },
+      {
+        "question": "Can I listen without watching video?",
+        "answer": "Open Radio in the main menu and pick the station you want. The audio stream still uses data."
+      }
+    ],
+    "sourceSummary": "The SABC+ service, help page and terms explain registration, viewing rights, data costs and paid options.",
+    "sourceLinks": [
+      {
+        "label": "SABC+ live TV and radio",
+        "href": "https://sabc-plus.com/"
+      },
+      {
+        "label": "SABC+ frequently asked questions",
+        "href": "https://sabc-plus.com/index.php/faq"
+      },
+      {
+        "label": "SABC+ service terms",
+        "href": "https://sabc-plus.com/terms-and-conditions"
+      }
+    ],
+    "ctaHeading": "Find a free channel on SABC+",
+    "ctaText": "Open the broadcaster’s site to check the current selection and sign in.",
+    "ctaLabel": "Open SABC+",
+    "trustItems": [
+      "Official broadcaster",
+      "Free and paid options",
+      "Data costs apply"
+    ],
+    "exitTrustItems": [
+      "Official SABC+ website",
+      "Register with SABC+"
+    ],
+    "exitNote": "The SABC+ site handles your login and any paid choices. Check the programme and your data allowance before streaming."
+  },
+  {
+    "resourceId": "tepa-right-to-repair",
+    "provider": "TEPA",
+    "title": "TEPA Right 2 Repair | Free South African motorist guide",
+    "description": "Read the free automotive FAQ before booking a service. Compare quotes, ask about parts and keep records for a South African vehicle under warranty.",
+    "intro": "A cheaper quote only helps if it covers the same work. TEPA’s free motorist FAQ and the Competition Commission guidelines explain how workshop choice, parts and warranty claims fit together. Use them to prepare questions for the dealer and the independent workshop.",
+    "accessHeading": "Find the right document before booking",
+    "accessNote": "The page opens TEPA’s motorist FAQ. The source links below include the downloadable FAQ and the amended guidelines.",
+    "steps": [
+      "Start with the section on vehicles still under warranty. Identify whether you need routine servicing, a repair you will fund or a claim under an existing plan.",
+      "Read the relevant section of the amended guidelines alongside your service plan and warranty. Ask who would pay for the proposed work before you authorise it.",
+      "Request itemised written quotes. Compare labour, parts, VAT, the service record and any warranty the workshop offers on its own work."
+    ],
+    "sections": [
+      {
+        "heading": "Separate a service quote from a warranty claim",
+        "paragraphs": [
+          "If a plan covers your next service, ask the plan administrator which work is included and where it will pay for that work. Compare that amount with what you would pay out of pocket at an independent workshop.",
+          "For an existing fault, ask the warranty provider about its claims process before authorising repairs. Choosing a workshop does not guarantee reimbursement."
+        ]
+      },
+      {
+        "heading": "What if a part or repair causes damage?",
+        "paragraphs": [
+          "The automotive FAQ explains that damage linked to an independent repair or a replacement part can affect the relevant part of a manufacturer’s warranty. Other cover may remain in place. Ask the workshop to explain the risks and its own cover in writing."
+        ]
+      },
+      {
+        "heading": "Keep a record you can use later",
+        "paragraphs": [
+          "Ask for the mileage, date, work performed and part descriptions on the invoice. Have the workshop update the service book. If a claim is declined, ask for the reason in writing and keep it with those records."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does TEPA offer a free car service?",
+        "answer": "The free resource is the information and downloadable guidance. Ask the workshop for a quote before agreeing to any inspection or work."
+      },
+      {
+        "question": "Which document should I check for the updated guidance?",
+        "answer": "Start with the short guide to amendments, then open the Competition Commission’s 2024 guidelines for the full wording. The original FAQ is useful for definitions and examples."
+      }
+    ],
+    "sourceSummary": "TEPA hosts the public FAQ and the guide to amendments. The Competition Commission publishes the full automotive aftermarket guidelines.",
+    "sourceLinks": [
+      {
+        "label": "TEPA Right 2 Repair questions",
+        "href": "https://tepa.org.za/right-to-repair-faqs/"
+      },
+      {
+        "label": "Automotive FAQ for motorists (PDF)",
+        "href": "https://tepa.org.za/wp-content/uploads/2024/06/Automotive-FAQ.pdf"
+      },
+      {
+        "label": "TEPA guide to the amended guidelines",
+        "href": "https://tepa.org.za/guidelines-for-competition-in-the-south-african-automotive-aftermarket/"
+      },
+      {
+        "label": "Summary of the amendments (PDF)",
+        "href": "https://tepa.org.za/wp-content/uploads/2024/10/Guide-to-the-Amended-Guidelines-2.pdf"
+      },
+      {
+        "label": "Competition Commission automotive aftermarket guidelines (PDF)",
+        "href": "https://www.compcom.co.za/wp-content/uploads/2024/09/Guidelines-for-Competition-in-the-South-African-Automotive-Aftermarket-2024.pdf"
+      }
+    ],
+    "ctaHeading": "Read the motorist FAQ",
+    "ctaText": "Open TEPA’s page to read the questions or save the PDF for your next service quote.",
+    "ctaLabel": "Read the TEPA guide",
+    "trustItems": [
+      "Public guide",
+      "No sign-up",
+      "Workshop charges separate"
+    ],
+    "exitTrustItems": [
+      "Official TEPA website",
+      "Free documents"
+    ],
+    "exitNote": "TEPA hosts the documents. You do not need to enter a registration number or send FreeHub any vehicle records."
   }
 ]

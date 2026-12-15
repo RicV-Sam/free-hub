@@ -129,6 +129,23 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "supersport-swiffy-premier-league-2027": "Free entry",
     "supersport-multisport-moment-2026": "Free entry",
     "supersport-sportybet-laliga-samsung-a27-2027": "Free entry",
+    "penguin-breedekloof-camino-making-healthy-happen-2026": "Account required",
+    "pullman-cape-town-food-and-home-2027": "SMS/data rates may apply",
+    "penguin-isibindi-wild-escape-2026": "Account required",
+    "supersport-predictor-premier-league-2027": "Account required",
+    "clicks-trolley-dash-december-2026": "Purchase required",
+    "clicks-la-roche-posay-anthelios-sun-2026": "Purchase required",
+    "clicks-play-to-win-2026": "Membership required",
+    "clicks-customer-satisfaction-survey-2027": "Membership required",
+    "clicks-new-at-clicks-hamper-december-january-clubcard-magazine": "Membership required",
+    "clicks-read-and-win-december-january-clubcard-magazine": "Membership required",
+    "clicks-sorbet-voucher-december-january-clubcard-magazine": "Membership required",
+    "clicks-fragrances-december-january-clubcard-magazine": "Membership required",
+    "clicks-purity-december-january-clubcard-magazine": "Membership required",
+    "clicks-extreme-hamper-december-january-clubcard-magazine": "Membership required",
+    "clicks-back-to-school-hamper-december-january-clubcard-magazine": "Membership required",
+    "clicks-cookbook-december-january-clubcard-magazine": "Membership required",
+    "clicks-have-your-say-december-january-clubcard-magazine": "Membership required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

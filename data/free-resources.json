@@ -2057,5 +2057,43 @@
     "freeDetails": "The National Sea Rescue Institute (NSRI) offers SafeTrx for Android and iPhone. You can record a route, file a trip plan and nominate contacts for overdue alerts.",
     "requirements": "A compatible smartphone with GPS and mobile connectivity. Register in the app and add vessel and emergency contact details for a Sail Plan.",
     "watchOut": "Normal data charges apply. Background GPS uses battery power. A loss of signal can interrupt location updates."
+  },
+  {
+    "id": "sabc-plus-free-streaming",
+    "detailSlug": "sabc-plus-free-streaming",
+    "name": "SABC+ free TV and radio streaming",
+    "resourceType": "public_service",
+    "category": "consumer-support",
+    "categoryLabel": "Free TV and radio",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-15",
+    "lastReviewed": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "reviewDueAt": "2027-01-14",
+    "officialUrl": "https://sabc-plus.com/",
+    "bestFor": "Viewers and listeners in South Africa looking for local TV, radio or catch-up programmes on a connected device.",
+    "freeDetails": "SABC+ offers free registration and a selection of live channels, radio and on-demand programmes. The catalogue also includes paid content.",
+    "requirements": "Use a compatible device and an internet connection in South Africa. Register with your mobile number and a password on SABC+. Minors need a parent or guardian.",
+    "watchOut": "Streaming uses your own data. Check the individual programme before you pay for a package or rely on a live sports listing."
+  },
+  {
+    "id": "tepa-right-to-repair",
+    "detailSlug": "tepa-right-to-repair",
+    "name": "TEPA Right 2 Repair guide for motorists",
+    "resourceType": "public_service",
+    "category": "consumer-support",
+    "categoryLabel": "Free consumer guides",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-15",
+    "lastReviewed": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "reviewDueAt": "2027-01-14",
+    "officialUrl": "https://tepa.org.za/right-to-repair-faqs/",
+    "bestFor": "South African motorists comparing dealer and independent workshop quotes, especially while a car is under warranty.",
+    "freeDetails": "Read the motorist questions and download the automotive FAQ. TEPA also links to a guide explaining changes to the automotive aftermarket guidelines.",
+    "requirements": "An internet connection and a browser or PDF reader. The public documents opened without registration or payment.",
+    "watchOut": "The guides are free to read. You may have to pay for work you commission. Damage linked to parts or workmanship can affect the relevant warranty cover."
   }
 ]

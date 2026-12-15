@@ -3130,7 +3130,8 @@ function getSmsVerticalMatchReasons(competition) {
     reasons.push("SMS entry tag");
   }
 
-  if (hasAnyTag(tags, ["sms", "standard-rates", "shortcode"]) && !tags.has("sms-verification")) {
+  // Standard rates also cover online forms that only use mobile data.
+  if (hasAnyTag(tags, ["sms", "shortcode"]) && !tags.has("sms-verification")) {
     reasons.push("SMS or shortcode tag");
   }
 
