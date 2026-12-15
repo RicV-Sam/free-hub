@@ -1,0 +1,154 @@
+/* The public rate card and its one-page print view use the same prices. */
+.rates-page {
+  --ink: #102f39;
+  --teal: #08685f;
+  --gold: #ffda73;
+  --rule: #d4e2df;
+  margin: 1.5rem auto 3rem;
+  width: min(var(--max-width), calc(100% - 2.5rem));
+  color: var(--ink);
+  line-height: 1.55;
+  font-size: 1rem;
+}
+.rates-page :is(h1,h2,h3,p,dl,dd) { margin: 0; }
+.rates-page :is(h1,h2,h3) { line-height: 1.14; letter-spacing: -.035em; }
+.rates-page h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.rates-page h3 { font-size: 1.27rem; }
+.rates-page :is(a, button) { text-underline-offset: .22em; }
+.rates-page :focus-visible { outline: 3px solid #1974c4; }
+.rates-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(2rem, 4vw, 3.25rem) clamp(1.4rem, 5vw, 4rem);
+  color: white;
+  background: radial-gradient(ellipse at 92% 135%, #108073, transparent 56%), #103941;
+  border-radius: 24px 24px 0 0;
+}
+.rates-hero .mascot { flex: 0 0 auto; margin: 0 5% 0 0; --mascot-height: 210px; }
+.rates-kicker { display: flex; align-items: center; gap: .7rem; color: var(--gold); font-size: .79rem; letter-spacing: .14em; font-weight: 800; text-transform: uppercase; }
+.rates-kicker::before { content: ""; width: 2rem; height: 3px; background: currentColor; }
+.rates-hero h1 { margin: .75rem 0; font-size: clamp(2rem,5vw,4.3rem); letter-spacing: -.055em; color: white; }
+.rates-hero h1 span { color: var(--gold); }
+.rates-hero h1 + p { color: #e1f3f2; max-width: 60ch; font-size: clamp(1rem,1.5vw,1.13rem); }
+.rates-links { display: flex; align-items: center; gap: .25rem 1.5rem; flex-wrap: wrap; margin-top: 1.5rem; }
+.rates-page .rates-button {
+  display: inline-flex;
+  gap: .8rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 45px;
+  padding: .62rem 1.3rem;
+  border-radius: 10px;
+  background: var(--teal);
+  color: white;
+  font-weight: 750;
+  text-decoration: none;
+}
+.rates-page .rates-button:hover { background: var(--ink); }
+.rates-hero .rates-button { background: var(--gold); color: var(--ink); }
+.rates-hero .rates-button:hover { background: #ffebb6; }
+.rates-hero :focus-visible { outline-color: white; }
+.rates-page button { background: none; border: 0; color: inherit; padding: .35rem 0; min-height: 42px; font-size: .93rem; font-weight: 650; text-decoration: underline; }
+.rates-page button[hidden], .rates-print-line, .rates-feedback:empty { display: none; }
+.rates-audience {
+  display: grid; grid-template-columns: 1fr 1.9fr; align-items: center;
+  gap: 1.1rem 1.6rem;
+  border: 1px solid var(--rule); border-top: none;
+  padding: 1.6rem clamp(1.4rem, 5vw, 4rem) 1.3rem;
+  border-radius: 0 0 24px 24px;
+  background: white;
+}
+.rates-audience h2 { font-size: 1.28rem; margin-bottom: .35rem; }
+.rates-audience p { font-size: .87rem; color: #4c636a; }
+.rates-audience dl { display: grid; grid-template-columns: repeat(3,1fr); }
+.rates-audience dl div { display: flex; flex-direction: column-reverse; border-left: 1px solid var(--rule); padding-left: clamp(.6rem,2.7vw,2.5rem); }
+.rates-audience dd { font-weight: 800; font-size: clamp(1.6rem,2.8vw,2.4rem); letter-spacing: -.045em; line-height: 1.12; color: var(--teal); }
+.rates-audience dt { margin-top: .2rem; font-size: .95rem; font-weight: 650; }
+.rates-audience > p { grid-column: 1 / -1; padding-top: 1rem; border-top: 1px solid var(--rule); }
+#packages, .rates-item { scroll-margin-top: 7rem; }
+.rates-heading, .rates-free { display: flex; justify-content: space-between; align-items: center; gap: .5rem 1rem; flex-wrap: wrap; }
+.rates-heading { margin: 2.6rem 0 1.2rem; }
+.rates-heading p { color: #52646c; font-size: .93rem; }
+.rates-free { padding: 1.35rem 2rem; border-radius: 16px; background: #dff4ed; border: 1px solid #b6dbd0; }
+.rates-free h3 { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: 1.1rem; }
+.rates-free h3 span { color: white; background: var(--teal); font-size: .79rem; letter-spacing: .02em; padding: .25rem .6rem; border-radius: 1rem; }
+.rates-free p { margin-top: .4rem; font-size: .94rem; }
+.rates-free a, .rates-contact a { color: #075d55; text-decoration: underline; font-weight: 750; overflow-wrap: anywhere; }
+.rates-list { margin-top: 1rem; padding: 0 2rem; background: white; border-radius: 16px; border: 1px solid var(--rule); }
+.rates-item { display: grid; align-items: center; grid-template-columns: minmax(0,1fr) 8rem 9rem; gap: .65rem clamp(1.5rem,5vw,5rem); padding: 1.65rem 0; }
+.rates-item + .rates-item { border-top: 1px solid var(--rule); }
+.rates-item p, .rates-contact p { margin-top: .55rem; color: #425960; max-width: 68ch; }
+.rates-price strong { display: block; font-size: 1.8rem; line-height: 1.15; letter-spacing: -.04em; }
+.rates-price span { color: #52646c; font-size: .95rem; }
+.rates-actions { display: flex; align-items: center; flex-direction: column; color: var(--teal); }
+.rates-actions .rates-button { width: 100%; }
+.rates-feedback { grid-column: 1 / -1; color: var(--teal); font-weight: 650; overflow-wrap: anywhere; }
+.rates-feedback textarea { margin-top: .6rem; display: block; width: 100%; padding: .75rem; background: white; border: 1px solid var(--teal); border-radius: 8px; font: inherit; font-weight: 400; }
+.rates-contact { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 4rem; padding: 2.3rem 2rem; }
+.rates-contact h3 { font-size: 1.12rem; }
+.rates-contact p + h3, .rates-contact p + p { margin-top: 1rem; }
+@media (max-width: 900px) {
+  .rates-audience { grid-template-columns: 1fr; }
+  .rates-audience dl div:first-child { padding-left: 0; border-left: none; }
+  .rates-hero .mascot { margin: 0; --mascot-height: 150px; }
+  .rates-item { gap: 1rem; grid-template-columns: 1fr 6rem 8rem; }
+}
+@media (max-width: 680px) {
+  .rates-page { width: calc(100% - 1.5rem); margin: .8rem auto 1.5rem; }
+  .rates-hero { display: block; position: relative; padding: 1.5rem 1.15rem 1.15rem; }
+  .rates-kicker { font-size: .68rem; letter-spacing: .1em; }
+  .rates-hero h1 { max-width: calc(100% - 4.8rem); font-size: clamp(1.65rem,7.5vw,2.2rem); }
+  .rates-hero h1 span { display: block; }
+  .rates-hero .mascot { position: absolute; right: .8rem; top: 2.7rem; --mascot-height: 82px; }
+  .rates-hero h1 + p { clear: both; padding-top: .25rem; }
+  .rates-links { margin-top: .95rem; gap: .15rem .85rem; }
+  .rates-audience, .rates-free { padding: 1.15rem; }
+  .rates-audience dl { grid-template-columns: 1fr 1fr 1.1fr; }
+  .rates-audience dt { font-size: clamp(.7rem,3.2vw,.9rem); line-height: 1.3; }
+  .rates-audience dd { font-size: clamp(1.2rem,5.7vw,1.7rem); }
+  .rates-audience p { font-size: .8rem; }
+  .rates-heading { margin: 1.8rem 0 1rem; }
+  .rates-list { padding: 0 1.15rem; }
+  .rates-item { grid-template-columns: 1fr auto; gap: .8rem; padding: 1.25rem 0; }
+  .rates-item > div:first-child { grid-column: 1 / -1; }
+  .rates-price strong { font-size: 1.42rem; }
+  .rates-price span { font-size: .85rem; }
+  .rates-actions { flex-direction: row; flex-wrap: wrap; justify-content: flex-end; gap: .8rem; }
+  .rates-actions .rates-button { width: auto; padding-inline: .9rem; gap: .5rem; }
+  .rates-contact { padding: 1.75rem .5rem; grid-template-columns: 1fr; gap: 1.5rem; }
+}
+@media (max-width: 385px) {
+  .rates-actions { flex-direction: column; gap: 0; }
+  .rates-hero .mascot { --mascot-height: 66px; }
+  .rates-hero h1 { max-width: calc(100% - 3.7rem); }
+}
+@media print {
+  @page { size: A4; margin: 13mm; }
+  html, body, .site-shell { background: white; margin: 0; padding: 0; min-height: 0; }
+  body > :not(.site-shell), .site-shell > :not(.rates-page), .rates-links, .rates-actions, .rates-free a, .rates-feedback { display: none !important; }
+  .rates-page { width: 100%; margin: 0; font-size: 10pt; line-height: 1.36; }
+  .rates-hero { padding: 0 0 4mm; display: flex; border-bottom: 2pt solid var(--teal); background: white; }
+  .rates-hero h1, .rates-hero h1 + p { color: var(--ink); }
+  .rates-hero h1 span, .rates-kicker, .rates-print-line { color: var(--teal); }
+  .rates-hero h1 { font-size: 25pt; margin: 2mm 0; }
+  .rates-hero h1 + p { font-size: 11pt; }
+  .rates-hero .mascot { position: static; --mascot-height: 28mm; }
+  .rates-page h2 { font-size: 16pt; }
+  .rates-page h3, .rates-audience h2 { font-size: 12pt; }
+  .rates-audience { grid-template-columns: 1fr 1.5fr; gap: 3mm; padding: 4mm; }
+  .rates-audience dd { font-size: 16pt; }
+  .rates-audience p, .rates-heading p, .rates-audience dt, .rates-free p, .rates-price span { font-size: 9pt; }
+  .rates-audience > p { padding-top: 2mm; }
+  .rates-heading { margin: 6mm 0 3mm; }
+  .rates-free { padding: 3mm 4mm; }
+  .rates-free h3 span { color: var(--teal); background: white; }
+  .rates-list { padding: 0 4mm; margin-top: 2mm; }
+  .rates-item { grid-template-columns: 1fr 29mm; gap: 7mm; padding: 3.5mm 0; break-inside: avoid; }
+  .rates-price strong { font-size: 15pt; }
+  .rates-item p, .rates-contact p { margin-top: 1mm; }
+  .rates-contact { padding: 5mm 0; gap: 8mm; }
+  .rates-print-line { display: block; border-top: 1pt solid var(--teal); padding: 3mm 0; font-weight: bold; }
+  .rates-print-line a { color: inherit; }
+}

@@ -105,9 +105,9 @@
     "dateModified": "2026-07-27",
     "manualOk": true,
     "manualOkReason": "Official credit-bureau site can return automated-check 403 responses.",
-    "manualOkCheckedAt": "2026-11-14",
+    "manualOkCheckedAt": "2026-12-15",
     "manualOkAllowedDomain": "transunion.co.za",
-    "manualOkEvidence": "The exact official annual-report page confirms one free TransUnion report per year and links to its report portal. Direct automation received HTTP 403."
+    "manualOkEvidence": "The official annual-report page still offers one free TransUnion credit report per year. The automated link check returned HTTP 403."
   },
   {
     "name": "ClearScore South Africa",
@@ -123,9 +123,9 @@
     "dateModified": "2026-07-27",
     "manualOk": true,
     "manualOkReason": "Official site can return automated-check 403 responses.",
-    "manualOkCheckedAt": "2026-11-14",
+    "manualOkCheckedAt": "2026-12-15",
     "manualOkAllowedDomain": "clearscore.com",
-    "manualOkEvidence": "The final official ZA page and the provider’s 6 November guide confirm ongoing free Experian credit score and report access after signup and identity verification. Financial offers are separate."
+    "manualOkEvidence": "The official South African site confirms free sign-up. ClearScore's South African help centre confirms Experian report and score access and identity checks. The automated link check returned HTTP 403."
   },
   {
     "id": "brand-advisor",

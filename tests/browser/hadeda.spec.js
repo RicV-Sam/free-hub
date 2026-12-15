@@ -12,7 +12,9 @@ const offers = offersEnabled ? require("../../data/offers.json").filter(row => o
 const root = path.resolve(__dirname, "../..");
 const visibleMascots = page => page.locator("[data-mascot]:visible");
 const guides = ["guides", "blog", "best-competitions-south-africa-this-month", "free-stuff-south-africa", "free-samples-south-africa", "free-online-courses-south-africa", "free-childrens-books-south-africa", "free-credit-report-south-africa", "birthday-freebies", student.slug, "free-parks-entry-south-africa-september-2026", "how-we-verify-competitions", "how-to-enter-competitions-safely", "how-to-spot-a-scam-competition", "legit-competitions-south-africa", "competition-closing-date-checklist", "competition-entry-cost-labels", "till-slip-competitions-south-africa", "whatsapp-competitions-south-africa", "app-competitions-south-africa", "fake-competition-winner-messages", "purchase-required-competitions-explained", "paid-entry-competitions-explained", "south-african-lottery"];
-const browseRoutes = ["/competitions/", "/category/cash/", "/tag/free-entry/", "/brands/", "/brand/clicks/", "/win-a-car/", ...(offersEnabled ? ["/offers/", "/coupons/", "/deals/"] : []), unverifiedData.PUBLIC_PATH];
+const brands = shared.getGeneratedBrandPageDefinitions(current.core);
+const sampleBrand = brands.find(brand => brand.slug === "clicks") || brands[0];
+const browseRoutes = ["/competitions/", "/category/cash/", "/tag/free-entry/", "/brands/", ...(sampleBrand ? [`/brand/${sampleBrand.slug}/`] : []), "/win-a-car/", ...(offersEnabled ? ["/offers/", "/coupons/", "/deals/"] : []), unverifiedData.PUBLIC_PATH];
 const layoutRoutes = ["/", "/competitions/", "/free-stuff-south-africa/", "/best-competitions-south-africa-this-month/", "/about/", "/not-a-freehub-page/", `/${student.slug}/`, "/offers/", "/win-a-car/", "/free-samples-south-africa/", "/how-to-enter-competitions-safely/"];
 
 test.beforeEach(async ({ page }) => {
@@ -33,7 +35,12 @@ test("guides, browsing hubs and detail pages use their expected mascot poses", a
     expect((await page.goto(route, { waitUntil: "domcontentloaded" })).status(), route).toBe(200);
     await expect(visibleMascots(page)).toHaveCount(1);
     const emptyOffers = ["/offers/", "/coupons/", "/deals/"].includes(route) && !offers.some(row => route === "/offers/" || row.type === (route === "/coupons/" ? "coupon" : "deal"));
-    await expect(visibleMascots(page)).toHaveAttribute("data-mascot", emptyOffers ? "recover" : "browse");
+    const emptyBrands = route === "/brands/" && !brands.length;
+    if (emptyBrands) {
+      await expect(page.getByText("No brand pages qualify right now", { exact: true })).toBeVisible();
+      await expect(page.locator('a[href^="/brand/"]')).toHaveCount(0);
+    }
+    await expect(visibleMascots(page), route).toHaveAttribute("data-mascot", emptyOffers || emptyBrands ? "recover" : "browse");
   }
   const utilityRoutes = ["/contact/", "/privacy-policy/", "/terms-of-use/", "/submit-a-competition/", "/report-a-competition/", "/club/", "/club/account/", ...(offersEnabled ? ["/submit-an-offer/"] : [])];
   const detailRoutes = [
@@ -41,7 +48,7 @@ test("guides, browsing hubs and detail pages use their expected mascot poses", a
     ...(offers[0] ? [offerData.getOfferPath(offers[0])] : []),
     ...(current.publicOpportunities[0] ? [`/opportunity/${current.publicOpportunities[0].slug}/`] : []),
   ];
-  for (const [pose, routes] of [["read", utilityRoutes], ["direct", detailRoutes]]) {
+  for (const [pose, routes] of [["read", utilityRoutes], ["direct", detailRoutes], ["welcome", ["/advertise/"]]]) {
     for (const route of routes) {
       expect((await page.goto(route, { waitUntil: "domcontentloaded" })).status(), route).toBe(200);
       await expect(visibleMascots(page), route).toHaveCount(1);

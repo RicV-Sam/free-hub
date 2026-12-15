@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-14",
-  "count": 102,
+  "asOfDate": "2026-12-15",
+  "count": 99,
   "counts": {
-    "freeStuff": 56,
+    "freeStuff": 54,
     "resources": 54,
-    "opportunities": 2,
-    "offers": 46
+    "opportunities": 0,
+    "offers": 45
   },
   "items": [
     {
@@ -874,44 +874,6 @@
       "lastChecked": "2026-12-14"
     },
     {
-      "id": "two-oceans-aquarium-birthday-entry",
-      "kind": "opportunity",
-      "title": "Two Oceans Aquarium free birthday-month entry",
-      "provider": "Two Oceans Aquarium",
-      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-      "requirements": [
-        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
-        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
-        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
-        "Children aged 13 and under need an adult ticket holder with them",
-        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-14"
-    },
-    {
-      "id": "cape-wheel-birthday-club-ride",
-      "kind": "opportunity",
-      "title": "Cape Wheel Birthday Club Free Ride",
-      "provider": "Cape Wheel",
-      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://capewheel.co.za/clubs/",
-      "requirements": [
-        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
-        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
-        "Bring the printed voucher within 30 days and check its expiry date. Without a printout, claim with ID on your birthday only",
-        "Children must be with a parent or guardian",
-        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-14"
-    },
-    {
       "id": "best-before-farmgirl-baked-beans-410g",
       "kind": "deal",
       "title": "Farmgirl baked beans 410g for R14.00 at Best Before",
@@ -1507,26 +1469,6 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-01-10",
       "lastChecked": "2026-12-10",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "cathay-pacific-big-december-flight-codes-2026",
-      "kind": "coupon",
-      "title": "Cathay Pacific South Africa December flight discount codes",
-      "provider": "Cathay Pacific",
-      "summary": "Signed-in Cathay members can save R2,000 on eligible flights, or R3,500 on eligible Mastercard return bookings to Hong Kong. Each code has a separate ticket limit.",
-      "category": "travel",
-      "categoryLabel": "Travel",
-      "officialUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
-      "termsUrl": "https://flights.cathaypacific.com/en_ZA/offers/cathay-pacific-bigdecember-offer.html",
-      "couponCode": "ZADEC2K",
-      "requirements": [
-        "Log in on the Cathay South Africa website and enter the code before checkout. ZADEC2K gives R2,000 off the first 100 eligible one-way or return tickets for travel by 31 March 2027. For Hong Kong return trips paid with Mastercard, use ZAMCDEC for R3,500 off the first 40 eligible tickets, for travel by 30 June 2027. Both require eligible Cathay-marketed and operated flights originating in South Africa. Taxes, fuel surcharges, packages, multi-city, app bookings and stopovers are excluded. Remaining ticket allocations are unpublished. Check the fare before paying."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
-      "lastChecked": "2026-12-11",
       "isAffiliate": false,
       "isSponsored": false
     },

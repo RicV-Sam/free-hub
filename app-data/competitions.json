@@ -1,59 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-14",
+  "asOfDate": "2026-12-15",
   "count": 125,
   "competitions": [
-    {
-      "id": "sunbet-smile-fm-hot-or-cold-2026",
-      "title": "Play Smile FM’s Hot or Cold radio competition",
-      "brand": "Smile FM / SunBet",
-      "summary": "Selected listeners have 30 seconds on air to guess a number from 1 to 50. The participating stations share a weekly R35,000 prize pool.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/sunbet-smile-fm-hot-or-cold-2026.webp",
-      "closingDate": "2026-12-14",
-      "closingAt": "2026-12-14T23:59:00+02:00",
-      "category": "Cash",
-      "prizeName": "A share of the R35,000 weekly cash pool",
-      "entryCostType": "unclear",
-      "entryCostLabel": "Entry requirements unclear",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African citizens or permanent residents aged 18+. Smile FM is the Western Cape station. Promoter staff, suppliers and their immediate families are excluded.",
-      "entrySteps": [
-        "Register through Smile FM’s competition form. The standard on-air round gives selected entrants 30 seconds.",
-        "Answer the station’s call and guess the number from 1 to 50 using the presenter’s clues.",
-        "The optional extra-time route involves a SunBet account and qualifying play. That route grants 60 seconds and an extra clue."
-      ],
-      "officialUrl": "https://smilefm.co.za/win-with-sunbets-hot-or-cold-competition/",
-      "termsUrl": "https://hot1027.co.za/wp-content/uploads/2026/12/SUNBET-HOT-OR-COLD-COMPETITION-TsCs.pdf",
-      "lastChecked": "2026-12-04",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "mall-of-africa-gingerbread-village-2026",
-      "title": "Win four Gingerbread Village tickets at Mall of Africa",
-      "brand": "Things to Do With Kids and Mall of Africa",
-      "summary": "Two families can each win a 50-minute session for four in Midrand. Each set of tickets is worth R260 and includes biscuit decorating and festive games.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/mall-of-africa-gingerbread-village-2026.webp",
-      "closingDate": "2026-12-14",
-      "category": "Experiences",
-      "prizeName": "four tickets to Mall of Africa’s Gingerbread Village",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "For families who can visit Mall of Africa in Midrand by 24 December. The activities suit ages 2 to 10, but other ages can take part. A parent or guardian must supervise children throughout. The organiser gives no separate minimum age for the entrant.",
-      "entrySteps": [
-        "Open the giveaway page and use its Facebook and Instagram links to like the competition post on both platforms.",
-        "Like and follow both Things to Do With Kids and Mall of Africa on Facebook and Instagram. Tag at least three friends who would enjoy the outing.",
-        "Return to the giveaway page. Enter your first and last name and email address in the Gingerbread Village form. Review the marketing email consent box before submitting your entry."
-      ],
-      "officialUrl": "https://thingstodowithkids.co.za/mall-of-africa-gingerbread-village-giveaway-2026/",
-      "termsUrl": "https://thingstodowithkids.co.za/mall-of-africa-gingerbread-village-giveaway-2026/",
-      "lastChecked": "2026-12-13",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "sausage-saloon-macbook-neo-2026",
       "title": "Sausage Saloon: Win a MacBook Neo",
@@ -129,6 +78,32 @@
       "termsUrl": "https://www.mentos.co.za/competitions",
       "lastChecked": "2026-12-12",
       "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
+      "id": "disney-avengers-doomsday-emperors-palace-hampers",
+      "title": "Avengers: Doomsday hamper giveaway at Emperors Palace",
+      "brand": "Disney Studios Africa",
+      "summary": "At the 15 December screening in Johannesburg, Gauteng adults can pose on the Doctor Doom throne for a chance at one of ten hampers. Posts close at 17:00 SAST on 16 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/disney-avengers-doomsday-emperors-palace-hampers.webp",
+      "closingDate": "2026-12-16",
+      "closingAt": "2026-12-16T17:00:00+02:00",
+      "category": "Lifestyle",
+      "prizeName": "One of 10 Avengers: Doomsday merchandise hampers",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "Gauteng residents aged 18 or older who attend the special screening at Emperors Palace on 15 December. Recent Disney winners and people connected to the promotion are excluded under the rules.",
+      "entrySteps": [
+        "At the 15 December special screening, sit on the Doctor Doom throne and photograph or film your Avengers-inspired pose.",
+        "Share the photo or video on both Instagram and Facebook. Follow and tag @disneystudiosafrica. Keep your Instagram profile public during the competition.",
+        "Enter once per person by 17:00 SAST on 16 December. Disney plans to contact winners by Instagram direct message on 7 January."
+      ],
+      "officialUrl": "https://www.disney.co.za/disney-social-media-competition-terms",
+      "termsUrl": "https://lumiere-a.akamaihd.net/v1/documents/doomsday_special_screening_event_at_emperors_palace_joh_42898f8f.pdf",
+      "lastChecked": "2026-12-07",
+      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -330,7 +305,7 @@
       "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
       "lastChecked": "2026-12-10",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "sale-hunter-december-cash-2026",
@@ -356,7 +331,7 @@
       "termsUrl": "https://salehunter.co.za/giveaway-terms",
       "lastChecked": "2026-12-13",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "tropika-pep-stylo-quantum-weekly-draws-2026",
@@ -2962,6 +2937,32 @@
       "officialUrl": "https://www.mochachos.com/entry-form/",
       "termsUrl": "https://www.mochachos.com/terms-and-conditions/",
       "lastChecked": "2026-12-06",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "milton-everysun-school-fees-2027",
+      "title": "Milton and Everysun school fees and cash competition",
+      "brand": "Milton and Everysun",
+      "summary": "From 15 December 2026 to 28 February 2027, qualifying Milton or Everysun purchases can enter a draw for school fees or cash.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-10/milton-everysun-school-fees-2027.webp",
+      "closingDate": "2027-02-28",
+      "closingAt": "2027-02-28T23:59:00+02:00",
+      "category": "Education",
+      "prizeName": "Two R50,000 school-fee payments and fifty R1,000 cash prizes",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South African citizens or permanent residents aged 18 or older. The rules exclude those connected to the promoter or its suppliers and specified partners and family members.",
+      "entrySteps": [
+        "Make a qualifying purchase during the promotion. A single Milton item does not qualify on its own.",
+        "Scan the campaign QR code or send Hi to 060 602 7355 on WhatsApp. Follow the prompts and check that your details are correct.",
+        "Submit by 23:59 South African time on 28 February 2027. The organisers contact selected winners by phone or email."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/milton-and-everysun-back-to-school-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/milton-and-everysun-back-to-school-competition.pdf",
+      "lastChecked": "2026-12-10",
       "isHighValue": true,
       "isClosingSoon": false
     },

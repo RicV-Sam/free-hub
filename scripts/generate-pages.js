@@ -3,6 +3,7 @@ const { renderAirtimeDash, renderAirtimeDashAdmin } = require("./lib/airtime-das
 const airtimeDashSettings = require("../data/airtime-dash.json");
 const { featuredVideoSlugs, promotedDiscoverySlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
 const whatsappChannel = require("./lib/whatsapp-channel.js");
+const advertising = require("./lib/advertising.js");
 const winners = require("./lib/competition-winners.js");
 const path = require("path");
 const { createLocalImageDimensionWriter } = require("./lib/local-image-dimensions.js");
@@ -309,6 +310,7 @@ const TRUST_PAGE_DEFINITIONS = [
   ...GROCERY_PAGES,
   ...getReviewedGuides(LIFECYCLE_REFERENCE_DATE_ISO),
   whatsappChannel.page,
+  advertising.page,
   PARKS_GUIDE,
   {
     slug: STUDENT_GUIDE.slug,
@@ -337,6 +339,7 @@ const TRUST_PAGE_DEFINITIONS = [
   },
   {
     slug: "about",
+    dateModified: "2026-12-15",
     title: "About Freehub | Free Stuff, Savings & Competitions",
     description:
       "Learn how Freehub helps South Africans explore free resources, rewards, savings and competitions, understand requirements and find official sources.",
@@ -348,7 +351,7 @@ const TRUST_PAGE_DEFINITIONS = [
   {
     slug: "contact",
     adsAllowed: false,
-    dateModified: "2026-09-25",
+    dateModified: "2026-12-15",
     title: "Contact Freehub | Report Competition Issues",
     description:
       "Contact Freehub about broken links, expired competitions, suspicious listings, corrections, or brand removal requests.",
@@ -361,6 +364,10 @@ const TRUST_PAGE_DEFINITIONS = [
         paragraphs: [
           "Send listing corrections and general messages to hello@freehub.co.za.",
           "Companies can use the submit-a-competition page for review requests. Listing corrections and suspicious listing reports should include the competition title, the Freehub page URL and the official source URL where available.",
+        ],
+        sources: [
+          { label: "Submit a competition for free", href: "/submit-a-competition/" },
+          { label: "Advertising rates and sponsorships", href: "/advertise/" },
         ],
       },
       {
@@ -1912,15 +1919,16 @@ const TRUST_PAGE_DEFINITIONS = [
   },
   {
     slug: "submit-a-competition",
-    dateModified: "2026-10-14",
+    dateModified: "2026-12-15",
     title: "Submit a Competition South Africa | Brand Review & Listing | Freehub",
     description:
       "Submit a South African competition, giveaway or prize draw to Freehub for editorial review, validation and a possible SEO-friendly listing with official source links.",
     heading: "Submit a Competition to Freehub",
     intro:
-      "Brands, agencies and promoters can submit South African competitions, giveaways and prize draws to Freehub for editorial review. We check the official source, entry requirements, closing date and user safety basics before deciding whether a listing can be published.",
+      "Standard listings are free. Brands, agencies and promoters can send South African competitions for editorial review. We check the official source, entry requirements, closing date and safety before publication.",
     actions: [
       { label: "Email your competition", href: "mailto:hello@freehub.co.za?subject=Competition%20submission%20for%20Freehub", className: "btn--primary" },
+      { label: "Optional paid promotion", href: "/advertise/", className: "btn--secondary" },
       { label: "Review Criteria", href: "/how-we-verify-competitions/", className: "btn--secondary" },
       { label: "Campaign information review", href: "mailto:hello@freehub.co.za?subject=Campaign%20information%20review", className: "btn--secondary" },
     ],
@@ -3342,6 +3350,7 @@ function renderSiteFooter(options = {}) {
               <a href="/free-childrens-books-south-africa/">Free children's books</a>
               <a href="/free-credit-report-south-africa/">Free credit report</a>${OFFERS_ENABLED ? '\n              <a href="/offers/">Coupons &amp; Deals</a>\n              <a href="/coupons/">Coupon codes</a>\n              <a href="/deals/">Deals</a>\n              <a href="/submit-an-offer/">Submit an offer</a>' : ""}
               <a href="/submit-a-competition/">Submit a competition</a>
+              <a href="/advertise/">Advertise on FreeHub</a>
               <a href="/report-a-competition/">Report a competition</a>
               <a href="/club/">My competitions</a>
               <a href="/refer-and-win/">Refer &amp; Win</a>
@@ -8387,7 +8396,7 @@ function renderAboutPage(page) {
           <div>
             <p class="section-kicker">Brands, agencies and promoters</p>
             <h2 id="about-promoters-heading">Submit a public South African competition for review</h2>
-            <p>Send the official source, entry requirements, closing date and prize details. Every submission is reviewed manually; submitting does not guarantee publication.</p>
+            <p>Send the official source, entry requirements, closing date and prize details. Standard listings are free and subject to editorial review. Brands can also <a href="/advertise/"><strong>explore sponsored placements and rates</strong></a>.</p>
           </div>
           <a class="btn btn--primary" href="/submit-a-competition/" data-about-event="about_submit_competition_click" data-about-placement="promoters">Submit a Competition</a>
         </section>
@@ -8909,6 +8918,7 @@ function writeVideoPages(activeCompetitions = []) {
 }
 
 function renderTrustPage(page) {
+  const isAdvertising = page.slug === advertising.page.slug;
   const isWinners = page.slug === winners.slug;
   if (page.groceryPage) return getGroceryRenderer().renderPage(page, grocery.getGroceryPrices(publicOffers, { asOfDate: LIFECYCLE_REFERENCE_DATE_ISO }));
   if (page.slug === whatsappChannel.page.slug) {
@@ -9050,6 +9060,7 @@ function renderTrustPage(page) {
     <link rel="stylesheet" href="${escapeAttribute(getStylesheetHref("/"))}" />
     ${renderEditorialAdStyles(page.slug)}
     ${isWinners ? '<link rel="stylesheet" href="/assets/competition-winners.css" />' : ""}
+    ${isAdvertising ? '<link rel="stylesheet" href="/assets/advertising.css?v=20261215" />' : ""}
     ${page.fuelRewards ? '<link rel="stylesheet" href="/assets/fuel-rewards.css?v=20261011-fuel-v1" />' : ""}
     ${(isStudentGuide || page.studentOffer) ? '<link rel="stylesheet" href="/assets/student-guide.css?v=20260907-ads" />\n    ' : ""}${page.adsAllowed === false ? "" : GUEST_ADS_SCRIPT}
     ${renderGoogleTagManagerHead(`{ page_type: 'trust', trust_page: ${escapeScript(JSON.stringify(page.slug))} }`)}
@@ -9060,7 +9071,7 @@ function renderTrustPage(page) {
     ${renderMetaPixelNoScript()}
     <div class="site-shell">
       ${renderTopNavigation({ active: page.requiresOffers === true ? "offers" : undefined })}
-      ${renderModernHero({
+      ${isAdvertising ? advertising.render(escapeHtml) : `${renderModernHero({
         className: page.heroClassName || "hero--utility hero--trust",
         mascotPose: page.studentOffer ? "direct" : (["contact", "privacy-policy", "terms-of-use", "submit-an-offer", "submit-a-competition", "report-a-competition"].includes(page.slug) ? "" : "read"),
         eyebrow: page.eyebrow || "Freehub trust",
@@ -9140,10 +9151,11 @@ function renderTrustPage(page) {
               .join("\n            ")}
           </div>
         </section>
-      </main>
+      </main>`}
 
       ${renderSiteFooter()}
     </div>
+    ${isAdvertising ? '<script defer src="/shared/promotion-analytics.js?v=20261215"></script><script defer src="/shared/advertising.js?v=20261215"></script>' : ""}
     ${page.slug === "submit-an-offer" ? '<script type="module" src="/shared/offer-contribution-ui.js"></script>' : ""}
     ${page.fuelRewards ? '<script defer src="/shared/fuel-rewards-engine.js?v=20261011-fuel-v1"></script><script defer src="/shared/fuel-rewards-ui.js?v=20261011-fuel-v1"></script>' : ""}
     <script type="module" src="/shared/auth-ui.js?v=20260917-account-save-v2"></script>
@@ -10863,6 +10875,7 @@ function buildTrustPageServiceStructuredData(page, canonicalUrl) {
     "@type": "Service",
     name: page.service.name || page.heading,
     serviceType: page.service.serviceType || "Editorial review",
+    ...(page.service.offers ? { offers: page.service.offers } : {}),
     description: page.description,
     url: canonicalUrl,
     areaServed: {

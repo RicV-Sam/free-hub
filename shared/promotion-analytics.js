@@ -3,7 +3,13 @@
   if (global.FreeHubPromotionAnalytics) return;
   const document = global.document;
   const modules = [...document.querySelectorAll("[data-freehub-promotion]")];
-  if (!modules.length) return;
+  // The rate card shares the consent check but has no campaign observer or timers.
+  if (!modules.length) {
+    if (document.querySelector("[data-advertiser-page]")) {
+      global.FreeHubPromotionAnalytics = Object.freeze({ hasAnalyticsConsent });
+    }
+    return;
+  }
   const states = new Map();
   const keyFor = (element) => [element.dataset.campaignId, element.dataset.placementId, element.dataset.creativeId].join(":");
   modules.forEach((element) => states.set(keyFor(element), { element, ratio: 0, since: null, viewed: false, clicked: false }));
