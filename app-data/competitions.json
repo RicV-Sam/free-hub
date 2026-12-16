@@ -1,85 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-15",
-  "count": 142,
+  "asOfDate": "2026-12-16",
+  "count": 153,
   "competitions": [
-    {
-      "id": "sausage-saloon-macbook-neo-2026",
-      "title": "Sausage Saloon: Win a MacBook Neo",
-      "brand": "Sausage Saloon",
-      "summary": "Buy a qualifying Local Wors Feast or Fiesta Deal at a participating Sausage Saloon, then submit its unique receipt number through the official form for a chance to win one MacBook Neo advertised at R13,999.",
-      "imageUrl": "https://freehub.co.za/assets/listings/sausage-saloon-macbook-neo-2026.webp",
-      "closingDate": "2026-12-15",
-      "category": "Tech",
-      "prizeName": "One Apple MacBook Neo",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18+. Sausage Saloon/franchise staff, associated agencies and service providers, and specified immediate family/partners are excluded.",
-      "entrySteps": [
-        "Read the official rules and check that your outlet and deal participate before buying.",
-        "Buy a Local Wors Feast or Fiesta Deal during the campaign and retain the original till slip or a clear photo.",
-        "Complete the official form with your contact details, outlet, date, deal and unique receipt number. Answer the mandatory questions and accept the entry terms; promotional marketing consent is separate.",
-        "Submit before 23:59 on 15 December. Every new qualifying purchase/receipt allows another entry; duplicate receipt numbers do not.",
-        "Keep proof until verification is complete and monitor your email/mobile. The provisional winner must verify age, residence and purchase."
-      ],
-      "officialUrl": "https://www.sausagesaloon.co.za/competitions/",
-      "termsUrl": "https://www.sausagesaloon.co.za/competitions/",
-      "lastChecked": "2026-10-21",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "mambos-suzuki-swift-2026",
-      "title": "Mambo’s Suzuki Swift",
-      "brand": "Mambo’s Storage & Home",
-      "summary": "Buy R750 or more in one physical-store transaction for a Suzuki Swift draw. Submit the receipt once in-store or online; online shopping orders do not qualify.",
-      "imageUrl": "https://freehub.co.za/assets/listings/mambos-suzuki-swift-2026.webp",
-      "closingDate": "2026-12-15",
-      "category": "Cars",
-      "prizeName": "One Suzuki Swift 1.2 GL Auto",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Official provider entry",
-      "eligibility": "South African residents aged 18+, with a valid SA ID or passport and lawful-residence permit. Promoter/supplier/independent-draw-person and related-party exclusions apply. A driver’s licence is not required to enter or win.",
-      "entrySteps": [
-        "Spend at least R750 in one transaction at a participating physical Mambo’s store. Online purchases do not qualify.",
-        "Enter the receipt once, either in the store entry box or through the official receipt-photo form. Keep the original receipt."
-      ],
-      "officialUrl": "https://mambos.co.za/win-a-car/",
-      "termsUrl": "https://mambos.co.za/win-a-car/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "mentos-find-your-fresh-2026",
-      "title": "Mentos Find Your Fresh weekly vouchers and cash draw",
-      "brand": "Mentos",
-      "summary": "Two qualifying Mentos products on one slip give you a shot at a weekly voucher. The ten R10,000 cash prizes have a separate leaderboard requirement.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-12/mentos-find-your-fresh-2026.webp",
-      "closingDate": "2026-12-15",
-      "closingAt": "2026-12-15T23:59:59+02:00",
-      "category": "Cash",
-      "prizeName": "A R25 to R250 weekly voucher or a R10,000 cash grand prize",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African residents aged 18 or older with proof of residency. The promoter, suppliers, agencies, competition staff and their immediate families and households cannot enter.",
-      "entrySteps": [
-        "Check the product and barcode tables in the rules. Buy two or more qualifying items together in South Africa, in store or online. Keep the original slip.",
-        "Send Fresh by WhatsApp to 079 953 9096 or scan the in-store QR code. Follow the prompts and upload the whole slip with the shop, date, time and products visible. Use each slip only once.",
-        "The last two voucher periods run 7–13 and 14–15 December. Submit before the relevant period ends. Send LEADERBOARD in the chat to check your provisional position."
-      ],
-      "officialUrl": "https://www.mentos.co.za/competitions",
-      "termsUrl": "https://www.mentos.co.za/competitions",
-      "lastChecked": "2026-12-12",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
     {
       "id": "disney-avengers-doomsday-emperors-palace-hampers",
       "title": "Avengers: Doomsday hamper giveaway at Emperors Palace",
@@ -283,6 +206,31 @@
       "isClosingSoon": true
     },
     {
+      "id": "diageo-checkers-vw-t-cross-2026",
+      "title": "Diageo Volkswagen T-Cross draw at Checkers",
+      "brand": "Diageo South Africa and Checkers",
+      "summary": "One Volkswagen T-Cross is the prize for this adult-only competition. A participating Diageo six-pack and an Xtra Savings profile are required.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/diageo-checkers-vw-t-cross-2026.webp",
+      "closingDate": "2026-12-20",
+      "category": "Cars",
+      "prizeName": "One Volkswagen T-Cross",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Checkers Liquor or Sixty60 with Xtra Savings",
+      "eligibility": "SA residents aged 18+ with a valid SA ID or proof of residence and registered Xtra Savings membership. Promoter, retailer and agency personnel, suppliers, service providers and immediate families are excluded. A valid driver’s licence may be requested.",
+      "entrySteps": [
+        "Confirm that the store and six-pack are part of the Diageo RTD promotion before paying. Only adults may participate.",
+        "Scan or swipe your Xtra Savings card at Checkers Liquor or use the linked profile on Checkers Sixty60. Save the slip or invoice.",
+        "A separate qualifying purchase is needed for each entry. Check your registered contact details for the draw planned around 21 December."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/diageo-rtd-win-a-vw-t-cross-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/diageo-rtd-win-a-vw-t-cross-competition.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
       "id": "spar2u-kzn-find-the-elf-2026",
       "title": "Find an elf or Santa in your SPAR2U delivery in KZN",
       "brand": "SPAR KZN / SPAR2U",
@@ -357,7 +305,7 @@
       "termsUrl": "https://www.clover.co.za/competitions/pep-stylo-social-media-competition/",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ecr-mcdonalds-fugitive-december-2026",
@@ -383,7 +331,7 @@
       "termsUrl": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
       "lastChecked": "2026-12-10",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "aramex-checkers-store-to-door-2026",
@@ -409,7 +357,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/store-to-door-competition-ts-cs.pdf",
       "lastChecked": "2026-12-12",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ctm-australia-trip-competition-2026",
@@ -688,6 +636,81 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
       "lastChecked": "2026-12-08",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "today-checkers-grocery-vouchers-2026",
+      "title": "Today pies and pastries draw for 100 Checkers vouchers",
+      "brand": "Today and Checkers",
+      "summary": "Premier FMCG has 100 grocery vouchers worth R1,000 each. One Today product with an active Xtra Savings card is enough for a qualifying purchase.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/today-checkers-grocery-vouchers-2026.webp",
+      "closingDate": "2026-12-27",
+      "category": "Groceries",
+      "prizeName": "R1,000 Checkers grocery voucher",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Today purchase linked to Xtra Savings",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded. A win in a promoter or Shoprite Checkers competition in the three months before the draw may disqualify you.",
+      "entrySteps": [
+        "Choose any Today product at Checkers or Checkers Hyper nationwide, or on Checkers Sixty60.",
+        "Swipe or scan your active Xtra Savings card in store. For delivery, use the linked profile and retain the Sixty60 invoice.",
+        "Keep the till slip for every qualifying shop. Each repeat entry requires a separate purchase. Check your mobile number for the prize SMS."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/today-pies-ts-cs.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/today-pies-ts-cs.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "lurpak-checkers-vouchers-2026",
+      "title": "Lurpak draw for ten R2,000 Checkers vouchers",
+      "brand": "Lurpak and Checkers",
+      "summary": "A single Lurpak product can put you in the draw for a R2,000 Checkers voucher. The same entry rule applies at Checkers, Checkers Hyper and on Sixty60.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/lurpak-checkers-vouchers-2026.webp",
+      "closingDate": "2026-12-27",
+      "category": "Groceries",
+      "prizeName": "R2,000 Checkers voucher",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Lurpak purchase linked to Xtra Savings",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded. A win in a promoter or Shoprite Checkers competition in the three months before the draw may disqualify you.",
+      "entrySteps": [
+        "Choose any Lurpak product at Checkers or Checkers Hyper nationwide, or on Checkers Sixty60.",
+        "Swipe or scan your active Xtra Savings card in store. For delivery, use the linked profile and retain the Sixty60 invoice.",
+        "Keep the till slip for every qualifying shop. Each repeat entry requires a separate purchase. Make sure both your phone number and email are current."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/lurpak-competition-ts-cs.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/lurpak-competition-ts-cs.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "amarula-checkers-shoprite-smeg-2026",
+      "title": "Amarula and Xtra Savings draw for 15 SMEG fridges",
+      "brand": "Amarula and Heineken Beverages",
+      "summary": "Fifteen winners each receive a SMEG refrigerator. This Shoprite and Checkers promotion runs separately from the earlier Boxer draw.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/amarula-checkers-shoprite-smeg-2026.webp",
+      "closingDate": "2026-12-27",
+      "category": "Home",
+      "prizeName": "One SMEG refrigerator per winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic entry via Xtra Savings or Sixty60",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded. A win in a promoter or Shoprite Checkers competition in the three months before the draw may disqualify you.",
+      "entrySteps": [
+        "Confirm that the Amarula product is included in the Shoprite or Checkers draw. Entry is limited to adults.",
+        "Swipe Xtra Savings when paying in store or use the linked Sixty60 account. Keep your till slip or invoice. Each entry needs a separate purchase.",
+        "Check your Xtra Savings contact details. Three failed attempts can cost you the prize. A confirmed winner must verify identity and give the organiser a delivery address."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/amarula-win-a-smeg.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/amarula-win-a-smeg.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -1780,14 +1803,14 @@
       "id": "ukhozi-fm-ingoma-ehlukanisa-unyaka-2026",
       "title": "Ukhozi FM Song of the Year listener car competition",
       "brand": "Ukhozi FM",
-      "summary": "Vote in Ukhozi FM’s Top 10 by noon on 31 December. The listener with the most valid votes across the campaign wins the car. Each SMS costs R1.50.",
+      "summary": "Vote in Ukhozi FM’s Top 10 before noon on 31 December. Each SMS or WhatsApp vote costs R1.50. The listener with the most valid votes wins a car.",
       "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/ukhozi-fm-ingoma-ehlukanisa-unyaka-2026.webp",
       "closingDate": "2026-12-31",
       "closingAt": "2026-12-31T12:00:00+02:00",
       "category": "Cars",
       "prizeName": "A new car for the listener with the highest total of valid votes",
-      "entryCostType": "standard_data_may_apply",
-      "entryCostLabel": "SMS/data rates may apply",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
       "purchaseRequired": false,
       "entryMethod": "SMS",
       "eligibility": "South African residents aged 18+. SABC, Ukhozi FM and campaign sponsor employees, their immediate families and people administering the competition are excluded.",
@@ -1797,8 +1820,8 @@
         "Complete voting before 12:00 SAST on 31 December. Ukhozi counts valid votes received through its official channels."
       ],
       "officialUrl": "https://www.ukhozifm.co.za/ukhozifm/competition/%F0%9F%9A%A8-ingoma-ehlukanisa-unyaka-2026-ukhozi-fm-top-10%F0%9F%9A%A8/",
-      "termsUrl": "https://www.ukhozifm.co.za/ukhozifm/wp-content/uploads/2026/11/Ingoma-Ehlukanisa-Unyaka-2026-TCs.pdf",
-      "lastChecked": "2026-12-08",
+      "termsUrl": "https://www.sabc.co.za/sabc/ukhozi-fm-releases-top-20-songs-for-ingoma-ehlukanisa-unyaka-2026/",
+      "lastChecked": "2026-12-16",
       "isHighValue": true,
       "isClosingSoon": false
     },
@@ -1977,6 +2000,32 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-pick-your-wild-escape/",
       "lastChecked": "2026-12-15",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "tiger-brands-add-a-twist-philips-2026",
+      "title": "Tiger Brands Add a Twist competition for 120 Philips kitchen sets",
+      "brand": "Tiger Brands",
+      "summary": "Each Philips set includes an air fryer, toaster and kettle. A qualifying receipt must show three participating brands in the specified sizes. Finish by 30 December to beat the midnight cut-off.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/tiger-brands-add-a-twist-philips-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T00:00:00+02:00",
+      "category": "Home",
+      "prizeName": "Philips air fryer, toaster and kettle set",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "South African citizens or permanent residents aged 18 or older. The promoter excludes its directors, employees, agents and consultants, their partners and immediate families, and competition suppliers.",
+      "entrySteps": [
+        "Check clause 5.1.1 for the eligible packs. Buy any three of the participating brands together and keep the dated receipt.",
+        "Scan the pack QR code or send HI to 065 532 7910 on WhatsApp. Follow the prompts and upload a clear photo of the full till slip. Each entry needs a different receipt.",
+        "Keep the original slip for verification. Watch for a call or WhatsApp message. Winners have seven business days from notification to redeem the prize."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/add-a-twist-retail-promotional-ts-cs.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/add-a-twist-retail-promotional-ts-cs.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -2534,6 +2583,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "nivea-little-luxuries-checkers-2027",
+      "title": "NIVEA Little Luxuries R5,000 Forage & Feast coupons",
+      "brand": "NIVEA and Checkers",
+      "summary": "Ten shoppers can each win R5,000 to spend on Forage & Feast. The qualifying basket needs one shower product and two deodorants or roll-ons.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/nivea-little-luxuries-checkers-2027.webp",
+      "closingDate": "2027-01-24",
+      "category": "Vouchers",
+      "prizeName": "R5,000 Forage & Feast coupon",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Three qualifying NIVEA items with Xtra Savings",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded. A win in a promoter or Shoprite Checkers competition in the three months before the draw may disqualify you.",
+      "entrySteps": [
+        "Pick all three qualifying products in the same shop. Match the categories as well as the brand.",
+        "Use your Xtra Savings card in store or a linked Sixty60 profile. Keep a copy of the transaction.",
+        "Check the phone number on your profile. Prize Voucher calls selected shoppers to confirm identity and may move on after three failed attempts."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nivea-little-luxuries.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nivea-little-luxuries.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "octotel-heart-fm-prepaid-fibre-r5000-2026",
       "title": "Octotel and Heart FM R5,000 prepaid fibre draws",
       "brand": "Octotel and Heart FM",
@@ -2917,6 +2991,107 @@
       "isClosingSoon": false
     },
     {
+      "id": "cricket-company-gray-nicolls-giveaway-2027",
+      "title": "Choose R10,000 in Gray-Nicolls cricket gear",
+      "brand": "The Cricket Company",
+      "summary": "One adult shopper can choose R10,000 worth of in-stock Gray-Nicolls equipment. The Cricket Company draws a paid invoice, so the name and phone number on the sale matter.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/cricket-company-gray-nicolls-giveaway-2027.webp",
+      "closingDate": "2027-01-31",
+      "closingAt": "2027-01-31T23:59:00+02:00",
+      "category": "Sports",
+      "prizeName": "Gray-Nicolls equipment chosen by the winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic entry on a paid personal invoice",
+      "eligibility": "Individuals aged 18+ buying in South Africa with a valid SA ID, passport or permit. School, club and business accounts are excluded, as are the retailer and sponsor teams, connected suppliers, marketers, partners and immediate families.",
+      "entrySteps": [
+        "Buy from the Cricket Company online or at Centurion, Wanderers, Alberton, Potchefstroom, Brooklyn, Benoni, Newlands or Kingsmead.",
+        "Use the adult buyer’s name and mobile number. Pay by the deadline. Each paid invoice gives one automatic entry regardless of the item count.",
+        "Keep the invoice for queries. Returning or refunding every qualifying item on it cancels the entry. Watch for a call on 5 February."
+      ],
+      "officialUrl": "https://cricketcompanystore.co.za/gray-nicolls-giveaway-rules/",
+      "termsUrl": "https://cricketcompanystore.co.za/docs/gray-nicolls-giveaway-rules.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "coca-cola-zero-caffeine-checkers-vouchers-2027",
+      "title": "Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers",
+      "brand": "Coca-Cola and Checkers",
+      "summary": "There are 50 Checkers shopping vouchers of R1,000 each. Both the drink and the branch must be in the competition list.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/coca-cola-zero-caffeine-checkers-vouchers-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Vouchers",
+      "prizeName": "R1,000 Checkers shopping voucher",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Selected Checkers and Checkers Hyper tills",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded.",
+      "entrySteps": [
+        "Open the PDF and search Annexure A for your branch. Check that the drink is both caffeine-free and sugar-free.",
+        "Put two participating items on the same till slip, swipe Xtra Savings and complete payment. Sixty60 is not listed as an entry route.",
+        "Save the slip. Each additional entry needs a separate qualifying purchase and swipe. Refunds, reversals and cancellations do not count."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/coca-cola-zero-caffeine-zero-sugar-voucher-promotion.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/coca-cola-zero-caffeine-zero-sugar-voucher-promotion.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "heinz-checkers-ps5-slim-2027",
+      "title": "Heinz and Checkers PS5 Slim Digital Edition competition",
+      "brand": "Heinz and Checkers",
+      "summary": "Five shoppers can each win a PlayStation 5 Slim Digital Edition. The entry rule covers two Heinz products, even though the campaign heading mentions ketchup.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/heinz-checkers-ps5-slim-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Tech",
+      "prizeName": "Sony PlayStation 5 Slim Digital Edition console",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic Xtra Savings or Checkers Sixty60 entry",
+      "eligibility": "SA residents aged 18+ with a valid ID, passport or proof of residency. The promoter, Checkers, connected staff, agencies, suppliers, distributors, business and life partners and immediate families are excluded.",
+      "entrySteps": [
+        "Buy two Heinz products in one qualifying transaction during the promotion.",
+        "Swipe your Xtra Savings card in store or check your Xtra Savings profile on Sixty60. Entry is automatic. Keep the original proof.",
+        "For a repeat entry, use a separate qualifying purchase with Xtra Savings. Check the contact details on your profile before the draw."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/heinz-1l-xtra-savings-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/heinz-1l-xtra-savings-competition.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "vital-soy-what-yuppiechef-2027",
+      "title": "Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers",
+      "brand": "Vital Health Foods",
+      "summary": "Vital has extended its sauce competition to 31 January 2027. Four vouchers are allocated to December and two to January. Each winner gets R5,000 to spend at Yuppiechef.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/vital-soy-what-yuppiechef-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Vouchers",
+      "prizeName": "R5,000 Yuppiechef voucher",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "QR",
+      "eligibility": "South African residents aged at least 18 on 21 September 2026. Draw candidates need a valid SA ID for verification within 72 hours. Vital employees, directors, agents, associated agencies and immediate families are excluded.",
+      "entrySteps": [
+        "Look for promotional 250 ml Ginger & Wasabi, Hot Honey Chilli or Sticky Honey & Ginger Soy at a participating South African retailer.",
+        "Submit the entry form with a clear image of your original till slip. Several bottles on the same slip count once. Use a new slip for each repeat entry.",
+        "Joining the free Vital Food Club during entry gives a second chance. For the optional single social bonus, show your dish and the promotional bottle, tag @VitalHealthFoods and use #SoyWhatChallenge. Do not use AI-generated or altered images."
+      ],
+      "officialUrl": "https://www.vital.co.za/soy-sauce/",
+      "termsUrl": "https://www.vital.co.za/soy-sauce-terms-conditions/",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "clicks-new-at-clicks-hamper-december-january-clubcard-magazine",
       "title": "Win a R500 Wanderflower hamper with Clicks",
       "brand": "Clicks",
@@ -3142,6 +3317,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "pedal-for-good-sa-dream-bike-raffle-2027",
+      "title": "Pedal For Good SA Dream Bike raffle for a custom PYGA",
+      "brand": "Pedal For Good",
+      "summary": "A R150 charity raffle ticket puts you in the draw for Homegrown, a South African-built carbon PYGA MoBu Gen 2 with artwork by Nardstar*. Proceeds support Pedal Project’s work with young people.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/pedal-for-good-sa-dream-bike-raffle-2027.webp",
+      "closingDate": "2027-02-06",
+      "closingAt": "2027-02-06T11:40:00+02:00",
+      "category": "Sports",
+      "prizeName": "One custom PYGA MoBu Gen 2 mountain bike",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "The rules say over 18, worldwide, including South Africa. The sales page says 18 and over. If you are exactly 18, check with the organiser before paying. Staff, associated agencies, representatives, distributors, agents, immediate family and household members are excluded.",
+      "entrySteps": [
+        "Read the raffle terms, including publicity, contact and future promotion permissions. Decide on a budget before you buy.",
+        "Use the organiser’s ticket section. You do not need an account. Each numbered ticket costs R150 and arrives by email.",
+        "Keep your ticket email. Check for a winner message within 96 hours of the draw. If requested, return the eligibility and release documents within 48 hours of attempted notification."
+      ],
+      "officialUrl": "https://pedalforgood.com/raffle/sa-dreambike-2026/",
+      "termsUrl": "https://pedalforgood.com/wp-content/uploads/2026/11/pedal-for-good-sa-dreambike-2026-raffle-terms.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "world-wildlife-day-international-youth-art-contest-2027",
       "title": "World Wildlife Day 2027 international youth art contest",
       "brand": "IFAW / CITES / UNDP",
@@ -3343,6 +3544,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "toughees-tough-like-us-back-to-school-2027",
+      "title": "Toughees Tough Like Us draw for a share of R200,000",
+      "brand": "Toughees / Bata South Africa",
+      "summary": "Bata will draw 40 winners from qualifying school-shoe purchases. A parent buying two pairs on one receipt still has one entry.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/toughees-tough-like-us-back-to-school-2027.webp",
+      "closingDate": "2027-02-28",
+      "category": "Cash",
+      "prizeName": "A share of R200,000 in cash",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "Legal South African residents aged 18 or older entering in their own name. Businesses, Bata personnel, suppliers involved, their partners, associates and specified relatives are excluded.",
+      "entrySteps": [
+        "Keep the original receipt or invoice for a qualifying purchase between 15 December and 28 February. An informal seller or unauthorised reseller does not qualify.",
+        "For an authorised retailer purchase, use the WhatsApp number in section 5 of the rules, 087 250 0811. Share your proof there and follow the prompts.",
+        "For a purchase on toughees.co.za, complete the digital form on its Back to School page. Use each receipt or order number once. A return, cancellation or refund before the draw voids that entry."
+      ],
+      "officialUrl": "https://toughees.co.za/pages/back-to-school-competition-terms-conditions",
+      "termsUrl": "https://toughees.co.za/pages/back-to-school-competition-terms-conditions",
+      "lastChecked": "2026-12-16",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "sa-guide-dogs-suzuki-across-car-raffle-2026",
       "title": "SA Guide-Dogs Suzuki Across Car Raffle 2026",
       "brand": "South African Guide-Dogs Association",
@@ -3364,6 +3590,31 @@
       "termsUrl": "https://guidedog.org.za/product/south-african-guide-dogs-association-for-the-blind-car-raffle/",
       "lastChecked": "2026-10-02",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "checkers-groblersdal-riverside-mall-vouchers-2027",
+      "title": "Checkers Groblersdal and Riverside Mall R10,000 voucher draw",
+      "brand": "Checkers",
+      "summary": "Each of these two branches gives one shopper a R10,000 grocery voucher in each of four rounds. The R80,000 on the poster is the total across both stores.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/checkers-groblersdal-riverside-mall-vouchers-2027.webp",
+      "closingDate": "2027-03-07",
+      "category": "Groceries",
+      "prizeName": "R10,000 Checkers grocery voucher per winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Xtra Savings in store or via Sixty60 at two branches",
+      "eligibility": "South African residents may enter. To win you must be a South African citizen aged 18+ with a valid SA ID. Promoter staff, connected agencies, their partners and immediate families are excluded. A promoter win in the previous 90 days disqualifies you.",
+      "entrySteps": [
+        "Check your branch and the groceries subtotal before paying. On Sixty60, check which store is fulfilling the order.",
+        "Swipe your active, registered Xtra Savings card or make sure it is linked to your Sixty60 order. One qualifying transaction gives one automatic entry.",
+        "Keep your receipt and check your membership contact details. A purchase in a new period needs its own qualifying spend."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-groblersdal-riverside-mall-storegrocery-trolley-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-groblersdal-riverside-mall-storegrocery-trolley-competition.pdf",
+      "lastChecked": "2026-12-16",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {
@@ -3390,6 +3641,31 @@
       "officialUrl": "https://www.cellc.co.za/cellc/cellcrewards",
       "termsUrl": "https://www.cellc.co.za/cellc/static-content/PDF/new-summer-tncs.pdf",
       "lastChecked": "2026-11-09",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "checkers-foods-kzn-grocery-vouchers-2027",
+      "title": "Checkers Foods KZN R10,000 grocery voucher competition",
+      "brand": "Checkers Foods",
+      "summary": "Seven named stores each have four R10,000 grocery vouchers to award over four rounds. This competition only counts purchases made in person.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/checkers-foods-kzn-grocery-vouchers-2027.webp",
+      "closingDate": "2027-03-28",
+      "category": "Groceries",
+      "prizeName": "R10,000 Checkers grocery voucher per winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African residents may enter. To win you must be a South African citizen aged 18+ with a valid SA ID. Promoter staff, connected agencies, their partners and immediate families are excluded. A promoter win in the previous 90 days disqualifies you.",
+      "entrySteps": [
+        "Match the branch to the list on the last page of the rules. A store elsewhere in the province does not automatically participate.",
+        "Check that eligible groceries alone reach R1,000. Swipe your registered card at that till and save the receipt.",
+        "Each qualifying transaction gives one entry. Check your phone after the draw in the week following each round. Entries do not roll over."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-foods-kzn-store-grocery-trolley-voucher-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-foods-kzn-store-grocery-trolley-voucher-competition.pdf",
+      "lastChecked": "2026-12-16",
       "isHighValue": false,
       "isClosingSoon": false
     },

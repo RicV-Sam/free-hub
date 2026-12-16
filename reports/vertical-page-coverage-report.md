@@ -1,20 +1,19 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-15
+Generated: 2026-12-16
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 19
+- Matching active public competitions: 20
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Mentos Find Your Fresh weekly vouchers and cash draw (mentos-find-your-fresh-2026) | 2026-12-15 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
 | OFM and Checkers Dear Santa toy competition (ofm-checkers-dear-santa-2026) | 2026-12-18 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
@@ -25,6 +24,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Powerade Rugby World Cup 2027 Trip Competition (powerade-rwc-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
+| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -33,6 +33,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Milton and Everysun school fees and cash competition (milton-everysun-school-fees-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Toughees Tough Like Us draw for a share of R200,000 (toughees-tough-like-us-back-to-school-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.
@@ -40,7 +41,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 10
+- Matching active public competitions: 11
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -48,6 +49,7 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -65,17 +67,15 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 31
+- Matching active public competitions: 39
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| Mentos Find Your Fresh weekly vouchers and cash draw (mentos-find-your-fresh-2026) | 2026-12-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Diageo Volkswagen T-Cross draw at Checkers (diageo-checkers-vw-t-cross-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -84,6 +84,9 @@ Recommended normalisation:
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Easy Build Dezemba Ready: Win R2,000 or R4,000 Vouchers (easy-build-dezemba-ready-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Amarula and Xtra Savings draw for 15 SMEG fridges (amarula-checkers-shoprite-smeg-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -92,6 +95,7 @@ Recommended normalisation:
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BIC Summer Braai Voucher Competition (bic-summer-braai-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -101,7 +105,13 @@ Recommended normalisation:
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Choose R10,000 in Gray-Nicolls cricket gear (cricket-company-gray-nicolls-giveaway-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Toughees Tough Like Us draw for a share of R200,000 (toughees-tough-like-us-back-to-school-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
+| Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Checkers Foods KZN R10,000 grocery voucher competition (checkers-foods-kzn-grocery-vouchers-2027) | 2027-03-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Club Zero Suzuki Swift draw with a free email entry (club-zero-suzuki-swift-2027) | 2027-03-31 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
 Recommended normalisation:
@@ -110,15 +120,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 54
+- Matching active public competitions: 53
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Sausage Saloon: Win a MacBook Neo (sausage-saloon-macbook-neo-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Mambo’s Suzuki Swift (mambos-suzuki-swift-2026) | 2026-12-15 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Move with MyCiTi festive quiz in Cape Town (myciti-festive-quiz-2026) | 2026-12-17 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
@@ -156,6 +164,7 @@ Recommended normalisation:
 | Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a R500 Wanderflower hamper with Clicks (clicks-new-at-clicks-hamper-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
 | Clicks Read and Win R5,000 cashback with the blue gift tag (clicks-read-and-win-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
 | Win one of three R1,000 Sorbet vouchers with Clicks (clicks-sorbet-voucher-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |
@@ -217,7 +226,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 10
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -227,13 +236,19 @@ Recommended normalisation:
 | Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win Cat in the Hat prizes with Absolute Pets (absolute-pets-cat-in-the-hat-spend-and-win-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| Checkers Foods KZN R10,000 grocery voucher competition (checkers-foods-kzn-grocery-vouchers-2027) | 2027-03-28 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 
 Recommended normalisation:
 - Keep grocery voucher intent separate from generic voucher competitions.
@@ -241,7 +256,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 21
+- Matching active public competitions: 31
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -250,25 +265,35 @@ Recommended normalisation:
 |---|---:|---|---|---|---|---|
 | OFM and Checkers Dear Santa toy competition (ofm-checkers-dear-santa-2026) | 2026-12-18 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| Diageo Volkswagen T-Cross draw at Checkers (diageo-checkers-vw-t-cross-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Amarula and Xtra Savings draw for 15 SMEG fridges (amarula-checkers-shoprite-smeg-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Sparletta Local Jewels Airtime, Fuel and Trolley Dash Competition (sparletta-local-jewels-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Supermarket or grocery entry text | none |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Checkers Tinkies Levels 2 Xbox, tablet and speaker draw (checkers-tinkies-levels-2-2026) | 2027-01-04 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Standard Bank Achieva Evolve Checkers trolley dash (standard-bank-achieva-evolve-checkers-trolley-dash-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
+| Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Heinz and Checkers PS5 Slim Digital Edition competition (heinz-checkers-ps5-slim-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Checkers Foods KZN R10,000 grocery voucher competition (checkers-foods-kzn-grocery-vouchers-2027) | 2027-03-28 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
 
 Recommended normalisation:
 - Inventory is strong enough; keep lastChecked and source/terms links fresh.

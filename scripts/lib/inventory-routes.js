@@ -25,6 +25,7 @@ function promotedDiscoverySlugs(active, archived) {
     "clicks-purity-december-january-clubcard-magazine",
     "clicks-extreme-hamper-december-january-clubcard-magazine",
     "clicks-read-and-win-december-january-clubcard-magazine",
+    "toughees-tough-like-us-back-to-school-2027",
   ].filter(slug => published.has(slug));
 }
 
