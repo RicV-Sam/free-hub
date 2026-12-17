@@ -160,6 +160,12 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "diageo-checkers-vw-t-cross-2026": "Purchase required",
     "amarula-checkers-shoprite-smeg-2026": "Purchase required",
     "tiger-brands-add-a-twist-philips-2026": "Purchase required",
+    "miway-mzansi-mission-ps5-2026": "SMS/data rates may apply",
+    "bargain-books-christmas-hampers-2027": "SMS/data rates may apply",
+    "discovery-bank-superbank-summer-2027": "Account required",
+    "colcacchio-italian-summer-2027": "Purchase required",
+    "team-vitality-summer-runs-2026": "Free entry",
+    "vitality-ster-kinekor-cat-in-the-hat-2027": "Purchase required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

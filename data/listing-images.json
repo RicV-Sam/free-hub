@@ -9082,5 +9082,101 @@
     "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/flying-fish-summer-competition.pdf",
     "generationPrompt": "Wordless landscape FreeHub editorial illustration in tactile gouache with summer light and cut-paper textures. No labels, logos or amounts. A TV with a vibrant outdoor music festival scene on its screen and unmarked tickets in front against a purple wall",
     "provenance": "FreeHub editorial illustration created with OpenAI image generation on 16 December 2026 and cropped from a set of original scenes."
+  },
+  "miway-mzansi-mission-ps5-2026": {
+    "src": "/assets/listings/alerts-2026-12-17/miway-mzansi-mission-ps5-2026.webp",
+    "width": 1200,
+    "height": 450,
+    "bytes": 58178,
+    "reviewedAt": "2026-12-17",
+    "alt": "Miway’s Mission Mzansi game banner with a red car on a South African road",
+    "kind": "official-source",
+    "caption": "Miway’s official game artwork. The prizes are PlayStation 5 consoles.",
+    "sourcePage": "https://www.miway.co.za/mzansi-mission-game-and-quote",
+    "sourceImage": "https://www.miway.co.za/api/image?domain=images.prismic.io&image=%2Fmiway-website%2Fw2Wx92JN0a97f9r3_CompetitionPageBanner2880x1080.tif%3Fauto%3Dformat%2Ccompress%26auto%3Dformat%2Ccompress%26q%3D80"
+  },
+  "bargain-books-christmas-hampers-2027": {
+    "src": "/assets/listings/alerts-2026-12-17/bargain-books-christmas-hampers-2027.webp",
+    "width": 1200,
+    "height": 750,
+    "bytes": 316324,
+    "reviewedAt": "2026-12-17",
+    "alt": "Four fiction books from Bargain Books Christmas Hamper One on a green background",
+    "kind": "official-source",
+    "caption": "Bargain Books shows Hamper One here. The other six draws have different book selections.",
+    "sourcePage": "https://bargainbooks.co.za/competitions",
+    "sourceImage": "https://qohdrcivkmkbptefncdt.supabase.co/storage/v1/render/image/public/competition-images/1796212547905-b8b5aaba-ea0d-4655-b8a4-dc41c2b8efe6.webp?width=1400&quality=72&resize=contain"
+  },
+  "discovery-bank-superbank-summer-2027": {
+    "src": "/assets/listings/alerts-2026-12-17/discovery-bank-superbank-summer-2027.webp",
+    "width": 720,
+    "height": 350,
+    "bytes": 33506,
+    "reviewedAt": "2026-12-17",
+    "alt": "A Vespa, beach umbrella and aircraft in Discovery Bank’s summer campaign",
+    "kind": "official-source",
+    "caption": "Official Superbank your Summer artwork from Discovery Bank.",
+    "sourcePage": "https://www.discovery.co.za/bank/news-superbank-summer-competition",
+    "sourceImage": "https://www.discovery.co.za/gallery/discoverycoza/bank/news/2026/superbank-summer-banner-720x350px.jpeg"
+  },
+  "colcacchio-italian-summer-2027": {
+    "src": "/assets/listings/alerts-2026-12-17/colcacchio-italian-summer-2027.webp",
+    "width": 1200,
+    "height": 445,
+    "bytes": 118414,
+    "reviewedAt": "2026-12-17",
+    "alt": "Col’Cacchio Italian Summer banner showing a Vespa on an Italian street",
+    "kind": "official-source",
+    "caption": "Col’Cacchio’s two prizes go to different winners.",
+    "sourcePage": "https://www.colcacchio.co.za/italiansummercompetition",
+    "sourceImage": "https://static.wixstatic.com/media/436706_4434d61066594af0a589ca82d84ec51b~mv2.png"
+  },
+  "team-vitality-summer-runs-2026": {
+    "src": "/assets/listings/alerts-2026-12-17/team-vitality-summer-runs-2026.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 142868,
+    "reviewedAt": "2026-12-17",
+    "alt": "Group of Team Vitality runners wearing pink kit outdoors",
+    "kind": "official-source",
+    "caption": "Team Vitality club photo from Discovery. Any pink clothing qualifies for the public spot prizes.",
+    "sourcePage": "https://www.discovery.co.za/vitality/team-vitality",
+    "sourceImage": "https://www.discovery.co.za/wcm/discoverycoza/images/vitality/team-vitality/vitality-running-new-image.jpg"
+  },
+  "vitality-ster-kinekor-cat-in-the-hat-2027": {
+    "src": "/assets/listings/alerts-2026-12-17/vitality-ster-kinekor-cat-in-the-hat-2027.webp",
+    "width": 1080,
+    "height": 1080,
+    "bytes": 91504,
+    "reviewedAt": "2026-12-17",
+    "alt": "The Cat in the Hat movie merchandise, including a striped scarf, Christmas hat and keyring",
+    "kind": "official-source",
+    "caption": "Ster-Kinekor and Discovery Vitality show the movie merchandise. The winner also receives four tickets.",
+    "sourcePage": "https://www.discovery.co.za/vitality/ster-kinekor-cat-in-the-hat",
+    "sourceImage": "https://www.discovery.co.za/gallery/discoverycoza/content-hub/vitality-news/sk-cat-in-the-hat-image.jpeg"
+  },
+  "discovery-vitality-ster-kinekor-movies": {
+    "src": "/assets/listings/alerts-2026-12-17/discovery-vitality-ster-kinekor-movies.webp",
+    "width": 1200,
+    "height": 346,
+    "bytes": 47068,
+    "reviewedAt": "2026-12-17",
+    "alt": "Audience watching a film in a Ster-Kinekor cinema",
+    "kind": "official-source",
+    "caption": "Ster-Kinekor movie benefit artwork from Discovery Vitality.",
+    "sourcePage": "https://www.discovery.co.za/vitality/ster-kinekor",
+    "sourceImage": "https://cdn.discovery.co.za/gallery/discoverycoza/vitality/ster-kinekor/sk-main-banner.jpeg"
+  },
+  "discovery-vitality-padel-discount": {
+    "src": "/assets/listings/alerts-2026-12-17/discovery-vitality-padel-discount.webp",
+    "width": 1200,
+    "height": 630,
+    "bytes": 167480,
+    "reviewedAt": "2026-12-17",
+    "alt": "Padel player returning the ball on an outdoor court",
+    "kind": "official-source",
+    "caption": "Official Discovery Vitality padel benefit artwork.",
+    "sourcePage": "https://www.discovery.co.za/vitality/discovery-padel-benefit",
+    "sourceImage": "https://www.discovery.co.za/gallery/discoverycoza/vitality/padel-benefit/padel-grid-1200x630.jpg"
   }
 }

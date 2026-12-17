@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-17",
-  "count": 152,
+  "count": 158,
   "competitions": [
     {
       "id": "myciti-festive-quiz-2026",
@@ -102,6 +102,31 @@
       "officialUrl": "https://www.ofm.co.za/competition/3687/dear-santa-gifting-but-better-with-checkers-",
       "termsUrl": "https://www.ofm.co.za/content/10/competition-rules",
       "lastChecked": "2026-12-13",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "miway-mzansi-mission-ps5-2026",
+      "title": "Miway Mzansi Mission – win one of five PS5 consoles",
+      "brand": "Miway",
+      "summary": "Play Miway’s driving game, comment with your score and request a new car insurance quote. Five winners get a PlayStation 5 each.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/miway-mzansi-mission-ps5-2026.webp",
+      "closingDate": "2026-12-18",
+      "category": "Tech",
+      "prizeName": "PlayStation 5 console",
+      "entryCostType": "standard_data_may_apply",
+      "entryCostLabel": "SMS/data rates may apply",
+      "purchaseRequired": false,
+      "entryMethod": "Facebook comment and Miway car insurance quote",
+      "eligibility": "South African citizens and permanent residents aged 18 or over who qualify for a motor insurance quote. Existing Miway clients must quote an additional vehicle outside their current Miway policy. Group staff, their immediate families and parties involved in running the draw are excluded.",
+      "entrySteps": [
+        "Open Miway’s official Facebook competition post linked below, follow the game link and play Mzansi Mission.",
+        "Take an unedited, legible screenshot of your own highest score. Add it as a comment on that competition post.",
+        "Request a new car insurance quote through the campaign link or call Miway on 0860 64 64 64 during the competition. Give your details privately to Miway."
+      ],
+      "officialUrl": "https://www.miway.co.za/mzansi-mission-game-and-quote",
+      "termsUrl": "https://www.miway.co.za/mzansi-mission-game-and-quote-terms-and-conditions",
+      "lastChecked": "2026-12-17",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -2003,6 +2028,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "team-vitality-summer-runs-2026",
+      "title": "Team Vitality summer runs – win spot prizes in Sea Point and Umhlanga",
+      "brand": "Team Vitality",
+      "summary": "Join a free 5 km or 10 km run or walk at 07:30. Finish in pink for a chance at a spot prize on selected days. Anyone can join the route.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/team-vitality-summer-runs-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Sports",
+      "prizeName": "Discovery and Team Vitality merchandise",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "In person at a participating Discovery Store",
+      "eligibility": "Members and non-members can take part in the public runs, walks and spot prizes. The separate social media competition is for active Team Vitality members only.",
+      "entrySteps": [
+        "Choose the Sea Point or Umhlanga Discovery Store and arrive before the 07:30 start. There is no event on 25 December.",
+        "Wear pink clothing or your pink Team Vitality kit. Choose the 5 km or 10 km route.",
+        "Complete the organised run or walk. Look out for the event team on the day, as spot prizes are limited."
+      ],
+      "officialUrl": "https://www.mynewsdesk.com/za/discovery-holdings-ltd/pressreleases/discovery-bank-brings-its-superbank-ecosystem-to-life-with-a-summer-of-extraordinary-rewards-and-experiences-3487016",
+      "termsUrl": "https://www.discovery.co.za/assets/template-resources/terms-and-conditions/bank/terms-and-conditions-superbank-summer-competition-discovery-ai.pdf",
+      "lastChecked": "2026-12-17",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2100,6 +2150,56 @@
       "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-outdoor-christmas.pdf",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-outdoor-christmas.pdf",
       "lastChecked": "2026-12-12",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "bargain-books-christmas-hampers-2027",
+      "title": "Bargain Books Christmas hampers – seven draws to enter",
+      "brand": "Bargain Books",
+      "summary": "Choose from seven book hampers, including Springbok memoirs, cookbooks and thrillers. Each has a separate entry form and the same closing date.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/bargain-books-christmas-hampers-2027.webp",
+      "closingDate": "2027-01-03",
+      "category": "Lifestyle",
+      "prizeName": "Christmas book hampers",
+      "entryCostType": "standard_data_may_apply",
+      "entryCostLabel": "SMS/data rates may apply",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents. Under-18s need written permission from a parent or legal guardian. The retailer’s exclusions for staff, connected parties and their families apply.",
+      "entrySteps": [
+        "Choose a hamper in the guide below and open its Bargain Books entry form.",
+        "Check the competition selection, then enter your name, surname, mobile number and email address.",
+        "Confirm your South African residency, accept the terms and send your entry. Repeat once for each other hamper you want to enter."
+      ],
+      "officialUrl": "https://bargainbooks.co.za/competitions",
+      "termsUrl": "https://bargainbooks.co.za/competitions",
+      "lastChecked": "2026-12-17",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "vitality-ster-kinekor-cat-in-the-hat-2027",
+      "title": "Win The Cat in the Hat merchandise and four Ster-Kinekor tickets",
+      "brand": "Discovery Vitality and Ster-Kinekor",
+      "summary": "One eligible Vitality member wins a scarf, a Christmas hat, a keyring and four cinema tickets. Both the booking and the screening must fall inside the competition dates.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/vitality-ster-kinekor-cat-in-the-hat-2027.webp",
+      "closingDate": "2027-01-03",
+      "category": "Lifestyle",
+      "prizeName": "The Cat in the Hat hamper and four 2D or 3D tickets",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Qualifying Vitality Ster-Kinekor booking and attendance",
+      "eligibility": "Qualifying Vitality Health and Vitality Active members with the movie benefit activated. Main members, spouses and adult dependants qualify, as do child dependants over 18. Staff and parties connected with the promoters are excluded.",
+      "entrySteps": [
+        "Activate your Vitality Ster-Kinekor benefit and find your movie card in the Discovery app.",
+        "Book The Cat in the Hat using that benefit during the competition. Choose a screening on or before 3 January 2027.",
+        "Attend that screening. Ster-Kinekor checks the booking and attendance records for the draw."
+      ],
+      "officialUrl": "https://www.discovery.co.za/vitality/ster-kinekor-cat-in-the-hat",
+      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/terms-and-conditions/sk-cat-in-the-hat.pdf",
+      "lastChecked": "2026-12-17",
       "isHighValue": false,
       "isClosingSoon": false
     },
@@ -2277,6 +2377,31 @@
       "termsUrl": "https://www.flightcentre.co.za/deals/jumanji-open-world",
       "lastChecked": "2026-12-13",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "discovery-bank-superbank-summer-2027",
+      "title": "Discovery Bank Superbank your Summer – win a trip to Mauritius or a Vespa",
+      "brand": "Discovery Bank",
+      "summary": "Qualifying primary accountholders can enter in the Discovery Bank app. Prizes include a Mauritius holiday for two, a Vespa and a R19,500 braai kit.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/discovery-bank-superbank-summer-2027.webp",
+      "closingDate": "2027-01-10",
+      "category": "Holidays",
+      "prizeName": "Mauritius holiday for two, a Vespa and other prizes",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "South African citizens aged 18 or over living in South Africa who hold a qualifying primary Discovery Bank account in good standing. Permanent residents without citizenship should confirm eligibility with Discovery before entering.",
+      "entrySteps": [
+        "Check the account list below. If you have just joined or upgraded, allow 24 hours for the campaign to appear.",
+        "Sign in to the Discovery Bank app, tap the AI button at the top of the home screen and type SuperbankSummer into the chat.",
+        "Check your entries in Discovery AI. Follow the optional prompts only if you want extra entries."
+      ],
+      "officialUrl": "https://www.discovery.co.za/bank/news-superbank-summer-competition",
+      "termsUrl": "https://www.discovery.co.za/assets/template-resources/terms-and-conditions/bank/terms-and-conditions-superbank-summer-competition-discovery-ai.pdf",
+      "lastChecked": "2026-12-17",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -3540,6 +3665,32 @@
       "termsUrl": "https://toughees.co.za/pages/back-to-school-competition-terms-conditions",
       "lastChecked": "2026-12-16",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "colcacchio-italian-summer-2027",
+      "title": "Col’Cacchio Italian Summer – win an Italy tour for two or a Vespa",
+      "brand": "Col’Cacchio",
+      "summary": "Spend R500 on one eligible Col’Cacchio order and upload the receipt. The Italy tour excludes international flights. A second winner gets a Vespa.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/colcacchio-italian-summer-2027.webp",
+      "closingDate": "2027-02-28",
+      "closingAt": "2027-02-28T23:59:00+02:00",
+      "category": "Travel",
+      "prizeName": "An eight-day Italy tour for two or a Vespa",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "QR",
+      "eligibility": "Age 18 or over. Use a participating South African Col’Cacchio restaurant or GO store. Qualifying takeaway, online and delivery orders also count. There is no general residency restriction. Staff, suppliers, franchise partners, related parties and their immediate families are excluded.",
+      "entrySteps": [
+        "Spend at least R500 on qualifying food and drinks on a single bill. Keep the itemised receipt.",
+        "Scan the campaign QR code or open the official competition form. Fill in your personal and purchase details.",
+        "Declare any qualifying Coca-Cola Zero Zero on the bill, upload a clear photo of the receipt, accept the terms and submit before the deadline."
+      ],
+      "officialUrl": "https://www.colcacchio.co.za/italiansummercompetition",
+      "termsUrl": "https://www.colcacchio.co.za/_files/ugd/436706_19c974b8602a4be5a6bf79cd00b009d2.pdf",
+      "lastChecked": "2026-12-17",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {

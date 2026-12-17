@@ -118,6 +118,7 @@ const APPROVED_MANUAL_OK_URLS = new Map([
   ["writers-of-the-future-q1-2027", "https://writersofthefuture.com/enter-writer-contest/"],
   ["icaw-poster-contest-2027", "https://compostfoundation.org/icaw-2027-poster-contest-entry-form/"],
   ["fao-world-food-day-poster-2026", "https://www.fao.org/world-food-day/contest/submit-form/en"],
+  ["bargain-books-christmas-hampers-2027", "https://bargainbooks.co.za/competitions"],
   ["bargain-books-scorpio-rising-2026", "https://bargainbooks.co.za/competitions"],
   ["bargain-books-hollow-bones-2026", "https://bargainbooks.co.za/competitions"],
   ["bargain-books-cheslin-kolbe-2026", "https://bargainbooks.co.za/competitions"],

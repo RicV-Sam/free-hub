@@ -2008,5 +2008,347 @@
         "href": "/deal/koodoo-playstation-festive-deals-2026/"
       }
     ]
+  },
+  "miway-mzansi-mission-ps5-2026": {
+    "sections": [
+      {
+        "heading": "Where to put your screenshot",
+        "paragraphs": [
+          "Use the competition post below for your score. Keep your ID number, mobile number and insurance details out of the public comments. Miway needs these for the quote."
+        ],
+        "sources": [
+          {
+            "label": "Open Miway’s Facebook post to add your score",
+            "href": "https://www.facebook.com/miway/posts/pfbid0272pC3i9EJzgKqcb2Tba2MmZzFQzb3fd5GzeimufftHLr1HtbziUHGDW751C2Ssj1l"
+          }
+        ]
+      },
+      {
+        "heading": "Which quotes count?",
+        "paragraphs": [
+          "Request the quote between 8 and 18 December. A quote from the preceding three months cannot be reused. Enter once across all city posts. Miway checks the person, ID number, mobile number and social profile for duplicates."
+        ]
+      },
+      {
+        "heading": "Why it pays to enter early",
+        "paragraphs": [
+          "Miway lists 18 December as both the closing date and the day it will contact selected entrants. It gives no closing hour. Keep your phone available, as Miway can select someone else if it cannot reach you within 72 hours. It plans to announce winners on 23 December."
+        ]
+      }
+    ]
+  },
+  "bargain-books-christmas-hampers-2027": {
+    "sections": [
+      {
+        "heading": "Which hamper would you like to win?",
+        "table": {
+          "caption": "Select a hamper to open its own official entry form. All seven close on 3 January 2027.",
+          "headers": [
+            "Hamper and entry link",
+            "Books in this draw"
+          ],
+          "rows": [
+            [
+              {
+                "label": "1 · Fiction",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-one"
+              },
+              "Scorpio Rising, Carl’s Doomsday Scenario, Hollow Bones and In One Brief Moment All Eternity."
+            ],
+            [
+              {
+                "label": "2 · Young adult and fantasy",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-two"
+              },
+              "Threshing Day, Hollywood, Ending and Watch Me."
+            ],
+            [
+              {
+                "label": "3 · Life stories and psychology",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-three"
+              },
+              "Falling Forward, Chris Hani and Situated."
+            ],
+            [
+              {
+                "label": "4 · Faith and personal growth",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-four"
+              },
+              "The Abundant Life and My Battlefield."
+            ],
+            [
+              {
+                "label": "5 · Cookbooks",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-five"
+              },
+              "20 Minute Meals and A Food Love Story."
+            ],
+            [
+              {
+                "label": "6 · Springbok memoirs",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-six"
+              },
+              "Unlocked, Kitsie and Cheslin Kolbe."
+            ],
+            [
+              {
+                "label": "7 · Crime and thrillers",
+                "href": "https://bargainbooks.co.za/competitions/christmas-hamper-seven"
+              },
+              "Hide and Seek, It Could Have Been Her, Nobody’s Fool and Wolf Hour."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "One form covers one selection",
+        "paragraphs": [
+          "If you want both the rugby books and the cookbooks, send an entry for Hamper Six and a separate entry for Hamper Five. Newsletter sign-up is optional. The book prices on the competition pages describe the books and are not an entry charge."
+        ]
+      },
+      {
+        "heading": "Already entered a draw for one of the books?",
+        "paragraphs": [
+          "The earlier individual book competitions have closed. An entry for Kitsie, for example, does not enter you into Christmas Hamper Six. If Bargain Books contacts you about a prize, claim it within 10 business days of notification."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the earlier book draw results",
+        "href": "/competition-winners/"
+      }
+    ]
+  },
+  "discovery-bank-superbank-summer-2027": {
+    "sections": [
+      {
+        "heading": "Can you enter with your current account?",
+        "paragraphs": [
+          "Qualifying products are a Discovery Bank Suite, Credit Card Account, Transaction Account on bundled or pay-as-you-transact fees, or a Discovery Account. A Savings Account, Personal Loan or the old Discovery Card alone does not qualify.",
+          "Secondary cardholders cannot enter independently. Their eligible spend may count towards the primary holder’s entries. Clause 3 expressly covers citizens living in South Africa and excludes non-citizens without permanent residence. It leaves other permanent residents’ eligibility unclear."
+        ]
+      },
+      {
+        "heading": "What earns another entry?",
+        "table": {
+          "caption": "Examples from the rules for 9 December 2026 to 10 January 2027.",
+          "headers": [
+            "Action",
+            "Entries"
+          ],
+          "rows": [
+            [
+              "Send SuperbankSummer in Discovery AI",
+              "Your first entry."
+            ],
+            [
+              "Activate a Discovery Bank virtual card",
+              "One extra entry, once."
+            ],
+            [
+              "Spend R500 on the virtual card",
+              "One per qualifying R500, up to 100 spend entries."
+            ],
+            [
+              "Book a qualifying flight via Vitality Travel in the app",
+              "Five for one booking. A cancellation or refund can remove them."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Keep an eye on your phone",
+        "paragraphs": [
+          "Discovery gives selected winners 24 hours to respond before it draws a replacement. Some prizes require a specific account or profile to receive them."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "See the free public runs and the separate spot prizes",
+        "href": "/competition/team-vitality-summer-runs-2026/"
+      }
+    ]
+  },
+  "colcacchio-italian-summer-2027": {
+    "sections": [
+      {
+        "heading": "How to check a delivery receipt",
+        "paragraphs": [
+          "A R480 food order plus a R35 delivery charge comes to R515, but only R480 counts. R500 of food and drinks after discounts, including VAT, meets the threshold. You cannot combine two smaller slips or enter twice by splitting a payment."
+        ],
+        "sources": [
+          {
+            "label": "Open the Col’Cacchio receipt form",
+            "href": "https://form.jotform.com/263002678420552"
+          }
+        ]
+      },
+      {
+        "heading": "When does the extra entry count?",
+        "paragraphs": [
+          "A qualifying Coca-Cola Zero Zero must be visible on the same qualifying receipt and declared on the form. You can earn one bonus entry per verified receipt. Buying more on the same order does not multiply the bonus."
+        ]
+      },
+      {
+        "heading": "Budget for the costs outside the prize",
+        "paragraphs": [
+          "If you win the tour, allow for international flights and expenses outside the itinerary. The Vespa winner needs to cover registration, licensing, insurance and running costs. Check these exclusions before buying specifically to enter."
+        ]
+      }
+    ]
+  },
+  "team-vitality-summer-runs-2026": {
+    "sections": [
+      {
+        "heading": "Where and when to join",
+        "table": {
+          "caption": "Both stores offer a choice of distance. Times are local.",
+          "headers": [
+            "Meeting point",
+            "Schedule"
+          ],
+          "rows": [
+            [
+              "Discovery Store, Sea Point, Cape Town",
+              "07:30 daily, 16 to 31 December, excluding 25 December."
+            ],
+            [
+              "Discovery Store, Umhlanga, KwaZulu-Natal",
+              "07:30 daily, 16 to 31 December, excluding 25 December."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Can you enter without a social account?",
+        "paragraphs": [
+          "Yes. For spot prizes you only need to take part in the organised event, wear pink and finish. You can walk the shorter distance. The prize days are a surprise and there is no need to buy branded kit."
+        ]
+      },
+      {
+        "heading": "A second chance for active Team Vitality members",
+        "paragraphs": [
+          "If you are an active Team Vitality member, complete an eligible event and post about it by 31 December in the Team Vitality Facebook Running group, on the Vitality Facebook page or on Vitality X. Include #TeamVitalitySuperbankYourSummerRuns. Check your direct messages by 20 January 2027. Each participant can win one social media prize."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the separate Discovery Bank app competition",
+        "href": "/competition/discovery-bank-superbank-summer-2027/"
+      }
+    ]
+  },
+  "vitality-ster-kinekor-cat-in-the-hat-2027": {
+    "sections": [
+      {
+        "heading": "Check the date on the ticket",
+        "paragraphs": [
+          "A booking on 2 January for a 4 January screening falls outside the rules. A ticket purchased before 4 December also falls outside the dates, even if you watched the film in December."
+        ]
+      },
+      {
+        "heading": "Whose booking qualifies?",
+        "paragraphs": [
+          "Use the eligible member’s activated benefit when you book. A standard ticket or a child’s free movie ticket alone does not establish the adult member’s entry. Seeing the film twice still gives a qualifying member one entry. There is no separate entry form."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check Ster-Kinekor discounts and the children’s ticket rules",
+        "href": "/deal/discovery-vitality-ster-kinekor-movies/"
+      }
+    ]
+  },
+  "discovery-vitality-ster-kinekor-movies": {
+    "sections": [
+      {
+        "heading": "How to get the right ticket price",
+        "paragraphs": [
+          "If you have qualifying Vitality Health or Vitality Active membership, activate the Ster-Kinekor benefit first. In the Discovery app, open Digital cards and select your movie card. Use its number at booking and check your price before paying."
+        ]
+      },
+      {
+        "heading": "Which rate should the cinema show?",
+        "table": {
+          "caption": "A R120 ticket illustrates the difference. Actual prices vary by venue and screening.",
+          "headers": [
+            "Film format",
+            "Example member cost"
+          ],
+          "rows": [
+            [
+              "Eligible 2D, 3D or Cinema Nouveau",
+              "R60 after 50% off a R120 ticket."
+            ],
+            [
+              "Cine Prestige, NT Live or IMAX",
+              "R90 after 25% off a R120 ticket."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "Taking children to the movies",
+        "paragraphs": [
+          "The child must be on the main member’s Vitality Health membership. Complete the online Kids Vitality Health Review every 12 months and select the child’s own movie card. The benefit runs from the second birthday to the day before the eighteenth. Choose a participating cinema and a qualifying show starting before 19:00. A 19:00 start misses the cut-off."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "See the separate Cat in the Hat movie draw",
+        "href": "/competition/vitality-ster-kinekor-cat-in-the-hat-2027/"
+      },
+      {
+        "label": "Compare the Vitality padel benefit",
+        "href": "/deal/discovery-vitality-padel-discount/"
+      }
+    ]
+  },
+  "discovery-vitality-padel-discount": {
+    "sections": [
+      {
+        "heading": "Set up the benefit before booking",
+        "paragraphs": [
+          "Activate padel in the Discovery app. Use the email address linked to your Playtomic account and allow up to 48 hours for the confirmation email. Look for a court in the Discovery Vitality network in Playtomic. Members can book up to four weeks ahead."
+        ]
+      },
+      {
+        "heading": "Should you pay for everyone?",
+        "table": {
+          "caption": "For a R200 court split equally between four players, before any service fees.",
+          "headers": [
+            "Playtomic option",
+            "What you pay"
+          ],
+          "rows": [
+            [
+              "Pay Your Part",
+              "Your R50 share drops to R40. No annual booking cap on your own discounted share."
+            ],
+            [
+              "Pay Everything",
+              "You pay R160 for the whole court. This uses one of 15 discounted whole-court bookings for the year."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "When a friend does not pay",
+        "paragraphs": [
+          "If a non-member in your group leaves their share unpaid for 48 hours, you are liable for that share at the full rate. If you use Pay Everything, even a missed game counts towards the 15 bookings. After that limit, you can still save on your own share."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare Vitality movie ticket savings",
+        "href": "/deal/discovery-vitality-ster-kinekor-movies/"
+      }
+    ]
   }
 }

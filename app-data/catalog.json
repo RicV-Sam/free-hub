@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-17",
-  "count": 82,
+  "count": 84,
   "counts": {
     "freeStuff": 58,
     "resources": 56,
     "opportunities": 2,
-    "offers": 24
+    "offers": 26
   },
   "items": [
     {
@@ -1382,6 +1382,42 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-16",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "discovery-vitality-ster-kinekor-movies",
+      "kind": "deal",
+      "title": "Vitality at Ster-Kinekor – save 50% or 25% on movie tickets",
+      "provider": "Discovery Vitality",
+      "summary": "Eligible members save 50% on qualifying 2D, 3D and Cinema Nouveau tickets, or 25% on Cine Prestige, NT Live and IMAX. Separate children’s rules apply.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.discovery.co.za/vitality/ster-kinekor",
+      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/sk-benefit-guide.pdf",
+      "requirements": [
+        "Monthly Vitality fees apply. Activate the benefit and use your Vitality Ster-Kinekor card. One discounted viewing per movie. No stacking with SK CLUB or other discounts. Qualifying Vitality Health child dependants aged 2 to 17 can watch selected 2D and 3D films before 19:00 at participating cinemas at no ticket cost after the annual Kids Vitality Health Review. Vitality Active excludes the children’s benefit. Extras such as 3D glasses cost more."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-17",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "discovery-vitality-padel-discount",
+      "kind": "deal",
+      "title": "Save 20% on qualifying padel bookings with Discovery Vitality",
+      "provider": "Discovery Vitality",
+      "summary": "Activate the benefit and book through Playtomic at a Discovery Vitality network court. Save 20% on your share or on up to 15 whole-court bookings a year.",
+      "category": "sports-outdoors",
+      "categoryLabel": "Sports & Outdoors",
+      "officialUrl": "https://www.discovery.co.za/vitality/discovery-padel-benefit",
+      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/padel-benefit-guide.pdf",
+      "requirements": [
+        "Age 18 or over with active Vitality Health, Vitality Active or Vitality Money membership. No benefit activation fee. Court and service charges apply. Service fees are excluded from the discount. You cannot combine offers. The whole-court allowance includes unused bookings. Under Pay Your Part, the person booking is responsible for non-members’ unpaid shares after 48 hours."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-17",
       "isAffiliate": false,
       "isSponsored": false
     }

@@ -41,7 +41,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 11
+- Matching active public competitions: 12
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -57,6 +57,7 @@ Recommended normalisation:
 | StarPet South Africa January 2027 photo competition (starpet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 
@@ -67,7 +68,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 39
+- Matching active public competitions: 40
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -110,6 +111,7 @@ Recommended normalisation:
 | Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Toughees Tough Like Us draw for a share of R200,000 (toughees-tough-like-us-back-to-school-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
+| Col’Cacchio Italian Summer – win an Italy tour for two or a Vespa (colcacchio-italian-summer-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Checkers Foods KZN R10,000 grocery voucher competition (checkers-foods-kzn-grocery-vouchers-2027) | 2027-03-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Club Zero Suzuki Swift draw with a free email entry (club-zero-suzuki-swift-2027) | 2027-03-31 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -120,7 +122,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 53
+- Matching active public competitions: 56
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -128,6 +130,7 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Move with MyCiTi festive quiz in Cape Town (myciti-festive-quiz-2026) | 2026-12-17 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Miway Mzansi Mission – win one of five PS5 consoles (miway-mzansi-mission-ps5-2026) | 2026-12-18 | conditional | yes | yes | Online entry tag | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -157,6 +160,7 @@ Recommended normalisation:
 | Win two Breedekloof Camino vouchers and Making Healthy Happen (penguin-breedekloof-camino-making-healthy-happen-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag | none |
 | Pick Your Wild Escape with Food Safari with Isibindi (penguin-isibindi-wild-escape-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
+| Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
 | Food&Home two-night stay at Pullman Cape Town (pullman-cape-town-food-and-home-2027) | 2027-01-15 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
@@ -176,6 +180,7 @@ Recommended normalisation:
 | World Wildlife Day 2027 international youth art contest (world-wildlife-day-international-youth-art-contest-2027) | 2027-02-08 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | SADC Media Awards 2027 for Southern African journalists (sadc-media-awards-2027) | 2027-02-28 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
+| Col’Cacchio Italian Summer – win an Italy tour for two or a Vespa (colcacchio-italian-summer-2027) | 2027-02-28 | purchase-required | yes | yes | Online entry tag | none |
 | SuperSport LaLiga SportyHero Samsung A27 competition (supersport-sportybet-laliga-samsung-a27-2027) | 2027-05-21 | free-entry | yes | yes | Online entry tag | none |
 | SuperSport and Swiffy R5,000 Premier League quiz (supersport-swiffy-premier-league-2027) | 2027-05-30 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | SuperSport Predictor Premier League smartphone competition (supersport-predictor-premier-league-2027) | 2027-05-30 | account-required | yes | yes | Online entry tag | none |
