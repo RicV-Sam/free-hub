@@ -7,6 +7,36 @@ const { createLocalImageDimensionWriter } = require("../../scripts/lib/local-ima
 const root = path.resolve(__dirname, "../..");
 const origin = "https://freehub.co.za";
 
+test("only verified closed preview and discovery redirects may link to archived competitions", () => {
+  const { isArchivedCompetitionRedirect } = require("../../scripts/validate-maintenance-state.js");
+  const { expiredPublished, activePublic } = require("../fixtures/competition-lifecycle.json");
+  const preview = { ...expiredPublished, previewBeforeOpening: true };
+  const slug = preview.id;
+  const guide = `guides/${slug}/index.html`;
+  const discovery = `unverified-competitions/${slug}/index.html`;
+  const target = `/competition/${slug}/`;
+  const html = `<meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href="${origin}${target}" />
+    <meta http-equiv="refresh" content="0; url=${target}" />
+    <a href="${target}">Continue to the competition details</a>`;
+  const check = (file, body, record, aliases = []) =>
+    isArchivedCompetitionRedirect(file, body, record, new Set(aliases));
+  assert.ok(check(guide, html, preview));
+  assert.ok(check(discovery, html, expiredPublished, [slug]));
+  assert.ok(!check(discovery, html, preview));
+  assert.ok(!check(guide, html, expiredPublished));
+  assert.ok(!check(guide, html, undefined));
+  assert.ok(!check(guide, html, { ...preview, visibility: "club_only" }));
+  assert.ok(!check(guide, html, { ...preview, closingDate: activePublic.closingDate }));
+  assert.ok(!check("index.html", html, preview));
+  assert.ok(!check("guides/other/index.html", html, preview));
+  for (const invalid of [
+    html.replace("noindex", "index"), html.replace(origin, "https://example.com"),
+    html.replace("0; url=", "0; url=/wrong"), html.replace('<a href="', '<a href="/wrong'),
+    html + '<a href="/out/expired/">Enter</a>', html + "<article data-current-listing></article>",
+  ]) assert.ok(!check(guide, invalid, preview));
+});
+
 test("generated sitemap pages never link to unpublished internal collections", () => {
   const sitemap = fs.readFileSync(path.join(root, "sitemap.xml"), "utf8");
   const urls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);

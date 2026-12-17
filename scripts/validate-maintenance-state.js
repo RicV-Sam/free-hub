@@ -87,6 +87,23 @@ function walkPublicListingFiles(rootDir) {
   return files.sort();
 }
 
+// Once a preview opens its old guide becomes a permanent handoff, just like a
+// promoted discovery page. Neither route is an active listing after closure.
+function isArchivedCompetitionRedirect(relativePath, html, archived, promotedAliasSlugs) {
+  if (!archived || !shared.isIndexableClosedCompetition(archived)) return false;
+  const slug = getCompetitionSlug(archived);
+  const isPreview = archived.previewBeforeOpening === true && relativePath === `guides/${slug}/index.html`;
+  const isDiscovery = promotedAliasSlugs.has(slug) && relativePath === `unverified-competitions/${slug}/index.html`;
+  if (!isPreview && !isDiscovery) return false;
+
+  const target = `/competition/${slug}/`;
+  return html.includes('<meta name="robots" content="noindex, follow" />')
+    && html.includes(`<meta http-equiv="refresh" content="0; url=${target}" />`)
+    && html.includes(`<link rel="canonical" href="${shared.CANONICAL_ORIGIN}${target}" />`)
+    && html.includes(`<a href="${target}">Continue to the competition details</a>`)
+    && !html.includes("/out/") && !html.includes("data-current-listing");
+}
+
 function validateMaintenanceState(options = {}) {
   if (options.today) shared.setReferenceDate(options.today);
   else if (process.env.FREEHUB_AS_OF_TIME) shared.setReferenceTime(process.env.FREEHUB_AS_OF_TIME);
@@ -243,15 +260,9 @@ function validateMaintenanceState(options = {}) {
       const slug = getCompetitionSlug(competition);
       const target = `/competition/${slug}/`;
       if (html.includes(target)) {
-        // A generated discovery alias links to the archived detail, not to an active listing.
-        const isPromotedArchiveRedirect = promotedAliasSlugs.has(slug)
-          && archiveIds.has(competition.id)
-          && relativePath === `unverified-competitions/${slug}/index.html`
-          && html.includes('<meta name="robots" content="noindex, follow" />')
-          && html.includes(`<meta http-equiv="refresh" content="0; url=${target}" />`)
-          && html.includes(`<link rel="canonical" href="${shared.CANONICAL_ORIGIN}${target}" />`);
-        if (isPromotedArchiveRedirect) return;
-        const confirmedResult = shared.isIndexableConfirmedResultCompetition(archiveById.get(competition.id) || competition);
+        const archived = archiveById.get(competition.id);
+        if (isArchivedCompetitionRedirect(relativePath, html, archived, promotedAliasSlugs)) return;
+        const confirmedResult = shared.isIndexableConfirmedResultCompetition(archived || competition);
         if (confirmedResult && (relativePath === "competitions/index.html" || relativePath === "competition-winners/index.html")) {
           return;
         }
@@ -374,4 +385,5 @@ function main() {
   }
 }
 
-main();
+if (require.main === module) main();
+module.exports = { isArchivedCompetitionRedirect };

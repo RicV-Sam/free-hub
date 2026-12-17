@@ -328,5 +328,13 @@
       "https://personal.nedbank.co.za/legal/terms-and-conditions/consumer-education-competition-with-money-app.html"
     ],
     "evidence": "The Nedbank campaign and rules shared this address. It returned HTTP 404 and displayed the Nedbank page unavailable message on 15 December 2026."
+  },
+  "kaya-959-kabelo-for-king-and-country-2026": {
+    "reviewedAt": "2026-12-17",
+    "unavailableUrls": [
+      "https://www.kaya959.co.za/competitions/win-1-of-2-double-tickets-to-kabelo-mabalanes-for-king-and-country/"
+    ],
+    "unavailableSourceLabel": "original Kaya 959 competition page",
+    "evidence": "The original page returned HTTP 404 and displayed the Kaya 959 page not found message on 17 December 2026. The separate general competition terms still load."
   }
 }

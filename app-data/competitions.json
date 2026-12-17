@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-16",
-  "count": 153,
+  "asOfDate": "2026-12-17",
+  "count": 152,
   "competitions": [
-    {
-      "id": "disney-avengers-doomsday-emperors-palace-hampers",
-      "title": "Avengers: Doomsday hamper giveaway at Emperors Palace",
-      "brand": "Disney Studios Africa",
-      "summary": "At the 15 December screening in Johannesburg, Gauteng adults can pose on the Doctor Doom throne for a chance at one of ten hampers. Posts close at 17:00 SAST on 16 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/disney-avengers-doomsday-emperors-palace-hampers.webp",
-      "closingDate": "2026-12-16",
-      "closingAt": "2026-12-16T17:00:00+02:00",
-      "category": "Lifestyle",
-      "prizeName": "One of 10 Avengers: Doomsday merchandise hampers",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "Gauteng residents aged 18 or older who attend the special screening at Emperors Palace on 15 December. Recent Disney winners and people connected to the promotion are excluded under the rules.",
-      "entrySteps": [
-        "At the 15 December special screening, sit on the Doctor Doom throne and photograph or film your Avengers-inspired pose.",
-        "Share the photo or video on both Instagram and Facebook. Follow and tag @disneystudiosafrica. Keep your Instagram profile public during the competition.",
-        "Enter once per person by 17:00 SAST on 16 December. Disney plans to contact winners by Instagram direct message on 7 January."
-      ],
-      "officialUrl": "https://www.disney.co.za/disney-social-media-competition-terms",
-      "termsUrl": "https://lumiere-a.akamaihd.net/v1/documents/doomsday_special_screening_event_at_emperors_palace_joh_42898f8f.pdf",
-      "lastChecked": "2026-12-07",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "myciti-festive-quiz-2026",
       "title": "Move with MyCiTi festive quiz in Cape Town",
@@ -381,7 +355,7 @@
       "termsUrl": "https://www.ctm.co.za/win-a-trip-for-2-to-australia-in-2027",
       "lastChecked": "2026-10-24",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "amc-cookware-12-days-christmas-2026",
@@ -406,7 +380,7 @@
       "termsUrl": "https://www.amcsa.co.za/en/amc-cookware-blog/12-days-till-christmas-giveaway/",
       "lastChecked": "2026-12-08",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "1life-hellopeter-december-2026",
@@ -431,7 +405,7 @@
       "termsUrl": "https://www.1life.co.za/competitions/hellopeter-dec-26",
       "lastChecked": "2026-12-11",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "computer-mania-festive-gift-guide-2026",
@@ -457,7 +431,7 @@
       "termsUrl": "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide",
       "lastChecked": "2026-12-13",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "canal-walk-fabulous-festive-gift-guide-2026",
@@ -483,7 +457,7 @@
       "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/30/79250cc1-cc31-4fce-95f7-66b3a7ced65b/af71340a-16ec-422e-a7cc-a2e3aa6ea4c9.pdf",
       "lastChecked": "2026-12-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "canal-walk-santas-shopping-cheat-sheet-2026",
@@ -509,7 +483,7 @@
       "termsUrl": "https://cdn.hyprop.co.za/document/2026/11/30/46723092-4fb2-41c2-950f-94bf6979f614/90085343-6aa7-4ae9-b3b0-089052b078a3.pdf",
       "lastChecked": "2026-12-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "clicks-trolley-dash-december-2026",
@@ -534,7 +508,7 @@
       "termsUrl": "https://woobox.com/7csck4/rules",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "logitech-g-computer-mania-gaming-pc",

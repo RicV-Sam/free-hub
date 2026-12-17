@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-16",
-  "count": 83,
+  "asOfDate": "2026-12-17",
+  "count": 82,
   "counts": {
     "freeStuff": 58,
     "resources": 56,
     "opportunities": 2,
-    "offers": 25
+    "offers": 24
   },
   "items": [
     {
@@ -1253,24 +1253,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-12",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "lego-certified-stores-christmas-gifts-2026",
-      "kind": "deal",
-      "title": "LEGO Christmas gifts with purchases from R500",
-      "provider": "LEGO Certified Stores South Africa",
-      "summary": "Spend R500 on qualifying full-price LEGO sets for a Christmas bauble while stocks last. A festive lantern and mini poinsettias have higher spend requirements.",
-      "category": "baby-kids",
-      "categoryLabel": "Baby & Kids",
-      "officialUrl": "https://lego-gybc.co.za/pages/offers",
-      "termsUrl": "https://lego-gybc.co.za/pages/offers",
-      "requirements": [
-        "Check gift stock at LEGO Certified Stores South Africa before paying. One gift per customer per qualifying transaction. Only full-price sets count. You cannot combine promotions or use a Brick Rewards voucher. The store cannot add a gift after checkout. If you return or exchange the qualifying purchase, return the gift too. No fixed end date is shown for these gifts."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-13",
       "isAffiliate": false,
       "isSponsored": false
     },
