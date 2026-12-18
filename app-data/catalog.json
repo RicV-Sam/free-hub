@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-18",
-  "count": 83,
+  "count": 94,
   "counts": {
-    "freeStuff": 58,
-    "resources": 56,
-    "opportunities": 2,
-    "offers": 25
+    "freeStuff": 63,
+    "resources": 59,
+    "opportunities": 4,
+    "offers": 31
   },
   "items": [
     {
@@ -906,6 +906,54 @@
       "lastChecked": "2026-12-15"
     },
     {
+      "id": "telkom-instagram-basic-mode",
+      "kind": "resource",
+      "title": "Telkom Instagram Basic Mode",
+      "provider": "Telkom Instagram Basic Mode",
+      "summary": "Eligible users can read their feed, view Stories and exchange text messages in the Instagram app at no extra charge. Daily limits apply to some features.",
+      "category": "consumer-support",
+      "categoryLabel": "Free mobile tools",
+      "officialUrl": "https://intouch.telkom.co.za/blog/out-of-data-your-instagram-doesn-t-have-to-quit-this-summer/702",
+      "bestFor": "Telkom prepaid customers who need to read messages or reply on Instagram after their mobile data runs out.",
+      "requirements": [
+        "An active, eligible Telkom prepaid SIM, the Telkom mobile connection and an Instagram account signed in on the mobile app."
+      ],
+      "watchOut": "Basic Mode works inside Instagram only. Uploads, photo and video messages, voice notes and calls need a normal connection. Buying a bundle in the app costs money.",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "south-african-spelling-bee-word-lists",
+      "kind": "resource",
+      "title": "South African Spelling Bee word lists and vocabulary book",
+      "provider": "South African Spelling Bee word lists and vocabulary book",
+      "summary": "Download the 2026 African Spelling Bee junior and senior rounds, older practice lists and a South African vocabulary book in PDF format.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.southafricanspellingbee.co.za/resources/",
+      "bestFor": "Learners, parents and teachers preparing junior or senior spelling practice at home or at school.",
+      "requirements": [
+        "A browser or PDF reader. The public files opened without a login or payment."
+      ],
+      "watchOut": "Allow for data and optional printing costs. The comprehensive manual has a separate ordering process. Downloading the lists does not register a learner for a competition.",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "rogerwilco-marketing-reports-cpd",
+      "kind": "resource",
+      "title": "Rogerwilco marketing reports and CPD activities",
+      "provider": "Rogerwilco marketing reports and CPD activities",
+      "summary": "Read four research reports or listen to three episodes of The Lead Creative at no charge. Each report has a separate assessment for eligible marketers.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.bizcommunity.com/article/marketers-can-still-earn-cpd-points-from-rogerwilco-as-year-end-deadline-looms-637631a",
+      "bestFor": "Marketers comparing South African customer experiences and designated MASA members planning their remaining professional development.",
+      "requirements": [
+        "Report forms ask for details. Continuing professional development (CPD) credit depends on a qualifying MASA designation, assessment and proof of completion."
+      ],
+      "watchOut": "Complete 2025/26 assessments by 31 December 2026. Submit evidence by 15 January 2027. Designation and category limits apply. Access to the material alone earns no points.",
+      "lastChecked": "2026-12-18"
+    },
+    {
       "id": "two-oceans-aquarium-birthday-entry",
       "kind": "opportunity",
       "title": "Two Oceans Aquarium free birthday-month entry",
@@ -944,6 +992,80 @@
       "lastChecked": "2026-12-14"
     },
     {
+      "id": "zeitz-mocaa-free-access",
+      "kind": "opportunity",
+      "title": "Free birthday and Wednesday entry at Zeitz MOCAA",
+      "provider": "Zeitz MOCAA",
+      "summary": "Show a South African ID or African passport with your birth date for free birthday-month entry in Cape Town. African citizens also have a free Wednesday window. Under-18s enter free with ID.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://zeitzmocaa.museum/buy-tickets/",
+      "requirements": [
+        "For birthday entry bring a valid South African ID or African passport showing your birth date. Visit on an open day in your birthday month.",
+        "For Africa Wednesday, African citizens must arrive between 10:00 and 13:00 with a South African ID or African passport. You may stay after 13:00. There is no re-entry.",
+        "Under-18s enter free with identification. The museum is closed on 25 December 2026 and 1 January 2027."
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "galileo-birthday-ticket-2026-2027",
+      "kind": "opportunity",
+      "title": "Free birthday movie ticket at The Galileo",
+      "provider": "The Galileo Open Air Cinema",
+      "summary": "South Africans can book one free standard movie ticket during their birthday month in the 2026/27 season. Reserve a place online and take your ID.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
+      "imageUrl": "https://freehub.co.za/assets/listings/galileo-birthday-ticket-2026-2027.webp",
+      "requirements": [
+        "Use a valid South African ID number when booking and bring the same ID for admission. Film age restrictions still apply.",
+        "Choose an eligible show during your birthday month and within the season ending 15 May 2027. One free entry per person per season.",
+        "Pre-book the Free Birthday Ticket through Webtickets. Places are limited. The birthday message form does not reserve a seat.",
+        "Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise.",
+        "Standard entry only. Renting a backrest or blanket costs extra. You may bring a blanket, but outside chairs and backrests are prohibited."
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "zeitz-mocaa-african-citizen-onsite-rate",
+      "kind": "deal",
+      "title": "Zeitz MOCAA R199 onsite tickets for African citizens",
+      "provider": "Zeitz MOCAA",
+      "summary": "African citizens presenting a South African ID or African passport can pay R199 in person at Zeitz MOCAA in Cape Town. A general adult ticket online costs R350.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://zeitzmocaa.museum/plan-your-visit/",
+      "termsUrl": "https://zeitzmocaa.museum/plan-your-visit/",
+      "requirements": [
+        "Buy at the museum at the V&A Waterfront with valid ID. The R199 rate has no stated end date. Check free access first if visiting on a Wednesday or during your birthday month. The museum is closed on 25 December 2026 and 1 January 2027."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-18",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "kirstenbosch-south-african-senior-free-tuesday",
+      "kind": "deal",
+      "title": "Free Tuesdays at Kirstenbosch for South African residents over 60",
+      "provider": "Kirstenbosch",
+      "summary": "South African residents over the age of 60 can enter Kirstenbosch National Botanical Garden free on Tuesdays, except public holidays. Bring your ID.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
+      "termsUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
+      "requirements": [
+        "The 2026/27 garden tariff lists R110 ordinary adult admission for South African residents. Take identification and proof of residency. The concession covers ordinary garden entry. Budget separately for transport, services and ticketed events."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-18",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "vodacom-summer-scratch-win-2026",
       "kind": "deal",
       "title": "Vodacom Summer Scratch & Win with up to three free plays a day",
@@ -959,6 +1081,25 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-03-31",
       "lastChecked": "2026-12-15",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-pensioner-special-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo pensioner tickets from R99 on Wednesdays",
+      "provider": "The Galileo",
+      "summary": "South Africans aged 60 or older can get a Warm & Comfy ticket for R99 on eligible Wednesdays or R155 on other qualifying dates. The price includes the movie, a backrest and a blanket.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/pensioner-special/",
+      "termsUrl": "https://thegalileo.co.za/pensioner-special/",
+      "requirements": [
+        "Book the Pensioner Ticket on Webtickets with a valid South African ID number. Bring your ID to the ticket station. The season ends on 15 May 2027. Travel and refreshments are extra. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2026-12-18",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1400,6 +1541,62 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-17",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-student-special-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo student tickets from R99 on Thursdays",
+      "provider": "The Galileo",
+      "summary": "Eligible tertiary students can book a Warm & Comfy ticket for R99 on qualifying Thursdays or R155 at other eligible screenings. Admission, a backrest and a blanket are included.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/student-special/",
+      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
+      "requirements": [
+        "Use a valid Varsity Vibe code and bring your current student card. Each code covers one student ticket per show. The season ends on 15 May 2027. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2026-12-18",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-season-pass-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo season pass gives you six tickets for R900",
+      "provider": "The Galileo",
+      "summary": "Pay R900 upfront for six Warm & Comfy credits. Use them together or across eligible screenings by 15 May 2027. Redeeming all six brings the price down to R150 a ticket.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/season-pass-special/",
+      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
+      "requirements": [
+        "Buy and redeem through your Webtickets profile. Each ticket includes admission, a backrest and a blanket. Unused credits expire without a refund or rollover. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2026-12-18",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "smart-shopper-oliver-montecasino-2027",
+      "kind": "deal",
+      "title": "Smart Shopper members save R120 on selected OLIVER! seats",
+      "provider": "Pick n Pay Smart Shopper",
+      "summary": "Pick n Pay Smart Shopper members can save R120 on top-price seats for three OLIVER! performances at The Teatro, Montecasino in Johannesburg on 3 and 4 February 2027.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.webtickets.co.za/V2/loyaltypartner.aspx?program=smartshopper",
+      "termsUrl": "https://www.webtickets.co.za/V2/event.aspx?itemid=1591066786",
+      "requirements": [
+        "Open the Smart Shopper offers on Webtickets, choose OLIVER! (JHB) and sign in to validate membership. The top advertised price is R620. Check the actual seat price, fees and availability before paying. No booking cut-off is stated. No children under three or babies in arms. Recommended for ages seven and up."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-18",
       "isAffiliate": false,
       "isSponsored": false
     }

@@ -2984,5 +2984,221 @@
       "Free documents"
     ],
     "exitNote": "TEPA hosts the documents. You do not need to enter a registration number or send FreeHub any vehicle records."
+  },
+  {
+    "resourceId": "telkom-instagram-basic-mode",
+    "provider": "Telkom",
+    "title": "Instagram Basic Mode on Telkom prepaid | FreeHub",
+    "description": "Out of data on Telkom prepaid? See how to turn on Instagram Basic Mode, which messages you can send and when you will need a bundle or Wi-Fi.",
+    "intro": "If a customer asks whether an item is still available, you can reply by text even when your Telkom data balance reaches zero. To send a fresh photo of the item, you will need Wi-Fi or data. Here is how to check whether your SIM qualifies.",
+    "accessHeading": "Find the prompt in Instagram",
+    "accessNote": "Telkom explains the feature on its website. You switch it on in the Instagram mobile app.",
+    "steps": [
+      "When your data balance runs out, check that your active Telkom prepaid SIM is selected for mobile data. On a dual-SIM phone, check which line the phone is using.",
+      "Open the Instagram app over the Telkom mobile connection and sign in as usual. Look for the Basic Mode prompt.",
+      "Accept the prompt and try a text reply. If you see a bundle price in Mobile Centre, check it carefully before confirming a purchase."
+    ],
+    "sections": [
+      {
+        "heading": "What can you do with no data left?",
+        "paragraphs": [
+          "You can browse the feed, look at Stories and reply to direct messages and group chats with text. Telkom says you can also watch some videos and Reels within limits. It gives no fixed daily allowance in its FAQ."
+        ]
+      },
+      {
+        "heading": "When will you need a connection again?",
+        "paragraphs": [
+          "To send a picture or video in a chat, upload a Story, leave a voice message or make a call, use Wi-Fi or a data bundle. A link that opens another website or app can also use data."
+        ]
+      },
+      {
+        "heading": "If the prompt never appears",
+        "paragraphs": [
+          "Check that you are using the app on the correct mobile line and that the data balance has actually run out. If you still see no prompt, ask Telkom whether your prepaid line qualifies. Avoid buying a bundle solely to try to unlock this feature."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to spend R29 first?",
+        "answer": "Telkom discusses R29 bundles for a separate promotion. Its instructions for Basic Mode ask for an eligible prepaid SIM and a zero data balance."
+      },
+      {
+        "question": "Does it also cover WhatsApp?",
+        "answer": "No. WhatsApp and other apps still need their own connection."
+      }
+    ],
+    "sourceSummary": "Telkom’s instructions and FAQ cover the in-app prompt, eligible SIMs and feature limits.",
+    "sourceLinks": [
+      {
+        "label": "Telkom’s Instagram Basic Mode instructions and FAQ",
+        "href": "https://intouch.telkom.co.za/blog/out-of-data-your-instagram-doesn-t-have-to-quit-this-summer/702"
+      }
+    ],
+    "ctaHeading": "Check the Telkom instructions",
+    "ctaText": "Read the eligibility and feature list before you decide whether to buy data.",
+    "ctaLabel": "Read Telkom’s FAQ",
+    "trustItems": [
+      "Telkom prepaid",
+      "Selected features",
+      "Daily limits"
+    ],
+    "exitTrustItems": [
+      "Official Telkom guide",
+      "No activation payment"
+    ],
+    "exitNote": "Open Instagram on your own phone to check eligibility. Keep account details and login codes private."
+  },
+  {
+    "resourceId": "south-african-spelling-bee-word-lists",
+    "provider": "South African Spelling Bee",
+    "title": "Free Spelling Bee word lists for South African learners | FreeHub",
+    "description": "Download the junior and senior 2026 African Spelling Bee word lists and a South African vocabulary book. Try a short spoken practice round at home or in class.",
+    "intro": "Choose a junior or senior list and practise ten words at a time. The round sheets include definitions and examples, so a partner can give a clue without showing the spelling. Save the PDF once to practise offline.",
+    "accessHeading": "Pick a practice set",
+    "accessNote": "The South African Spelling Bee hosts the PDFs. Start with the 2026 rounds or use the vocabulary book to build a mixed list.",
+    "steps": [
+      "Open the resources page and look for the 2026 African Spelling Bee junior or senior rounds. Direct links to both PDFs appear below.",
+      "Check the cover and round heading before printing. Save the file to your phone or computer and pick ten words from one round.",
+      "Ask a partner to read each word aloud. Try spelling it, ask for the definition if you get stuck, then check the answer against the sheet."
+    ],
+    "sections": [
+      {
+        "heading": "Make a second round from the words you missed",
+        "paragraphs": [
+          "Write each tricky word on one side of a card and a short clue on the other. The next day, mix five of those cards with five new words. Mark the part of each spelling that caused the mistake."
+        ]
+      },
+      {
+        "heading": "Which older list should you use?",
+        "paragraphs": [
+          "The first 2025 junior link is labelled Round 1 on the resource page, but the document we opened identified itself as Round 2. For a matched set, use the round headings inside the 2026 files."
+        ]
+      },
+      {
+        "heading": "For a mixed-age class",
+        "paragraphs": [
+          "Give younger learners words from the junior list and let older learners supply definitions from the vocabulary book. Swap roles on the next set. A single saved copy on the teacher’s phone is enough for a spoken round."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are these the words for a future competition?",
+        "answer": "Use them for practice. The files cover named past rounds and cannot confirm a future word list."
+      },
+      {
+        "question": "Do I need to order the manual?",
+        "answer": "You can open the linked practice PDFs without ordering the manual or entering the competition."
+      }
+    ],
+    "sourceSummary": "The organiser hosts all three documents on its public resources page.",
+    "sourceLinks": [
+      {
+        "label": "All South African Spelling Bee resources",
+        "href": "https://www.southafricanspellingbee.co.za/resources/"
+      },
+      {
+        "label": "2026 junior rounds (PDF)",
+        "href": "https://www.southafricanspellingbee.co.za/wp-content/uploads/2026/06/2026-African-Spelling-Bee-Junior-Rounds.pdf"
+      },
+      {
+        "label": "2026 senior rounds (PDF)",
+        "href": "https://www.southafricanspellingbee.co.za/wp-content/uploads/2026/06/2026-African-Spelling-Bee-Senior-Rounds.pdf"
+      },
+      {
+        "label": "1,001 South African words and phrases (PDF)",
+        "href": "https://www.southafricanspellingbee.co.za/wp-content/uploads/2026/06/1001-Words-and-phrases-South-African-Spelling-Bee.pdf"
+      }
+    ],
+    "ctaHeading": "Choose a list to save",
+    "ctaText": "Go to the organiser’s collection for the practice rounds and vocabulary downloads.",
+    "ctaLabel": "Browse the word lists",
+    "trustItems": [
+      "Junior and senior",
+      "Free PDFs",
+      "No registration"
+    ],
+    "exitTrustItems": [
+      "Organiser website",
+      "Optional printing"
+    ],
+    "exitNote": "The organiser lists the separately ordered manual on the same page. Choose the free PDF links for practice."
+  },
+  {
+    "resourceId": "rogerwilco-marketing-reports-cpd",
+    "provider": "Rogerwilco",
+    "title": "Free Rogerwilco marketing reports and MASA CPD | FreeHub",
+    "description": "Compare four South African customer experience reports. Find the 2026 MASA assessment deadline, approval numbers and steps for recording eligible CPD points.",
+    "intro": "If you want to understand what shoppers expect from local businesses, start with a customer experience report. If you also need professional development points, check your MASA tracker first. The assessment and the final submission have different deadlines.",
+    "accessHeading": "Choose a topic and year",
+    "accessNote": "Rogerwilco lists the reports, episodes and questionnaire links in its announcement on Bizcommunity. The two report sites below handle downloads.",
+    "steps": [
+      "Pick a South African Customer Experience report for a national view or a Township CX report for a more focused study. Give any required details directly to the provider.",
+      "For credit, check your remaining category allowance with the Marketing Association of South Africa (MASA). Match the report year and approval number to the questionnaire in Rogerwilco’s announcement.",
+      "Complete the assessment by 31 December 2026 and keep the confirmation. Record the activity and approval number on your CPD Tracker, upload evidence to your MASA profile and submit by 15 January 2027."
+    ],
+    "sections": [
+      {
+        "heading": "Which questionnaire matches your report?",
+        "paragraphs": [
+          "For the national Customer Experience report, use MA RW 26003 for 2026 or MA RW 26002 for 2025. For Township CX, use MA RW 26004 for 2026 or MA RW 26001 for 2025. Each report activity carries 12 points for eligible members, subject to limits."
+        ]
+      },
+      {
+        "heading": "If you prefer a podcast",
+        "paragraphs": [
+          "Rogerwilco lists three episodes of The Lead Creative at eight points each. We could locate an assessment for MA RW 26007. For 26005 and 26006, the episode links opened but the questionnaires were unclear. Confirm the assessment with Rogerwilco before relying on either episode for credit."
+        ]
+      },
+      {
+        "heading": "Use the research even if you do not need points",
+        "paragraphs": [
+          "Choose one customer problem from the latest report, then find the same topic in the previous edition. Check the survey groups and wording before comparing the results. Use the difference to frame a question for your own customers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Who can claim points?",
+        "answer": "Rogerwilco lists designated Chartered Marketers (CMSA), Marketing Practitioners (MPSA) and Associate Marketers (AMSA). Your outstanding requirements and category limits determine how much you can claim."
+      },
+      {
+        "question": "Can I take the assessment in January?",
+        "answer": "Rogerwilco gives 31 December 2026 as the assessment deadline. The January window is for submitting the record and evidence."
+      }
+    ],
+    "sourceSummary": "Rogerwilco supplies the approval numbers and deadlines. MASA confirms the 2025/26 CPD cycle.",
+    "sourceLinks": [
+      {
+        "label": "Rogerwilco’s activity list and questionnaires",
+        "href": "https://www.bizcommunity.com/article/marketers-can-still-earn-cpd-points-from-rogerwilco-as-year-end-deadline-looms-637631a"
+      },
+      {
+        "label": "South African Customer Experience Report",
+        "href": "https://www.cx-report.co.za/"
+      },
+      {
+        "label": "Township CX Report",
+        "href": "https://www.townshipcx.co.za/"
+      },
+      {
+        "label": "MASA professional development",
+        "href": "https://www.marketingsa.co.za/professional-development/"
+      }
+    ],
+    "ctaHeading": "Find the activity and assessment links",
+    "ctaText": "Check the report year, questionnaire and approval number together in Rogerwilco’s activity list.",
+    "ctaLabel": "Open Rogerwilco’s list",
+    "trustItems": [
+      "Free learning material",
+      "Report forms",
+      "CPD conditions apply"
+    ],
+    "exitTrustItems": [
+      "Issued by Rogerwilco",
+      "Hosted by Bizcommunity"
+    ],
+    "exitNote": "Complete any assessment with the provider. Submit proof only through your MASA profile."
   }
 ]

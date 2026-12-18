@@ -68,7 +68,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 40
+- Matching active public competitions: 41
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -100,6 +100,7 @@ Recommended normalisation:
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win your Waltons shopping back up to R5,000 (waltons-win-your-shopping-back-2027) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -122,7 +123,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 55
+- Matching active public competitions: 56
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -131,6 +132,7 @@ Recommended normalisation:
 |---|---:|---|---|---|---|---|
 | Miway Mzansi Mission – win one of five PS5 consoles (miway-mzansi-mission-ps5-2026) | 2026-12-18 | conditional | yes | yes | Online entry tag | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
+| Win double tickets to The Last Laugh with Skhumba at Gold Reef City (kaya-959-the-last-laugh-gold-reef-city-2026) | 2026-12-21 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | 1Life Hellopeter December R2,000 review competition (1life-hellopeter-december-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag | none |
@@ -230,7 +232,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 18
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -245,6 +247,8 @@ Recommended normalisation:
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win Cat in the Hat prizes with Absolute Pets (absolute-pets-cat-in-the-hat-spend-and-win-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| Refer a new admyt user to win a R10,000 shopping voucher (admyt-festive-referral-2026) | 2026-12-31 | account-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| admyt WIN10K draw for selected returning users (admyt-win10k-inactive-user-2026) | 2026-12-31 | app-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |

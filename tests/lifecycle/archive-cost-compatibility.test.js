@@ -166,6 +166,11 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "colcacchio-italian-summer-2027": "Purchase required",
     "team-vitality-summer-runs-2026": "Free entry",
     "vitality-ster-kinekor-cat-in-the-hat-2027": "Purchase required",
+    "kaya-959-the-last-laugh-gold-reef-city-2026": "Free entry",
+    "rosebank-mall-mickey-plush-2026": "Account required",
+    "waltons-win-your-shopping-back-2027": "Purchase required",
+    "admyt-festive-referral-2026": "Account required",
+    "admyt-win10k-inactive-user-2026": "App required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

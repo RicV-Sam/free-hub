@@ -2048,5 +2048,45 @@
     "verifiedAt": "2026-12-14",
     "expiresAt": "2026-12-21",
     "evidenceSummary": "Club terms require membership before the birthday, age over 12, proof of birth date, a printed email for later visits and adult supervision for children. The terms describe one month of validity, so check the voucher expiry. VIP, Sky Dining and other offers are excluded. The birthday photo requires a separate purchase."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "sourceUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-18",
+    "expiresAt": "2026-12-25",
+    "evidenceSummary": "The birthday page confirms a free standard ticket for South Africans attending during their birthday month in the operating season. Pre-booking and valid ID are required."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "termsUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-18",
+    "expiresAt": "2026-12-25",
+    "evidenceSummary": "Reviewed ticket conditions on the birthday page and the separate Galileo show exclusions. One redemption per person per season, limited tickets, special show restrictions and no included rentals."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "sourceUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/buy-tickets/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-18",
+    "expiresAt": "2026-12-25",
+    "evidenceSummary": "The museum ticket page confirms free birthday-month admission with date of birth on South African ID or African passport, free Wednesday arrivals from 10:00 to 13:00 for African citizens with ID and free entry for under-18s with ID."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "termsUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/frequently-asked-questions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-18",
+    "expiresAt": "2026-12-25",
+    "evidenceSummary": "The FAQ confirms visitors admitted for Africa Wednesday may stay after 13:00 but cannot leave and re-enter. The museum holiday notice confirms closures on 25 December 2026 and 1 January 2027."
   }
 ]

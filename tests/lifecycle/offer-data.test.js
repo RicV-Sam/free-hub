@@ -61,11 +61,11 @@ test("offer routes and exact feature flag are safe", () => {
 test("registry rejects duplicate identifiers and production records are validated", () => {
   assert.equal(offerData.validateOfferRegistry([fixture(), fixture()]).valid, false);
   const registry = require("../../data/offers.json");
-  assert.equal(registry.length, 206);
+  assert.equal(registry.length, 209);
   assert.equal(offerData.validateOfferRegistry(registry).valid, true);
   assert.deepEqual(
     registry.reduce((counts, offer) => ({ ...counts, [offer.type]: counts[offer.type] + 1 }), { coupon: 0, deal: 0 }),
-    { coupon: 22, deal: 184 }
+    { coupon: 22, deal: 187 }
   );
   const allowedSourceHosts = new Set([
     "koodoo.co.za",
@@ -103,6 +103,7 @@ test("registry rejects duplicate identifiers and production records are validate
     "streetopia.co.za", "www.jozimyjozi.com",
     "umatie.co.za", "micsa.co.za", "fundamentals-skincare.co.za", "payflex.co.za",
     "astronenergy.co.za", "happyfolks.co.za", "offers.applemusic.apple", "thegalileo.co.za",
+    "www.webtickets.co.za",
     "www.atkvresorts.co.za", "www.builders.co.za", "www.johndorys.com", "www.kapstadtbrauhaus.co.za",
     "www.evetech.co.za", "www.fotodiscountworld.co.za",
     "www.eskom.co.za", "www.mujimotorgroup.co.za", "www.lifetree-escapes.co.za",

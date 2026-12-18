@@ -67,6 +67,9 @@ const REVIEWED_ARCHIVE_URLS = new Map([
   ]]
 ]);
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // On 18 December the two public articles returned full rules (HTTP 200) while automated checks returned 403.
+  ["admyt-festive-referral-2026", "https://support.admyt.com/hc/en-us/articles/41249962314013-Festive-Referral-Competition-Terms-and-Conditions-December-2026"],
+  ["admyt-win10k-inactive-user-2026", "https://support.admyt.com/hc/en-us/articles/41250080858525-Inactive-User-Competition-Terms-Conditions-December-2026"],
   // Exact existing campaign rules reviewed in connected Chrome on 13 December 2026.
   ["computer-mania-festive-gift-guide-2026", "https://computermania.co.za/pages/win-r100-000-in-cash-festive-gift-guide"],
   ["techexchange-iphone-11-pro-256gb-draw", "https://techexchange.co.za/pages/competition-rules"],

@@ -583,16 +583,6 @@
       }
     ]
   },
-  "galileo-pensioner-special-2026-2027": {
-    "sections": [
-      {
-        "heading": "How to use this offer",
-        "paragraphs": [
-          "Choose an eligible screening on the official page and select Pensioner Ticket through Webtickets. Book ahead or enquire at the door; bring the same ID used for the booking."
-        ]
-      }
-    ]
-  },
   "astron-energy-xtra-savings-fuel-rewards": {
     "sections": [
       {
@@ -797,40 +787,6 @@
       }
     ]
   },
-  "galileo-birthday-ticket-2026-2027": {
-    "sections": [
-      {
-        "heading": "How to claim",
-        "paragraphs": [
-          "Select an eligible screening and reserve its limited free birthday ticket through the linked Webtickets page; provide ID number and bring ID."
-        ]
-      },
-      {
-        "heading": "Costs and restrictions",
-        "paragraphs": [
-          "Free ticket; optional rentals, transport and refreshments cost extra.",
-          "Limited allocation; excludes themed holiday screenings and Royale shows. No outside chairs/backrests. Birthday-name form is not a ticket booking."
-        ]
-      }
-    ]
-  },
-  "zeitz-mocaa-free-access": {
-    "sections": [
-      {
-        "heading": "How to claim",
-        "paragraphs": [
-          "Arrive Wednesday between 10:00 and 13:00 with identification, or visit in birthday month; claim at museum."
-        ]
-      },
-      {
-        "heading": "Costs and restrictions",
-        "paragraphs": [
-          "Free admission; parking and travel are separate costs.",
-          "Wednesday free-access visitors may stay after 13:00 but cannot leave and re-enter. Check exhibition opening notices."
-        ]
-      }
-    ]
-  },
   "norval-birthday-free-access": {
     "sections": [
       {
@@ -911,16 +867,6 @@
         "heading": "Before visiting",
         "paragraphs": [
           "Bring your own grip socks or budget to buy them. The published page does not state an advance signup period or an identification rule; check the booking confirmation. Toddler areas and age limits differ by park."
-        ]
-      }
-    ]
-  },
-  "kirstenbosch-south-african-senior-free-tuesday": {
-    "sections": [
-      {
-        "heading": "How to use this offer",
-        "paragraphs": [
-          "Visit on an eligible Tuesday with your documents. Check the official opening notices and public-holiday calendar before travelling."
         ]
       }
     ]
@@ -2348,6 +2294,558 @@
       {
         "label": "Compare Vitality movie ticket savings",
         "href": "/deal/discovery-vitality-ster-kinekor-movies/"
+      }
+    ]
+  },
+  "kaya-959-the-last-laugh-gold-reef-city-2026": {
+    "sections": [
+      {
+        "heading": "Which show are you entering?",
+        "paragraphs": [
+          "Check the venue before you make travel plans. This draw covers The Lyric at Gold Reef City on 26 December. The earlier show at Emperors Palace had a different competition and entry form."
+        ],
+        "sources": [
+          {
+            "label": "Kaya 959 show time and venue",
+            "href": "https://www.kaya959.co.za/events/big-banger-comedy-presents-the-last-laugh-with-skhumba-and-friends/"
+          }
+        ]
+      },
+      {
+        "heading": "Can you decline marketing?",
+        "paragraphs": [
+          "Yes. The form gives you a choice about marketing. Accepting the competition rules is a separate step. Use your own details so the station can verify your entry."
+        ]
+      }
+    ]
+  },
+  "rosebank-mall-mickey-plush-2026": {
+    "sections": [
+      {
+        "heading": "Where to leave your answer",
+        "paragraphs": [
+          "Look for the Mickey plush on Rosebank Mall’s own feed. Comment on that post once. The shopping centre also has a charity tree with a QR code. Giving to that appeal is a separate activity."
+        ],
+        "sources": [
+          {
+            "label": "Open the original Rosebank Mall Instagram post",
+            "href": "https://www.instagram.com/rosebankmall/p/DgrYJTzj4Xw/"
+          }
+        ]
+      },
+      {
+        "heading": "If Rosebank Mall contacts you",
+        "paragraphs": [
+          "The rules require in-person collection with original identification within three months of the draw. To check a message or confirm the toy’s size, call Centre Management on 011 788 5530 on weekdays between 09:00 and 17:00."
+        ]
+      }
+    ]
+  },
+  "waltons-win-your-shopping-back-2027": {
+    "sections": [
+      {
+        "heading": "Does a R1,000 slip give you two chances?",
+        "paragraphs": [
+          "Waltons links entry to the qualifying slip. The terms do not clearly promise another entry for each additional R500. Base your shopping on what you need."
+        ],
+        "sources": [
+          {
+            "label": "Back to School online order rules",
+            "href": "https://www.backtoschool.co.za/win-your-shopping-back-terms"
+          }
+        ]
+      },
+      {
+        "heading": "What a winner needs to do",
+        "paragraphs": [
+          "Waltons says it contacts winners by phone or email and allows 30 calendar days from notification to claim. Confirm the win with Waltons through its own website before sharing anything. Proof of banking must be less than three months old and is only needed at the claim stage."
+        ]
+      }
+    ]
+  },
+  "admyt-festive-referral-2026": {
+    "sections": [
+      {
+        "heading": "When does each person get the credit?",
+        "table": {
+          "caption": "The standard referral conditions apply. The R15 credits cannot be transferred or exchanged for cash.",
+          "headers": [
+            "What happens in December",
+            "Who benefits"
+          ],
+          "rows": [
+            [
+              "Your friend registers with your code",
+              "Your friend receives R15 parking credit. You still need the first qualifying park."
+            ],
+            [
+              "Your friend completes the first qualifying park",
+              "You receive R15 parking credit and one draw entry."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "If your friend parks in January",
+        "paragraphs": [
+          "The December draw requires both steps by the deadline. A December sign-up followed by a January visit misses the draw. admyt plans to announce the winner on 11 January 2027."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the separate WIN10K draw for selected returning users",
+        "href": "/competition/admyt-win10k-inactive-user-2026/"
+      },
+      {
+        "label": "Check the nine Park More, Win More malls",
+        "href": "/competition/admyt-park-more-win-more-2026/"
+      }
+    ]
+  },
+  "admyt-win10k-inactive-user-2026": {
+    "sections": [
+      {
+        "heading": "Will an earlier visit count?",
+        "paragraphs": [
+          "The order matters. A parking session before you apply WIN10K does not meet the entry condition. If the app declines the code, check with admyt before planning a trip."
+        ]
+      },
+      {
+        "heading": "What happens to the R20?",
+        "paragraphs": [
+          "This credit is for your own parking. You cannot transfer it or redeem it for cash. The voucher goes to one verified winner. admyt plans to announce the result on 11 January 2027."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Refer a new user with an active account",
+        "href": "/competition/admyt-festive-referral-2026/"
+      },
+      {
+        "label": "See how ordinary Park More, Win More visits count",
+        "href": "/competition/admyt-park-more-win-more-2026/"
+      }
+    ]
+  },
+  "admyt-park-more-win-more-2026": {
+    "sections": [
+      {
+        "heading": "Do previous visits still count?",
+        "paragraphs": [
+          "Yes. Both early draws have closed, but the same qualifying visits since 6 November count again for January. You can win one mall prize during the campaign and still qualify for a grand prize."
+        ]
+      },
+      {
+        "heading": "Where will your entries go?",
+        "paragraphs": [
+          "For example, a 40-minute stay at Rosebank and a 95-minute stay at Canal Walk earn one Rosebank entry and two Canal Walk entries. All three count in the combined draw. admyt schedules both draws by 1 February 2027."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the December referral draw",
+        "href": "/competition/admyt-festive-referral-2026/"
+      },
+      {
+        "label": "Check the WIN10K eligibility rules",
+        "href": "/competition/admyt-win10k-inactive-user-2026/"
+      }
+    ]
+  },
+  "ecr-mcdonalds-fugitive-december-2026": {
+    "sections": [
+      {
+        "heading": "Who has found the Fugitive?",
+        "table": {
+          "caption": "Each of these finders won R20,000 including the purchase bonus. Open the location for ECR’s report.",
+          "headers": [
+            "December 2026",
+            "Restaurant and ECR report",
+            "Winner"
+          ],
+          "rows": [
+            [
+              "17 December",
+              {
+                "label": "Amanzimtoti",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/michelle-kleinhans-wins-r20000-ecr-fugitive/"
+              },
+              "Michelle Kleinhans"
+            ],
+            [
+              "15 December",
+              {
+                "label": "Kingsburgh",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/fugitive-found-mcdonalds-kingsburgh/"
+              },
+              "Alvira Pillay"
+            ],
+            [
+              "14 December",
+              {
+                "label": "Umhlanga Rocks",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/first-fugitive-found-mcdonalds-umhlanga/"
+              },
+              "Tiyuran Pillay"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "ECR’s latest Fugitive updates",
+            "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/"
+          }
+        ]
+      },
+      {
+        "heading": "Before you travel",
+        "paragraphs": [
+          "These restaurants are past finds. Check the station’s live announcements for a scheduled round and whether anyone has already won. An eligible finder can win R10,000 without buying food. For the extra R10,000, the slip must be from that day’s correct restaurant and predate the find."
+        ]
+      }
+    ]
+  },
+  "galileo-student-special-2026-2027": {
+    "sections": [
+      {
+        "heading": "Before you pick a seat",
+        "paragraphs": [
+          "Register with Varsity Vibe and find the Galileo discount code. On Webtickets, choose Student Ticket for your show and apply the code. Take your student card to the venue. A group needs a qualifying code for each student ticket."
+        ],
+        "sources": [
+          {
+            "label": "Galileo ticket prices",
+            "href": "https://thegalileo.co.za/buy-tickets/"
+          },
+          {
+            "label": "Special show exclusions",
+            "href": "https://thegalileo.co.za/terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "How much can you save?",
+        "table": {
+          "caption": "Compared with a standard R180 Warm & Comfy ticket for the same eligible show.",
+          "headers": [
+            "When you go",
+            "Student price",
+            "Saving"
+          ],
+          "rows": [
+            [
+              "Qualifying Thursday",
+              "R99",
+              "R81"
+            ],
+            [
+              "Other eligible show",
+              "R155",
+              "R25"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What if a screening sells out?",
+        "paragraphs": [
+          "The door allocation depends on the online inventory. If the show sells out online, a code will not secure a ticket at the gate. Check the movie and date before setting out."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "See when the six-ticket pass pays off",
+        "href": "/deal/galileo-season-pass-2026-2027/"
+      },
+      {
+        "label": "Check the pensioner discount",
+        "href": "/deal/galileo-pensioner-special-2026-2027/"
+      },
+      {
+        "label": "Check free birthday entry",
+        "href": "/opportunity/galileo-birthday-ticket-2026-2027/"
+      }
+    ]
+  },
+  "galileo-season-pass-2026-2027": {
+    "sections": [
+      {
+        "heading": "When does the pass save money?",
+        "table": {
+          "caption": "The full pass costs R900. Regular Warm & Comfy tickets cost R180 each. Compare the number you will actually use before the season ends.",
+          "headers": [
+            "Tickets used",
+            "Bought separately",
+            "Effect of buying the pass"
+          ],
+          "rows": [
+            [
+              "Four",
+              "R720",
+              "Spend R180 more"
+            ],
+            [
+              "Five",
+              "R900",
+              "Break even"
+            ],
+            [
+              "Six",
+              "R1,080",
+              "Save R180"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Galileo ticket prices",
+            "href": "https://thegalileo.co.za/buy-tickets/"
+          },
+          {
+            "label": "Special show exclusions",
+            "href": "https://thegalileo.co.za/terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "How to turn credits into tickets",
+        "paragraphs": [
+          "Open My Passes in your Webtickets profile. Select Choose Action, then Use pass and Redeem. Pick the show and quantity. Check the Tickets tab for the issued tickets before travelling."
+        ]
+      },
+      {
+        "heading": "A group of six or three nights for two?",
+        "paragraphs": [
+          "Either works if the screening has space. Buying a pass adds credits to your account. You still need to redeem them for an eligible date. If you qualify for R99 student or pensioner tickets, compare those prices first."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare student rates",
+        "href": "/deal/galileo-student-special-2026-2027/"
+      },
+      {
+        "label": "Check the pensioner discount",
+        "href": "/deal/galileo-pensioner-special-2026-2027/"
+      },
+      {
+        "label": "Check free birthday entry",
+        "href": "/opportunity/galileo-birthday-ticket-2026-2027/"
+      }
+    ]
+  },
+  "smart-shopper-oliver-montecasino-2027": {
+    "sections": [
+      {
+        "heading": "Which performances qualify?",
+        "table": {
+          "caption": "The Smart Shopper listing names three performances at The Teatro in Fourways.",
+          "headers": [
+            "Date",
+            "Start time"
+          ],
+          "rows": [
+            [
+              "Wednesday 3 February 2027",
+              "15:00 or 19:30"
+            ],
+            [
+              "Thursday 4 February 2027",
+              "19:30"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "OLIVER! ages and concessions at The Teatro",
+            "href": "https://www.webtickets.co.za/V2/event.aspx?itemid=1591066786"
+          }
+        ]
+      },
+      {
+        "heading": "Check the price before paying",
+        "paragraphs": [
+          "Choose Get this offer on the OLIVER! listing. A R120 saving on a R620 seat works out to R500 before any fees. Confirm that your performance and seat show the discount once you sign in. Seat availability can change."
+        ]
+      },
+      {
+        "heading": "For children, students and visitors aged 60 or over",
+        "paragraphs": [
+          "The event page also lists a R400 concession in the R520 and R620 seating areas at selected times, including these Wednesday and Thursday performances. Compare that price before choosing Smart Shopper. The listing gives no assurance that discounts combine."
+        ]
+      }
+    ]
+  },
+  "galileo-pensioner-special-2026-2027": {
+    "sections": [
+      {
+        "heading": "What a couple would pay",
+        "paragraphs": [
+          "Two eligible visitors pay R198 on a qualifying Wednesday or R310 on another eligible day. Two standard Warm & Comfy tickets cost R360. Check the film, venue and ticket type for each visitor before you pay."
+        ],
+        "sources": [
+          {
+            "label": "Galileo ticket prices",
+            "href": "https://thegalileo.co.za/buy-tickets/"
+          },
+          {
+            "label": "Special show exclusions",
+            "href": "https://thegalileo.co.za/terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "Bring the ID used for booking",
+        "paragraphs": [
+          "Select the pensioner rate for each eligible guest on Webtickets. Each person needs identification at the ticket station. A companion under 60 needs their own ticket at an applicable rate."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare student rates",
+        "href": "/deal/galileo-student-special-2026-2027/"
+      },
+      {
+        "label": "See when the six-ticket pass pays off",
+        "href": "/deal/galileo-season-pass-2026-2027/"
+      },
+      {
+        "label": "Check free birthday entry",
+        "href": "/opportunity/galileo-birthday-ticket-2026-2027/"
+      }
+    ]
+  },
+  "zeitz-mocaa-african-citizen-onsite-rate": {
+    "sections": [
+      {
+        "heading": "Where to buy the R199 ticket",
+        "paragraphs": [
+          "Present your South African ID or African passport at the museum ticket desk before paying. The difference from a R350 general online ticket is R151 per adult, or R302 for two eligible adults."
+        ],
+        "sources": [
+          {
+            "label": "Museum admission options",
+            "href": "https://zeitzmocaa.museum/buy-tickets/"
+          },
+          {
+            "label": "Museum opening notices",
+            "href": "https://zeitzmocaa.museum/"
+          }
+        ]
+      },
+      {
+        "heading": "Check whether you can enter free",
+        "paragraphs": [
+          "African citizens with the required identification can arrive between 10:00 and 13:00 on Wednesdays for free admission. The museum also offers birthday-month entry with eligible ID and free admission for under-18s with ID."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "See the free entry rules and ID requirements",
+        "href": "/opportunity/zeitz-mocaa-free-access/"
+      }
+    ]
+  },
+  "kirstenbosch-south-african-senior-free-tuesday": {
+    "sections": [
+      {
+        "heading": "Does turning 60 qualify you?",
+        "paragraphs": [
+          "The Kirstenbosch admission table says “over the age of 60”. If you are exactly 60, confirm eligibility with the garden before planning around free entry. The general membership information uses a different age description."
+        ]
+      },
+      {
+        "heading": "Planning a visit for two",
+        "paragraphs": [
+          "Two qualifying residents save R220 compared with the standard South African adult rate. If just one person qualifies, the other visitor needs a ticket or a concession of their own. Pick a Tuesday that falls outside public holidays."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare free museum admission in Cape Town",
+        "href": "/opportunity/zeitz-mocaa-free-access/"
+      }
+    ]
+  },
+  "galileo-birthday-ticket-2026-2027": {
+    "sections": [
+      {
+        "heading": "Two forms with different purposes",
+        "paragraphs": [
+          "Use the Free Birthday Ticket option on Webtickets to secure admission. You can separately ask Galileo to display a birthday name on screen. A name request alone gives you no ticket."
+        ],
+        "sources": [
+          {
+            "label": "Galileo show exclusions",
+            "href": "https://thegalileo.co.za/terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "What to bring and what to budget for",
+        "paragraphs": [
+          "Take the ID used for booking and a blanket if you want one. Your guest needs a separate ticket. Check the weather, screening time and availability before leaving home."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare student rates",
+        "href": "/deal/galileo-student-special-2026-2027/"
+      },
+      {
+        "label": "See when the six-ticket pass pays off",
+        "href": "/deal/galileo-season-pass-2026-2027/"
+      },
+      {
+        "label": "Check the pensioner discount",
+        "href": "/deal/galileo-pensioner-special-2026-2027/"
+      }
+    ]
+  },
+  "zeitz-mocaa-free-access": {
+    "sections": [
+      {
+        "heading": "Which day should you choose?",
+        "paragraphs": [
+          "If it is your birthday month and you have the required ID, choose any open day. Outside that month, an eligible African citizen can use the Wednesday arrival window. A visitor under 18 can use the youth concession on any open day with ID."
+        ],
+        "sources": [
+          {
+            "label": "Zeitz MOCAA visitor FAQ",
+            "href": "https://zeitzmocaa.museum/frequently-asked-questions/"
+          },
+          {
+            "label": "Museum opening notices",
+            "href": "https://zeitzmocaa.museum/"
+          }
+        ]
+      },
+      {
+        "heading": "Can you stay for the afternoon?",
+        "paragraphs": [
+          "Yes. Wednesday visitors who arrive during the free window may stay after 13:00. Plan meals and other Waterfront stops around a single visit because you cannot return on the same free admission."
+        ]
+      },
+      {
+        "heading": "Holiday closures",
+        "paragraphs": [
+          "The museum is closed on 25 December 2026 and 1 January 2027."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the R199 onsite rate on other days",
+        "href": "/deal/zeitz-mocaa-african-citizen-onsite-rate/"
       }
     ]
   }

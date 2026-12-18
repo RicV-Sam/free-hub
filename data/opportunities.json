@@ -1646,32 +1646,37 @@
     "id": "zeitz-mocaa-free-access",
     "slug": "zeitz-mocaa-free-access",
     "type": "birthday_freebie",
-    "title": "Zeitz MOCAA free birthday and Wednesday access",
-    "summary": "Visitors with accepted South African or African identification can visit free during their birthday month; African citizens also receive free entry every Wednesday from 10:00 to 13:00, and under-18s enter free year-round.",
+    "title": "Free birthday and Wednesday entry at Zeitz MOCAA",
+    "summary": "Show a South African ID or African passport with your birth date for free birthday-month entry in Cape Town. African citizens also have a free Wednesday window. Under-18s enter free with ID.",
     "provider": "Zeitz MOCAA",
     "sourceUrl": "https://zeitzmocaa.museum/buy-tickets/",
-    "publicationStatus": "withdrawn",
-    "verificationStatus": "withdrawn",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
     "country": "ZA",
     "regions": [
       "Cape Town, Western Cape"
     ],
-    "lastVerifiedAt": "2026-11-13",
-    "reviewDueAt": "2026-11-20",
+    "lastVerifiedAt": "2026-12-18",
+    "reviewDueAt": "2026-12-25",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-18",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
       {
         "kind": "identity",
         "required": true,
-        "label": "Valid South African ID or African passport reflecting the birth date required"
+        "label": "For birthday entry bring a valid South African ID or African passport showing your birth date. Visit on an open day in your birthday month."
       },
       {
         "kind": "location",
         "required": true,
-        "label": "Birthday access is available Monday to Sunday during normal opening hours; free Wednesday entry requires arrival from 10:00 to 13:00."
+        "label": "For Africa Wednesday, African citizens must arrive between 10:00 and 13:00 with a South African ID or African passport. You may stay after 13:00. There is no re-entry."
+      },
+      {
+        "kind": "other",
+        "required": true,
+        "label": "Under-18s enter free with identification. The museum is closed on 25 December 2026 and 1 January 2027."
       }
     ],
     "categories": [
@@ -1697,9 +1702,7 @@
       "recurrence": "annual",
       "voucherDelivery": "in_store"
     },
-    "termsUrl": "https://zeitzmocaa.museum/frequently-asked-questions/",
-    "withdrawnAt": "2026-12-07",
-    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
+    "termsUrl": "https://zeitzmocaa.museum/frequently-asked-questions/"
   },
   {
     "id": "robben-island-museum-birthday-tour",
@@ -2568,21 +2571,21 @@
     "imageUrl": "https://freehub.co.za/assets/listings/galileo-birthday-ticket-2026-2027.webp",
     "slug": "galileo-birthday-ticket-2026-2027",
     "type": "birthday_freebie",
-    "title": "The Galileo: Free Birthday-Month Movie Entry",
-    "summary": "South Africans with valid ID can pre-book a limited free birthday ticket for a qualifying Galileo screening during their birthday month.",
+    "title": "Free birthday movie ticket at The Galileo",
+    "summary": "South Africans can book one free standard movie ticket during their birthday month in the 2026/27 season. Reserve a place online and take your ID.",
     "provider": "The Galileo Open Air Cinema",
     "sourceUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
     "termsUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
-    "publicationStatus": "withdrawn",
-    "verificationStatus": "withdrawn",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
     "country": "ZA",
     "regions": [
       "Western Cape"
     ],
-    "lastVerifiedAt": "2026-11-13",
-    "reviewDueAt": "2026-11-20",
+    "lastVerifiedAt": "2026-12-18",
+    "reviewDueAt": "2026-12-25",
     "publishedAt": "2026-10-30",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-18",
     "availabilityKind": "fixed_window",
     "startsAt": "2026-10-15",
     "expiresAt": "2027-05-15",
@@ -2591,47 +2594,27 @@
       {
         "kind": "identity",
         "required": true,
-        "label": "South Africans with valid identification, attending during their birthday month and the operating season. Screening age ratings and the limited birthday-ticket allocation still apply."
+        "label": "Use a valid South African ID number when booking and bring the same ID for admission. Film age restrictions still apply."
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Choose a qualifying show during your birthday month from the official movie line-up."
+        "label": "Choose an eligible show during your birthday month and within the season ending 15 May 2027. One free entry per person per season."
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Pre-book the Free Birthday Ticket online through the Webtickets link on the provider page. Enter the required South African ID number."
+        "label": "Pre-book the Free Birthday Ticket through Webtickets. Places are limited. The birthday message form does not reserve a seat."
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Bring the same identification to the ticket station for birthday verification. The separate birthday-name animation form is not a ticket booking."
+        "label": "Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Excluded themed dates: 30/31 October, 24/25 December, 14 February, 26/28 March; Royale shows are also excluded."
-      },
-      {
-        "kind": "other",
-        "required": true,
-        "label": "Only standard movie admission is included. Outside chairs and backrests are not permitted."
-      },
-      {
-        "kind": "other",
-        "required": true,
-        "label": "Tickets can sell out; no available ticket or booking success has been assumed."
-      },
-      {
-        "kind": "other",
-        "required": true,
-        "label": "Qualifying standard admission is free. Blankets and backrests cost extra to rent; bring your own warm blanket if preferred."
-      },
-      {
-        "kind": "other",
-        "required": true,
-        "label": "One free standard birthday ticket per person per season; attend during your birthday month."
+        "label": "Standard entry only. Renting a backrest or blanket costs extra. You may bring a blanket, but outside chairs and backrests are prohibited."
       }
     ],
     "categories": [
@@ -2653,9 +2636,7 @@
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "none"
-    },
-    "withdrawnAt": "2026-12-07",
-    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
+    }
   },
   {
     "id": "freedom-adventure-park-birthday-pass",

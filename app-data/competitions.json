@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-18",
-  "count": 157,
+  "count": 162,
   "competitions": [
     {
       "id": "sowetan-whatsapp-tv-air-fryer-2026",
@@ -204,6 +204,57 @@
       "isClosingSoon": true
     },
     {
+      "id": "kaya-959-the-last-laugh-gold-reef-city-2026",
+      "title": "Win double tickets to The Last Laugh with Skhumba at Gold Reef City",
+      "brand": "Kaya 959",
+      "summary": "Kaya 959 has five pairs of tickets for the 26 December comedy show at The Lyric in Johannesburg. Answer one question on the station’s form by 21 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/kaya-959-the-last-laugh-gold-reef-city-2026.webp",
+      "closingDate": "2026-12-21",
+      "category": "Lifestyle",
+      "prizeName": "A pair of tickets to The Last Laugh",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Kaya 959 requires entrants to be over 18. A win on any Kaya 959 platform in the previous 90 days rules you out. Station and sponsor staff, suppliers, associates and relatives listed in the rules are excluded.",
+      "entrySteps": [
+        "Open Kaya 959’s competition form for the 26 December show at The Lyric. Check that you can attend the 19:00 performance.",
+        "Answer the question about the host and complete your contact details. The station names Skhumba as the host.",
+        "Accept the competition rules, choose your marketing preference and submit by Monday 21 December. Kaya gives no closing hour, so enter early."
+      ],
+      "officialUrl": "https://www.kaya959.co.za/competitions/win-double-tickets-to-the-last-laugh-with-skhumba-and-friends/",
+      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
+      "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "rosebank-mall-mickey-plush-2026",
+      "title": "Win a giant Mickey Mouse plush at Rosebank Mall",
+      "brand": "Rosebank Mall",
+      "summary": "Johannesburg residents can enter Rosebank Mall’s Mickey Mouse draw on Instagram. Follow the mall, like the competition post and answer its question by 21 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/rosebank-mall-mickey-plush-2026.webp",
+      "closingDate": "2026-12-21",
+      "closingAt": "2026-12-21T23:59:00+02:00",
+      "category": "Lifestyle",
+      "prizeName": "A giant Mickey Mouse plush toy",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Instagram follow, like and comment",
+      "eligibility": "Johannesburg residents aged 18 or over who are South African citizens or legal residents. The rules exclude people who won a promoter competition in the three months before 6 December, along with staff, related parties and others listed in clause 3.",
+      "entrySteps": [
+        "Sign in to Instagram and follow @rosebankmall. Find the mall’s Mickey Mouse competition post dated 7 December.",
+        "Like the original post and answer the question about Mickey’s girlfriend in the comments on that post. Keep personal details out of the comments.",
+        "Enter once per person by 23:59 on 21 December. Watch for a message or call from the promoter and verify the sender with the mall before sharing any documents."
+      ],
+      "officialUrl": "https://www.rosebankmall.co.za/competition/win-a-1-2m-sized-mickey-plush-toy",
+      "termsUrl": "https://cdn.hyprop.co.za/document/2026/12/1/88447962-3d29-4f7e-8639-32b5b86a588c/e53d3aca-0dde-4b7c-95c6-d0a89b46c378.pdf",
+      "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
       "id": "spar2u-kzn-find-the-elf-2026",
       "title": "Find an elf or Santa in your SPAR2U delivery in KZN",
       "brand": "SPAR KZN / SPAR2U",
@@ -302,7 +353,7 @@
       ],
       "officialUrl": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
       "termsUrl": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-18",
       "isHighValue": true,
       "isClosingSoon": true
     },
@@ -2027,6 +2078,58 @@
       "isClosingSoon": false
     },
     {
+      "id": "admyt-festive-referral-2026",
+      "title": "Refer a new admyt user to win a R10,000 shopping voucher",
+      "brand": "admyt",
+      "summary": "Each new friend who signs up with your admyt code and completes their first qualifying park in December gives you one entry in the festive referral draw.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/admyt-festive-referral-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "One R10,000 shopping voucher",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Personal referral code and first qualifying park",
+      "eligibility": "The referrer needs an active admyt account. The friend must be a new user. You must be a South African citizen or legal resident aged 18 or over and use your own account. The exclusions cover admyt, participating mall and supplier staff, agents, consultants, directors and their immediate families.",
+      "entrySteps": [
+        "Share your personal referral code with someone who has never used admyt.",
+        "Ask your friend to register with that code during December and use their own new account for a first qualifying parking session before the deadline.",
+        "Each completed referral gives you one entry. You may refer more than one new user. Self-referrals and duplicate accounts do not count."
+      ],
+      "officialUrl": "https://support.admyt.com/hc/en-us/articles/41249962314013-Festive-Referral-Competition-Terms-and-Conditions-December-2026",
+      "termsUrl": "https://support.admyt.com/hc/en-us/articles/41249962314013-Festive-Referral-Competition-Terms-and-Conditions-December-2026",
+      "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "admyt-win10k-inactive-user-2026",
+      "title": "admyt WIN10K draw for selected returning users",
+      "brand": "admyt",
+      "summary": "Selected inactive admyt users can apply WIN10K for R20 parking credit and complete a qualifying park in December for one chance at a R10,000 shopping voucher.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/admyt-win10k-inactive-user-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "One R10,000 shopping voucher",
+      "entryCostType": "app_required",
+      "entryCostLabel": "App required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "Only existing users identified by admyt for its inactive user campaign qualify. You must be a South African citizen or legal resident aged 18 or over and use your own account. The exclusions cover admyt, participating mall and supplier staff, agents, consultants, directors and their immediate families.",
+      "entrySteps": [
+        "Check your admyt invitation or confirm your account’s eligibility with admyt. Complete setup, including your vehicle registration and a valid payment method where required.",
+        "Apply WIN10K once in the admyt app during December. Check that the R20 parking credit appears before you park.",
+        "Complete a qualifying admyt parking session after applying the code and by 23:59 on 31 December. You can earn one entry."
+      ],
+      "officialUrl": "https://support.admyt.com/hc/en-us/articles/41250080858525-Inactive-User-Competition-Terms-Conditions-December-2026",
+      "termsUrl": "https://support.admyt.com/hc/en-us/articles/41250080858525-Inactive-User-Competition-Terms-Conditions-December-2026",
+      "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2580,6 +2683,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "waltons-win-your-shopping-back-2027",
+      "title": "Win your Waltons shopping back up to R5,000",
+      "brand": "Waltons",
+      "summary": "Spend at least R500 at Waltons or on the Back to School website. Waltons will choose 150 shoppers to win back their qualifying spend, up to R5,000 each.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/waltons-win-your-shopping-back-2027.webp",
+      "closingDate": "2027-01-17",
+      "category": "Shopping",
+      "prizeName": "Your qualifying shopping value up to R5,000",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "QR",
+      "eligibility": "Customers spending R500 or more at Waltons in store, on waltons.co.za or on backtoschool.co.za during the promotion. The published terms give no separate age or residency threshold.",
+      "entrySteps": [
+        "Spend R500 or more in a qualifying transaction between 7 December 2026 and 17 January 2027. Keep your slip or online order record.",
+        "In store, scan the QR code printed on your till slip, fill in the requested details and submit the form.",
+        "For a qualifying online order on either participating site, check your contact details at checkout. Waltons handles entry automatically."
+      ],
+      "officialUrl": "https://www.waltons.co.za/win-your-shopping-back-terms",
+      "termsUrl": "https://www.waltons.co.za/win-your-shopping-back-terms",
+      "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "road-to-sweat-africa-startup-pitch-2027",
       "title": "Road to SWEAT Africa 2027 startup pitch competition",
       "brand": "SWEAT Africa",
@@ -2839,25 +2967,25 @@
       "id": "admyt-park-more-win-more-2026",
       "title": "Park with admyt to win mall gift cards worth up to R10,000",
       "brand": "admyt",
-      "summary": "admyt has R200,000 in gift cards across nine shopping centres. A qualifying stay earns one entry, or two for a stay of at least 90 minutes.",
+      "summary": "The January draw has one R10,000 gift card at each of nine malls. Two more R10,000 gift cards are up for grabs across all nine malls.",
       "imageUrl": "https://freehub.co.za/assets/listings/admyt-park-more-win-more-2026.webp",
       "closingDate": "2027-01-31",
       "closingAt": "2027-01-31T23:59:00+02:00",
       "category": "Vouchers",
-      "prizeName": "R5,000 and R10,000 gift cards",
+      "prizeName": "Nine January mall gift cards and two grand prizes of R10,000 each",
       "entryCostType": "account_required",
       "entryCostLabel": "Account required",
       "purchaseRequired": false,
       "entryMethod": "Automatic entry through an admyt parking account",
       "eligibility": "South African citizens or legal residents aged 18 or older using an admyt account in their own name. Eligible malls are Canal Walk, CapeGate, Clearwater, Hyde Park Corner, Rosebank, Somerset, Table Bay, The Glen and Woodlands Boulevard.",
       "entrySteps": [
-        "Use your own admyt account to park at one of the nine malls in the rules for at least 15 minutes.",
-        "Exit through the parking system by the relevant cutoff. A 15–89 minute stay earns one entry and a stay of at least 90 minutes earns two.",
-        "November visits qualify for the first December draw. The next draw window runs 1–14 December. All qualifying stays count towards the January draw."
+        "Use your own admyt account at a participating mall. No separate entry form is needed.",
+        "Stay for at least 15 minutes for one entry. A stay of 90 minutes or longer earns two entries. Normal mall parking charges apply.",
+        "Exit by 23:59 SAST on 31 January 2027. Each visit counts at that mall and towards the combined grand prize draw."
       ],
       "officialUrl": "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES",
       "termsUrl": "https://support.admyt.com/hc/en-us/articles/40376251454493-PARK-MORE-WIN-MORE-COMPETITION-RULES",
-      "lastChecked": "2026-12-01",
+      "lastChecked": "2026-12-18",
       "isHighValue": false,
       "isClosingSoon": false
     },
