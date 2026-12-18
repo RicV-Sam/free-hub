@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-17",
-  "count": 84,
+  "asOfDate": "2026-12-18",
+  "count": 83,
   "counts": {
     "freeStuff": 58,
     "resources": 56,
     "opportunities": 2,
-    "offers": 26
+    "offers": 25
   },
   "items": [
     {
@@ -1014,24 +1014,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-14",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "capenature-senior-accommodation-discount",
-      "kind": "deal",
-      "title": "CapeNature senior discount on camping and self-catering stays",
-      "provider": "CapeNature",
-      "summary": "Qualifying South Africans aged 60 or over can save 30% on selected CapeNature campsites and self-catering accommodation in the Western Cape.",
-      "category": "travel",
-      "categoryLabel": "Travel",
-      "officialUrl": "https://www.capenature.co.za/30-percentage-off-for-senior-citizens",
-      "termsUrl": "https://www.capenature.co.za/uploads/files/Senior-Citizen-Discount-09.23-Final-002_2023-10-11-125308_rxcq.pdf",
-      "requirements": [
-        "Book in the eligible guest’s name through CapeNature’s booking portal or contact centre. Bring a valid South African ID. The booking holder must stay throughout. One unit per person or couple qualifies. Easter weekend and the December/January school holidays are excluded. Daily conservation fees are separate unless covered by a valid Wild Card. Subject to availability."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-03",
       "isAffiliate": false,
       "isSponsored": false
     },

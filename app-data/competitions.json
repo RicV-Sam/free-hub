@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-17",
-  "count": 158,
+  "asOfDate": "2026-12-18",
+  "count": 157,
   "competitions": [
-    {
-      "id": "myciti-festive-quiz-2026",
-      "title": "Move with MyCiTi festive quiz in Cape Town",
-      "brand": "City of Cape Town / MyCiTi",
-      "summary": "Five Cape Town residents can each win R500 in MyCiTi travel credit and a hamper in the final quiz. Complete it online by 17 December 2026.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/myciti-festive-quiz-2026.webp",
-      "closingDate": "2026-12-17",
-      "category": "Vouchers",
-      "prizeName": "A new myconnect card with R500 in Mover points and MyCiTi gifts",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18 or older who live within the City of Cape Town municipal boundaries. A MyCiTi win in the last three months rules you out. City directors, employees, sponsors, agents, consultants and close relatives of City officials are excluded.",
-      "entrySteps": [
-        "Choose Take the Quiz on the Move with MyCiTi page. Enter your full name, cellphone number and email address in the embedded form and review the terms before starting.",
-        "Complete the questions and submit once for the current week. MyCiTi counts completed quizzes only. The rules give no closing hour on 17 December, so allow time to finish.",
-        "MyCiTi draws the final five winners on 18 December, publishes their names on social media and contacts them by email. Check for a message from myciti.news@capetown.gov.za.",
-        "Arrange delivery to a Cape Town home or business address. Show a valid ID and sign for the prize. Unclaimed hampers are forfeited after 30 January 2027."
-      ],
-      "officialUrl": "https://www.myciti.org.za/en/campaigns/move-with-myciti-festive-season-2026/",
-      "termsUrl": "https://www.myciti.org.za/userdocs/file/Terms%20%20Conditions_Move%20with%20MyCiTi%20Campaign%20Competition_FN.pdf",
-      "lastChecked": "2026-12-14",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "sowetan-whatsapp-tv-air-fryer-2026",
       "title": "Win a Toshiba TV or Hisense air fryer with Sowetan",
@@ -559,7 +533,7 @@
       "termsUrl": "https://nexusmedia.co.za/logitechconnect-computermania",
       "lastChecked": "2026-12-05",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "maynards-kaboom-spar-rewards-2026",

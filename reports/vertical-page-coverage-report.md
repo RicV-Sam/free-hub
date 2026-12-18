@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-17
+Generated: 2026-12-18
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -122,14 +122,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 56
+- Matching active public competitions: 55
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Move with MyCiTi festive quiz in Cape Town (myciti-festive-quiz-2026) | 2026-12-17 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Miway Mzansi Mission – win one of five PS5 consoles (miway-mzansi-mission-ps5-2026) | 2026-12-18 | conditional | yes | yes | Online entry tag | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
