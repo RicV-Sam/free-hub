@@ -686,16 +686,16 @@
       "kind": "resource",
       "title": "Wits Art Museum free entry",
       "provider": "Wits Art Museum free entry",
-      "summary": "Free public gallery admission in Braamfontein.",
+      "summary": "Free public gallery admission in Braamfontein. Reopens Tuesday 12 January 2027 after the festive break.",
       "category": "entertainment",
       "categoryLabel": "Free entertainment",
       "officialUrl": "https://www.wits.ac.za/wam/visit-us/",
       "bestFor": "Visitors to Wits Art Museum, Johannesburg.",
       "requirements": [
-        "Visit Tuesday–Saturday, 10:00–16:00, checking the museum’s current notices before travelling."
+        "Festive closure: 14 December 2026 to 11 January 2027 inclusive. The museum reopens Tuesday 12 January 2027. Regular hours are Tuesday to Saturday, 10:00–16:00 SAST."
       ],
       "watchOut": "Free. Donations optional. Travel or parking may cost extra.",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-18"
     },
     {
       "id": "lourensford-market-free-admission",
