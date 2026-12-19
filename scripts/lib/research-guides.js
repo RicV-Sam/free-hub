@@ -5,9 +5,14 @@ const shared = require("../../shared/page-data.js");
 // Keep event information shareable before entries open. The generator redirects
 // the guide to the normal competition page once that page becomes available.
 function upcomingPreviews(asOfDate) {
+  // Keep a preview until the build can also publish its competition and redirect.
+  // Date-only lookups for other days retain their existing end-of-day behaviour.
+  const asOfTime = asOfDate === shared.getReferenceDate()
+    ? shared.getReferenceTimestamp()
+    : Date.parse(`${asOfDate}T23:59:59.999+02:00`);
   return competitions.filter(row => row.previewBeforeOpening === true &&
     shared.isPublicCompetition(row) && asOfDate >= row.dateAdded &&
-    asOfDate < shared.getSouthAfricanDate(Date.parse(row.opensAt))).map(row => ({
+    asOfTime < Date.parse(row.opensAt)).map(row => ({
     id: row.id, slug: "guides/" + shared.getCompetitionSlug(row),
     title: row.seoTitle, heading: row.title, description: row.seoDescription,
     intro: row.summary, article: true, eyebrow: "Upcoming competition",

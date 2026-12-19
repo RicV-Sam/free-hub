@@ -5,6 +5,21 @@ const { getReviewedGuides } = require("../../scripts/lib/research-guides.js");
 const { createEditorialSectionsRenderer } = require("../../scripts/lib/editorial-sections.js");
 const { buildMobileFeed } = require("../../scripts/lib/mobile-feed.js");
 
+test("the VW preview stays available for both scheduled builds before the stand opens", () => {
+  const row = require("../../data/competitions.json").find(c => c.id === "vw-advanced-driving-sa-camp-fest-2027");
+  try {
+    for (const time of ["00:17:00", "08:17:00", "08:59:59", "09:00:00"]) {
+      shared.setReferenceTime(`2027-02-05T${time}+02:00`);
+      const preview = getReviewedGuides(shared.getReferenceDate()).find(page => page.slug === "guides/" + row.id);
+      const open = time === "09:00:00";
+      assert.equal(Boolean(preview), !open, time);
+      assert.equal(shared.getPublishedActiveCompetitions([row]).length, Number(open), time);
+    }
+  } finally {
+    shared.setReferenceTime();
+  }
+});
+
 test("the Disney screening guide precedes the public competition without opening entry early", () => {
   const row = require("../../data/competitions.json").find(c => c.id === "disney-avengers-doomsday-emperors-palace-hampers");
   const previewAt = date => getReviewedGuides(date).find(page => page.slug === "guides/" + row.id);
