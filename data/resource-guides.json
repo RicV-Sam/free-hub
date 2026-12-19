@@ -3200,5 +3200,157 @@
       "Hosted by Bizcommunity"
     ],
     "exitNote": "Complete any assessment with the provider. Submit proof only through your MASA profile."
+  },
+  {
+    "resourceId": "tygerberg-free-cricket-games",
+    "provider": "Tygerberg Cricket Club",
+    "title": "Four free cricket games online from Tygerberg CC | FreeHub",
+    "description": "Choose a batting chase, a one-wicket innings, a catching test or a run-out challenge. Play all four free cricket games on mobile or desktop without signing in.",
+    "intro": "Have time for one over? Start with Last Over Hero. If you would rather field, the club also has a catching game and a throwing challenge. All four open in a browser.",
+    "accessHeading": "Pick a cricket challenge",
+    "accessNote": "Open the games menu or use the direct links below. The club hosts the games and its own scoreboard.",
+    "steps": [
+      "Choose a game and read its controls before you start.",
+      "On a phone, tap the field or use the on-screen controls. On a computer, check the game’s keyboard or mouse instructions.",
+      "Play a round. If you want your score on the clubhouse board, choose a nickname that reveals no personal details."
+    ],
+    "sections": [
+      {
+        "heading": "For a six-ball chase",
+        "paragraphs": [
+          "Last Over Hero gives you a target, six deliveries and a single wicket. Check the runs required after every ball and watch the timing bar as the ball approaches. The golden ball doubles the runs off that delivery."
+        ]
+      },
+      {
+        "heading": "For an open-ended innings",
+        "paragraphs": [
+          "Six & Out rewards well-timed swings. You have one wicket for the whole innings. Get used to the timing before chasing the combo multiplier."
+        ]
+      },
+      {
+        "heading": "For a fielding contest",
+        "paragraphs": [
+          "Safe Hands puts you behind the bat. Leave the bump balls and catch the edges before you drop three. In Direct Hit, aim at the stumps and release before the batter makes the crease. Your throws range from 12 to 25 metres."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to join the cricket club?",
+        "answer": "No. The club makes all four games available to visitors without signing in."
+      },
+      {
+        "question": "Which game works for a short break?",
+        "answer": "Last Over Hero has a fixed limit of six balls, while Six & Out keeps going until you lose your wicket."
+      }
+    ],
+    "sourceSummary": "Tygerberg Cricket Club publishes the four games and explains their controls.",
+    "sourceLinks": [
+      {
+        "label": "Last Over Hero",
+        "href": "https://www.tygerbergcc.co.za/games/last-over-hero/"
+      },
+      {
+        "label": "Six & Out",
+        "href": "https://www.tygerbergcc.co.za/games/six-and-out/"
+      },
+      {
+        "label": "Safe Hands",
+        "href": "https://www.tygerbergcc.co.za/games/safe-hands/"
+      },
+      {
+        "label": "Direct Hit",
+        "href": "https://www.tygerbergcc.co.za/games/direct-hit/"
+      }
+    ],
+    "ctaHeading": "Ready for a quick innings?",
+    "ctaText": "Choose your game on the club’s public games page.",
+    "ctaLabel": "Open the four cricket games",
+    "trustItems": [
+      "Free to play",
+      "No login",
+      "Phone or computer"
+    ],
+    "exitTrustItems": [
+      "Tygerberg Cricket Club",
+      "No download"
+    ],
+    "exitNote": "You can play without adding your name to the public scoreboard."
+  },
+  {
+    "resourceId": "woman-inc-free-career-and-money-guides",
+    "provider": "Woman Inc",
+    "title": "Free Woman Inc CV Rewrite Kit and three more guides | FreeHub",
+    "description": "Choose a free guide on CV writing, side hustles, sudden money changes or personal power. See which Woman Inc email form to use and what consent it requires.",
+    "intro": "For an application due soon, start with The CV Rewrite Kit. If your priority is finding a second income or dealing with a financial change, use a different form. Each guide covers one task.",
+    "accessHeading": "Request the guide you want",
+    "accessNote": "The main button opens the CV kit. The source links below take you straight to each of the four forms.",
+    "steps": [
+      "Choose the guide matching your goal. There is no need to request all four.",
+      "Use the form on Woman Inc and check the required marketing permission. Only submit if you are comfortable receiving those emails.",
+      "Look for the provider’s message and check your junk folder. Use the unsubscribe link if you no longer want marketing."
+    ],
+    "sections": [
+      {
+        "heading": "For a job application",
+        "paragraphs": [
+          "The CV Rewrite Kit is an extract from The Ultimate Career Playbook for Women. Start with one recent role. Pick a duty you list and rewrite it to show what changed because of your work. Compare that sentence with the vacancy."
+        ]
+      },
+      {
+        "heading": "For extra income or a sudden change",
+        "paragraphs": [
+          "25 Side Hustles gives starting ideas and first steps. Shortlist one that fits your existing equipment and available hours. Start Here is for readers dealing with a change such as job loss or separation."
+        ]
+      },
+      {
+        "heading": "For work or home conversations",
+        "paragraphs": [
+          "True Power or False? looks at how to recognise personal power. Think of a recent conversation where you wanted more say and use that example as you read."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will I get a complete book?",
+        "answer": "These are free introductory guides and extracts. Full books and programmes have separate prices."
+      },
+      {
+        "question": "Can I read them without giving an email address?",
+        "answer": "The four request forms ask for email details and mark marketing consent as required. Check the form before deciding whether to continue."
+      }
+    ],
+    "sourceSummary": "Each guide has its own request form hosted or embedded by Woman Inc.",
+    "sourceLinks": [
+      {
+        "label": "The CV Rewrite Kit",
+        "href": "https://womaninc.co.za/the-cv-rewrite-kit/"
+      },
+      {
+        "label": "25 Side Hustles",
+        "href": "https://womaninc.co.za/25-side-hustles/"
+      },
+      {
+        "label": "Start Here",
+        "href": "https://womaninc.co.za/start-here/"
+      },
+      {
+        "label": "True Power or False?",
+        "href": "https://womaninc.co.za/true-power-or-false/"
+      }
+    ],
+    "ctaHeading": "Start with your CV",
+    "ctaText": "Open the extract page to see the sign-up details before requesting a copy.",
+    "ctaLabel": "View the CV Rewrite Kit",
+    "trustItems": [
+      "Four guide options",
+      "Email required",
+      "Marketing consent"
+    ],
+    "exitTrustItems": [
+      "Woman Inc",
+      "Free extract"
+    ],
+    "exitNote": "You are opening the provider’s form. No book purchase is needed."
   }
 ]

@@ -486,7 +486,12 @@ function classifyResult(status, finalUrl, bodyText) {
     return { level: "error", reason: "redirected-to-error-like-url" };
   }
 
-  if (soft404Hints.some((hint) => visibleContent.includes(hint))) {
+  // A conditional prize substitution in the Woman Inc rules refers to stock.
+  // Keep checking the response, redirects and all other text for a missing page.
+  const pageText = normalizedUrl === "https://womaninc.co.za/competition-terms/"
+    ? visibleContent.replace("if a book is no longer available, we will offer the winner another woman inc. book of similar value.", "")
+    : visibleContent;
+  if (soft404Hints.some((hint) => pageText.includes(hint))) {
     return { level: "error", reason: "soft-404-content" };
   }
 

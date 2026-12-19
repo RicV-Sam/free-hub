@@ -2152,5 +2152,43 @@
     "freeDetails": "Read four research reports or listen to three episodes of The Lead Creative at no charge. Each report has a separate assessment for eligible marketers.",
     "requirements": "Report forms ask for details. Continuing professional development (CPD) credit depends on a qualifying MASA designation, assessment and proof of completion.",
     "watchOut": "Complete 2025/26 assessments by 31 December 2026. Submit evidence by 15 January 2027. Designation and category limits apply. Access to the material alone earns no points."
+  },
+  {
+    "id": "tygerberg-free-cricket-games",
+    "detailSlug": "tygerberg-free-cricket-games",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-19",
+    "lastReviewed": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "reviewDueAt": "2027-01-15",
+    "officialUrl": "https://www.tygerbergcc.co.za/games/",
+    "name": "Tygerberg Cricket Club’s four free browser games",
+    "category": "entertainment",
+    "categoryLabel": "Free entertainment",
+    "resourceType": "guide",
+    "bestFor": "Cricket fans who want a quick batting, catching or run-out challenge on a phone or computer.",
+    "freeDetails": "Play all four games in your browser without a login or app download.",
+    "requirements": "An internet connection and a browser. Use the controls shown in each game.",
+    "watchOut": "Data charges may apply. Adding a name to the clubhouse board is optional. This is recreational play with no cash prize."
+  },
+  {
+    "id": "woman-inc-free-career-and-money-guides",
+    "detailSlug": "woman-inc-free-career-and-money-guides",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-19",
+    "lastReviewed": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "reviewDueAt": "2027-01-15",
+    "officialUrl": "https://womaninc.co.za/the-cv-rewrite-kit/",
+    "name": "Woman Inc’s free CV, side hustle, money and personal power guides",
+    "category": "online-courses",
+    "categoryLabel": "Learning and career resources",
+    "resourceType": "guide",
+    "bestFor": "Jobseekers, women exploring extra income and readers adjusting to a change in their finances or working life.",
+    "freeDetails": "Choose from four short guides or book extracts. Each has its own request page.",
+    "requirements": "Name and email details on the provider’s form. The marketing consent field is required.",
+    "watchOut": "The books and courses are sold separately. Review the email terms before signing up. You can unsubscribe."
   }
 ]

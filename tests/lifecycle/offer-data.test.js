@@ -61,11 +61,11 @@ test("offer routes and exact feature flag are safe", () => {
 test("registry rejects duplicate identifiers and production records are validated", () => {
   assert.equal(offerData.validateOfferRegistry([fixture(), fixture()]).valid, false);
   const registry = require("../../data/offers.json");
-  assert.equal(registry.length, 209);
+  assert.equal(registry.length, 211);
   assert.equal(offerData.validateOfferRegistry(registry).valid, true);
   assert.deepEqual(
     registry.reduce((counts, offer) => ({ ...counts, [offer.type]: counts[offer.type] + 1 }), { coupon: 0, deal: 0 }),
-    { coupon: 22, deal: 187 }
+    { coupon: 22, deal: 189 }
   );
   const allowedSourceHosts = new Set([
     "koodoo.co.za",
@@ -109,7 +109,10 @@ test("registry rejects duplicate identifiers and production records are validate
     "www.eskom.co.za", "www.mujimotorgroup.co.za", "www.lifetree-escapes.co.za",
     "news.samsung.com", "www.lg.com", "www.spar.co.za", "www.spotify.com", "www.telkom.co.za",
   ]);
-  assert.equal(registry.every((offer) => allowedSourceHosts.has(new URL(offer.sourceUrl).hostname)), true);
+  // Shopify hosts unrelated stores. Limit this approval to PEP's reviewed PAXI rules.
+  const paxiRules = "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PAXI_and_FNB_Business_Campaign_TsCs_FINAL.docx.pdf?v=1794807043";
+  assert.equal(registry.every((offer) => allowedSourceHosts.has(new URL(offer.sourceUrl).hostname)
+    || (offer.id === "paxi-fnb-business-five-bags-2026" && offer.sourceUrl === paxiRules)), true);
 });
 
 test("the committed offer schema compiles and matches runtime code rules", () => {

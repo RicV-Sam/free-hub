@@ -336,5 +336,19 @@
     ],
     "unavailableSourceLabel": "original Kaya 959 competition page",
     "evidence": "The original page returned HTTP 404 and displayed the Kaya 959 page not found message on 17 December 2026. The separate general competition terms still load."
+  },
+  "ofm-checkers-dear-santa-2026": {
+    "reviewedAt": "2026-12-19",
+    "unavailableUrls": [
+      "https://www.ofm.co.za/competition/3687/dear-santa-gifting-but-better-with-checkers-"
+    ],
+    "unavailableSourceLabel": "original OFM campaign page",
+    "confirmedGoneErrorPages": {
+      "https://www.ofm.co.za/competition/3687/dear-santa-gifting-but-better-with-checkers-": {
+        "url": "https://www.ofm.co.za/content/15/page-not-found",
+        "title": "Page not found | OFM"
+      }
+    },
+    "evidence": "The Dear Santa campaign URL redirected to OFM’s Page not found screen on 19 December 2026. The station’s separate general competition rules still load but do not identify a winner for this promotion."
   }
 }

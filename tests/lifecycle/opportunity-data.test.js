@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes Telkom Basic Mode, South African Spelling Bee and Rogerwilco reviewed on 18 December.
-  assert.equal(legacyResources.length, 113);
+  // Includes Tygerberg Cricket Club and the Woman Inc guide collection reviewed on 19 December.
+  assert.equal(legacyResources.length, 115);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

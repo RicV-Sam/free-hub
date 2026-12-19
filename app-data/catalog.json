@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-19",
-  "count": 86,
+  "count": 90,
   "counts": {
-    "freeStuff": 58,
-    "resources": 54,
+    "freeStuff": 60,
+    "resources": 56,
     "opportunities": 4,
-    "offers": 28
+    "offers": 30
   },
   "items": [
     {
@@ -874,6 +874,38 @@
       "lastChecked": "2026-12-18"
     },
     {
+      "id": "tygerberg-free-cricket-games",
+      "kind": "resource",
+      "title": "Tygerberg Cricket Club’s four free browser games",
+      "provider": "Tygerberg Cricket Club’s four free browser games",
+      "summary": "Play all four games in your browser without a login or app download.",
+      "category": "entertainment",
+      "categoryLabel": "Free entertainment",
+      "officialUrl": "https://www.tygerbergcc.co.za/games/",
+      "bestFor": "Cricket fans who want a quick batting, catching or run-out challenge on a phone or computer.",
+      "requirements": [
+        "An internet connection and a browser. Use the controls shown in each game."
+      ],
+      "watchOut": "Data charges may apply. Adding a name to the clubhouse board is optional. This is recreational play with no cash prize.",
+      "lastChecked": "2026-12-19"
+    },
+    {
+      "id": "woman-inc-free-career-and-money-guides",
+      "kind": "resource",
+      "title": "Woman Inc’s free CV, side hustle, money and personal power guides",
+      "provider": "Woman Inc’s free CV, side hustle, money and personal power guides",
+      "summary": "Choose from four short guides or book extracts. Each has its own request page.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://womaninc.co.za/the-cv-rewrite-kit/",
+      "bestFor": "Jobseekers, women exploring extra income and readers adjusting to a change in their finances or working life.",
+      "requirements": [
+        "Name and email details on the provider’s form. The marketing consent field is required."
+      ],
+      "watchOut": "The books and courses are sold separately. Review the email terms before signing up. You can unsubscribe.",
+      "lastChecked": "2026-12-19"
+    },
+    {
       "id": "two-oceans-aquarium-birthday-entry",
       "kind": "opportunity",
       "title": "Two Oceans Aquarium free birthday-month entry",
@@ -1461,6 +1493,43 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-18",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "paxi-fnb-business-five-bags-2026",
+      "kind": "deal",
+      "title": "Buy five PAXI bags with FNB Business and get a bag voucher",
+      "provider": "PAXI and FNB Business",
+      "summary": "Buy five qualifying bags in one transaction at a PEP or PAXI store by 20 December. Pay with an eligible FNB Business card and scan digital +more for a voucher for a standard 3–5 day bag.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PAXI_and_FNB_Business_Campaign_TsCs_FINAL.docx.pdf?v=1794807043",
+      "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PAXI_and_FNB_Business_Campaign_TsCs_FINAL.docx.pdf?v=1794807043",
+      "requirements": [
+        "Use an FNB Business debit, credit or Islamic card. Small and large bags on standard 7–9 and 3–5 day services qualify. One voucher per five in a single purchase, up to five free bags per customer. Vouchers arrive by WhatsApp in twice-weekly batches. Redeem at PEP by 31 March 2027. No cash exchange."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-20",
+      "lastChecked": "2026-12-19",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "cape-piano-competition-event-pass-2027",
+      "kind": "deal",
+      "title": "Cape Piano 2027 event pass saves R850 on the full series",
+      "provider": "Cape Town International Piano Competition",
+      "summary": "Webtickets lists a R2,000 pass with allocated VIP seating for the Cape Town International Piano Competition from 7 to 17 March 2027 in Cape Town and Stellenbosch.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1608814380",
+      "termsUrl": "https://www.webtickets.co.za/v2/Client.aspx?clientcode=CapePianoCompetition",
+      "requirements": [
+        "The pass covers rounds one and two, the semi-finals and both finals evenings. Collect the pass on arrival on the first day. Check dates, venues, fees and remaining availability before paying. The organiser gives no separate booking cut-off."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-19",
       "isAffiliate": false,
       "isSponsored": false
     }
