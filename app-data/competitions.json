@@ -1,109 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-18",
-  "count": 162,
+  "asOfDate": "2026-12-19",
+  "count": 158,
   "competitions": [
-    {
-      "id": "sowetan-whatsapp-tv-air-fryer-2026",
-      "title": "Win a Toshiba TV or Hisense air fryer with Sowetan",
-      "brand": "Sowetan",
-      "summary": "Follow Sowetan’s WhatsApp channel and refer new followers. The highest verified referrer wins a 55-inch Toshiba smart TV and the runner-up wins a Hisense air fryer.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-03/sowetan-whatsapp-tv-air-fryer-2026.webp",
-      "closingDate": "2026-12-18",
-      "category": "Electronics",
-      "prizeName": "Toshiba 55-inch smart TV or Hisense air fryer",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "WhatsApp",
-      "eligibility": "Entrants must be at least 18. Sowetan requires winners living in and around Johannesburg to arrange their own transport to its Parktown offices. The published rules do not specify delivery arrangements for other areas.",
-      "entrySteps": [
-        "Follow the Sowetan WhatsApp channel using the link on the campaign page.",
-        "Upload proof that you follow it, then refer new followers through your own referral link.",
-        "Submit by 23:59 on 18 December. Sowetan will announce the winners on 22 December."
-      ],
-      "officialUrl": "https://www.sowetan.co.za/news/2026-12-02-xmas-gift-alert-win-a-tv-and-air-fryer-valued-at-r9998-with-sowetans-whatsapp-channel/",
-      "termsUrl": "https://www.sowetan.co.za/news/2026-12-02-xmas-gift-alert-win-a-tv-and-air-fryer-valued-at-r9998-with-sowetans-whatsapp-channel/",
-      "lastChecked": "2026-12-03",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "super-c-super-charge-your-squad-2026",
-      "title": "Super C Super Charge Your Squad R1,000 cash draws",
-      "brand": "Super C",
-      "summary": "The last weekly draw lists 12 winners of R1,000 each on 18 December. One qualifying drink and one qualifying sweet are both required.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-12/super-c-super-charge-your-squad-2026.webp",
-      "closingDate": "2026-12-18",
-      "closingAt": "2026-12-18T23:59:00+02:00",
-      "category": "Cash",
-      "prizeName": "R1,000 per winner from a R100,000 campaign pool",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "USSD",
-      "eligibility": "SA citizens or permanent residents entering in South Africa. The rules refer to over-18s and require a parent or legal guardian for minors. If you are exactly 18, ask the promoter to confirm. Campaign staff, suppliers and their households are excluded.",
-      "entrySteps": [
-        "Use the product list in the official schedule. Pick a qualifying 500 ml Super C glucose drink and a listed Super C sweet at a participating shop.",
-        "Dial *120*1543# and follow the prompts. The USSD session is charged for time. Keep your purchase details.",
-        "Enter ahead of the final draw on 18 December. Keep your contact details current and respond promptly to the promoter."
-      ],
-      "officialUrl": "https://thebeveragecompany.co.za/super-charge-your-squad/",
-      "termsUrl": "https://thebeveragecompany.co.za/super-charge-your-squad/",
-      "lastChecked": "2026-12-12",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "ofm-checkers-dear-santa-2026",
-      "title": "OFM and Checkers Dear Santa toy competition",
-      "brand": "OFM and Checkers",
-      "summary": "From 14 to 18 December 2026, parents in OFM’s broadcast area can send a recording of their child reading a letter to Santa. Five children can each win a toy worth up to R5,000.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/ofm-checkers-dear-santa-2026.webp",
-      "closingDate": "2026-12-18",
-      "category": "Lifestyle",
-      "prizeName": "A toy of the child’s choice worth up to R5,000",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African parents listening within OFM’s broadcast area enter on behalf of their children. An OFM win in the past 60 days excludes the winner, their immediate family and their household. Staff, agencies, contractors, sponsors, organisers and their immediate families are also excluded.",
-      "entrySteps": [
-        "Ask your child to handwrite a letter to Santa naming the Checkers toy they would like, why it matters to them and how they have behaved this year.",
-        "Between 14 and 18 December, send SANTA on WhatsApp or Telegram to 084 222 9497. Follow OFM’s prompts and send a voice note of your child reading the letter aloud.",
-        "OFM may broadcast the recording. Leave your child’s school, address and other private details out of the letter. Keep your phone handy for a possible call. OFM gives no exact closing hour, so enter early."
-      ],
-      "officialUrl": "https://www.ofm.co.za/competition/3687/dear-santa-gifting-but-better-with-checkers-",
-      "termsUrl": "https://www.ofm.co.za/content/10/competition-rules",
-      "lastChecked": "2026-12-13",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "miway-mzansi-mission-ps5-2026",
-      "title": "Miway Mzansi Mission – win one of five PS5 consoles",
-      "brand": "Miway",
-      "summary": "Play Miway’s driving game, comment with your score and request a new car insurance quote. Five winners get a PlayStation 5 each.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-17/miway-mzansi-mission-ps5-2026.webp",
-      "closingDate": "2026-12-18",
-      "category": "Tech",
-      "prizeName": "PlayStation 5 console",
-      "entryCostType": "standard_data_may_apply",
-      "entryCostLabel": "SMS/data rates may apply",
-      "purchaseRequired": false,
-      "entryMethod": "Facebook comment and Miway car insurance quote",
-      "eligibility": "South African citizens and permanent residents aged 18 or over who qualify for a motor insurance quote. Existing Miway clients must quote an additional vehicle outside their current Miway policy. Group staff, their immediate families and parties involved in running the draw are excluded.",
-      "entrySteps": [
-        "Open Miway’s official Facebook competition post linked below, follow the game link and play Mzansi Mission.",
-        "Take an unedited, legible screenshot of your own highest score. Add it as a comment on that competition post.",
-        "Request a new car insurance quote through the campaign link or call Miway on 0860 64 64 64 during the competition. Give your details privately to Miway."
-      ],
-      "officialUrl": "https://www.miway.co.za/mzansi-mission-game-and-quote",
-      "termsUrl": "https://www.miway.co.za/mzansi-mission-game-and-quote-terms-and-conditions",
-      "lastChecked": "2026-12-17",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "ackermans-a-plus-shop-spin-win-wardrobe-2026",
       "title": "Ackermans A+ Shop, Spin and Win R10,000 wardrobe vouchers",
@@ -610,7 +509,7 @@
       "termsUrl": "https://www.spar.co.za/competitions/maynards-SPAR-Rewards-competition",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "easy-build-dezemba-ready-2026",

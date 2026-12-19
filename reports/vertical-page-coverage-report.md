@@ -1,21 +1,19 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-18
+Generated: 2026-12-19
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 20
+- Matching active public competitions: 18
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win a Toshiba TV or Hisense air fryer with Sowetan (sowetan-whatsapp-tv-air-fryer-2026) | 2026-12-18 | account-required | yes | yes | WhatsApp mentioned in entry text | none |
-| OFM and Checkers Dear Santa toy competition (ofm-checkers-dear-santa-2026) | 2026-12-18 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
@@ -123,14 +121,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 56
+- Matching active public competitions: 55
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Miway Mzansi Mission – win one of five PS5 consoles (miway-mzansi-mission-ps5-2026) | 2026-12-18 | conditional | yes | yes | Online entry tag | none |
 | Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win double tickets to The Last Laugh with Skhumba at Gold Reef City (kaya-959-the-last-laugh-gold-reef-city-2026) | 2026-12-21 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
@@ -264,14 +261,13 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 31
+- Matching active public competitions: 30
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| OFM and Checkers Dear Santa toy competition (ofm-checkers-dear-santa-2026) | 2026-12-18 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Diageo Volkswagen T-Cross draw at Checkers (diageo-checkers-vw-t-cross-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Supermarket brand or retail partner | none |

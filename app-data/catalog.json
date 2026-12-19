@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-18",
-  "count": 94,
+  "asOfDate": "2026-12-19",
+  "count": 86,
   "counts": {
-    "freeStuff": 63,
-    "resources": 59,
+    "freeStuff": 58,
+    "resources": 54,
     "opportunities": 4,
-    "offers": 31
+    "offers": 28
   },
   "items": [
     {
@@ -200,86 +200,6 @@
       ],
       "watchOut": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
       "lastChecked": "2026-11-30"
-    },
-    {
-      "id": "freecodecamp-free-coding",
-      "kind": "resource",
-      "title": "freeCodeCamp: free coding courses and certifications",
-      "provider": "freeCodeCamp: free coding courses and certifications",
-      "summary": "The provider makes its courses, projects and certifications free.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.freecodecamp.org/learn",
-      "bestFor": "Self-directed learners building coding skills and a project portfolio",
-      "requirements": [
-        "A suitable device and internet access; sign in to retain progress and complete certification requirements."
-      ],
-      "watchOut": "Donations are optional. A course certificate is not a guaranteed job or South African accredited qualification.",
-      "lastChecked": "2026-11-18"
-    },
-    {
-      "id": "african-storybook-free-books",
-      "kind": "resource",
-      "title": "African Storybook: free picture books in African languages",
-      "provider": "African Storybook: free picture books in African languages",
-      "summary": "Read picture stories online or download them for offline reading and printing.",
-      "category": "childrens-books",
-      "categoryLabel": "Free children’s books",
-      "officialUrl": "https://www.africanstorybook.org/",
-      "bestFor": "Families, teachers and early readers looking for stories in African languages",
-      "requirements": [
-        "Choose an appropriate language and reading level; a device and an initial connection are needed for downloads."
-      ],
-      "watchOut": "Printing and data are your own costs. Prefer the ASb-approved collection when you need stories checked by the project or its partners.",
-      "lastChecked": "2026-11-18"
-    },
-    {
-      "id": "openstax-free-textbooks",
-      "kind": "resource",
-      "title": "OpenStax: free digital textbooks",
-      "provider": "OpenStax: free digital textbooks",
-      "summary": "Openly licensed, peer-reviewed digital textbooks across introductory subjects.",
-      "category": "school-resources",
-      "categoryLabel": "Free study resources",
-      "officialUrl": "https://openstax.org/higher-education",
-      "bestFor": "Students and independent learners needing introductory subject textbooks",
-      "requirements": [
-        "Choose a suitable book and edition; check that its content matches your course or study objectives."
-      ],
-      "watchOut": "Printed books and optional services such as Assignable may cost money. These books are not automatically aligned to South African curricula.",
-      "lastChecked": "2026-11-18"
-    },
-    {
-      "id": "unicef-agora-free-learning",
-      "kind": "resource",
-      "title": "UNICEF Agora: free public learning",
-      "provider": "UNICEF Agora: free public learning",
-      "summary": "Free registration and learning opportunities through UNICEF’s global platform.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://agora.unicef.org/",
-      "bestFor": "Learners interested in child rights, humanitarian work and development",
-      "requirements": [
-        "Create a public learning account and check the audience, language and requirements of each course."
-      ],
-      "watchOut": "Some activities are intended for specific audiences. Certificates or badges depend on the selected activity; participation is not UNICEF employment or accreditation.",
-      "lastChecked": "2026-11-18"
-    },
-    {
-      "id": "western-cape-public-wifi",
-      "kind": "resource",
-      "title": "Western Cape Government public Wi-Fi hotspots",
-      "provider": "Western Cape Government public Wi-Fi hotspots",
-      "summary": "The official service lists 3GB per device per month. It also advertises an additional 3GB promotion after the initial allocation is used.",
-      "category": "consumer-support",
-      "categoryLabel": "Free public-service support",
-      "officialUrl": "https://www.westerncape.gov.za/service/public-wi-fi-hotspots-across-western-cape",
-      "bestFor": "People within reach of a participating Western Cape public Wi-Fi hotspot",
-      "requirements": [
-        "Be within hotspot range with a Wi-Fi-capable device and follow the connection page’s instructions."
-      ],
-      "watchOut": "This is hotspot access, not mobile-network or SIM data. The additional-data promotion has no end date stated on the reviewed page and should be checked when connecting.",
-      "lastChecked": "2026-11-18"
     },
     {
       "id": "dreamweaver-wallpaper-samples",
@@ -1177,24 +1097,6 @@
       "isSponsored": false
     },
     {
-      "id": "suzuki-heidelberg-accessories-discount",
-      "kind": "deal",
-      "title": "10% off accessories at Suzuki Heidelberg",
-      "provider": "Suzuki Heidelberg",
-      "summary": "MUJI Motor Group advertises 10% off Suzuki Heidelberg accessories while stocks last. Check compatibility and the fitted price with the dealership before ordering.",
-      "category": "other",
-      "categoryLabel": "Other",
-      "officialUrl": "https://www.mujimotorgroup.co.za/special-offer/all-accessories-10-discount/",
-      "termsUrl": "https://www.mujimotorgroup.co.za/special-offer/all-accessories-10-discount/",
-      "requirements": [
-        "Dealership-specific offer at 53 Schoeman Street, Heidelberg. The dealer gives 010 276 0874 for enquiries. Offer applies while stocks last. The advert does not specify an end date or whether fitting is included."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-04",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "evetech-student-computer-discount",
       "kind": "deal",
       "title": "Evetech student discount of R1,000 on a PC or laptop",
@@ -1380,25 +1282,6 @@
       "isSponsored": false
     },
     {
-      "id": "va-waterfront-free-family-events-2026",
-      "kind": "deal",
-      "title": "Free family events at the V&A Waterfront this December and January",
-      "provider": "V&A Waterfront",
-      "summary": "Plan a Cape Town outing around free Zip Zap Circus shows and Santa’s visit. Check the dates and see which extra savings need Mini Explorers registration.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://explore.waterfront.co.za/kids/events/",
-      "termsUrl": "https://www.waterfront.co.za/articles/neighbourhood-newsroom-11-december-2026",
-      "requirements": [
-        "The free events run on selected dates in Cape Town. Check the venue timetable before travelling. Allow for travel, parking and any food or extra attractions. The last listed circus shows are on 6 January 2027. Mini Explorers discounts have separate conditions and apply during school holidays."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-06",
-      "lastChecked": "2026-12-13",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "bluff-meat-supply-pensioner-discount",
       "kind": "deal",
       "title": "Bluff Meat Supply pensioner discount of 10% from age 60",
@@ -1448,25 +1331,6 @@
         "Ask for the pensioner fare at the Cape Wheel ticket office and show your valid South African ID. The R95 rate applies every day, weather permitting. Standard rides need no advance booking. Sky Dining and VIP rides have separate prices. The operator lists no minimum pensioner age or closing date for this discount."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "durban-festive-lights-2026",
-      "kind": "deal",
-      "title": "Durban festive lights 2026 — save R25 to R70 on the Trail of Lights",
-      "provider": "Durban Botanic Gardens",
-      "summary": "Trail of Lights tickets cost R50 to R95 online and R120 at the door. Compare those prices with Lights in the Park in Hillcrest and Umhlanga at R70 to R80.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1603559142",
-      "termsUrl": "https://trailoflights.co.za/contact-us/#faq",
-      "requirements": [
-        "The Trail of Lights runs at Durban Botanic Gardens from 9 December 2026 to 2 January 2027, except 25 and 31 December. Book the date and entry time you want on Webtickets. Prices depend on ticket type and time. Nightly capacity is limited and the door accepts cards only. Children aged two and under enter free with a full-paying adult. Everyone else needs a ticket. Lights in the Park has separate dates and tickets."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-02",
       "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
