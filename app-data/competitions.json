@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-20",
-  "count": 179,
+  "count": 182,
   "competitions": [
     {
       "id": "ackermans-a-plus-shop-spin-win-wardrobe-2026",
@@ -557,6 +557,31 @@
       "officialUrl": "https://thingstodowithkids.co.za/fourways-mall-disney-giveaway-2026/",
       "termsUrl": "https://thingstodowithkids.co.za/fourways-mall-disney-giveaway-2026/",
       "lastChecked": "2026-12-19",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "ascot-cosmetics-santas-sleigh-spill-2026",
+      "title": "Ascot Cosmetics Santa’s Sleigh Spill draw",
+      "brand": "Ascot Cosmetics",
+      "summary": "Find five presents on Ascot’s website for a chance to win one of three beauty and fragrance prizes.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-20/ascot-cosmetics-santas-sleigh-spill-2026.webp",
+      "closingDate": "2026-12-24",
+      "category": "Beauty",
+      "prizeName": "A Clarins gift box, an Abercrombie & Fitch fragrance gift set and a Mercedes-Benz fragrance",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18+. Promoter staff, suppliers, agencies and related parties in the rules are excluded.",
+      "entrySteps": [
+        "Start the hunt and use the sleigh tracker to find five letters.",
+        "Enter the word and your contact details on Ascot’s form. Choose your preferred prize.",
+        "Enter once. Optional unique referrals may earn up to five bonus entries."
+      ],
+      "officialUrl": "https://ascotcosmetics.co.za/santas-sleigh-spill/",
+      "termsUrl": "https://ascotcosmetics.co.za/santas-sleigh-spill/",
+      "lastChecked": "2026-12-20",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -2308,6 +2333,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "samsung-december-rate-and-review-2026",
+      "title": "Samsung December Rate and Review voucher draw",
+      "brand": "Samsung South Africa",
+      "summary": "Review an eligible Samsung product you have personally used for a chance to win one of 15 R2,000 Samsung.com vouchers.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-20/samsung-december-rate-and-review-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Tech",
+      "prizeName": "15 Samsung.com vouchers of R2,000 each",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South African citizens or legal residents aged 18+ residing in South Africa on 1 December, with valid ID or residency permit. Related parties and Samsung.com or Shop App winners from the prior 12 months are excluded. The general exclusions for physical Samsung stores and affiliates apply. December’s rules make an EPP exception.",
+      "entrySteps": [
+        "Check the eligible model code in Annexure A.",
+        "Submit one genuine original English review using an active email.",
+        "Allow at least 48 hours. Samsung must approve and publish your review by the closing date."
+      ],
+      "officialUrl": "https://www.samsung.com/za/offer/mobile/review/",
+      "termsUrl": "https://www.samsung.com/za/offer/rate-and-review/",
+      "lastChecked": "2026-12-20",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2933,6 +2983,31 @@
       "officialUrl": "https://www.waltons.co.za/win-your-shopping-back-terms",
       "termsUrl": "https://www.waltons.co.za/win-your-shopping-back-terms",
       "lastChecked": "2026-12-18",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "pl-hardware-barnes-fencing-draw-2026",
+      "title": "P&L Hardware Barnes fencing kit draw",
+      "brand": "P&L Hardware / Barnes",
+      "summary": "Buy an advertised Barnes fencing item at P&L Hardware for a chance to win one of ten fencing kits.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-20/pl-hardware-barnes-fencing-draw-2026.webp",
+      "closingDate": "2027-01-17",
+      "category": "Home",
+      "prizeName": "Ten Barnes fencing kits",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African citizens or residents aged 18+ with valid ID. Promoter and supplier staff, related parties and relatives named in the rules are excluded.",
+      "entrySteps": [
+        "Find an eligible item in the Barnes panel on page 3.",
+        "Buy it in store by 17 January during store hours and give your cellphone number to the cashier. One entry per person.",
+        "Keep your receipt and watch for notice after the 1 February draw."
+      ],
+      "officialUrl": "https://www.cashbuild.co.za/module/gb_leaflet/download?id_leaflet=10521#page=3",
+      "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=475",
+      "lastChecked": "2026-12-20",
       "isHighValue": false,
       "isClosingSoon": false
     },

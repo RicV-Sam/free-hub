@@ -67,7 +67,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 44
+- Matching active public competitions: 45
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -103,6 +103,7 @@ Recommended normalisation:
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win your Waltons shopping back up to R5,000 (waltons-win-your-shopping-back-2027) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| P&L Hardware Barnes fencing kit draw (pl-hardware-barnes-fencing-draw-2026) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -125,7 +126,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 60
+- Matching active public competitions: 61
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -142,6 +143,7 @@ Recommended normalisation:
 | Win a R5,000 Canal Walk gift card in the Fabulous Festive Gift Guide (canal-walk-fabulous-festive-gift-guide-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a R2,500 Canal Walk gift card with Santa's Shopping Cheat Sheet (canal-walk-santas-shopping-cheat-sheet-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Clicks Trolley Dash worth up to R5,000 for six shoppers (clicks-trolley-dash-december-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
+| Ascot Cosmetics Santa’s Sleigh Spill draw (ascot-cosmetics-santas-sleigh-spill-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |

@@ -194,6 +194,9 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "plush-suede-party-time-2027": "Account required",
     "mama-money-thunes-ghana-uganda-2027": "Account required",
     "huawei-appgallery-festive-spin-2026": "App required",
+    "ascot-cosmetics-santas-sleigh-spill-2026": "Free entry",
+    "samsung-december-rate-and-review-2026": "Free entry",
+    "pl-hardware-barnes-fencing-draw-2026": "Purchase required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

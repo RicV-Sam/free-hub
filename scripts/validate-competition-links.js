@@ -67,6 +67,11 @@ const REVIEWED_ARCHIVE_URLS = new Map([
   ]]
 ]);
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact Absolute Pets Spend & Win page and rules rendered in connected Chrome on 20 December 2026.
+  ["absolute-pets-cat-in-the-hat-spend-and-win-2026", "https://www.absolutepets.com/cat-in-the-hat-competition"],
+  // Exact Toughees and PEP campaign pages rendered in connected Chrome on 20 December 2026.
+  ["toughees-tough-like-us-back-to-school-2027", "https://toughees.co.za/pages/back-to-school-competition-terms-conditions"],
+  ["pep-plusmore-local-money-transfers-2027", "https://www.pepstores.com/pages/stand-to-win-your-share-of-r200-000"],
   // On 18 December the two public articles returned full rules (HTTP 200) while automated checks returned 403.
   ["admyt-festive-referral-2026", "https://support.admyt.com/hc/en-us/articles/41249962314013-Festive-Referral-Competition-Terms-and-Conditions-December-2026"],
   ["admyt-win10k-inactive-user-2026", "https://support.admyt.com/hc/en-us/articles/41250080858525-Inactive-User-Competition-Terms-Conditions-December-2026"],

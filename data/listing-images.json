@@ -9642,5 +9642,71 @@
     "caption": "Woman Inc’s full book is pictured. The free CV kit is an extract.",
     "sourcePage": "https://womaninc.co.za/competition-entry/",
     "sourceImage": "https://womaninc.co.za/wp-content/uploads/2026/11/WomanInc-Career_Playbook-Mockup-Square.webp"
+  },
+  "ascot-cosmetics-santas-sleigh-spill-2026": {
+    "src": "/assets/listings/weekly-2026-12-20/ascot-cosmetics-santas-sleigh-spill-2026.webp",
+    "width": 1000,
+    "height": 415,
+    "alt": "Santa in sunglasses flying a sleigh with three reindeer",
+    "kind": "official-source",
+    "caption": "Official Ascot campaign artwork.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://ascotcosmetics.co.za/santas-sleigh-spill/",
+    "sourceImage": "https://ascotcosmetics.co.za/wp-content/uploads/2026/12/sss-santa-sleigh.webp"
+  },
+  "samsung-december-rate-and-review-2026": {
+    "src": "/assets/listings/weekly-2026-12-20/samsung-december-rate-and-review-2026.webp",
+    "width": 1200,
+    "height": 533,
+    "alt": "Samsung Galaxy devices and colourful review icons on a blue background",
+    "kind": "official-source",
+    "caption": "Official Samsung Rate and Review artwork.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://www.samsung.com/za/offer/mobile/review/",
+    "sourceImage": "https://images.samsung.com/is/image/samsung/assets/za/Samsung_Dotcom_RateDesktop_1440x640_NoText.jpg?$1440_N_JPG$"
+  },
+  "pl-hardware-barnes-fencing-draw-2026": {
+    "src": "/assets/listings/weekly-2026-12-20/pl-hardware-barnes-fencing-draw-2026.webp",
+    "width": 1200,
+    "height": 765,
+    "alt": "Barnes leaflet panel showing a fenced plot and the contents of the prize kit",
+    "kind": "official-source",
+    "caption": "From page 3 of the official P&L Hardware leaflet.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://www.cashbuild.co.za/module/gb_leaflet/download?id_leaflet=10521#page=3",
+    "sourceImage": "https://www.cashbuild.co.za/module/gb_leaflet/download?id_leaflet=10521#page=3"
+  },
+  "sausage-saloon-travelstart-voucher-2027": {
+    "src": "/assets/listings/weekly-2026-12-20/sausage-saloon-travelstart-voucher-2027.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Sausage Saloon poster showing the Cheeky Burger Jol deal and family holiday promotion",
+    "kind": "official-source",
+    "caption": "Official Sausage Saloon poster. The deal shown is narrower than the written qualifying-purchase rules.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://www.sausagesaloon.co.za/competitions/",
+    "sourceImage": "https://www.sausagesaloon.co.za/wp-content/uploads/2026/12/cheeky-burger-jol-screen-nov2026_page-0001.jpg"
+  },
+  "liberty-midlands-mall-disney-mickey-2027": {
+    "src": "/assets/listings/weekly-2026-12-20/liberty-midlands-mall-disney-mickey-2027.webp",
+    "width": 682,
+    "height": 503,
+    "alt": "Liberty Midlands Mall Disney charity tree poster for Make the Holidays Magic",
+    "kind": "official-source",
+    "caption": "Official artwork from the mall’s campaign page.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://midlandsmall.co.za/disney-competition/",
+    "sourceImage": "https://midlandsmall.co.za/wp-content/uploads/2026/12/MTHM_Liberty_Midlands_682x503px_Rev.jpg"
+  },
+  "pl-hardware-duram-festive-draw-2027": {
+    "src": "/assets/listings/weekly-2026-12-20/pl-hardware-duram-festive-draw-2027.webp",
+    "width": 1200,
+    "height": 765,
+    "alt": "P&L Hardware Duram leaflet with an advertised grand prize absent from the rules",
+    "kind": "official-source",
+    "caption": "Official P&L Hardware leaflet. The advertised grand prize is absent from the written rules.",
+    "reviewedAt": "2026-12-20",
+    "sourcePage": "https://www.cashbuild.co.za/module/gb_leaflet/download?id_leaflet=10521#page=2",
+    "sourceImage": "https://www.cashbuild.co.za/module/gb_leaflet/download?id_leaflet=10521#page=2"
   }
 }
