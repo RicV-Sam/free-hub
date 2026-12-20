@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-19",
+  "asOfDate": "2026-12-20",
   "count": 179,
   "competitions": [
     {
@@ -635,7 +635,7 @@
       "termsUrl": "https://www.easybuildgroup.co.za/dezemba-ready/terms/",
       "lastChecked": "2026-11-09",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "petshop-science-christmas-cash-2026",
@@ -660,7 +660,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/petshop-science-christmas.pdf",
       "lastChecked": "2026-12-08",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "today-checkers-grocery-vouchers-2026",
@@ -685,7 +685,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/today-pies-ts-cs.pdf",
       "lastChecked": "2026-12-16",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "lurpak-checkers-vouchers-2026",
@@ -710,7 +710,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/lurpak-competition-ts-cs.pdf",
       "lastChecked": "2026-12-16",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "amarula-checkers-shoprite-smeg-2026",
@@ -735,7 +735,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/amarula-win-a-smeg.pdf",
       "lastChecked": "2026-12-16",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "cute-kid-sa-january-2027",
