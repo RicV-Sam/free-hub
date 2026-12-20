@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-20",
-  "count": 182,
+  "count": 184,
   "competitions": [
     {
       "id": "ackermans-a-plus-shop-spin-win-wardrobe-2026",
@@ -2358,6 +2358,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "leroy-merlin-cornubia-vouchers-2026",
+      "title": "Win up to R50,000 in Leroy Merlin Cornubia vouchers",
+      "brand": "Leroy Merlin",
+      "summary": "Four Durban shoppers can win store vouchers worth R10,000 to R50,000. Spend at least R1,500 in one transaction at Cornubia and scan your registered Loyalty card before the store closes on 31 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-20/leroy-merlin-cornubia-vouchers-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Shopping",
+      "prizeName": "One of four Leroy Merlin vouchers worth up to R50,000",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African citizens and permanent residents aged 18 or older with a valid SA ID or permanent residence permit and a registered Leroy Merlin Loyalty card. The promoter excludes connected staff, contractors, agency partners and relatives listed in section 21.2.",
+      "entrySteps": [
+        "Check that your Loyalty profile has a current phone number and email address. Shop in person at Leroy Merlin Cornubia in Durban during trading hours from 16 to 31 December 2026.",
+        "Spend R1,500 or more in a single transaction and scan or swipe your registered Loyalty card at the till. The qualifying transaction earns one automatic entry.",
+        "Keep your original itemised receipt. If selected after the 15 January draw, respond promptly and provide the requested proof of identity and original slip within seven days."
+      ],
+      "officialUrl": "https://leroymerlin.co.za/terms-and-conditions#comp-homeowner",
+      "termsUrl": "https://leroymerlin.co.za/terms-and-conditions#comp-homeowner",
+      "lastChecked": "2026-12-20",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -4452,6 +4477,32 @@
       "officialUrl": "https://win.clubzero.co.za/",
       "termsUrl": "https://win.clubzero.co.za/terms.pdf",
       "lastChecked": "2026-12-13",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "leroy-merlin-cornubia-pro-hilux-2027",
+      "title": "Win a Toyota Hilux with Leroy Merlin Cornubia Pro Loyalty",
+      "brand": "Leroy Merlin",
+      "summary": "Pro Loyalty members can qualify for one Toyota Hilux draw by spending R45,000 in total at Leroy Merlin Cornubia in Durban. Only qualifying in-store purchases from 16 December 2026 to 31 March 2027 count.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-20/leroy-merlin-cornubia-pro-hilux-2027.webp",
+      "closingDate": "2027-03-31",
+      "closingAt": "2027-03-31T23:59:00+02:00",
+      "category": "Cars",
+      "prizeName": "A 2026 Toyota Hilux Single Cab 2.4 GD S A/C 5MT",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African citizens aged 18 or older at the draw who are registered Pro Loyalty members. Employees, other connected parties and family members listed in section 21.1 are excluded. The winner needs a valid South African driving licence at acceptance and collection.",
+      "entrySteps": [
+        "Make sure your Pro Loyalty account is registered and its contact details are current. Use the card at the Cornubia till for every purchase during the promotion.",
+        "Reach R45,000 including VAT in qualifying, fully paid in-store purchases by 31 March. The Pro rules cover cash sales and do not allow later credits. Retain your receipts and deduct refunds, cancellations and reversals.",
+        "Watch for a call or email after the electronic draw planned for around 1 April 2027. Provide your licence and requested registration documents. Collect the vehicle within 30 days of the agreed store date."
+      ],
+      "officialUrl": "https://leroymerlin.co.za/terms-and-conditions#comp-bakkie-cornubia",
+      "termsUrl": "https://leroymerlin.co.za/terms-and-conditions#comp-bakkie-cornubia",
+      "lastChecked": "2026-12-20",
       "isHighValue": true,
       "isClosingSoon": false
     },

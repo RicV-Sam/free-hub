@@ -9,9 +9,10 @@ function featuredVideoSlugs(competitions) {
 }
 
 // Old discovery links should keep working while their verified detail pages exist.
-function promotedDiscoverySlugs(active, archived) {
-  const published = new Set([...active, ...archived].map(row => row.id));
+function promotedDiscoverySlugs(active, archived, previews = []) {
+  const published = new Set([...active, ...archived, ...previews].map(row => row.id));
   return [
+    "betway-sa20-catch-five-million-season-5",
     "ok-furniture-win-more-this-christmas-2026",
     "penguin-starbucks-pick-a-drink-2026",
     "the-courier-guy-festive-locker-game-12-days-of-festive",

@@ -51,4 +51,4 @@ function getReviewedGuides(asOfDate) {
   }).concat(upcomingPreviews(asOfDate));
 }
 
-module.exports = { getReviewedGuides };
+module.exports = { getReviewedGuides, upcomingPreviews };

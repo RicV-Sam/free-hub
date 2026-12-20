@@ -197,6 +197,9 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "ascot-cosmetics-santas-sleigh-spill-2026": "Free entry",
     "samsung-december-rate-and-review-2026": "Free entry",
     "pl-hardware-barnes-fencing-draw-2026": "Purchase required",
+    "betway-sa20-catch-five-million-season-5": "Venue access required",
+    "leroy-merlin-cornubia-vouchers-2026": "Purchase required",
+    "leroy-merlin-cornubia-pro-hilux-2027": "Purchase required",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

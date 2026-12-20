@@ -5,7 +5,7 @@ const shared = require('../../shared/page-data.js');
 const { applyCompetitionRetirements } = require('./competition-retirements.js');
 const opportunityData = require('../../shared/opportunity-data.js');
 const unverifiedData = require('../../shared/unverified-competition-data.js');
-const { getReviewedGuides } = require('./research-guides.js');
+const { getReviewedGuides, upcomingPreviews } = require('./research-guides.js');
 const { getPublicResourceGuides } = require('./resource-guides.js');
 const { getGroceryPages } = require('./grocery-savings.js');
 const root = path.resolve(__dirname, '../..');
@@ -37,7 +37,7 @@ function getCurrentContentBaseline() {
   ].filter(row => row.opensAt);
   const scheduledDetailCount = new Set(scheduledDetails.map(shared.getCompetitionSlug)).size;
   const resultSlugs = new Set([...competitions, ...retirementState.archive].filter(shared.isIndexableClosedCompetition).map(shared.getCompetitionSlug));
-  const discoveryAliases = promotedDiscoverySlugs(active, shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]));
+  const discoveryAliases = promotedDiscoverySlugs(active, shared.getExpiredArchiveCompetitions([...competitions, ...retirementState.archive]), upcomingPreviews(buildDate));
   const previewRedirectCount = new Set(scheduledDetails.filter(row => row.previewBeforeOpening === true && shared.isPublicCompetition(row)).map(shared.getCompetitionSlug)).size;
   const enabled = process.env.FREEHUB_ENABLE_OPPORTUNITIES === 'true';
   const options = { asOfDate: buildDate, strictFreeOnly: false, requireSourceEvidence: true,
@@ -57,8 +57,8 @@ function getCurrentContentBaseline() {
     // competition detail pages without scheduled opening dates. Scheduled
     // details, active exits, brand hubs, tags and videos vary with inventory.
     // The two validation scripts add the optional offer routes separately.
-    // The 19 and 20 December releases add 24 unscheduled details to 649. Preview routes are counted separately.
-    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 673 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // The 19 and 20 December releases add 26 unscheduled details to 649. Preview routes are counted separately.
+    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 675 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: Number([...competitions, ...retirementState.archive].some(shared.isIndexableConfirmedResultCompetition)) + resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

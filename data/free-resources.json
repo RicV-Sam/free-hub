@@ -2190,5 +2190,24 @@
     "freeDetails": "Choose from four short guides or book extracts. Each has its own request page.",
     "requirements": "Name and email details on the provider’s form. The marketing consent field is required.",
     "watchOut": "The books and courses are sold separately. Review the email terms before signing up. You can unsubscribe."
+  },
+  {
+    "id": "ncc-consumer-alerts",
+    "detailSlug": "ncc-consumer-alerts",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-20",
+    "lastReviewed": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "reviewDueAt": "2027-01-15",
+    "officialUrl": "https://thencc.org.za/consumer-alerts/",
+    "name": "National Consumer Commission alerts for South African shoppers",
+    "category": "consumer-support",
+    "categoryLabel": "Free consumer guides",
+    "resourceType": "guide",
+    "bestFor": "Parents comparing uniform quotes and shoppers checking an unfamiliar seller, promotion or recruitment scheme.",
+    "freeDetails": "Read public warnings and shopping guidance from the National Consumer Commission (NCC) at no charge.",
+    "requirements": "Internet access. You can read the alerts without creating an account or submitting personal details.",
+    "watchOut": "Check the date on each notice. A missing warning does not establish that a seller is trustworthy. The complaints service is separate."
   }
 ]

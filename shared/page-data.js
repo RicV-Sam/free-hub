@@ -14,6 +14,7 @@
     ACCOUNT_REQUIRED: "account_required",
     MEMBERSHIP_REQUIRED: "membership_required",
     FUNDRAISING_REQUIRED: "fundraising_required",
+    VENUE_ACCESS_REQUIRED: "venue_access_required",
     APP_REQUIRED: "app_required",
     PURCHASE_REQUIRED: "purchase_required",
     PAID_ENTRY: "paid_entry",
@@ -28,6 +29,7 @@
     "account-required",
     "membership-required",
     "fundraising-required",
+    "venue-access-required",
     "till-slip-required",
     "loyalty-required",
     "conditional",
@@ -1058,6 +1060,11 @@
       return ENTRY_COST_CLASSIFICATIONS.PURCHASE_REQUIRED;
     }
 
+    // A spectator may have complimentary access, even when the venue normally sells tickets.
+    if (entryCostType === "venue-access-required" && !(entryFeeAmount > 0) && !tags.includes("paid-entry")) {
+      return ENTRY_COST_CLASSIFICATIONS.VENUE_ACCESS_REQUIRED;
+    }
+
     if (
       entryCostType === "paid-entry" ||
       tags.includes("paid-entry") ||
@@ -1133,6 +1140,8 @@
         return "Membership required";
       case ENTRY_COST_CLASSIFICATIONS.FUNDRAISING_REQUIRED:
         return "Fundraising required";
+      case ENTRY_COST_CLASSIFICATIONS.VENUE_ACCESS_REQUIRED:
+        return "Venue access required";
       default:
         return "Entry requirements unclear";
     }

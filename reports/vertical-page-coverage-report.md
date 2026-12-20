@@ -67,7 +67,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 45
+- Matching active public competitions: 47
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -99,6 +99,7 @@ Recommended normalisation:
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | PEP Account Card balance competition for 50 shoppers (pep-account-balance-draw-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win up to R50,000 in Leroy Merlin Cornubia vouchers (leroy-merlin-cornubia-vouchers-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -119,6 +120,7 @@ Recommended normalisation:
 | Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Checkers Foods KZN R10,000 grocery voucher competition (checkers-foods-kzn-grocery-vouchers-2027) | 2027-03-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Club Zero Suzuki Swift draw with a free email entry (club-zero-suzuki-swift-2027) | 2027-03-31 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win a Toyota Hilux with Leroy Merlin Cornubia Pro Loyalty (leroy-merlin-cornubia-pro-hilux-2027) | 2027-03-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 
 Recommended normalisation:
 - Use explicit till-slip, receipt or proof-of-purchase tags instead of relying on broad purchase-required matching.

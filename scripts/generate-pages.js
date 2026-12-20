@@ -22,7 +22,7 @@ const listingEditorialDetails = {
   ...require("../data/listing-discovery-details.json"),
   ...require("../data/listing-family-holidays.json"),
 };
-const { getReviewedGuides } = require("./lib/research-guides.js");
+const { getReviewedGuides, upcomingPreviews } = require("./lib/research-guides.js");
 const grocery = require("./lib/grocery-savings.js");
 const { createEditorialSectionsRenderer } = require("./lib/editorial-sections.js");
 const { createFuelRewardsRenderer } = require("./lib/fuel-rewards.js");
@@ -773,6 +773,7 @@ const TRUST_PAGE_DEFINITIONS = [
     ],
     links: [
       { label: "Pretoria Zoo’s official website", href: "https://www.pretoriazoo.org/" },
+      { label: "National Consumer Commission alerts and shopping checks", href: "/resources/ncc-consumer-alerts/" },
       { label: "Rekord’s report of the zoo warning", href: "https://www.citizen.co.za/rekord/news-headlines/2026/12/07/scam-alert-fake-pretoria-zoo-website-offers-40-off-tickets/" },
       { label: "Legit competitions guide", href: "/legit-competitions-south-africa/" },
       { label: "How to enter safely", href: "/how-to-enter-competitions-safely/" },
@@ -2702,7 +2703,17 @@ function main() {
   writeVideoPages(activeCompetitions);
 
   competitionAliases.forEach(([alias, target]) => writeCompetitionRedirect(alias, target));
-  for (const slug of promotedDiscoverySlugs(activeCompetitions, expiredArchiveCompetitions)) {
+  const previews = upcomingPreviews(LIFECYCLE_REFERENCE_DATE_ISO);
+  for (const slug of promotedDiscoverySlugs(activeCompetitions, expiredArchiveCompetitions, previews)) {
+    const preview = previews.find(guide => guide.id === slug);
+    if (preview) {
+      writeContentRedirect(path.join("unverified-competitions", slug), `/${preview.slug}/`, {
+        heading: "Competition preview available",
+        linkLabel: "Read the verified competition preview",
+        placement: "competition-redirect",
+      });
+      continue;
+    }
     writeCompetitionRedirect(slug, slug, "unverified-competitions");
   }
   for (const row of [...activeCompetitions, ...expiredArchiveCompetitions]) {
@@ -9244,6 +9255,11 @@ function getGuideCards() {
       href: `/${MONTHLY_GUIDE_SLUG}/`,
       text: "A current, inventory-backed roundup of active listings worth opening first.",
     },
+    ...upcomingPreviews(LIFECYCLE_REFERENCE_DATE_ISO).map(guide => ({
+      title: guide.heading,
+      href: `/${guide.slug}/`,
+      text: `Upcoming competition. ${guide.intro}`,
+    })),
     {
       title: "Win a car competitions in South Africa",
       href: "/win-a-car/",

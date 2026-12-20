@@ -3352,5 +3352,96 @@
       "Free extract"
     ],
     "exitNote": "You are opening the provider’s form. No book purchase is needed."
+  },
+  {
+    "resourceId": "ncc-consumer-alerts",
+    "provider": "National Consumer Commission",
+    "title": "NCC consumer alerts for school uniforms and scams | FreeHub",
+    "description": "Compare school uniform quotes, check an online seller and find free National Consumer Commission alerts in South Africa. No sign-in is needed to read them.",
+    "intro": "If a school gives you a list from one shop, start by separating the items that carry its badge from the plain items you can compare elsewhere. The NCC’s uniform notice explains why that distinction matters.",
+    "accessHeading": "Find the warning that fits your question",
+    "accessNote": "Use the public alert directory for a broad check or open one of the specific notices below.",
+    "steps": [
+      "Choose a topic such as school uniforms, online shopping or pyramid schemes. Read the full notice and check its publication date.",
+      "Compare the description with the advert, supplier quote or message you received. Verify the seller through contact details you find independently.",
+      "Keep a dated copy of the advert, your receipt and any correspondence. If you have already paid and need to raise a complaint, use the separate complaints service on the NCC website."
+    ],
+    "sections": [
+      {
+        "heading": "A quick comparison for school uniforms",
+        "paragraphs": [
+          "Ask for the school’s written requirements. On one side of your list put items such as a school badge. On the other put plain shirts, socks, trousers and stationery that meet the specification. The NCC urges schools to limit exclusive supply to necessary items.",
+          "Get a second price for the same sizes and quantities. For example, if two plain shirts cost R180 each at one shop and R145 each elsewhere, the difference is R70 before delivery. Check return terms if you are buying ahead of a growth spurt."
+        ]
+      },
+      {
+        "heading": "Before paying an online seller",
+        "paragraphs": [
+          "Compare the website address with the retailer’s own contact page. Check the full price including delivery, where returns go and what the seller promises in writing. If a message asks you to pay to unlock a prize, check with the promoter directly before taking any action."
+        ]
+      },
+      {
+        "heading": "When the offer depends on recruiting people",
+        "paragraphs": [
+          "Ask what a customer receives without signing up anyone else. If a promised reward depends on bringing in more paying members, pause and read the NCC’s pyramid scheme alert before sharing the invitation."
+        ]
+      },
+      {
+        "heading": "Who the January opt-out deadline affects",
+        "paragraphs": [
+          "The NCC’s 14 December update extends direct marketer registration to 31 January 2027. Consumers can read the warnings now without registering. The government’s rollout timetable schedules consumer blocking of unwanted direct marketing from May 2027. Check the latest notice before relying on that date."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need an NCC account to read an alert?",
+        "answer": "No. The public notices are free to read. Normal internet charges may apply. Filing a complaint is a separate process."
+      },
+      {
+        "question": "Does a clean search mean a competition is safe?",
+        "answer": "No. The directory covers selected issues. Check the exact promotion on the organiser’s own website, including how winners are contacted and whether entry costs anything."
+      }
+    ],
+    "sourceSummary": "The NCC publishes these alerts and the marketer registration update. The government announcement describes the planned consumer rollout.",
+    "sourceLinks": [
+      {
+        "label": "NCC public alert directory",
+        "href": "https://thencc.org.za/consumer-alerts/"
+      },
+      {
+        "label": "School uniforms and other learning supplies",
+        "href": "https://thencc.org.za/consumer-alert-procurement-of-school-uniforms-and-other-learning-related-goods-and-services/"
+      },
+      {
+        "label": "Shopping online",
+        "href": "https://thencc.org.za/consumer-alert-shopping-online/"
+      },
+      {
+        "label": "Pyramid scheme warning",
+        "href": "https://thencc.org.za/consumer-alert-beware-of-pyramid-schemes/"
+      },
+      {
+        "label": "14 December update for direct marketers",
+        "href": "https://thencc.org.za/ncc-extends-closing-date-for-direct-marketer-registration/"
+      },
+      {
+        "label": "Government opt-out rollout timetable",
+        "href": "https://www.gov.za/news/media-statements/national-consumer-commission-launches-national-opt-out-registry-07-oct-2026"
+      }
+    ],
+    "ctaHeading": "Look up a consumer alert",
+    "ctaText": "Choose a warning on the National Consumer Commission website. Have the date and details of the offer in front of you for comparison.",
+    "ctaLabel": "Read NCC alerts",
+    "trustItems": [
+      "Public warnings",
+      "No sign-in",
+      "Free to read"
+    ],
+    "exitTrustItems": [
+      "National Consumer Commission",
+      "Public guidance"
+    ],
+    "exitNote": "You are opening the public alert directory. You do not need to register to read the notices."
   }
 ]

@@ -1,9 +1,33 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const shared = require("../../shared/page-data.js");
-const { getReviewedGuides } = require("../../scripts/lib/research-guides.js");
+const { getReviewedGuides, upcomingPreviews } = require("../../scripts/lib/research-guides.js");
+const { promotedDiscoverySlugs } = require("../../scripts/lib/inventory-routes.js");
 const { createEditorialSectionsRenderer } = require("../../scripts/lib/editorial-sections.js");
 const { buildMobileFeed } = require("../../scripts/lib/mobile-feed.js");
+
+test("SA20 keeps its discovery link through preview, opening and archive without free entry claims", () => {
+  const id = "betway-sa20-catch-five-million-season-5";
+  const row = require("../../data/competitions.json").find(c => c.id === id);
+  assert.equal(shared.getEntryCostLabel(row), "Venue access required");
+  assert.equal(shared.getEntryCostLabel({ ...row, entryFeeAmount: 10 }), "Paid entry");
+  assert.equal(shared.getEntryCostLabel({ ...row, purchaseRequired: true }), "Purchase required");
+  assert.deepEqual(promotedDiscoverySlugs([], []), []);
+  try {
+    for (const time of ["15:29:59", "15:30:00"]) {
+      shared.setReferenceTime(`2027-01-17T${time}+02:00`);
+      const previews = upcomingPreviews(shared.getReferenceDate()).filter(guide => guide.id === id);
+      const active = shared.getPublishedActiveCompetitions([row]);
+      assert.equal(previews.length, Number(time === "15:29:59"));
+      assert.equal(active.length, Number(time === "15:30:00"));
+      assert.deepEqual(promotedDiscoverySlugs(active, [], previews), [id]);
+    }
+    shared.setReferenceTime("2027-02-22T09:00:00+02:00");
+    assert.deepEqual(promotedDiscoverySlugs([], shared.getExpiredArchiveCompetitions([row])), [id]);
+  } finally {
+    shared.setReferenceTime();
+  }
+});
 
 test("the VW preview stays available for both scheduled builds before the stand opens", () => {
   const row = require("../../data/competitions.json").find(c => c.id === "vw-advanced-driving-sa-camp-fest-2027");
