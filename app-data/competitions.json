@@ -1,132 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-20",
-  "count": 184,
+  "asOfDate": "2026-12-21",
+  "count": 179,
   "competitions": [
-    {
-      "id": "ackermans-a-plus-shop-spin-win-wardrobe-2026",
-      "title": "Ackermans A+ Shop, Spin and Win R10,000 wardrobe vouchers",
-      "brand": "Ackermans / Tenacity Financial Services",
-      "summary": "Ten Ackermans wardrobe vouchers worth R10,000 each are up for grabs. A qualifying A+ store-card purchase unlocks a spin for instant vouchers or an extra draw entry.",
-      "imageUrl": "https://freehub.co.za/assets/listings/ackermans-a-plus-shop-spin-win-wardrobe-2026.webp",
-      "closingDate": "2026-12-20",
-      "category": "Vouchers",
-      "prizeName": "Ten R10,000 Ackermans wardrobe vouchers and instant rewards",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "South African citizens or residents with valid ID or a permanent residence permit and an eligible A+ store card. Promoter-connected entrants and specified family members are excluded.",
-      "entrySteps": [
-        "Spend R500 or more in one transaction in a South African Ackermans store, using your A+ credit store card.",
-        "Use the participation code on the promotion platform and spin before 20 December. The code alone does not enter the draw.",
-        "For an instant voucher, supply your cellphone number when prompted and check the redemption instructions and expiry."
-      ],
-      "officialUrl": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
-      "termsUrl": "https://www.ackermans.co.za/blogs/financial-services/shop-spin-and-win-ackermans-a-competition",
-      "lastChecked": "2026-11-26",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "kaya-959-festive-reading-treat-2026",
-      "title": "Win Kaya 959’s festive four-book collection",
-      "brand": "Kaya 959",
-      "summary": "Tell Kaya 959 who you would give the joy of reading to and why. One listener wins all four books, from Onezwa Mbola’s A Food Love Story to Julia Donaldson’s The Baddies.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-09/kaya-959-festive-reading-treat-2026.webp",
-      "closingDate": "2026-12-20",
-      "category": "Lifestyle",
-      "prizeName": "A set of four books",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Kaya’s general rules require entrants to be over 18. A win on a Kaya platform in the preceding 90 days makes you ineligible. The station and sponsor’s staff, related parties and associates listed in the rules are excluded.",
-      "entrySteps": [
-        "Open Kaya 959’s festive reading competition and explain who you would give the joy of reading to and why.",
-        "Fill in your contact details and location, choose your marketing preference, accept the terms and submit by Sunday 20 December."
-      ],
-      "officialUrl": "https://www.kaya959.co.za/competitions/win-a-festive-reading-treat-with-kaya-959/",
-      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-09",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "mccain-checkers-air-fryer-2026",
-      "title": "Win one of 20 air fryers with McCain and Checkers",
-      "brand": "McCain and Checkers",
-      "summary": "Two packs of McCain Air Fryer Chips qualify Xtra Savings members for a draw for 20 air fryers worth R1,499 each. Both Checkers stores and Sixty60 are included.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-12/mccain-checkers-air-fryer-2026.webp",
-      "closingDate": "2026-12-20",
-      "category": "Home",
-      "prizeName": "An air fryer valued at R1,499 per winner",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Checkers in store or Sixty60",
-      "eligibility": "South African residents aged 18 or older with proof of residency. Promoter and retailer staff, campaign partners and their close families are excluded. Winners of another promoter or Shoprite Checkers competition in the previous three months may be disqualified.",
-      "entrySteps": [
-        "Check the words Air Fryer Chips on the packs. Only packs from this range qualify.",
-        "In store, swipe your Xtra Savings card when buying the two packs. On Sixty60, buy both in the same order using your member profile.",
-        "Keep the till slip or Sixty60 invoice. Entry is automatic and each additional entry requires a separate qualifying purchase."
-      ],
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/mccain-air-fryer-giveaway-competition.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/mccain-air-fryer-giveaway-competition.pdf",
-      "lastChecked": "2026-12-12",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "diageo-checkers-vw-t-cross-2026",
-      "title": "Diageo Volkswagen T-Cross draw at Checkers",
-      "brand": "Diageo South Africa and Checkers",
-      "summary": "One Volkswagen T-Cross is the prize for this adult-only competition. A participating Diageo six-pack and an Xtra Savings profile are required.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/diageo-checkers-vw-t-cross-2026.webp",
-      "closingDate": "2026-12-20",
-      "category": "Cars",
-      "prizeName": "One Volkswagen T-Cross",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Checkers Liquor or Sixty60 with Xtra Savings",
-      "eligibility": "SA residents aged 18+ with a valid SA ID or proof of residence and registered Xtra Savings membership. Promoter, retailer and agency personnel, suppliers, service providers and immediate families are excluded. A valid driver’s licence may be requested.",
-      "entrySteps": [
-        "Confirm that the store and six-pack are part of the Diageo RTD promotion before paying. Only adults may participate.",
-        "Scan or swipe your Xtra Savings card at Checkers Liquor or use the linked profile on Checkers Sixty60. Save the slip or invoice.",
-        "A separate qualifying purchase is needed for each entry. Check your registered contact details for the draw planned around 21 December."
-      ],
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/diageo-rtd-win-a-vw-t-cross-competition.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/diageo-rtd-win-a-vw-t-cross-competition.pdf",
-      "lastChecked": "2026-12-16",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "pep-disney-marvel-plusmore-2026",
-      "title": "PEP Disney and Marvel cash and voucher giveaway",
-      "brand": "PEP",
-      "summary": "PEP has three R5,000 cash prizes and 60 PEP vouchers worth R250 each for qualifying Disney or Marvel shoppers.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/pep-disney-marvel-plusmore-2026.webp",
-      "closingDate": "2026-12-20",
-      "category": "Shopping",
-      "prizeName": "R5,000 cash or a R250 PEP voucher",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "South African citizens or permanent residents aged 18 or over with a valid ID or permanent residence permit. PEP’s staff and related-party exclusions apply.",
-      "entrySteps": [
-        "Check which Disney or Marvel items qualify before paying. The character merchandise in your transaction must reach R100.",
-        "Scan your own +more card at the till with the qualifying purchase and keep your receipt.",
-        "Check the phone number in your +more profile. PEP uses those details to contact winners."
-      ],
-      "officialUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/Disney_Marvel_Competition_WIN_YOUR_SHARE_OF_R30k_IN_PRIZES.pdf?v=1797600561",
-      "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/Disney_Marvel_Competition_WIN_YOUR_SHARE_OF_R30k_IN_PRIZES.pdf?v=1797600561",
-      "lastChecked": "2026-12-19",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
     {
       "id": "kaya-959-the-last-laugh-gold-reef-city-2026",
       "title": "Win double tickets to The Last Laugh with Skhumba at Gold Reef City",
@@ -785,7 +661,7 @@
       "termsUrl": "https://www.cutekid.co.za/rules",
       "lastChecked": "2026-12-13",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "supersport-multisport-moment-2026",
@@ -810,7 +686,7 @@
       "termsUrl": "https://supersport.com/competitions/terms-and-conditions",
       "lastChecked": "2026-12-14",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "clicks-la-roche-posay-anthelios-sun-2026",
@@ -835,7 +711,7 @@
       "termsUrl": "https://woobox.com/of7ync/rules",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ok-furniture-win-more-this-christmas-2026",

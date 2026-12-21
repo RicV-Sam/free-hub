@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-20
+Generated: 2026-12-21
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -67,16 +67,13 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 47
+- Matching active public competitions: 44
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| Diageo Volkswagen T-Cross draw at Checkers (diageo-checkers-vw-t-cross-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| PEP Disney and Marvel cash and voucher giveaway (pep-disney-marvel-plusmore-2026) | 2026-12-20 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -128,14 +125,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 61
+- Matching active public competitions: 60
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win Kaya 959’s festive four-book collection (kaya-959-festive-reading-treat-2026) | 2026-12-20 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win double tickets to The Last Laugh with Skhumba at Gold Reef City (kaya-959-the-last-laugh-gold-reef-city-2026) | 2026-12-21 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | Clicks 12 Days of Festive calendar competition (clicks-12-days-of-festive-2026) | 2026-12-23 | membership-required | yes | yes | Online entry mentioned in entry text | none |
@@ -274,15 +270,13 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 30
+- Matching active public competitions: 28
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win one of 20 air fryers with McCain and Checkers (mccain-checkers-air-fryer-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
-| Diageo Volkswagen T-Cross draw at Checkers (diageo-checkers-vw-t-cross-2026) | 2026-12-20 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |

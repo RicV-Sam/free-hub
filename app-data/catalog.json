@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-20",
-  "count": 93,
+  "asOfDate": "2026-12-21",
+  "count": 91,
   "counts": {
     "freeStuff": 61,
     "resources": 57,
     "opportunities": 4,
-    "offers": 32
+    "offers": 30
   },
   "items": [
     {
@@ -1274,24 +1274,6 @@
       "isSponsored": false
     },
     {
-      "id": "bluff-meat-supply-pensioner-discount",
-      "kind": "deal",
-      "title": "Bluff Meat Supply pensioner discount of 10% from age 60",
-      "provider": "Bluff Meat Supply",
-      "summary": "Meat Your Rewards members aged 60 and older save 10% on qualifying purchases. The monthly limit is R3,000 of spending, so you can save up to R300.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://bluffmeatsupply.co.za/pensioner-discount/",
-      "termsUrl": "https://bluffmeatsupply.co.za/pensioner-discount/",
-      "requirements": [
-        "Join Meat Your Rewards for free. Ask staff to verify your date of birth and take proof of age. The discount starts on your 60th birthday. Check it at the till as staff cannot apply it later. Full-price items only. Specials, marked-down products and other offers do not qualify. The limit resets each calendar month. Unused savings expire and the store can withdraw the benefit."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-13",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "melon-mobile-5gb-trial",
       "kind": "deal",
       "title": "Melon Mobile 30-day 5GB trial from R5",
@@ -1434,25 +1416,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "paxi-fnb-business-five-bags-2026",
-      "kind": "deal",
-      "title": "Buy five PAXI bags with FNB Business and get a bag voucher",
-      "provider": "PAXI and FNB Business",
-      "summary": "Buy five qualifying bags in one transaction at a PEP or PAXI store by 20 December. Pay with an eligible FNB Business card and scan digital +more for a voucher for a standard 3–5 day bag.",
-      "category": "banking-rewards",
-      "categoryLabel": "Banking & Rewards",
-      "officialUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PAXI_and_FNB_Business_Campaign_TsCs_FINAL.docx.pdf?v=1794807043",
-      "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PAXI_and_FNB_Business_Campaign_TsCs_FINAL.docx.pdf?v=1794807043",
-      "requirements": [
-        "Use an FNB Business debit, credit or Islamic card. Small and large bags on standard 7–9 and 3–5 day services qualify. One voucher per five in a single purchase, up to five free bags per customer. Vouchers arrive by WhatsApp in twice-weekly batches. Redeem at PEP by 31 March 2027. No cash exchange."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-20",
-      "lastChecked": "2026-12-19",
       "isAffiliate": false,
       "isSponsored": false
     },
