@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-21",
-  "count": 91,
+  "count": 98,
   "counts": {
-    "freeStuff": 61,
-    "resources": 57,
+    "freeStuff": 64,
+    "resources": 60,
     "opportunities": 4,
-    "offers": 30
+    "offers": 34
   },
   "items": [
     {
@@ -846,7 +846,7 @@
       "kind": "resource",
       "title": "South African Spelling Bee word lists and vocabulary book",
       "provider": "South African Spelling Bee word lists and vocabulary book",
-      "summary": "Download the 2026 African Spelling Bee junior and senior rounds, older practice lists and a South African vocabulary book in PDF format.",
+      "summary": "Choose the DBE National Spelling Bee Book 1A for Grades 4–12 in 11 spoken languages, or download the separate African Spelling Bee junior and senior rounds and South African vocabulary book.",
       "category": "school-resources",
       "categoryLabel": "Free school resources",
       "officialUrl": "https://www.southafricanspellingbee.co.za/resources/",
@@ -855,7 +855,7 @@
         "A browser or PDF reader. The public files opened without a login or payment."
       ],
       "watchOut": "Allow for data and optional printing costs. The comprehensive manual has a separate ordering process. Downloading the lists does not register a learner for a competition.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-21"
     },
     {
       "id": "rogerwilco-marketing-reports-cpd",
@@ -920,6 +920,54 @@
       ],
       "watchOut": "Check the date on each notice. A missing warning does not establish that a seller is trustworthy. The complaints service is separate.",
       "lastChecked": "2026-12-20"
+    },
+    {
+      "id": "pick-n-pay-missed-smart-shopper-points",
+      "kind": "resource",
+      "title": "How to claim missed Pick n Pay Smart Shopper points",
+      "provider": "How to claim missed Pick n Pay Smart Shopper points",
+      "summary": "Pick n Pay offers a review of your original purchase. It lists no claim fee or additional purchase requirement. Eligible benefits are credited as points.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer guides",
+      "officialUrl": "https://picknpayinvestor.co.za/media/pick-n-pays-asap-app-and-website-back-online-following-successful-security-review",
+      "bestFor": "Smart Shopper members who shopped while the asap! app was offline in December 2026 and could not use their virtual card.",
+      "requirements": [
+        "Your till slip, transaction details, internet access and the information Pick n Pay requests on its support form. Data costs may apply."
+      ],
+      "watchOut": "Check your account first. Only Pick n Pay can confirm the amount, and the notice gives no final date for requests. Keep receipts and identity details private.",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "pick-n-pay-school-club-worksheets",
+      "kind": "resource",
+      "title": "Free Pick n Pay School Club worksheets and activities",
+      "provider": "Free Pick n Pay School Club worksheets and activities",
+      "summary": "Browse workbooks from Grade R to Grade 12, posters, storybooks, worksheets and printable cards. The sample PDFs opened without registration or payment.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.schoolclub.co.za/resources/",
+      "bestFor": "South African families and teachers looking for a grade-specific workbook, a short maths activity or a printable holiday card.",
+      "requirements": [
+        "A browser or PDF reader. You can work from a screen with a notebook. Allow for download data and paper or ink if you print."
+      ],
+      "watchOut": "Check the grade, date, subject and page count inside the file. School Club allows personal, educational and non-commercial use. Share the provider’s links and leave the files on its website.",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "exam-survival-university-funding-guide-2027",
+      "kind": "resource",
+      "title": "Free 2027 university funding guide for South African students",
+      "provider": "Free 2027 university funding guide for South African students",
+      "summary": "Exam Survival offers the 2027 University Funding South Africa PDF as a free download. The guide opened without an account or payment when checked.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.examsurvival.co.za/",
+      "bestFor": "School leavers, students and parents organising a bursary application, preparing a motivation letter or practising an interview.",
+      "requirements": [
+        "A browser or PDF reader and enough data for the download. No application documents are needed to read it."
+      ],
+      "watchOut": "The provider describes this as today’s free gift and gives no end date. Recheck the price before downloading. Other study packs are sold separately. Verify any opportunity with the funder.",
+      "lastChecked": "2026-12-21"
     },
     {
       "id": "two-oceans-aquarium-birthday-entry",
@@ -996,6 +1044,25 @@
       "watchOut": "Availability and provider approval can change.",
       "expiresAt": "2027-05-15",
       "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "mr-price-app-first-order-r100-off",
+      "kind": "coupon",
+      "title": "R100 off your first Mr Price app purchase of R500 or more",
+      "provider": "Mr Price",
+      "summary": "Use MRP100 on your first qualifying Mr Price app order of R500 or more. Check that R100 comes off before you pay.",
+      "category": "fashion",
+      "categoryLabel": "Fashion",
+      "officialUrl": "https://www.mrp.com/en_za/features/how-to-shop-online",
+      "termsUrl": "https://www.mrp.com/en_za/customer-service/ecommerce-terms-and-conditions/",
+      "couponCode": "MRP100",
+      "requirements": [
+        "Use your account in the South African Mr Price app. Gift vouchers and eGift vouchers are excluded under clause 6.7. Delivery or collection fees can affect the final total. Mr Price advertises the code without a fixed end date. FreeHub checked the published offer but did not place an order."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-21",
+      "isAffiliate": false,
+      "isSponsored": false
     },
     {
       "id": "zeitz-mocaa-african-citizen-onsite-rate",
@@ -1545,6 +1612,61 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-20",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "fishaways-hake-meal-platter-for-four",
+      "kind": "deal",
+      "title": "Fishaways hake meal for R49.90 or platter for four for R279.90",
+      "provider": "Fishaways",
+      "summary": "Choose hake, rice and chips for one, or a sharing platter. The R49.90 meal alone falls below the delivery minimum.",
+      "category": "restaurants-takeaways",
+      "categoryLabel": "Restaurants & Takeaways",
+      "officialUrl": "https://fishaways.co.za/promo/",
+      "termsUrl": "https://fishaways.co.za/terms-conditions/",
+      "requirements": [
+        "Fishaways lists both meals nationally in South Africa. No coupon code or closing date is shown. Confirm the price and availability at your branch. Direct delivery requires a basket of at least R65 and a minimum R15 fee within the designated 3 km area. Other ordering platforms may charge differently."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-21",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "king-pie-two-double-filla-pies-r60",
+      "kind": "deal",
+      "title": "Two King Pie Double Filla pies for R60",
+      "provider": "King Pie",
+      "summary": "The Ama Price Ayawa offer works out to R30 per pie at selected branches. Sticky Rib is excluded.",
+      "category": "restaurants-takeaways",
+      "categoryLabel": "Restaurants & Takeaways",
+      "officialUrl": "https://kingpie.co.za/wp-content/uploads/2026/10/Prices-Ayawa-Ts-Cs-Updated.pdf",
+      "termsUrl": "https://kingpie.co.za/wp-content/uploads/2026/10/Prices-Ayawa-Ts-Cs-Updated.pdf",
+      "requirements": [
+        "Available during trading hours throughout the week at participating King Pie stores while stocks last. Choose two qualifying Double Filla pies. No code or fixed end date is listed. The terms also mention Mr D and Uber Eats. Check prices and fees on the platform before ordering."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-21",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "acrobranch-monkey-moves-for-two-r299",
+      "kind": "deal",
+      "title": "Acrobranch Monkey Moves for two for R299",
+      "provider": "Acrobranch",
+      "summary": "Daddy’s Deals lists two Monkey Moves entries for R299 total. Both participants must be at least seven years old and 1.2 m tall. Book a park slot in advance.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://daddysdeals.co.za/deals/nationwide/vouchers/monkey-moves-obstacle-course-entry-for-2-at-acrobranch/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "Use by 30 June 2027 at participating parks in Gauteng, North West, KwaZulu-Natal and the Western Cape. Excludes 25 December 2026 and 1 January 2027. Buyer must be at least 18 and register with Daddy’s Deals. Maximum ten deals per customer. Each participant must weigh no more than 120 kg. Check park availability, supervision and consent requirements. Travel is extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-06-30",
+      "lastChecked": "2026-12-21",
       "isAffiliate": false,
       "isSponsored": false
     }

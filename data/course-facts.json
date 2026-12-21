@@ -225,5 +225,12 @@
     "assessmentFee": "The guides are free and have no assessment.",
     "award": "Self-study extracts with no certificate or qualification.",
     "sourceUrl": "https://womaninc.co.za/the-cv-rewrite-kit/"
+  },
+  "exam-survival-university-funding-guide-2027": {
+    "language": "The 2027 funding guide is in English.",
+    "device": "Download the PDF in a browser and read it on a phone or computer.",
+    "assessmentFee": "The guide has no assessment or assessment fee.",
+    "award": "Reading the guide earns no certificate or bursary. Apply directly to each funder.",
+    "sourceUrl": "https://www.examsurvival.co.za/gallery/University%20Grants%20eBook.pdf"
   }
 }

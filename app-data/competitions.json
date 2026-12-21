@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-21",
-  "count": 179,
+  "count": 181,
   "competitions": [
     {
       "id": "kaya-959-the-last-laugh-gold-reef-city-2026",
@@ -2259,6 +2259,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "liberty-midlands-mall-tiktok-gift-card-2026",
+      "title": "Win a R1,000 Liberty Midlands Mall gift card on TikTok",
+      "brand": "Liberty Midlands Mall",
+      "summary": "Live in Pietermaritzburg or the Midlands? Liberty Midlands Mall offers a R1,000 gift card in its monthly TikTok draw. Check the local ID and collection rules before following the account.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-21/liberty-midlands-mall-tiktok-gift-card-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Shopping",
+      "prizeName": "R1,000 Liberty Midlands Mall gift card",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Follow the mall on TikTok",
+      "eligibility": "Individuals living in the Pietermaritzburg and Midlands area of South Africa with a valid South African ID. A parent or guardian must accompany a winner under 18 to collect. Mall competition winners from the past three months, tenants, staff, suppliers, service providers, sponsors and related people listed in clause 10 are excluded.",
+      "entrySteps": [
+        "Use the TikTok handle @midlandsmall given on the mall website, or scan the official competition QR code at the mall. Check the account before following it.",
+        "Follow the mall on TikTok. The written rules describe random selection. They give no formula for extra chances from watching or liking videos.",
+        "Watch for contact from the mall. It can select someone else after two unsuccessful attempts. Bring the original ID and any requested supporting documents when collecting the gift card within two days of notification."
+      ],
+      "officialUrl": "https://midlandsmall.co.za/wp-content/uploads/2026/01/TikTok-Competition-Ts-and-Cs.pdf",
+      "termsUrl": "https://midlandsmall.co.za/wp-content/uploads/2026/01/TikTok-Competition-Ts-and-Cs.pdf",
+      "lastChecked": "2026-12-21",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -3037,6 +3062,33 @@
       "termsUrl": "https://heartfm.co.za/octotel-10-year-anniversary-competition-terms-and-conditions/",
       "lastChecked": "2026-12-11",
       "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
+      "id": "vplay-grafix-brand-your-business-2027",
+      "title": "Win a Vplay Grafix gazebo and business branding kit",
+      "brand": "Vplay Grafix",
+      "summary": "Vplay Grafix gives one entry for every full R500 of qualifying spend. One winner receives a branded display kit for markets, trade shows or outdoor events.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-21/vplay-grafix-brand-your-business-2027.webp",
+      "closingDate": "2027-01-29",
+      "closingAt": "2027-01-29T23:59:00+02:00",
+      "category": "Other",
+      "prizeName": "A branded gazebo, display banners, two chairs and a table with cloth",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Qualifying Vplay Grafix order",
+      "eligibility": "Customers aged 18 or older who make a qualifying purchase from Vplay Grafix. Owners, directors, staff, people running the draw and suppliers administering it are excluded. The rules do not specify a separate citizenship test.",
+      "entrySteps": [
+        "Use a current cellphone number or email address when making a qualifying purchase online or in store. Keep your order confirmation and proof of payment.",
+        "Check that the payment has gone through. Vplay must record a completed cash sale and confirm an EFT before issuing entries. Card payments also qualify.",
+        "Open Check My Competition Entries on the Vplay page. Look up the order using your purchase contact details. Keep the entry numbers with your order records for verification.",
+        "If selected, be ready to verify your identity and order, supply your logo and wording, and approve the final design before production."
+      ],
+      "officialUrl": "https://www.vplay.co.za/competition/",
+      "termsUrl": "https://www.vplay.co.za/competition-terms/",
+      "lastChecked": "2026-12-21",
+      "isHighValue": false,
       "isClosingSoon": false
     },
     {

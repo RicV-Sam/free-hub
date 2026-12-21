@@ -602,9 +602,25 @@
   "mr-price-app-first-order-r100-off": {
     "sections": [
       {
-        "heading": "How to use this offer",
+        "heading": "What the discount should look like",
         "paragraphs": [
-          "Download the official Mr Price app, create or use your customer account, add at least R500 of qualifying goods and enter MRP100 at checkout. Confirm the R100 reduction before paying."
+          "For R500 of eligible items, the discount brings the merchandise total to R400 before any fees. Download the app from Mr Price’s own site, sign in, add qualifying goods and apply MRP100 at checkout. Check the discount line before choosing how to pay."
+        ],
+        "sources": [
+          {
+            "label": "Mr Price app and welcome offer",
+            "href": "https://www.mrp.com/en_za/features/the-mrp-fashion-app"
+          },
+          {
+            "label": "Mr Price online shopping terms, clause 6.7",
+            "href": "https://www.mrp.com/en_za/customer-service/ecommerce-terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "If the code does not work",
+        "paragraphs": [
+          "Check that this is your first app order and that your eligible items still add up to R500 after any changes. Do not count vouchers, delivery fees or collection charges towards that target. If no reduction appears, check with Mr Price before paying."
         ]
       }
     ]
@@ -3815,6 +3831,175 @@
       {
         "label": "Cornubia Pro Loyalty Hilux draw",
         "href": "/competition/leroy-merlin-cornubia-pro-hilux-2027/"
+      }
+    ]
+  },
+  "liberty-midlands-mall-tiktok-gift-card-2026": {
+    "sections": [
+      {
+        "heading": "Can someone outside the area collect for you?",
+        "paragraphs": [
+          "The residency rule applies to the entrant. Being able to travel to the mall does not by itself qualify you. The winner needs their original ID, so plan on collecting in person."
+        ],
+        "sources": [
+          {
+            "label": "Liberty Midlands Mall’s TikTok announcement",
+            "href": "https://midlandsmall.co.za/win-shopping-vouchers-with-liberty-midlands-mall-tiktok/"
+          }
+        ]
+      },
+      {
+        "heading": "If a message says you won",
+        "paragraphs": [
+          "Check with the mall through its own website before sending personal details. The published process asks for proof of identity at collection. It does not list a payment to release a prize."
+        ]
+      }
+    ]
+  },
+  "vplay-grafix-brand-your-business-2027": {
+    "sections": [
+      {
+        "heading": "Count full R500 amounts on the order",
+        "paragraphs": [
+          "A R990 purchase earns one entry and R1,000 earns two. A R1,499 purchase still earns two. Check the number issued by Vplay before assuming separate receipts can be combined."
+        ]
+      },
+      {
+        "heading": "If an entry number is missing",
+        "paragraphs": [
+          "Check the email address or cellphone number on the invoice first. An EFT can take time to clear, and Vplay may add verified cash or EFT entries manually. Take the original proof of payment to Vplay if the number is still missing. Cancelled, refunded, reversed and duplicate transactions do not count."
+        ]
+      }
+    ]
+  },
+  "fishaways-hake-meal-platter-for-four": {
+    "sections": [
+      {
+        "heading": "How much will the meal cost?",
+        "table": {
+          "caption": "Advertised prices before delivery. The extras are optional.",
+          "headers": [
+            "Meal",
+            "Base price",
+            "With extra"
+          ],
+          "rows": [
+            [
+              "Hake, rice and chips",
+              "R49.90",
+              "R56.90 with coleslaw"
+            ],
+            [
+              "Platter for four",
+              "R279.90",
+              "R299.90 with stir fry"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Fishaways national promotions",
+            "href": "https://fishaways.co.za/promo/"
+          },
+          {
+            "label": "Fishaways delivery conditions",
+            "href": "https://fishaways.co.za/terms-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "Collecting one meal can cost less",
+        "paragraphs": [
+          "Even with the R7 coleslaw, you would still be R8.10 short of the R65 delivery minimum. Compare collection with the full delivery total before adding something you would not otherwise order."
+        ]
+      },
+      {
+        "heading": "Ordering for a family",
+        "paragraphs": [
+          "Four individual R49.90 meals come to R199.60, which is R80.30 less than the platter. The food differs. Check the mix of seafood and sides before choosing purely on price."
+        ]
+      }
+    ]
+  },
+  "king-pie-two-double-filla-pies-r60": {
+    "sections": [
+      {
+        "heading": "Find your branch on the store list",
+        "paragraphs": [
+          "Open the Ama Price Ayawa PDF and search by mall or town. Examples include Kenilworth Centre, Watercrest Mall, Polokwane Mall of the North and Mahikeng Crossings. Confirm the flavours and R60 total at the counter before paying."
+        ],
+        "sources": [
+          {
+            "label": "Participating stores and excluded flavour (PDF)",
+            "href": "https://kingpie.co.za/wp-content/uploads/2026/10/Prices-Ayawa-Ts-Cs-Updated.pdf"
+          },
+          {
+            "label": "King Pie menu and usual prices",
+            "href": "https://kingpie.co.za/menu/"
+          },
+          {
+            "label": "King Pie promotion terms",
+            "href": "https://kingpie.co.za/terms-and-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "How much does a pair save?",
+        "paragraphs": [
+          "King Pie’s menu lists a regular Double Filla at R39.50. Two at that price would cost R79, so the offer saves R19 on a pair. If you only need one pie, the usual single price is still R20.50 less than the deal."
+        ]
+      },
+      {
+        "heading": "Keep the meal offers separate",
+        "paragraphs": [
+          "This offer covers two qualifying pies. The cinema promotion mentions the Family Meal Large, a different menu item. Do not buy the pair expecting a cinema draw entry."
+        ]
+      }
+    ]
+  },
+  "acrobranch-monkey-moves-for-two-r299": {
+    "sections": [
+      {
+        "heading": "What R299 buys",
+        "paragraphs": [
+          "This is the price for two people on the Monkey Moves course, or R149.50 each. At the Centurion park’s listed R210 per person, two tickets would cost R420. That gives a R121 saving before travel. Check the ordinary price at your chosen park as well."
+        ],
+        "sources": [
+          {
+            "label": "Daddy’s Deals park list",
+            "href": "https://daddysdeals.co.za/acrobranch-locations/"
+          },
+          {
+            "label": "Booking and purchase terms",
+            "href": "https://daddysdeals.co.za/terms-conditions/"
+          },
+          {
+            "label": "Course restrictions and guardian consent",
+            "href": "https://acrobranch.co.za/terms-conditions/"
+          },
+          {
+            "label": "Centurion park’s standard price",
+            "href": "https://acrobranch.co.za/outdoor-activity-parks/centurion/"
+          }
+        ]
+      },
+      {
+        "heading": "Before you buy",
+        "paragraphs": [
+          "Check that both people meet all three limits, including the minimum height. A taller child under seven still does not qualify. A responsible adult must have the guardian’s consent for a child to take part. Confirm the park and time you want before buying."
+        ]
+      },
+      {
+        "heading": "How to use the voucher",
+        "paragraphs": [
+          "Purchase through Daddy’s Deals, then use the supplier booking details and your voucher code to reserve in advance. Buying the voucher does not secure a slot. Visit by 30 June 2027."
+        ]
+      },
+      {
+        "heading": "If plans change",
+        "paragraphs": [
+          "The deal allows cancellation up to 24 hours before the confirmed booking. Late cancellations are non-refundable and a no-show forfeits the voucher. Parks are cashless, so plan for any extras."
+        ]
       }
     ]
   }

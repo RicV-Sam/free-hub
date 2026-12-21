@@ -5558,5 +5558,122 @@
         "href": "/guides/rudn-open-olympiad-2027/"
       }
     ]
+  },
+  {
+    "id": "pnp-school-club-gear-up-and-go-2027",
+    "slug": "guides/pnp-school-club-gear-up-and-go-2027",
+    "title": "Pick n Pay School Club hamper draw, 4–11 January 2027 | FreeHub",
+    "heading": "Pick n Pay School Club Gear Up and Go hamper draw",
+    "description": "Preview the 19 school hampers, eligibility, dates and two 48-hour response windows in Pick n Pay School Club’s January 2027 competition.",
+    "intro": "Pick n Pay School Club has published the rules for its January draw. Entry is scheduled from 08:00 on 4 January to 23:59 on 11 January 2027, South African time. Look for the Gear Up and Go post during that window. This preview has no entry form.",
+    "article": true,
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "lastReviewed": "2026-12-21",
+    "expiresAt": "2027-01-11",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "Which post counts?",
+        "paragraphs": [
+          "The rules say to like the Gear Up and Go competition post on Pick n Pay School Club’s Facebook or Instagram page, then comment there about a goal your child hopes to achieve at school in 2027. Check the campaign name and date first. A comment on an earlier festive giveaway is for a different draw.",
+          "A goal such as reading a whole book independently is enough to describe the idea. Keep names, schools, contact details and photos of children out of public comments. FreeHub has checked the rules but has not confirmed the launch post."
+        ],
+        "sources": [
+          {
+            "label": "School Club rules for Gear Up and Go, first section",
+            "href": "https://www.schoolclub.co.za/competitions-tc/"
+          },
+          {
+            "label": "School Club website and social profiles",
+            "href": "https://www.schoolclub.co.za/"
+          }
+        ]
+      },
+      {
+        "heading": "Who qualifies and what it costs",
+        "paragraphs": [
+          "Entrants must be individuals living in South Africa and able to provide accurate details. The exclusions cover Pick n Pay group staff and representatives, connected suppliers, partners and immediate family as set out in the rules. No purchase step is listed. A Facebook or Instagram account and internet access are required. Data costs may apply."
+        ]
+      },
+      {
+        "heading": "What the 19 hampers are worth",
+        "table": {
+          "caption": "Advertised value per hamper. Pick n Pay decides which hamper a winner gets.",
+          "headers": [
+            "Hamper",
+            "Number",
+            "Value each"
+          ],
+          "rows": [
+            [
+              "Bostik",
+              "3",
+              "R1,000"
+            ],
+            [
+              "Butterfly",
+              "4",
+              "R1,000"
+            ],
+            [
+              "Mondi Rotatrim",
+              "5",
+              "R650"
+            ],
+            [
+              "BIC",
+              "5",
+              "R600"
+            ],
+            [
+              "Berlut Books",
+              "1",
+              "R1,310"
+            ],
+            [
+              "Tippie",
+              "1",
+              "R1,585"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "One hamper per person",
+        "paragraphs": [
+          "The advertised values add up to R16,145 across all 19 hampers. There are up to 19 winners. Using several profiles does not make someone eligible to win more than once. Prizes cannot be transferred or exchanged for cash."
+        ]
+      },
+      {
+        "heading": "Two separate 48-hour deadlines",
+        "paragraphs": [
+          "From 12 January, check replies on the official post. Shortlisted entrants have 48 hours to respond to Pick n Pay’s comment to stay in the draw.",
+          "The random draw is scheduled for 18 January and may move. Winners should look out for a phone call or email and respond within 48 hours or risk losing the prize. A shortlist reply alone does not mean you have won."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Read the School Club rules",
+        "href": "https://www.schoolclub.co.za/competitions-tc/",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Free School Club worksheets and activities",
+        "href": "/resources/pick-n-pay-school-club-worksheets/"
+      },
+      {
+        "label": "Spelling lists for the new term",
+        "href": "/resources/south-african-spelling-bee-word-lists/"
+      },
+      {
+        "label": "Browse current competitions",
+        "href": "/competitions/"
+      }
+    ]
   }
 ]

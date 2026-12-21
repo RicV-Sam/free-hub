@@ -3053,16 +3053,24 @@
     "resourceId": "south-african-spelling-bee-word-lists",
     "provider": "South African Spelling Bee",
     "title": "Free Spelling Bee word lists for South African learners | FreeHub",
-    "description": "Download the junior and senior 2026 African Spelling Bee word lists and a South African vocabulary book. Try a short spoken practice round at home or in class.",
-    "intro": "Choose a junior or senior list and practise ten words at a time. The round sheets include definitions and examples, so a partner can give a clue without showing the spelling. Save the PDF once to practise offline.",
+    "description": "Find the DBE National Spelling Bee word book in 11 languages for Grades 4–12, African Spelling Bee practice rounds and a free vocabulary PDF.",
+    "intro": "For a particular grade and language, start with the Department of Basic Education’s 2026 Book 1A. For a short practice round, choose the separate African Spelling Bee sheets. Each set can be saved for offline use.",
     "accessHeading": "Pick a practice set",
-    "accessNote": "The South African Spelling Bee hosts the PDFs. Start with the 2026 rounds or use the vocabulary book to build a mixed list.",
+    "accessNote": "The main button goes to the South African Spelling Bee collection. The first links in the source list below take you to the Department of Basic Education (DBE) book and national programme.",
     "steps": [
+      "For the national word book, open Book 1A below and choose section A for Grades 4–6, B for Grades 7–9 or C for Grades 10–12. Find your language within that section.",
       "Open the resources page and look for the 2026 African Spelling Bee junior or senior rounds. Direct links to both PDFs appear below.",
       "Check the cover and round heading before printing. Save the file to your phone or computer and pick ten words from one round.",
       "Ask a partner to read each word aloud. Try spelling it, ask for the definition if you get stuck, then check the answer against the sheet."
     ],
     "sections": [
+      {
+        "heading": "Practise in your language",
+        "paragraphs": [
+          "Each grade band has sections for English, Afrikaans, isiZulu, isiXhosa, Sepedi, Sesotho, Setswana, siSwati, Tshivenda, Xitsonga and isiNdebele. Use the syllables to sound out one word. Read the example aloud, cover the word and ask the learner to spell it before checking.",
+          "Try a five-word round using the difficulty column. Start with two easy words, then add one moderate, one challenging and one advanced word. The DBE’s December 2026 event has ended. The book remains useful for practice."
+        ]
+      },
       {
         "heading": "Make a second round from the words you missed",
         "paragraphs": [
@@ -3092,8 +3100,20 @@
         "answer": "You can open the linked practice PDFs without ordering the manual or entering the competition."
       }
     ],
-    "sourceSummary": "The organiser hosts all three documents on its public resources page.",
+    "sourceSummary": "The DBE hosts the national word book and reading guidance. The South African Spelling Bee website hosts the separate junior and senior rounds and vocabulary book.",
     "sourceLinks": [
+      {
+        "label": "DBE National Spelling Bee Book 1A, 2026 (PDF)",
+        "href": "https://www.education.gov.za/Portals/0/Documents/2026%20Spelling%20Bee/Spelling%20Bee%20Wordlist%202026.pdf?ver=2026-11-26-000658-043"
+      },
+      {
+        "label": "DBE National Spelling Bee programme",
+        "href": "https://www.education.gov.za/Programmes/SpellingBee.aspx"
+      },
+      {
+        "label": "DBE suggestions for reading aloud",
+        "href": "https://www.education.gov.za/Programmes/Read2Lead/Readingtochildren.aspx"
+      },
       {
         "label": "All South African Spelling Bee resources",
         "href": "https://www.southafricanspellingbee.co.za/resources/"
@@ -3443,5 +3463,263 @@
       "Public guidance"
     ],
     "exitNote": "You are opening the public alert directory. You do not need to register to read the notices."
+  },
+  {
+    "resourceId": "pick-n-pay-missed-smart-shopper-points",
+    "provider": "Pick n Pay",
+    "title": "Missed Smart Shopper points in December? How to claim | FreeHub",
+    "description": "Find the till, date and transaction number on your Pick n Pay receipt, request a review of missed Smart Shopper benefits and check what happens to PRO members.",
+    "intro": "If the asap! outage stopped you using your virtual Smart Shopper card, keep your till slip. Pick n Pay took the app offline on 12 December 2026 and announced its return on 18 December. You can ask it to check a purchase made during the outage.",
+    "accessHeading": "Which purchases should you check?",
+    "accessNote": "A receipt dated between 12 and 18 December is a starting point. The purchase must have happened while the app was down and you could not use the virtual card. If the cashier captured your number or scanned a physical card, check what was already credited.",
+    "steps": [
+      "Find the shopping date, till number and transaction number marked TXN. Keep the whole slip legible in a single photo if you can.",
+      "Open the 18 December Pick n Pay update and follow the Smart Shopper request link. Check that the form is on pnpsmartshopper.zendesk.com and shows Missed Smart Shopper Points.",
+      "On Pick n Pay’s form, enter the requested contact and ID or passport details. Explain that the virtual card was unavailable. Add the receipt details, attach the slip and keep a copy of the confirmation."
+    ],
+    "sections": [
+      {
+        "heading": "What to put in the description",
+        "paragraphs": [
+          "State when and where you shopped and what seems to be missing. For example, “I shopped while the app was offline and could not scan my virtual card. Please check the points and qualifying savings on the attached slip.” Put your own details only in the official form."
+        ]
+      },
+      {
+        "heading": "How to check the credit",
+        "paragraphs": [
+          "Pick n Pay reviews the transaction and loads eligible points, savings and rewards onto your card as points. Compare the credit with your receipt and keep the original until your query is resolved. The company has not promised that every item qualifies."
+        ]
+      },
+      {
+        "heading": "A separate email for active PRO members",
+        "paragraphs": [
+          "Pick n Pay says it will email active Smart Shopper PRO members a code worth their monthly subscription fee towards a future shop. That code is personal. There is no public code to copy from FreeHub."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What if the support page asks me to verify my browser?",
+        "answer": "Open the support link from Pick n Pay’s own notice in a normal browser. If it still fails, use Pick n Pay’s customer support channels. Do not send your slip or ID in a public reply."
+      },
+      {
+        "question": "Can FreeHub check my till slip?",
+        "answer": "No. FreeHub cannot see your balance or credit your card. Send the information only through Pick n Pay’s official support process."
+      },
+      {
+        "question": "Is there a claim deadline?",
+        "answer": "Neither notice lists a final submission date. Submit promptly and check the provider’s current instructions."
+      }
+    ],
+    "sourceSummary": "Pick n Pay’s 18 December update confirms that customers can still request a review. Its earlier notice explains how qualifying savings are converted to points.",
+    "sourceLinks": [
+      {
+        "label": "18 December update and support link",
+        "href": "https://picknpayinvestor.co.za/media/pick-n-pays-asap-app-and-website-back-online-following-successful-security-review"
+      },
+      {
+        "label": "14 December explanation of points and PRO benefits",
+        "href": "https://picknpayinvestor.co.za/media/your-smart-shopper-benefits-heres-what-you-need-to-know-while-our-asap-app-is-temporarily-offline"
+      },
+      {
+        "label": "Missed Smart Shopper Points form on Pick n Pay’s help centre",
+        "href": "https://pnpsmartshopper.zendesk.com/hc/en-gb/requests/new?ticket_form_id=41708986766226"
+      }
+    ],
+    "ctaHeading": "Ready to check your purchase?",
+    "ctaText": "Open the update and find the paragraph about virtual Smart Shopper cards. The request link takes you to Pick n Pay’s support form.",
+    "ctaLabel": "Read Pick n Pay’s update",
+    "trustItems": [
+      "December outage",
+      "Till slip required",
+      "No claim fee listed"
+    ],
+    "exitTrustItems": [
+      "Pick n Pay notice",
+      "Official support link"
+    ],
+    "exitNote": "Use the Smart Shopper request link in the notice. Submit identity and receipt information only on Pick n Pay’s support form."
+  },
+  {
+    "resourceId": "pick-n-pay-school-club-worksheets",
+    "provider": "Pick n Pay School Club",
+    "title": "Free School Club worksheets for Grades R–12 | FreeHub",
+    "description": "Choose Pick n Pay School Club workbooks by grade or open a free storybook, maths worksheet, five senses poster, Christmas card or gift tag. See what to print.",
+    "intro": "For a ten-minute activity, start with one worksheet. For a week of practice, use the grade index and save a workbook. School Club also has stories, posters and Christmas printables you can use without buying stationery or entering a draw.",
+    "accessHeading": "Which School Club link do you need?",
+    "accessNote": "Choose Free Educational Workbooks to browse by grade. Choose Free Educational Material for individual activities, storybooks and cards. The pictures on those pages open the files.",
+    "steps": [
+      "Pick the grade or activity first. Open the picture of the resource and check that the PDF matches what you need.",
+      "Save it once while on Wi-Fi. For a long workbook, write down the page number of the exercise before opening the print menu.",
+      "Select just those pages in print preview. Without a printer, read the question aloud and let the learner write or draw an answer in a notebook."
+    ],
+    "sections": [
+      {
+        "heading": "A holiday activity with a purpose",
+        "paragraphs": [
+          "Open the gift tags and ask a learner to count how many the family needs. Practise writing names on scrap paper first. If you are using a card, plan a short message together and check the spelling before folding it."
+        ]
+      },
+      {
+        "heading": "One page for younger learners",
+        "paragraphs": [
+          "Try the five senses poster. Pick an everyday object, such as an orange, and ask the learner to describe its colour, texture and smell. Then find a page in the Grade R or Grade 1 file where they can draw or write their observations."
+        ]
+      },
+      {
+        "heading": "A short maths and reading routine",
+        "paragraphs": [
+          "For a story sum, cover the answer space and ask which numbers matter before choosing an operation. For reading, pause halfway through the storybook and ask what might happen next. Take turns reading the last page."
+        ]
+      },
+      {
+        "heading": "For older learners",
+        "paragraphs": [
+          "Go straight to the grade index and check the subject inside each download. A file can cover a single topic. Compare the exercise with the teacher’s current work plan before printing a whole pack."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need a Smart Shopper card?",
+        "answer": "The PDFs we opened did not ask for a card number, login or purchase."
+      },
+      {
+        "question": "Do these activities enter the January hamper draw?",
+        "answer": "No. The Gear Up and Go draw has separate rules and requires a response on the designated social post. Downloading a worksheet is independent of that promotion."
+      }
+    ],
+    "sourceSummary": "School Club hosts the files. The links below include both browsing pages and a selection of PDFs checked for direct access.",
+    "sourceLinks": [
+      {
+        "label": "Find a workbook by grade",
+        "href": "https://www.schoolclub.co.za/educational-books/"
+      },
+      {
+        "label": "Worksheets, cards and storybooks",
+        "href": "https://www.schoolclub.co.za/resources/additional-educational-resources/"
+      },
+      {
+        "label": "Educational posters",
+        "href": "https://www.schoolclub.co.za/posters/"
+      },
+      {
+        "label": "Grade R workbook (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2026/01/Grade-R-Combined.pdf"
+      },
+      {
+        "label": "Grade 1 workbook (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2026/01/Grade-1-Combined.pdf"
+      },
+      {
+        "label": "Story Sum Fun (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2026/04/Story-Sum-Fun_Feb-2026.pdf"
+      },
+      {
+        "label": "Five senses poster (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2026/04/The-5-Senses-Poster.pdf"
+      },
+      {
+        "label": "Black and white storybook (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2026/10/PnP-Story-Book-1-BW_2026_Web-Version.pdf"
+      },
+      {
+        "label": "Christmas gift tags (PDF)",
+        "href": "https://schoolclub.co.za/wp-content/uploads/2022/11/PNPSC_Christmas-Tags.pdf"
+      },
+      {
+        "label": "Christmas card (PDF)",
+        "href": "https://www.schoolclub.co.za/wp-content/uploads/2021/11/PNPSC_Christmas_Cards_1.pdf"
+      },
+      {
+        "label": "School Club terms of use",
+        "href": "https://www.schoolclub.co.za/terms-of-use/"
+      }
+    ],
+    "ctaHeading": "Choose an activity",
+    "ctaText": "Use the School Club resource menu to find the right grade or open a single activity.",
+    "ctaLabel": "Browse School Club",
+    "trustItems": [
+      "Grades R–12",
+      "Free PDFs",
+      "Printing optional"
+    ],
+    "exitTrustItems": [
+      "School Club",
+      "Public resources"
+    ],
+    "exitNote": "Select the workbook, poster or materials section. The files are hosted by School Club."
+  },
+  {
+    "resourceId": "exam-survival-university-funding-guide-2027",
+    "provider": "Exam Survival",
+    "title": "Free 2027 university funding guide for South Africa | FreeHub",
+    "description": "Find Exam Survival’s free 2027 university funding PDF. Build a bursary document checklist, plan a motivation letter and practise for an interview.",
+    "intro": "Start with pages 9 and 10 of the 2027 guide if you already have a bursary in mind. They cover supporting documents, a motivation letter and interview preparation. The download itself is a study resource. You still apply separately to each funder.",
+    "accessHeading": "Find the free edition",
+    "accessNote": "Look for the University Funding eBook under Today’s Free Gift on the Exam Survival homepage. If you see a basket or a price, stop and check that you have the free guide.",
+    "steps": [
+      "Open the University Funding South Africa PDF and confirm that you have the 2027 edition. Save one copy to read offline.",
+      "Make a shortlist. For each award, find the funder’s own current page and record the eligible courses, year of study, closing date and application portal.",
+      "Use the document section to prepare a checklist. Match every item to the funder’s requirements before uploading anything."
+    ],
+    "sections": [
+      {
+        "heading": "Make a separate checklist for each application",
+        "paragraphs": [
+          "Create four columns for the document, who issues it, how recent it must be and whether it is ready. A results statement may be available today while proof of registration has to wait. Ask the funder what it accepts if a document is pending."
+        ]
+      },
+      {
+        "heading": "Turn a motivation into evidence",
+        "paragraphs": [
+          "Choose one example of work you have done in the subject. Describe the problem, the part you handled and what you learnt. Link that experience to the course and explain what the award would help you do."
+        ]
+      },
+      {
+        "heading": "Practise one interview question",
+        "paragraphs": [
+          "Ask a friend to pick a sentence from your motivation and ask for an example. Give a short answer without reading your notes. Check that your dates and achievements match your supporting documents."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are all the bursaries in the guide open?",
+        "answer": "The guide cannot confirm live application dates. Check the current cycle with each funder before you rely on an example."
+      },
+      {
+        "question": "Do I need to buy an exam pack?",
+        "answer": "The free PDF opened separately. No paid study pack or school starter bundle was required when checked."
+      }
+    ],
+    "sourceSummary": "Exam Survival advertises the guide on its homepage. FreeHub checked the edition and access to the file. No funding award or application is offered by FreeHub.",
+    "sourceLinks": [
+      {
+        "label": "Exam Survival free gift listing",
+        "href": "https://www.examsurvival.co.za/"
+      },
+      {
+        "label": "University Funding South Africa, 2027 edition (PDF)",
+        "href": "https://www.examsurvival.co.za/gallery/University%20Grants%20eBook.pdf"
+      },
+      {
+        "label": "Free and paid resources on Exam Survival",
+        "href": "https://www.examsurvival.co.za/Terms-Conditions/"
+      }
+    ],
+    "ctaHeading": "Get the funding guide",
+    "ctaText": "Check the free gift on the provider’s homepage before opening the PDF. Keep personal documents for the funder’s application portal.",
+    "ctaLabel": "Check the free eBook",
+    "trustItems": [
+      "2027 edition",
+      "Free at last check",
+      "No sign-in observed"
+    ],
+    "exitTrustItems": [
+      "Exam Survival",
+      "Check free access"
+    ],
+    "exitNote": "Look for the free University Funding eBook. The website also sells other guides."
   }
 ]

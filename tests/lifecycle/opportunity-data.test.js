@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes the NCC consumer alerts directory reviewed on 20 December.
-  assert.equal(legacyResources.length, 116);
+  // Includes Smart Shopper support, School Club worksheets and the Exam Survival guide.
+  assert.equal(legacyResources.length, 119);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 
