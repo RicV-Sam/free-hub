@@ -18,10 +18,19 @@
 .grocery-photo figcaption{font-size:.7rem;line-height:1.5;color:#59665f;margin-top:9px;max-width:80ch}
 .grocery-photo figcaption a{color:inherit;text-underline-offset:3px}
 .grocery-section{padding:36px 0;border-top:1px solid #cfd7cb}
+@media(min-width:901px){.grocery-main section[id]{scroll-margin-top:9rem}}
 .grocery-section h2,.grocery-article h2{font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.2;letter-spacing:-.025em;color:#153e32;margin:0 0 17px}
 .grocery-section-heading{display:flex;justify-content:space-between;gap:36px;align-items:end;margin-bottom:22px}
 .grocery-section-heading>p{max-width:340px;font-size:.88rem;color:#526258;line-height:1.6;margin:0 0 17px}
 .grocery-find-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grocery-filters:not([hidden]){display:flex;align-items:end;gap:12px 18px;flex-wrap:wrap;padding:18px;margin-bottom:22px;background:#edf3e9;border-radius:10px}
+.grocery-filters label{display:grid;gap:5px;font-size:.85rem;font-weight:700;flex:1 1 160px;min-width:0}
+.grocery-filters label:first-child{flex:2 1 280px}
+.grocery-filters input,.grocery-filters select{width:100%;min-width:0;min-height:44px;padding:9px 12px;border:1px solid #779185;border-radius:6px;background:white;color:#19372f;font:inherit;font-size:1rem;font-weight:400;line-height:1.4}
+.grocery-filters button{background:transparent;color:#164f3b;border:0;cursor:pointer;font:inherit;font-size:.9rem;font-weight:700;text-decoration:underline;text-underline-offset:3px;min-height:44px;padding:4px}
+.grocery-filters [role=status]{align-self:center;color:#315547;font-size:.92rem;font-weight:600}
+.grocery-filters :focus-visible{outline:3px solid #176957;outline-offset:2px}
+.grocery-find-grid .grocery-find[hidden]{display:none}
 .grocery-find{background:#fffdf8;border:1px solid #d9dfd3;border-radius:10px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
 .grocery-find__image{display:block;background:#fff;padding:16px;border-bottom:1px solid #e8ece3}
 .grocery-find__image img{display:block;height:190px;width:100%;object-fit:contain}

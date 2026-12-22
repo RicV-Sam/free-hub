@@ -1038,5 +1038,37 @@
         "href": "/competition/starbaby-south-africa-monthly-competition-2026/"
       }
     ]
+  },
+  "bluff-meat-supply-pensioner-discount": {
+    "sections": [
+      {
+        "heading": "Read the loyalty notice before joining",
+        "paragraphs": [
+          "On 18 December 2026, Bluff Meat Supply reported a compromise of customer records. It said payment details were unaffected and that it notified the regulator."
+        ],
+        "sources": [
+          {
+            "label": "Read Bluff Meat Supply’s notice to loyalty customers",
+            "href": "https://bluffmeatsupply.co.za/notice-to-loyalty-customers/"
+          }
+        ]
+      }
+    ]
+  },
+  "makro-msenior-discount": {
+    "sections": [
+      {
+        "heading": "Check your delivery charge",
+        "paragraphs": [
+          "The discount excludes delivery. Check the fee for your address before paying."
+        ],
+        "sources": [
+          {
+            "label": "Makro delivery and pickup FAQ",
+            "href": "https://www.makro.co.za/pages/faq"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -62,6 +62,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
   const date = value => new Intl.DateTimeFormat("en-ZA", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T00:00:00Z`));
   function packSize(price) {
     if (price.unit === "g" && price.quantity >= 1000) return `${price.quantity / 1000} kg`;
+    if (price.unit === "ml" && price.quantity >= 1000) return `${price.quantity / 1000} L`;
     return `${price.quantity}${price.unit}`;
   }
   function image(id, { hero = false } = {}) {
@@ -92,7 +93,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
       <meta property="og:title" content="${attr(page.title)}"><meta property="og:description" content="${attr(page.description)}"><meta property="og:url" content="${attr(canonical)}"><meta property="og:type" content="${schema["@type"] === "Article" ? "article" : "website"}">
       ${social ? `<meta property="og:image" content="${attr(origin + social.src)}"><meta property="og:image:alt" content="${attr(social.alt)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${attr(origin + social.src)}">` : ""}
       <script type="application/ld+json">${escapeScript(JSON.stringify(schema))}</script><script type="application/ld+json">${escapeScript(JSON.stringify(breadcrumb))}</script>
-      <link rel="stylesheet" href="${attr(stylesheet)}"><link rel="stylesheet" href="/assets/grocery-savings.css?v=20261027-v2">${preview ? "" : trackingHead}
+      <link rel="stylesheet" href="${attr(stylesheet)}"><link rel="stylesheet" href="/assets/grocery-savings.css?v=20261222">${preview ? "" : trackingHead}
       </head><body>${preview ? "" : trackingBody}<div class="site-shell">${navigation}
       <main id="main-content" class="grocery-main">${nav(page.kind)}${content}
       <div class="grocery-independence"><strong>Independent information from FreeHub.</strong> We do not sell these products or take grocery payments. These listings are not sponsored and contain no affiliate links. Recheck the retailer's price, pack date and delivery charge before paying.</div>
@@ -100,7 +101,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
   }
   function priceCard(price) {
     const item = images[price.offerId];
-    return `<article class="grocery-find"><a class="grocery-find__image" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}><img src="${attr(item.src)}" width="${item.width}" height="${item.height}" alt="${attr(item.alt)}" loading="lazy" decoding="async"></a>
+    return `<article class="grocery-find" data-store="${attr(price.offer.brandSlug)}"><a class="grocery-find__image" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}><img src="${attr(item.src)}" width="${item.width}" height="${item.height}" alt="${attr(item.alt)}" loading="lazy" decoding="async"></a>
       <div class="grocery-find__body"><p class="grocery-kicker">${esc(price.offer.brand)} · ${esc(packSize(price))}</p><h3><a href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}>${esc(price.product)}</a></h3>
       <p class="grocery-price">${money(price.priceCents)} <span>${money(unitPriceCents(price))}/${price.unit === "g" ? "kg" : "litre"}</span></p>
       <p class="grocery-find__checked">${esc(price.priceSource || "Online")} price checked ${esc(date(price.offer.lastChecked))}${price.offer.expiresAt ? `. Offer ends ${esc(date(price.offer.expiresAt))}.` : ""}</p>
@@ -108,9 +109,17 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
       <a class="grocery-text-link" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}>Price and shopping details <span aria-hidden="true">→</span></a></div></article>`;
   }
   function pricesSection(prices) {
-    if (!prices.length) return '<section class="grocery-section grocery-empty" id="price-checked-finds"><h2>No current price checks to show</h2><p>Check today’s shelf or online price with the retailer before you shop.</p></section>';
-    return `<section class="grocery-section" id="price-checked-finds"><div class="grocery-section-heading"><div><p class="grocery-kicker">Start with the pack price</p><h2>Price-checked grocery finds</h2></div><p>Product prices only. Unit prices use net pack weight or volume. No supermarket price saving has been established.</p></div>
-      <div class="grocery-find-grid">${prices.map(priceCard).join("")}</div></section>`;
+    if (!prices.length) return `<section class="grocery-section grocery-empty" id="price-checked-finds"><h2>No current price checks to show</h2><p>Check prices and stock directly with the retailer before you travel.</p>${sources(settings.stores.map(store => ({ ...store.links[0], label: store.name + " stores", role: "store_directory" })))}</section>`;
+    const stores = new Map(prices.map(({ offer }) => [offer.brandSlug, offer.brand]));
+    return `<section class="grocery-section" id="price-checked-finds"><div class="grocery-section-heading"><div><p class="grocery-kicker">Start with the pack price</p><h2>Price-checked grocery finds</h2></div><p>An order button does not reserve stock. Check the pack date, local availability and delivery fee before paying. No supermarket price saving has been established.</p></div>
+      <div class="grocery-filters" hidden>
+        <label>Find a product<input type="search" placeholder="Search by product or brand" aria-controls="grocery-results"></label>
+        ${stores.size > 1 ? `<label>Store<select aria-controls="grocery-results"><option value="">All stores</option>${[...stores].map(([slug, brand]) => `<option value="${attr(slug)}">${esc(brand)}</option>`).join("")}</select></label>` : ""}
+        <button type="button">Clear filters</button>
+        <span role="status" aria-atomic="true"></span>
+      </div>
+      <div class="grocery-find-grid" id="grocery-results">${prices.map(priceCard).join("")}</div>
+      <script defer src="/assets/grocery-filters.js?v=20261222"></script></section>`;
   }
   function hero(page, prices = []) {
     let actions = "";

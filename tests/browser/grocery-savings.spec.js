@@ -36,6 +36,43 @@ for (const width of [390, 1440]) test(`grocery discovery, layout and retailer cl
   expect(directoryEvents[0][2].send_to).toEqual(["G-23P37R20FY", "G-P13C4QZYRG"]);
   const cards = page.locator('.grocery-find__body a[data-discovery-action="card"]');
   if (await cards.count()) {
+    await page.locator('a[href="#price-checked-finds"]').first().click();
+    const heading = page.locator("#price-checked-finds h2");
+    await expect(heading).toBeInViewport();
+    await expect.poll(() => heading.evaluate(h =>
+      h.getBoundingClientRect().top >= document.querySelector(".site-topbar").getBoundingClientRect().bottom
+    )).toBe(true);
+    const search = page.getByRole("searchbox", { name: "Find a product" });
+    const visible = page.locator(".grocery-find:visible");
+    const total = await visible.count();
+    await search.fill("no such grocery item");
+    await expect(visible).toHaveCount(0);
+    await expect(page.locator(".grocery-filters [role=status]")).toContainText("No matches");
+    await page.getByRole("button", { name: "Clear filters" }).click();
+    await expect(search).toBeFocused();
+    await expect(visible).toHaveCount(total);
+    const multi = page.locator(".grocery-find h3").filter({ hasText: /\d+\s*[×x]\s*\d+g/i }).first();
+    if (await multi.count()) {
+      const label = await multi.innerText();
+      const [, packs, grams] = label.match(/(\d+)\s*[×x]\s*(\d+)g/i);
+      for (const query of [packs + "x" + grams + "g", packs + " × " + grams + " g"]) {
+        await search.fill(query);
+        await expect(page.getByRole("heading", { name: label, exact: true })).toBeVisible();
+      }
+      await page.getByRole("button", { name: "Clear filters" }).click();
+    }
+    const store = page.locator(".grocery-filters select");
+    if (await store.count()) {
+      const slug = await visible.first().getAttribute("data-store");
+      const label = await visible.first().locator("h3").innerText();
+      await store.selectOption(slug);
+      await search.fill(label.toUpperCase());
+      await expect(visible.first().locator("h3")).toHaveText(label);
+      await expect(page.locator(`.grocery-find:not([data-store="${slug}"]):visible`)).toHaveCount(0);
+      await page.getByRole("button", { name: "Clear filters" }).click();
+      await expect(visible).toHaveCount(total);
+    }
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
     await cards.first().evaluate(link => link.addEventListener("click", event => event.preventDefault()));
     await cards.first().click();
     expect(await page.evaluate(() => window.groceryEvents.filter(args => args[1] === "discovery_card_click").length)).toBe(1);
