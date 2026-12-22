@@ -57,8 +57,9 @@ function getCurrentContentBaseline() {
     // competition detail pages without scheduled opening dates. Scheduled
     // details, active exits, brand hubs, tags and videos vary with inventory.
     // The two validation scripts add the optional offer routes separately.
-    // The 19 to 21 December releases add 28 unscheduled details to 649, including Midlands Mall and Vplay Grafix.
-    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 677 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // The 22 December Child Magazine hold removes one unscheduled detail from 677.
+    // Its outbound route is already excluded by active.length.
+    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 676 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: Number([...competitions, ...retirementState.archive].some(shared.isIndexableConfirmedResultCompetition)) + resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

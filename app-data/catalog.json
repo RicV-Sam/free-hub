@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-22",
-  "count": 130,
+  "count": 132,
   "counts": {
-    "freeStuff": 62,
+    "freeStuff": 64,
     "resources": 60,
-    "opportunities": 2,
+    "opportunities": 4,
     "offers": 68
   },
   "items": [
@@ -968,6 +968,44 @@
       ],
       "watchOut": "The provider describes this as today’s free gift and gives no end date. Recheck the price before downloading. Other study packs are sold separately. Verify any opportunity with the funder.",
       "lastChecked": "2026-12-21"
+    },
+    {
+      "id": "two-oceans-aquarium-birthday-entry",
+      "kind": "opportunity",
+      "title": "Two Oceans Aquarium free birthday-month entry",
+      "provider": "Two Oceans Aquarium",
+      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+      "requirements": [
+        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
+        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
+        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
+        "Children aged 13 and under need an adult ticket holder with them",
+        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-22"
+    },
+    {
+      "id": "cape-wheel-birthday-club-ride",
+      "kind": "opportunity",
+      "title": "Cape Wheel Birthday Club Free Ride",
+      "provider": "Cape Wheel",
+      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://capewheel.co.za/clubs/",
+      "requirements": [
+        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
+        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
+        "Bring the printed voucher and ID. Cape Wheel says both 30 days and one month, so check the expiry on your voucher. Without a printout, you can only claim with ID on your birthday.",
+        "Children must be with a parent or guardian",
+        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "zeitz-mocaa-free-access",

@@ -67,6 +67,15 @@ const REVIEWED_ARCHIVE_URLS = new Map([
   ]]
 ]);
 const APPROVED_MANUAL_OK_URLS = new Map([
+  // Exact Clicks listings and Leroy Merlin Cornubia sections checked in Chrome on 22 December 2026.
+  ["clicks-customer-satisfaction-survey-2027", "https://clicks.co.za/clubcard/competitions/customer-satisfaction-survey-competition"],
+  ["clicks-feel-good-summer-cashback-2026", "https://clicks.co.za/clubcard/competitions/its-a-feel-good-summer-competition"],
+  ["clicks-festive-beauty-box-2026", "https://clicks.co.za/clubcard/competitions/festive-beauty-box-competition"],
+  ["clicks-have-your-say-december-january-clubcard-magazine", "https://clicks.co.za/clubcard/competitions/clubcard-magazine-december-2026-to-january-2027-have-your-say-competition"],
+  ["clicks-la-roche-posay-anthelios-sun-2026", "https://clicks.co.za/clubcard/competitions/la-roche-posay-sun-competition"],
+  ["clicks-trolley-dash-december-2026", "https://clicks.co.za/clubcard/competitions/clicks-trolley-dash-competition"],
+  ["leroy-merlin-cornubia-vouchers-2026", "https://leroymerlin.co.za/terms-and-conditions#comp-homeowner"],
+  ["leroy-merlin-cornubia-pro-hilux-2027", "https://leroymerlin.co.za/terms-and-conditions#comp-bakkie-cornubia"],
   // Exact Absolute Pets Spend & Win page and rules rendered in connected Chrome on 20 December 2026.
   ["absolute-pets-cat-in-the-hat-spend-and-win-2026", "https://www.absolutepets.com/cat-in-the-hat-competition"],
   // Exact Toughees and PEP campaign pages rendered in connected Chrome on 20 December 2026.

@@ -350,5 +350,13 @@
       }
     },
     "evidence": "The Dear Santa campaign URL redirected to OFM’s Page not found screen on 19 December 2026. The station’s separate general competition rules still load but do not identify a winner for this promotion."
+  },
+  "mambos-suzuki-swift-2026": {
+    "reviewedAt": "2026-12-22",
+    "unavailableUrls": [
+      "https://mambos.co.za/win-a-car/"
+    ],
+    "unavailableSourceLabel": "original Mambo’s Suzuki Swift competition page",
+    "evidence": "The promotion closed on 15 December 2026. The original competition and rules page returned HTTP 404 on 22 December and showed the retailer’s page not found message. The missing page does not establish a result."
   }
 }

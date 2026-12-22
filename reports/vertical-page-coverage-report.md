@@ -125,7 +125,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 59
+- Matching active public competitions: 58
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -169,7 +169,6 @@ Recommended normalisation:
 | Sony World Photography Awards 2027 Single Image Competition (sony-single-image-2027) | 2027-01-05 | free-entry | yes | yes | Online entry tag | none |
 | 2027 World Press Photo Contest (world-press-photo-contest-2027) | 2027-01-13 | free-entry | yes | yes | Online entry tag | none |
 | Food&Home two-night stay at Pullman Cape Town (pullman-cape-town-food-and-home-2027) | 2027-01-15 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Win the Foord Teach Your Child to Invest books and tote (child-magazine-foord-investing-book-giveaway) | 2027-01-17 | conditional | yes | yes | Online entry mentioned in entry text | none |
 | Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |

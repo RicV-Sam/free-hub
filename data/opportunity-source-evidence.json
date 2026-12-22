@@ -2088,5 +2088,45 @@
     "verifiedAt": "2026-12-18",
     "expiresAt": "2026-12-25",
     "evidenceSummary": "The FAQ confirms visitors admitted for Africa Wednesday may stay after 13:00 but cannot leave and re-enter. The museum holiday notice confirms closures on 25 December 2026 and 1 January 2027."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "sourceUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "The aquarium offers one free standard admission in the birthday month for South African citizens and permanent residents aged four or older. Under-fours already enter free. Collect and use the ticket in person on the same day."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "termsUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "An SA ID number is required, with photo identification for adults. Children aged 13 or younger need an adult ticket holder. No advance bookings, exchanges, pre-booked groups, combined specials or additional experiences."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "sourceUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "The Birthday Club offers a free standard ride. Register before the birthday to receive the voucher by email. Present a printout and proof of date of birth. Without the printout, ID is valid only on the birthday itself."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "termsUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "Membership is for people over 12. The page describes validity as 30 days and one month, so confirm the deadline on the voucher. Children need a parent or guardian. VIP, Sky Dining and combined specials are excluded. A free photo requires a separate purchase."
   }
 ]

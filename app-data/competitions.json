@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-22",
-  "count": 179,
+  "count": 178,
   "competitions": [
     {
       "id": "spar2u-kzn-find-the-elf-2026",
@@ -2809,31 +2809,6 @@
       "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=464",
       "lastChecked": "2026-11-26",
       "isHighValue": true,
-      "isClosingSoon": false
-    },
-    {
-      "id": "child-magazine-foord-investing-book-giveaway",
-      "title": "Win the Foord Teach Your Child to Invest books and tote",
-      "brand": "Child Magazine / Foord",
-      "summary": "Six readers can each win three illustrated books about money and a tote bag. South African residents may submit the Child Magazine form once.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/child-magazine-foord-investing-book-giveaway.webp",
-      "closingDate": "2027-01-17",
-      "category": "Lifestyle",
-      "prizeName": "Three Foord picture books and a tote bag for each of six winners",
-      "entryCostType": "unclear",
-      "entryCostLabel": "Entry requirements unclear",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents only. One entry per person. Duplicate entries are disqualified.",
-      "entrySteps": [
-        "Open the Child Magazine giveaway and enter your contact and delivery details.",
-        "Read the consent wording. Entry includes the weekly newsletter and permits details to be shared with the organisers for direct marketing.",
-        "Accept the terms and the one-entry limit, then submit once."
-      ],
-      "officialUrl": "https://www.childmag.co.za/win-the-teach-your-child-to-invest-book-series/",
-      "termsUrl": "https://www.childmag.co.za/terms-of-use/",
-      "lastChecked": "2026-12-04",
-      "isHighValue": false,
       "isClosingSoon": false
     },
     {

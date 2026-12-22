@@ -33658,11 +33658,11 @@
     "officialDestinationType": "instructions",
     "dateAdded": "2026-12-04",
     "lastChecked": "2026-12-04",
-    "verificationStatus": "published",
-    "publicationStatus": "published",
-    "sourceReviewStatus": "publication-approved",
-    "visibility": "public",
-    "doNotPublish": false,
+    "verificationStatus": "needs-verification",
+    "publicationStatus": "held",
+    "sourceReviewStatus": "source-broken-needs-verification",
+    "visibility": "noindex",
+    "doNotPublish": true,
     "seoTitle": "Win the Foord Teach Your Child to Invest books and tote | FreeHub",
     "seoDescription": "Six readers can each win three illustrated books about money and a tote bag. South African residents may submit the Child Magazine form once.",
     "quickAnswer": "Six readers can each win three illustrated books about money and a tote bag. South African residents may submit the Child Magazine form once.",
@@ -33671,7 +33671,8 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-04",
-    "imageReviewNote": "Official campaign artwork."
+    "imageReviewNote": "Official campaign artwork.",
+    "verificationNote": "Temporarily held on 22 December 2026. The Child Magazine entry page and terms of use both returned HTTP 404 in Chrome and in the link checks. The listed deadline was 17 January 2027. Check both pages, the entry form and the deadline before restoring the listing."
   },
   {
     "id": "netstar-hellopeter-takealot-voucher-2027",
@@ -37999,7 +38000,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-15",
-    "imageReviewNote": "Official Clicks Trolley Dash offer. Each dash has a R5,000 limit."
+    "imageReviewNote": "Official Clicks Trolley Dash offer. Each dash has a R5,000 limit.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Supervised 60-second Trolley Dash up to R5,000. Closes 24 December 2026. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "clicks-la-roche-posay-anthelios-sun-2026",
@@ -38059,7 +38065,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-15",
-    "imageReviewNote": "Clicks and La Roche-Posay’s Anthelios competition."
+    "imageReviewNote": "Clicks and La Roche-Posay’s Anthelios competition.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. La Roche Posay Sun. Dermatology consultation and Anthelios sunscreen. Closes 28 December 2026. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "clicks-play-to-win-2026",
@@ -38175,7 +38186,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-15",
-    "imageReviewNote": "Official Clicks customer survey artwork."
+    "imageReviewNote": "Official Clicks customer survey artwork.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Customer Satisfaction Survey competition. The heading shows 31 August 2027. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "clicks-new-at-clicks-hamper-december-january-clubcard-magazine",
@@ -38697,7 +38713,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-15",
-    "imageReviewNote": "Clicks ClubCard magazine’s Have Your Say competition."
+    "imageReviewNote": "Clicks ClubCard magazine’s Have Your Say competition.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. December and January Have Your Say. R500 cashback. Closes 1 February 2027. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "toughees-tough-like-us-back-to-school-2027",
@@ -40460,7 +40481,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-19",
-    "imageReviewNote": "Clicks Festive Beauty Box artwork from the official Woobox promotion."
+    "imageReviewNote": "Clicks Festive Beauty Box artwork from the official Woobox promotion.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Festive Beauty Box. Twenty R2,000 hampers. Closes 23 December 2026. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "parenting-hub-joie-i-spin-360-max-2027",
@@ -41215,7 +41241,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-19",
-    "imageReviewNote": "Official Clicks promotion artwork with examples of the participating ranges."
+    "imageReviewNote": "Official Clicks promotion artwork with examples of the participating ranges.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "clicks.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Feel Good Summer. R1,000 cashback. Closes 29 December 2026. The linked Woobox terms confirm the same closing date."
   },
   {
     "id": "pep-amplify-amp-up-your-summer-2026",
@@ -41784,7 +41815,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "editorial-generated",
     "imageReviewCheckedAt": "2026-12-20",
-    "imageReviewNote": "FreeHub editorial illustration."
+    "imageReviewNote": "FreeHub editorial illustration.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "leroymerlin.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Section 21.2. Vouchers up to R50,000. Spend R1,500 in one transaction with a loyalty card. Closes 31 December 2026."
   },
   {
     "id": "leroy-merlin-cornubia-pro-hilux-2027",
@@ -41842,7 +41878,12 @@
     "imageLayout": "landscape",
     "imageReviewStatus": "official-source",
     "imageReviewCheckedAt": "2026-12-20",
-    "imageReviewNote": "Vehicle detail from Leroy Merlin’s Cornubia opening banner."
+    "imageReviewNote": "Vehicle detail from Leroy Merlin’s Cornubia opening banner.",
+    "linkValidationStatus": "manual-ok",
+    "linkValidationCheckedAt": "2026-12-22",
+    "linkValidationAllowedDomain": "leroymerlin.co.za",
+    "linkValidationReason": "The automated link check returned HTTP 403. The exact official campaign page opened in Chrome.",
+    "linkValidationEvidence": "Checked in Chrome on 22 December 2026. Section 21.1. Toyota Hilux. R45,000 total in-store spend with Pro Loyalty. Closes 31 March 2027."
   },
   {
     "id": "liberty-midlands-mall-tiktok-gift-card-2026",
