@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-21
+Generated: 2026-12-22
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -125,14 +125,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 60
+- Matching active public competitions: 59
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win double tickets to The Last Laugh with Skhumba at Gold Reef City (kaya-959-the-last-laugh-gold-reef-city-2026) | 2026-12-21 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Sale Hunter December R2,500 cash draws (sale-hunter-december-cash-2026) | 2026-12-22 | account-required | yes | yes | Online entry tag | none |
 | Clicks 12 Days of Festive calendar competition (clicks-12-days-of-festive-2026) | 2026-12-23 | membership-required | yes | yes | Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |

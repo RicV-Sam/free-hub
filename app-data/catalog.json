@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-21",
-  "count": 98,
+  "asOfDate": "2026-12-22",
+  "count": 91,
   "counts": {
-    "freeStuff": 64,
+    "freeStuff": 62,
     "resources": 60,
-    "opportunities": 4,
-    "offers": 34
+    "opportunities": 2,
+    "offers": 29
   },
   "items": [
     {
@@ -970,44 +970,6 @@
       "lastChecked": "2026-12-21"
     },
     {
-      "id": "two-oceans-aquarium-birthday-entry",
-      "kind": "opportunity",
-      "title": "Two Oceans Aquarium free birthday-month entry",
-      "provider": "Two Oceans Aquarium",
-      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-      "requirements": [
-        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
-        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
-        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
-        "Children aged 13 and under need an adult ticket holder with them",
-        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-14"
-    },
-    {
-      "id": "cape-wheel-birthday-club-ride",
-      "kind": "opportunity",
-      "title": "Cape Wheel Birthday Club Free Ride",
-      "provider": "Cape Wheel",
-      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://capewheel.co.za/clubs/",
-      "requirements": [
-        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
-        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
-        "Bring the printed voucher within 30 days and check its expiry date. Without a printout, claim with ID on your birthday only",
-        "Children must be with a parent or guardian",
-        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-14"
-    },
-    {
       "id": "zeitz-mocaa-free-access",
       "kind": "opportunity",
       "title": "Free birthday and Wednesday entry at Zeitz MOCAA",
@@ -1139,24 +1101,6 @@
       "isSponsored": false
     },
     {
-      "id": "makro-msenior-discount",
-      "kind": "deal",
-      "title": "Makro mSenior: savings on eligible food and general merchandise",
-      "provider": "Makro",
-      "summary": "Registered shoppers aged 60+ can receive a product-dependent mSenior discount in-store and online.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://www.makro.co.za/pages/terms-of-use",
-      "termsUrl": "https://www.makro.co.za/pages/terms-of-use",
-      "requirements": [
-        "Requires a valid mSenior Citizens Card/profile and South African ID or passport. Current October 2026 terms allow at most 5% on selected food and 10% on selected general merchandise, subject to Makro’s approved cost floor; these are not guaranteed flat reductions. Personal purchases only. Excludes promotions, Marketplace sellers, delivery, liquor, tobacco, cellular, gift/prepaid and financial products, LPG, motor oil, pool chemicals, copier paper and baby formula."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "dstv-open-time-2026",
       "kind": "deal",
       "title": "DStv Open Time extended to 3 January 2027",
@@ -1172,24 +1116,6 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-01-03",
       "lastChecked": "2026-12-15",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "snapnsave-grocery-cashback",
-      "kind": "deal",
-      "title": "Book grocery cashback offers and upload the till slip",
-      "provider": "SnapnSave",
-      "summary": "Cashback shown for the specific product, pack and offer in the app.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://play.google.com/store/apps/details?hl=en_US&id=com.ionicframework.snapsaveapp722714",
-      "termsUrl": "https://snapnsaveblog.com/faqs/",
-      "requirements": [
-        "Registered South African shoppers need a free account, a booked eligible offer and a qualifying purchase. Book, buy the exact product and upload a readable till slip within 48 hours, subject to the individual offer. Standard first cash-out requires at least R50 and five cashback deals, excluding the dummy R5 slip; subsequent standard cash-outs require R25. Partner-club rules can differ. Check the app for pack, retailer, expiry and cash-out terms. Receipt approval and payouts are not guaranteed by FreeHub."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1304,24 +1230,6 @@
       "isSponsored": false
     },
     {
-      "id": "groote-post-festive-case-discount-2026",
-      "kind": "deal",
-      "title": "Groote Post festive wine offer on 12 bottles or more",
-      "provider": "Groote Post Vineyards",
-      "summary": "Groote Post’s December newsletter advertises 10% off 12 or more bottles and free nationwide delivery. Confirm both at checkout.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://grootepost.shop/",
-      "termsUrl": "https://grootepost.shop/pages/terms-conditions",
-      "requirements": [
-        "For South African orders from the estate’s shop. Customers must be 18 or older to buy alcohol. The offer applies to orders of at least 12 bottles. Check the basket for both the 10% saving and the delivery charge before paying. The estate’s December newsletter gives no closing date. The shop’s terms state that customer cancellations incur a 40% administration fee."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "huawei-service-month-december-2026",
       "kind": "deal",
       "title": "Huawei Service Month repair savings and free screen protectors",
@@ -1337,42 +1245,6 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-01-10",
       "lastChecked": "2026-12-10",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "melon-mobile-5gb-trial",
-      "kind": "deal",
-      "title": "Melon Mobile 30-day 5GB trial from R5",
-      "provider": "Melon Mobile",
-      "summary": "New customers pay R5 for activation, plus R30 for a delivered SIM. After 30 days you automatically move to the 5GB plan, currently R199 a month, unless you cancel or switch.",
-      "category": "mobile-data",
-      "categoryLabel": "Mobile & Data",
-      "officialUrl": "https://www.melonmobile.co.za/personal/promotions/30-day-free-trial",
-      "termsUrl": "https://www.melonmobile.co.za/personal/legal/30-day-free-trial-terms-and-conditions",
-      "requirements": [
-        "One trial per South African resident who has never activated a Melon SIM or eSIM. You must be 18 or older to open an account. Sign up with Melon and complete RICA online or in the app. Your 30 days start on activation. You get 5GB of anytime data and unlimited national calls and SMS for personal use, subject to fair use and MTN coverage. International calls, international SMS and data roaming are excluded. Cancel before the trial ends to avoid the monthly charge. Melon gives no fixed closing date and may withdraw the offer."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "cape-wheel-pensioner-discount",
-      "kind": "deal",
-      "title": "Cape Wheel tickets for South African pensioners at R95",
-      "provider": "Cape Wheel",
-      "summary": "South African pensioners save R85 on a standard ride at the V&A Waterfront in Cape Town. Bring a valid South African ID to pay R95 instead of the R180 local adult fare.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://capewheel.co.za/tickets-prices/",
-      "termsUrl": "https://capewheel.co.za/tickets-prices/",
-      "requirements": [
-        "Ask for the pensioner fare at the Cape Wheel ticket office and show your valid South African ID. The R95 rate applies every day, weather permitting. Standard rides need no advance booking. Sky Dining and VIP rides have separate prices. The operator lists no minimum pensioner age or closing date for this discount."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-14",
       "isAffiliate": false,
       "isSponsored": false
     },

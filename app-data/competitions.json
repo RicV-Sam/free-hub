@@ -1,59 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-21",
-  "count": 181,
+  "asOfDate": "2026-12-22",
+  "count": 179,
   "competitions": [
-    {
-      "id": "kaya-959-the-last-laugh-gold-reef-city-2026",
-      "title": "Win double tickets to The Last Laugh with Skhumba at Gold Reef City",
-      "brand": "Kaya 959",
-      "summary": "Kaya 959 has five pairs of tickets for the 26 December comedy show at The Lyric in Johannesburg. Answer one question on the station’s form by 21 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/kaya-959-the-last-laugh-gold-reef-city-2026.webp",
-      "closingDate": "2026-12-21",
-      "category": "Lifestyle",
-      "prizeName": "A pair of tickets to The Last Laugh",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "Kaya 959 requires entrants to be over 18. A win on any Kaya 959 platform in the previous 90 days rules you out. Station and sponsor staff, suppliers, associates and relatives listed in the rules are excluded.",
-      "entrySteps": [
-        "Open Kaya 959’s competition form for the 26 December show at The Lyric. Check that you can attend the 19:00 performance.",
-        "Answer the question about the host and complete your contact details. The station names Skhumba as the host.",
-        "Accept the competition rules, choose your marketing preference and submit by Monday 21 December. Kaya gives no closing hour, so enter early."
-      ],
-      "officialUrl": "https://www.kaya959.co.za/competitions/win-double-tickets-to-the-last-laugh-with-skhumba-and-friends/",
-      "termsUrl": "https://www.kaya959.co.za/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-18",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "rosebank-mall-mickey-plush-2026",
-      "title": "Win a giant Mickey Mouse plush at Rosebank Mall",
-      "brand": "Rosebank Mall",
-      "summary": "Johannesburg residents can enter Rosebank Mall’s Mickey Mouse draw on Instagram. Follow the mall, like the competition post and answer its question by 21 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-18/rosebank-mall-mickey-plush-2026.webp",
-      "closingDate": "2026-12-21",
-      "closingAt": "2026-12-21T23:59:00+02:00",
-      "category": "Lifestyle",
-      "prizeName": "A giant Mickey Mouse plush toy",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Instagram follow, like and comment",
-      "eligibility": "Johannesburg residents aged 18 or over who are South African citizens or legal residents. The rules exclude people who won a promoter competition in the three months before 6 December, along with staff, related parties and others listed in clause 3.",
-      "entrySteps": [
-        "Sign in to Instagram and follow @rosebankmall. Find the mall’s Mickey Mouse competition post dated 7 December.",
-        "Like the original post and answer the question about Mickey’s girlfriend in the comments on that post. Keep personal details out of the comments.",
-        "Enter once per person by 23:59 on 21 December. Watch for a message or call from the promoter and verify the sender with the mall before sharing any documents."
-      ],
-      "officialUrl": "https://www.rosebankmall.co.za/competition/win-a-1-2m-sized-mickey-plush-toy",
-      "termsUrl": "https://cdn.hyprop.co.za/document/2026/12/1/88447962-3d29-4f7e-8639-32b5b86a588c/e53d3aca-0dde-4b7c-95c6-d0a89b46c378.pdf",
-      "lastChecked": "2026-12-18",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "spar2u-kzn-find-the-elf-2026",
       "title": "Find an elf or Santa in your SPAR2U delivery in KZN",
@@ -737,7 +686,7 @@
       "termsUrl": "https://www.okfurniture.co.za/documents/OKF-THE-CHRISTMAS-2026-MAKE-SPACE-FOR-MORE-COMPETITION-TsCs.pdf",
       "lastChecked": "2026-12-11",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "clicks-feel-good-summer-cashback-2026",
@@ -762,7 +711,7 @@
       "termsUrl": "https://woobox.com/skhypo/rules",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "galitos-birthday-feast-2026",
