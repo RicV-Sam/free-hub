@@ -2016,36 +2016,41 @@
     "slug": "ster-kinekor-sk-club-birthday-ticket",
     "type": "birthday_freebie",
     "title": "Ster-Kinekor SK Club free birthday movie ticket",
-    "summary": "SK Club members receive one free 2D or 3D birthday ticket valid for 30 days from their birth date after completing at least one SK Club transaction since joining.",
+    "summary": "Members with at least one SK Club transaction since joining can sign in online and redeem one free eligible 2D or 3D movie ticket within 30 days from their birthday.",
     "provider": "Ster-Kinekor",
     "sourceUrl": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
-    "publicationStatus": "withdrawn",
-    "verificationStatus": "withdrawn",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
     "country": "ZA",
     "regions": [
       "Participating Ster-Kinekor cinemas in South Africa"
     ],
-    "lastVerifiedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
+    "lastVerifiedAt": "2026-12-22",
+    "reviewDueAt": "2026-12-29",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-22",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
       {
         "kind": "membership",
         "required": true,
-        "label": "Free SK Club membership required"
+        "label": "Personal SK Club membership. Staff and immediate family exclusions apply."
       },
       {
         "kind": "purchase",
         "required": true,
-        "label": "At least one SK Club transaction since joining required"
+        "label": "At least one previous transaction using your SK Club membership since joining. Signing up alone is insufficient."
       },
       {
         "kind": "other",
         "required": true,
-        "label": "Ticket is limited to eligible 2D or 3D films and seat availability"
+        "label": "Sign in to redeem online within 30 days from your birthday. Check membership messages, film age limits, seat availability and extra charges for 3D glasses."
+      },
+      {
+        "kind": "identity",
+        "required": true,
+        "label": "South African adults register using a valid SA ID. Minors need consent from a parent or guardian."
       }
     ],
     "categories": [
@@ -2066,13 +2071,12 @@
       },
       "membershipRequired": true,
       "appRequired": false,
-      "identityRequired": false,
+      "identityRequired": true,
       "branchAvailability": "participating_branches",
       "recurrence": "annual",
       "voucherDelivery": "account"
     },
-    "withdrawnAt": "2026-12-07",
-    "withdrawalReason": "FreeHub recorded this overdue listing as paused on 7 December 2026. Its previous review deadline has passed and current source evidence is not available. The existing expiry rules already hide it from active offers. Fresh official-source checks are required before republication; this is not confirmation that the provider ended the benefit."
+    "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions"
   },
   {
     "id": "mcdonalds-app-birthday-ice-cream",

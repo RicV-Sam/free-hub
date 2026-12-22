@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-22",
-  "count": 178,
+  "count": 179,
   "competitions": [
     {
       "id": "spar2u-kzn-find-the-elf-2026",
@@ -26,32 +26,6 @@
       "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
       "lastChecked": "2026-12-10",
       "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "sale-hunter-december-cash-2026",
-      "title": "Sale Hunter December R2,500 cash draws",
-      "brand": "Sale Hunter",
-      "summary": "Create a free Sale Hunter account and follow at least three brands to enter. The published schedule has two draws remaining, on 18 and 22 December.",
-      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-13/sale-hunter-december-cash-2026.webp",
-      "closingDate": "2026-12-22",
-      "closingAt": "2026-12-22T12:00:00+02:00",
-      "category": "Cash",
-      "prizeName": "R2,500 cash per draw, from four draws across the campaign",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18+ with a South African bank account in their own name. Promoter staff, contractors, paid promoters, related family members and campaign suppliers or agencies are excluded.",
-      "entrySteps": [
-        "Create a free account through Sale Hunter’s own website and follow three or more brands there.",
-        "Existing users following three or more brands are automatically entered. The promoter also counts entries made through its earlier homepage form. Enter only once.",
-        "Check the email linked to your account after each draw. Confirm the notification through the official site before sharing any identity or bank details for verification and EFT."
-      ],
-      "officialUrl": "https://salehunter.co.za/",
-      "termsUrl": "https://salehunter.co.za/giveaway-terms",
-      "lastChecked": "2026-12-13",
-      "isHighValue": true,
       "isClosingSoon": true
     },
     {
@@ -2610,6 +2584,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "kfc-peg-r20000-jbl-go-5-road-trip-2026",
+      "title": "KFC road trip draw for R20,000 and JBL Go 5 speakers",
+      "brand": "KFC",
+      "summary": "Only 12 KFC branches are taking part. Spend at least R120 at one of them and enter your mobile number at checkout for the branch cash draw and a chance at an instant speaker prize.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-22/kfc-peg-r20000-jbl-go-5-road-trip-2026.webp",
+      "closingDate": "2027-01-11",
+      "category": "Cash",
+      "prizeName": "12 cash prizes of R20,000 and 240 JBL Go 5 speakers",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Mobile number at a participating KFC till",
+      "eligibility": "South African citizens and permanent or temporary residents with valid documents. A parent or guardian must accept for a minor. The exclusions cover connected staff, suppliers and families, previous promoter winners within 183 days and people sharing their address or phone number. Check the exact exclusions before spending.",
+      "entrySteps": [
+        "Find the PEG in-store competition in KFC’s South African terms. Check the named branch and the correct side of the road in the list below.",
+        "Spend R120 or more at a participating branch by 11 January. Enter your own mobile number at checkout. Check the digits before confirming.",
+        "If you receive a text message saying you have won a speaker, claim within 48 hours. Keep your phone available for the January cash draw even if there is no instant message."
+      ],
+      "officialUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
+      "termsUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
+      "lastChecked": "2026-12-22",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "world-press-photo-contest-2027",
       "title": "2027 World Press Photo Contest",
       "brand": "World Press Photo",
@@ -4506,6 +4505,31 @@
       "termsUrl": "https://woobox.com/5ejpdg/rules",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "nsri-cars4good-suzuki-jimny-2027",
+      "title": "NSRI Cars4Good 2027 draw for four Suzuki Jimnys",
+      "brand": "NSRI",
+      "summary": "The NSRI is selling paid tickets for four five-door Suzuki Jimny GLX automatics. Each winner also gets a R25,000 accessories voucher. A ticket costs at least R695.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-22/nsri-cars4good-suzuki-jimny-2027.webp",
+      "closingDate": "2027-12-15",
+      "category": "Cars",
+      "prizeName": "Four Suzuki Jimny GLX automatics with R25,000 accessories vouchers",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
+      "purchaseRequired": false,
+      "entryMethod": "Ticket",
+      "eligibility": "Entrants must be 18 or older and hold a valid South African ID document, passport or permit. Paid NSRI staff, governance board members and employees of the NSRI’s auditors are excluded.",
+      "entrySteps": [
+        "Choose Cars4Good 2027 on the NSRI website. Read the paid lottery rules and check the next cut-off below.",
+        "Use the NSRI ticket route if you decide to take part. The full payment must reach the NSRI before the ticket can enter a draw.",
+        "Check for your unique ticket number by email. Ask the NSRI directly if it does not arrive after processing. An unidentified donation receives no ticket."
+      ],
+      "officialUrl": "https://www.nsri.org.za/support-us/nsri-car-2027/",
+      "termsUrl": "https://www.nsri.org.za/support-us/nsri-car-2027-rules/",
+      "lastChecked": "2026-12-22",
+      "isHighValue": true,
       "isClosingSoon": false
     }
   ]

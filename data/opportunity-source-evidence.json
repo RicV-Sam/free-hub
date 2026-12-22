@@ -2128,5 +2128,25 @@
     "verifiedAt": "2026-12-22",
     "expiresAt": "2026-12-29",
     "evidenceSummary": "Membership is for people over 12. The page describes validity as 30 days and one month, so confirm the deadline on the voucher. Children need a parent or guardian. VIP, Sky Dining and combined specials are excluded. A free photo requires a separate purchase."
+  },
+  {
+    "recordId": "ster-kinekor-sk-club-birthday-ticket",
+    "field": "sourceUrl",
+    "hostname": "www.sterkinekor.com",
+    "url": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "SK Club clause 8.1.4 confirms one free 2D or 3D birthday ticket for 30 days from the birthday. Sign in and redeem online after at least one SK Club transaction since joining."
+  },
+  {
+    "recordId": "ster-kinekor-sk-club-birthday-ticket",
+    "field": "termsUrl",
+    "hostname": "www.sterkinekor.com",
+    "url": "https://www.sterkinekor.com/club-terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-22",
+    "expiresAt": "2026-12-29",
+    "evidenceSummary": "The current club terms confirm the birthday window, prior transaction and eligible 2D or 3D films. A personal account is required. Age, membership and availability restrictions apply. Glasses are separate."
   }
 ]

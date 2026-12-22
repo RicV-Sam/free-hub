@@ -156,8 +156,8 @@
   "nibs-free-foundation-courses": {
     "language": "The course descriptions are in English. Check the campus lesson for other language options.",
     "device": "Study online on any device. Digital Literacy practical tasks require time on a computer.",
-    "assessmentFee": "R0 for the two free foundation courses, including their required tasks.",
-    "award": "NIBS Certificate of Completion recorded on your Skills Passport.",
+    "assessmentFee": "Both foundation courses are free. Professional Essentials records completion and Digital Literacy includes quizzes with an optional capstone.",
+    "award": "NIBS Certificate of Completion. This does not confer a formal qualification.",
     "sourceUrl": "https://nibs.edu.za/programmes/digital-literacy/"
   },
   "play-sa-early-childhood-development": {
@@ -232,5 +232,12 @@
     "assessmentFee": "The guide has no assessment or assessment fee.",
     "award": "Reading the guide earns no certificate or bursary. Apply directly to each funder.",
     "sourceUrl": "https://www.examsurvival.co.za/gallery/University%20Grants%20eBook.pdf"
+  },
+  "nsri-free-skippers-guide": {
+    "language": "The public course outline and registration page are in English. Check lesson language after signing in.",
+    "device": "Use a browser with an internet connection and a Bravo Bravo account.",
+    "assessmentFee": "The self-study course includes short quizzes at no charge. Confirm formal exam costs separately.",
+    "award": "Exam preparation only. Bravo Bravo states that it does not issue registered certification.",
+    "sourceUrl": "https://bravobravo.co.za/course/index.php?mycourses=1"
   }
 }

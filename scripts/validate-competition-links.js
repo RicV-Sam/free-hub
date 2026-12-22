@@ -696,6 +696,9 @@ async function fetchWithTimeout(url) {
       headers: {
         "user-agent": USER_AGENT,
         "accept-language": "en-US,en;q=0.9",
+        // NSRI serves plain HTML with a gzip header on some responses.
+        // Request uncompressed bytes so we can still check the full page.
+        ...(new URL(url).hostname === "www.nsri.org.za" ? { "accept-encoding": "identity" } : {}),
       },
     });
   } finally {

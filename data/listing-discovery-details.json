@@ -4002,5 +4002,380 @@
         ]
       }
     ]
+  },
+  "kfc-peg-r20000-jbl-go-5-road-trip-2026": {
+    "sections": [
+      {
+        "heading": "Which 12 KFC branches count?",
+        "table": {
+          "caption": "KFC uses these branch names in its PEG terms. Check the direction at paired stops before you pay.",
+          "headers": [
+            "KFC branch",
+            "Location in the rules"
+          ],
+          "rows": [
+            [
+              "Mount Currie",
+              "Port 4/5, Farm Koppieskraal, Main Road, Kokstad"
+            ],
+            [
+              "Tugela 1 Stop",
+              "N3, Ladysmith"
+            ],
+            [
+              "Zebetiela North (Sasol)",
+              "N1, Potgietersrus"
+            ],
+            [
+              "Zebetiela South (Sasol)",
+              "N1, Potgietersrus"
+            ],
+            [
+              "Rose Haven Sasol",
+              "N4 between Cullinan and Bronkhorstspruit"
+            ],
+            [
+              "Kranskop North",
+              "Engen 1 Stop, N1, Warmbaths"
+            ],
+            [
+              "Kranskop South",
+              "Engen 1 Stop, N1, Warmbaths"
+            ],
+            [
+              "The Windfarm",
+              "N2 between Port Elizabeth and Jeffreys Bay"
+            ],
+            [
+              "Hluhluwi",
+              "N2, Hluhluwi"
+            ],
+            [
+              "North Coast South",
+              "N2, Felixton"
+            ],
+            [
+              "Mossel Bay",
+              "Engen 1 Stop, N2, PetroSA"
+            ],
+            [
+              "False Bay",
+              "Engen, N2 before Somerset West from Cape Town"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "KFC South Africa promotion rules, PEG in-store competition",
+            "href": "https://order.kfc.co.za/PromotionCompetitionTC"
+          }
+        ]
+      },
+      {
+        "heading": "What happens after you enter?",
+        "paragraphs": [
+          "The cash draws are scheduled for 12 to 15 January 2027. KFC plans to phone selected entrants by 20 January. The terms allow six attempts over 72 hours. The shorter 48-hour claim period applies to instant speaker prizes."
+        ]
+      },
+      {
+        "heading": "If you get a call about R20,000",
+        "paragraphs": [
+          "Cash winners need identity and address documents, proof of tax details and proof of a South African bank account in their own name. Verify the contact independently with KFC before sharing documents. FreeHub does not handle prize claims."
+        ]
+      }
+    ]
+  },
+  "nsri-cars4good-suzuki-jimny-2027": {
+    "sections": [
+      {
+        "heading": "When does each car draw close?",
+        "table": {
+          "caption": "The first two rounds award one car each. Two cars are drawn in December.",
+          "headers": [
+            "Enter by",
+            "Draw by",
+            "Jimnys"
+          ],
+          "rows": [
+            [
+              "30 June 2027",
+              "15 July 2027",
+              "1"
+            ],
+            [
+              "30 September 2027",
+              "16 October 2027",
+              "1"
+            ],
+            [
+              "15 December 2027",
+              "22 December 2027",
+              "2"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "NSRI Cars4Good 2027 rules",
+            "href": "https://www.nsri.org.za/support-us/nsri-car-2027-rules/"
+          }
+        ]
+      },
+      {
+        "heading": "How one ticket carries over",
+        "paragraphs": [
+          "A valid ticket issued before the first deadline can take part in all three rounds unless it wins. A ticket issued after June misses the first draw. The NSRI assigns purchases after the final deadline to the 2028 competition."
+        ]
+      },
+      {
+        "heading": "How the accessories voucher works",
+        "paragraphs": [
+          "Spend it on Suzuki-approved or endorsed accessories within 12 months of handover. Any unused balance falls away. Prizes cannot be transferred or exchanged for cash. The NSRI may substitute a vehicle of similar value if the advertised model becomes unavailable."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the separate NSRI Monthly Draw costs",
+        "href": "/guides/nsri-monthly-draw-2027/"
+      }
+    ]
+  },
+  "kfc-streetwise-mania-r40-meals": {
+    "sections": [
+      {
+        "heading": "What does R40 buy?",
+        "table": {
+          "caption": "One meal per R40. The drink and sides depend on your choice.",
+          "headers": [
+            "Meal",
+            "Included with the main item"
+          ],
+          "rows": [
+            [
+              "Streetwise 2",
+              "Mini loaf and a small soft drink"
+            ],
+            [
+              "Snack Burger",
+              "Small chips, one chicken piece and a small drink"
+            ],
+            [
+              "Streetwise 1",
+              "Mash and gravy, a mini loaf and a small Coke"
+            ],
+            [
+              "Crunch Burger",
+              "Small chips and a 500 ml Monster Zero Ultra only"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "KFC South Africa terms, Streetwise Mania",
+            "href": "https://order.kfc.co.za/PromotionCompetitionTC"
+          }
+        ]
+      },
+      {
+        "heading": "When the price applies",
+        "paragraphs": [
+          "At 11:00 the promotion has yet to start for the day. Check the branch menu from 11:01 and allow for earlier closing over the holidays. A delivery price can differ because the offer covers in-person ordering only."
+        ]
+      }
+    ]
+  },
+  "melrose-toyota-pensioners-thursday-discount": {
+    "sections": [
+      {
+        "heading": "What to ask when booking",
+        "paragraphs": [
+          "Select Melrose Toyota when you request a service. Ask whether the work can take place on a qualifying Thursday and whether both parts and labour on the estimate qualify. Holiday opening hours can affect collection.",
+          "Ask for the discount on the written quote. If R1,000 of parts and R500 of labour qualify, the saving on those two lines is R150. Check any extra charges separately."
+        ],
+        "sources": [
+          {
+            "label": "Melrose Toyota offer and terms",
+            "href": "https://www.cfaomobility.co.za/specials/toyota/10-off-parts-labour-for-pensioners-on-thursdays/1499"
+          },
+          {
+            "label": "Melrose Toyota dealer details",
+            "href": "https://www.cfaomobility.co.za/find-a-dealer/melrose-toyota"
+          },
+          {
+            "label": "CFAO service booking",
+            "href": "https://www.cfaomobility.co.za/book-a-service"
+          }
+        ]
+      }
+    ]
+  },
+  "bargain-books-northgate-red-dot-sale": {
+    "sections": [
+      {
+        "heading": "How to check a book in the shop",
+        "paragraphs": [
+          "The red dot identifies the discounted copy. If you find the same title elsewhere on the shelf without the sticker, ask a bookseller which copies qualify. A marked R180 book would cost R90 at half price.",
+          "For a mixed basket, keep marked books together until you see the till total. The Northgate announcement covers selected copies at that branch only."
+        ],
+        "sources": [
+          {
+            "label": "Northgate Spot the Dot announcement",
+            "href": "https://bargainbooks.co.za/events/spot-the-dot-and-save-big-at-bargain-books-northgate"
+          },
+          {
+            "label": "Bargain Books sale information",
+            "href": "https://bargainbooks.co.za/sale"
+          },
+          {
+            "label": "Retailer terms",
+            "href": "https://bargainbooks.co.za/terms"
+          }
+        ]
+      }
+    ]
+  },
+  "ster-kinekor-sk-club-half-price-tuesday": {
+    "sections": [
+      {
+        "heading": "Buying two seats for the same show",
+        "paragraphs": [
+          "Adding two seats to one basket does not double a single membership’s allowance. Check that each eligible member’s saving appears on the correct seat. The repeat-film rule also matters if you plan to see the same film at another time."
+        ],
+        "sources": [
+          {
+            "label": "Ster-Kinekor club benefits",
+            "href": "https://www.sterkinekor.com/club-loyalty-sk-club"
+          },
+          {
+            "label": "SK Club discount rules",
+            "href": "https://www.sterkinekor.com/club-terms-and-conditions"
+          },
+          {
+            "label": "Ster-Kinekor membership conditions",
+            "href": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the R169.90 weekday bundle",
+        "href": "/deal/ster-kinekor-epic-deal-weekday-ticket-combo/"
+      },
+      {
+        "label": "Check Seniors prices for other days",
+        "href": "/deal/ster-kinekor-seniors-twenty-percent-ticket-saving/"
+      }
+    ]
+  },
+  "ster-kinekor-seniors-twenty-percent-ticket-saving": {
+    "sections": [
+      {
+        "heading": "Before the membership changes at 60",
+        "paragraphs": [
+          "Check your points balance and the date your profile changes to Seniors. Confirm the last day to use those points with the cinema before you book. After the change, look for the ticket discount when you choose a seat."
+        ],
+        "sources": [
+          {
+            "label": "Ster-Kinekor club benefits",
+            "href": "https://www.sterkinekor.com/club-loyalty-sk-club"
+          },
+          {
+            "label": "SK Club discount rules",
+            "href": "https://www.sterkinekor.com/club-terms-and-conditions"
+          },
+          {
+            "label": "Ster-Kinekor membership conditions",
+            "href": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "See what a Tuesday ticket covers",
+        "href": "/deal/ster-kinekor-sk-club-half-price-tuesday/"
+      }
+    ]
+  },
+  "ster-kinekor-epic-deal-weekday-ticket-combo": {
+    "sections": [
+      {
+        "heading": "Comparing the two Tuesday prices",
+        "paragraphs": [
+          "Subtract the price of your discounted Tuesday ticket from R169.90. That is the most you can spend separately on popcorn and a drink before the bundle becomes cheaper. Compare the same film, format and showtime."
+        ],
+        "sources": [
+          {
+            "label": "Ster-Kinekor club benefits",
+            "href": "https://www.sterkinekor.com/club-loyalty-sk-club"
+          },
+          {
+            "label": "SK Club discount rules",
+            "href": "https://www.sterkinekor.com/club-terms-and-conditions"
+          },
+          {
+            "label": "Ster-Kinekor membership conditions",
+            "href": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions"
+          }
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the Tuesday ticket rules",
+        "href": "/deal/ster-kinekor-sk-club-half-price-tuesday/"
+      }
+    ]
+  },
+  "capitec-takealotmore-membership": {
+    "sections": [
+      {
+        "heading": "How much does your card save?",
+        "table": {
+          "caption": "Free introductory months include the trial. Check the offer in your own Capitec app before accepting a recurring subscription.",
+          "headers": [
+            "TakealotMORE plan",
+            "Capitec debit card",
+            "Capitec credit card"
+          ],
+          "rows": [
+            [
+              "New Standard",
+              "3 months free, then 25% off for 9 months",
+              "Up to 12 months free"
+            ],
+            [
+              "New Premium",
+              "3 months free, then 25% off for 9 months",
+              "3 months free, then 25% off for 9 months"
+            ],
+            [
+              "Existing Standard",
+              "25% off for 12 months",
+              "100% off for 12 months"
+            ],
+            [
+              "Existing Premium",
+              "25% off for 12 months",
+              "25% off for 12 months"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Capitec TakealotMORE reward and plan comparison",
+            "href": "https://www.capitecbank.co.za/rewards/partners/takealotmore/"
+          }
+        ]
+      },
+      {
+        "heading": "Check the second payment date too",
+        "paragraphs": [
+          "If your offer includes three free months, note when the first discounted debit will come off and when the full price returns. There is no public coupon code to share."
+        ]
+      }
+    ]
   }
 }

@@ -5673,6 +5673,203 @@
       {
         "label": "Browse current competitions",
         "href": "/competitions/"
+      },
+      {
+        "label": "Check the NESPRAY school voucher dates and packs",
+        "href": "/guides/nespray-fortigrow-back-to-school-2027/"
+      }
+    ]
+  },
+  {
+    "id": "nsri-monthly-draw-2027",
+    "slug": "guides/nsri-monthly-draw-2027",
+    "title": "NSRI Monthly Draw 2027 monthly and annual costs | FreeHub",
+    "heading": "NSRI Monthly Draw 2027 costs and cash prize dates",
+    "description": "Check the NSRI’s R25 monthly and R300 annual ticket options, regular deadlines and three special cash draws for 2027 before committing to a donation.",
+    "intro": "The NSRI lists society lottery reference NSRI 00077/43 in clause 1.2. It offers 21 cash prizes totalling R1 million across 2027. This is a paid fundraising lottery. A ticket requires at least R25 a month or R300 a year. The largest single prize is R250,000.",
+    "article": true,
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "lastReviewed": "2026-12-22",
+    "expiresAt": "2027-12-21",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "What the two payment options cover",
+        "paragraphs": [
+          "Twelve R25 payments add up to the R300 annual minimum. The NSRI offers a one-off annual payment as well as a monthly arrangement. Donations are non-refundable. Cancellation deactivates the ticket immediately.",
+          "Entrants must be 18 or older and hold a valid South African ID document, passport or permit. Paid NSRI staff, governance board members and employees of the NSRI’s auditors are excluded."
+        ],
+        "sources": [
+          {
+            "label": "Official 2027 Monthly Draw rules",
+            "href": "https://www.nsri.org.za/support-us/nsri-monthlydraw-2027-rules/"
+          },
+          {
+            "label": "NSRI payment options and contact details",
+            "href": "https://www.nsri.org.za/support-us/nsri-monthlydraw-2027/"
+          }
+        ]
+      },
+      {
+        "heading": "Which dates matter for 2027?",
+        "table": {
+          "caption": "The three grand prize rounds have specific deadlines. The draw date is later than the entry cut-off.",
+          "headers": [
+            "Round",
+            "Prizes",
+            "Entries close",
+            "Draw by"
+          ],
+          "rows": [
+            [
+              "January to June, August, September and November",
+              "Two R25,000 prizes per month",
+              "By the 22nd of each month",
+              "15th of the following month"
+            ],
+            [
+              "July",
+              "R150,000",
+              "23 June 2027",
+              "15 July 2027"
+            ],
+            [
+              "October",
+              "R150,000",
+              "22 September 2027",
+              "15 October 2027"
+            ],
+            [
+              "December",
+              "R250,000",
+              "23 November 2027",
+              "21 December 2027"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to check that a ticket is active",
+        "paragraphs": [
+          "The NSRI must receive and identify the payment before it issues a ticket number by email. A ticket stays active only while paid up. Confirm which draw your payment covers, especially if the next cut-off is close. The car competition has separate tickets."
+        ]
+      },
+      {
+        "heading": "If the monthly form does not load",
+        "paragraphs": [
+          "The embedded monthly form failed to load during our check. Ask the NSRI about the payment schedule or your ticket at monthlydraw@searescue.org.za or 021 430 4701. We checked the published terms and did not test a payment. Never send banking details to FreeHub."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Check the NSRI payment options",
+        "href": "https://www.nsri.org.za/support-us/nsri-monthlydraw-2027/",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "See the separate Cars4Good Jimny ticket and deadlines",
+        "href": "/competition/nsri-cars4good-suzuki-jimny-2027/"
+      },
+      {
+        "label": "Browse current competitions",
+        "href": "/competitions/"
+      }
+    ]
+  },
+  {
+    "id": "nespray-fortigrow-back-to-school-2027",
+    "slug": "guides/nespray-fortigrow-back-to-school-2027",
+    "title": "NESPRAY school vouchers from 28 December 2026 | FreeHub",
+    "heading": "NESPRAY FORTIGROW Back to School 2027 competition preview",
+    "description": "Check which NESPRAY packs count, the receipt rules and the 28 December start for 220 school fee and supply vouchers worth R2,500 or R25,000.",
+    "intro": "Keep the start date in mind before buying. Only purchases from 00:00 on 28 December 2026 to 23:59 on 28 February 2027 qualify. Nestlé lists 220 cash vouchers for school fees and supplies. A till slip dated before 28 December cannot be used.",
+    "article": true,
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "lastReviewed": "2026-12-22",
+    "expiresAt": "2027-02-28",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "Who can take part and what it costs",
+        "paragraphs": [
+          "South African citizens and legal residents aged 18 or older can take part, subject to Nestlé’s exclusions for connected parties and their families. Budget for a qualifying pack and WhatsApp data. Each original receipt counts once, even if you buy several packs on it."
+        ],
+        "sources": [
+          {
+            "label": "Nestlé competition rules and pack barcodes",
+            "href": "https://www.nestle-esar.com/nespray-fortigrow-back-to-school-2027-competition"
+          }
+        ]
+      },
+      {
+        "heading": "Which packs qualify?",
+        "table": {
+          "caption": "Check the barcode against rule 4.3. Nestlé prints the same number for both large packs. If your packaging differs, confirm with Nestlé before buying.",
+          "headers": [
+            "NESPRAY FORTIGROW pack",
+            "Barcode in the rules"
+          ],
+          "rows": [
+            [
+              "250 g",
+              "6001068709007"
+            ],
+            [
+              "400 g",
+              "6009188003586"
+            ],
+            [
+              "850 g",
+              "6009188005771"
+            ],
+            [
+              "1.8 kg",
+              "6009188007812"
+            ],
+            [
+              "1.8 kg plus 200 g value pack",
+              "6009188007812"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How to keep a usable receipt",
+        "paragraphs": [
+          "The full, uncropped receipt must show the product name or barcode, purchase date and store name or location. Photograph it while the print is clear. Keep the original.",
+          "During the competition period, check the official WhatsApp number in clause 4.1.1 before sending the image and following the prompts. The published number is +27 73 097 6335. FreeHub does not take entries."
+        ]
+      },
+      {
+        "heading": "How the R1 million is split",
+        "paragraphs": [
+          "The first R2,500 draw period runs from 28 December to 10 January. Seven weekly periods follow through 28 February. There are 25 winners per period, making 200 vouchers of R2,500 in total. A valid entry goes into the period in which Nestlé receives it.",
+          "The second tier has 20 vouchers worth R25,000 each. Across both tiers a person can win only once. The vouchers go towards school costs. There is no bursary application on this page."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Read the official Nestlé rules",
+        "href": "https://www.nestle-esar.com/nespray-fortigrow-back-to-school-2027-competition",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Compare the Pick n Pay School Club January draw",
+        "href": "/guides/pnp-school-club-gear-up-and-go-2027/"
+      },
+      {
+        "label": "Browse current competitions",
+        "href": "/competitions/"
       }
     ]
   }

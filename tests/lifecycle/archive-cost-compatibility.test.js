@@ -202,6 +202,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "leroy-merlin-cornubia-pro-hilux-2027": "Purchase required",
     "liberty-midlands-mall-tiktok-gift-card-2026": "Account required",
     "vplay-grafix-brand-your-business-2027": "Purchase required",
+    "kfc-peg-r20000-jbl-go-5-road-trip-2026": "Purchase required",
+    "nsri-cars4good-suzuki-jimny-2027": "Paid entry",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

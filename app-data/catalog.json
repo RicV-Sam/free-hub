@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-22",
-  "count": 132,
+  "count": 142,
   "counts": {
-    "freeStuff": 64,
-    "resources": 60,
-    "opportunities": 4,
-    "offers": 68
+    "freeStuff": 67,
+    "resources": 62,
+    "opportunities": 5,
+    "offers": 75
   },
   "items": [
     {
@@ -210,28 +210,28 @@
       "category": "samples",
       "categoryLabel": "Free samples",
       "officialUrl": "https://dreamweaverstudios.co.za/pages/faqs",
-      "bestFor": "Customers with South African delivery address.",
+      "bestFor": "Shoppers comparing colours for a room with delivery to a South African address.",
       "requirements": [
-        "Choose Sample on eligible wallpaper product pages."
+        "Choose Sample on an eligible wallpaper page. Check that your basket contains up to three samples and that shipping is free before confirming."
       ],
-      "watchOut": "Samples represent colour/pattern, not full rolls; availability can vary.",
-      "lastChecked": "2026-11-22"
+      "watchOut": "The cuttings help you check colour. Ask about the full pattern repeat and stock before ordering wallpaper rolls.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "nibs-free-foundation-courses",
       "kind": "resource",
       "title": "NIBS free foundation courses",
       "provider": "NIBS free foundation courses",
-      "summary": "Professional Essentials and Digital Literacy & Workplace Foundations include a completion certificate after the required assessments.",
+      "summary": "Professional Essentials has 10 modules and Digital Literacy & Workplace Foundations has 22. Both offer a free certificate of completion.",
       "category": "online-courses",
       "categoryLabel": "Free online courses",
       "officialUrl": "https://nibs.edu.za/start/?route=free",
-      "bestFor": "Learners able to create a free Campus account; SA-focused content.",
+      "bestFor": "Learners who want workplace skills practice with a free NIBS Campus account.",
       "requirements": [
-        "Register free Campus account, complete course assessments and practical tasks."
+        "Register on Campus. Follow the completion steps for your course. Digital Literacy includes quizzes and an optional capstone."
       ],
-      "watchOut": "Completion certificates are not formal qualifications; paid catalogue is separate.",
-      "lastChecked": "2026-11-22"
+      "watchOut": "The Professional Essentials certificate records completion. It does not assess competence. Neither certificate is a formal qualification. Other programmes can cost money.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "national-financial-ombud-complaints",
@@ -244,10 +244,10 @@
       "officialUrl": "https://nfosa.co.za/how-to-complain/",
       "bestFor": "Consumers with in-scope disputes involving participating providers.",
       "requirements": [
-        "Complain to provider first, then follow NFO complaint procedure."
+        "Complain to the financial provider first. Keep your reference, correspondence and response for the National Financial Ombud if the issue remains unresolved."
       ],
-      "watchOut": "Not a guaranteed refund; provider and complaint must fall within jurisdiction.",
-      "lastChecked": "2026-11-22"
+      "watchOut": "Check that the provider participates and the complaint is within the ombud’s remit. An investigation does not guarantee a refund.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "consumer-goods-services-ombud-complaints",
@@ -258,12 +258,12 @@
       "category": "consumer-support",
       "categoryLabel": "Free consumer support",
       "officialUrl": "https://www.cgso.org.za/about-us/",
-      "bestFor": "Consumers with qualifying supplier disputes; jurisdiction applies.",
+      "bestFor": "Consumers with an unresolved goods or services dispute that the CGSO can consider.",
       "requirements": [
-        "First contact supplier; follow CGSO complaint process if unresolved."
+        "Raise the problem with the supplier first. Keep proof of purchase and the supplier’s replies for the CGSO complaint process."
       ],
-      "watchOut": "Outcomes not guaranteed; verify supplier and subject-matter coverage.",
-      "lastChecked": "2026-11-22"
+      "watchOut": "Check the supplier and type of dispute are covered. The service cannot promise a refund or a particular result.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "fsca-unclaimed-retirement-benefits-search",
@@ -392,6 +392,22 @@
       ],
       "watchOut": "Videos use internet data. The course page gives no details of a certificate or a separate assessment.",
       "lastChecked": "2026-11-26"
+    },
+    {
+      "id": "nsri-free-survival-swimming",
+      "kind": "resource",
+      "title": "Free NSRI survival swimming lessons at participating pools",
+      "provider": "Free NSRI survival swimming lessons at participating pools",
+      "summary": "The NSRI offers free survival swimming lessons for children and adults by appointment. Its summer notice names four City of Cape Town pools.",
+      "category": "family-support",
+      "categoryLabel": "Free family information and support",
+      "officialUrl": "https://www.nsri.org.za/water-safety/survival-swimming",
+      "bestFor": "Families and adults who want to learn basic water-survival skills from an instructor.",
+      "requirements": [
+        "Ask your pool about the next NSRI visit and book a place. A pool can be open without a lesson taking place."
+      ],
+      "watchOut": "Pool admission is separate. Ask whether an entry fee applies to participants and accompanying adults.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "nbt-free-practice-questions",
@@ -970,6 +986,22 @@
       "lastChecked": "2026-12-21"
     },
     {
+      "id": "nsri-free-skippers-guide",
+      "kind": "resource",
+      "title": "Free NSRI Skipper’s Guide for small vessels",
+      "provider": "Free NSRI Skipper’s Guide for small vessels",
+      "summary": "The NSRI offers self-paced online modules with short quizzes through Bravo Bravo.",
+      "category": "online-courses",
+      "categoryLabel": "Free online courses",
+      "officialUrl": "https://bravobravo.co.za/course/index.php?mycourses=1",
+      "bestFor": "South African boat users revising for the SAMSA small vessel skipper examination.",
+      "requirements": [
+        "Create a Bravo Bravo account or sign in. Allow for internet access and data."
+      ],
+      "watchOut": "This is exam preparation. The platform does not issue registered certification. Check formal training, practical requirements and examination costs separately.",
+      "lastChecked": "2026-12-22"
+    },
+    {
       "id": "two-oceans-aquarium-birthday-entry",
       "kind": "opportunity",
       "title": "Two Oceans Aquarium free birthday-month entry",
@@ -1023,6 +1055,24 @@
       ],
       "watchOut": "Availability and provider approval can change.",
       "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "ster-kinekor-sk-club-birthday-ticket",
+      "kind": "opportunity",
+      "title": "Ster-Kinekor SK Club free birthday movie ticket",
+      "provider": "Ster-Kinekor",
+      "summary": "Members with at least one SK Club transaction since joining can sign in online and redeem one free eligible 2D or 3D movie ticket within 30 days from their birthday.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
+      "requirements": [
+        "Personal SK Club membership. Staff and immediate family exclusions apply.",
+        "At least one previous transaction using your SK Club membership since joining. Signing up alone is insufficient.",
+        "Sign in to redeem online within 30 days from your birthday. Check membership messages, film age limits, seat availability and extra charges for 3D glasses.",
+        "South African adults register using a valid SA ID. Minors need consent from a parent or guardian."
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-22"
     },
     {
       "id": "galileo-birthday-ticket-2026-2027",
@@ -1083,6 +1133,60 @@
       "isSponsored": false
     },
     {
+      "id": "ster-kinekor-sk-club-half-price-tuesday",
+      "kind": "deal",
+      "title": "Ster-Kinekor SK Club half-price Tuesdays",
+      "provider": "Ster-Kinekor",
+      "summary": "SK Club members get 50% off one ticket per distinct Tuesday showtime, including IMAX and Cine Prestige. A companion needs their own eligible membership to get the discount.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "requirements": [
+        "Book a Tuesday screening and check the member price before paying. The rules restrict repeat viewings of the same film on one membership number. Choose between the half-price ticket and the Epic Deal. The discounts cannot be combined. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "ster-kinekor-seniors-twenty-percent-ticket-saving",
+      "kind": "deal",
+      "title": "Ster-Kinekor Seniors 20% ticket saving",
+      "provider": "Ster-Kinekor",
+      "summary": "SK Seniors Club members aged 60 and over get 20% off eligible tickets on six days of the week. On Tuesdays the half-price ticket benefit applies instead.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "requirements": [
+        "The 20% discount does not stack with Half-Price Tuesday. Seniors get the saving in place of ordinary SK Club points. The rules say to redeem your existing points in the seven days before moving to Seniors or lose the balance. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "ster-kinekor-epic-deal-weekday-ticket-combo",
+      "kind": "deal",
+      "title": "Ster-Kinekor weekday Epic Deal for R169.90",
+      "provider": "Ster-Kinekor",
+      "summary": "From Monday to Friday, R169.90 buys an SK Club member one eligible 2D or 3D ticket, regular popcorn and a regular drink.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
+      "requirements": [
+        "Choose a regular soda, water or Slush. IMAX, Cine Prestige, APEX and D-Box are excluded. On Tuesday compare the cost of a half-price ticket plus the snacks you actually want with the R169.90 bundle. You can use only one option. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "kirstenbosch-south-african-senior-free-tuesday",
       "kind": "deal",
       "title": "Free Tuesdays at Kirstenbosch for South African residents over 60",
@@ -1105,7 +1209,7 @@
       "kind": "deal",
       "title": "Vodacom Summer Scratch & Win with up to three free plays a day",
       "provider": "Vodacom",
-      "summary": "Eligible Vodacom customers who opt into VodaBucks get up to three free plays a day across VodaPay and USSD combined. A USSD play uses one of those three. Rewards vary and a win is never guaranteed.",
+      "summary": "Eligible Vodacom customers who opt into VodaBucks can play up to three times a day for free through 31 March 2027. One free USSD play leaves up to two in VodaPay. Optional extra plays cost VodaBucks. Rewards vary.",
       "category": "mobile-data",
       "categoryLabel": "Mobile & Data",
       "officialUrl": "https://www.vodacom.co.za/vodacom/shopping/summer",
@@ -1115,7 +1219,7 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-03-31",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1333,7 +1437,7 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-01-03",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1457,6 +1561,24 @@
       "termsUrl": "https://snapnsaveblog.com/faqs/",
       "requirements": [
         "Register for free, book a qualifying offer, buy the specified product and upload a readable till slip within 48 hours of booking. The first standard cash-out requires R50 and five cashback deals excluding the R5 practice slip. Later standard cash-outs require R25. The FAQ estimates an EFT fee of about R2.50 per transfer where EFT is available. Check the fee and your club’s rules in the app. Approval and payment are not guaranteed."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "capitec-takealotmore-membership",
+      "kind": "deal",
+      "title": "Capitec TakealotMORE membership savings",
+      "provider": "Capitec / Takealot",
+      "summary": "Capitec’s TakealotMORE discount depends on the card, plan and whether you already subscribe. New Standard members using credit can get up to 12 months free including the trial.",
+      "category": "banking-rewards",
+      "categoryLabel": "Banking & Rewards",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
+      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
+      "requirements": [
+        "Use an active Capitec card in good standing. Open Rewards in the Capitec app, choose TakealotMORE and check your personal offer. Sign in to Takealot and confirm the plan, payment method, renewal price and billing date. You may claim once. You cannot switch from the debit offer to the credit offer after claiming. Changing plans or cancelling ends the discount. Normal subscription charges resume when the offer ends."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-22",
@@ -2277,6 +2399,62 @@
       "termsUrl": "https://looters.co.za/collection-delivery/",
       "requirements": [
         "The price covers one 400g tin, including brine. The drained weight was not confirmed. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "kfc-streetwise-mania-r40-meals",
+      "kind": "deal",
+      "title": "KFC Streetwise Mania meals for R40",
+      "provider": "KFC",
+      "summary": "Choose one of four R40 meals at a participating South African KFC from 11:01 daily until 15 January 2027, while stocks last.",
+      "category": "restaurants-takeaways",
+      "categoryLabel": "Restaurants & Takeaways",
+      "officialUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
+      "termsUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
+      "requirements": [
+        "Available from 10 November 2026 to 15 January 2027 between 11:01 and 23:59 during branch trading hours. Use a kiosk, the front counter or the drive-thru. App orders and delivery are excluded. No free upgrades or combining offers. Check the R40 price and what is in your meal before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-15",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "melrose-toyota-pensioners-thursday-discount",
+      "kind": "deal",
+      "title": "Melrose Toyota pensioners save 10% on parts and labour on Thursdays",
+      "provider": "Melrose Toyota",
+      "summary": "Pensioners can save 10% on parts and labour for paid Toyota service and repairs at Melrose Toyota in Johannesburg on Thursdays through 31 December 2026.",
+      "category": "other",
+      "categoryLabel": "Other",
+      "officialUrl": "https://www.cfaomobility.co.za/specials/toyota/10-off-parts-labour-for-pensioners-on-thursdays/1499",
+      "termsUrl": "https://www.cfaomobility.co.za/specials/toyota/10-off-parts-labour-for-pensioners-on-thursdays/1499",
+      "requirements": [
+        "Melrose Toyota only, while stocks last. Check holiday bookings for 24 and 31 December, the two Thursdays remaining when checked. The offer gives no age threshold. Confirm accepted pensioner proof, eligible work, parts availability and the discounted total with the service adviser before authorising repairs."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-31",
+      "lastChecked": "2026-12-22",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "bargain-books-northgate-red-dot-sale",
+      "kind": "deal",
+      "title": "Bargain Books Northgate red dot sale at 50% off",
+      "provider": "Bargain Books",
+      "summary": "Look for the red dot on the spine at Bargain Books Northgate in Johannesburg. Marked books are half price while stocks last.",
+      "category": "other",
+      "categoryLabel": "Other",
+      "officialUrl": "https://bargainbooks.co.za/events/spot-the-dot-and-save-big-at-bargain-books-northgate",
+      "termsUrl": "https://bargainbooks.co.za/terms",
+      "requirements": [
+        "Northgate branch only. A purchase is required. Check the spine on your copy and confirm the price at the till before paying. No code or fixed closing date is listed. Call the shop before travelling for a particular title because stock can change."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-22",

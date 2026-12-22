@@ -1724,19 +1724,20 @@
       {
         "heading": "Which pools did the NSRI name for summer?",
         "paragraphs": [
-          "On 23 November 2026, the NSRI announced summer sessions for children and adults at municipal pools in Sea Point, Muizenberg, Strand and Wynberg, usually on Saturdays. The announcement gives no fixed time for each pool or season closing date. Ask for the next appointment at your chosen venue.",
+          "The City of Cape Town schedule updated on 18 December 2026 lists Sea Point, Muizenberg, Strand Indoor and Wynberg as open. The NSRI names these four sites for summer lessons for children and adults, usually on Saturdays. Confirm a place for a specific date. The pool season does not guarantee a lesson every Saturday.",
           "The same announcement listed school-based programmes in Kenton-on-Sea, Dysselsdorp and River Hamlet. Those sessions serve learners at participating schools."
         ]
       },
       {
         "heading": "Do you still pay to enter the pool?",
         "paragraphs": [
-          "The NSRI provides the instruction free. Municipal pools set their own entrance tariffs. For example, the City lists separate admission prices and payment arrangements for Sea Point. Ask whether a fee applies to your visit and to anyone accompanying you."
+          "Ask about municipal admission for the learner and anyone accompanying them. At Sea Point the City lists cashless admission at R39 from age 16 and R22 for ages 3 to 15. Pensioners aged 60 and over enter free. Confirm your rate with the facility before travelling.",
+          "For example, one adult aged under 60 and one child aged 10 would pay R61 at the listed Sea Point rates if both need normal pool admission. Other pools set their own tariffs."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "The NSRI describes how lessons work on its programme page. Its November 2026 announcement names the summer sites. Use the City's facility listings for current contact details and tariffs.",
+    "sourceSummary": "The City schedule confirms pool opening status. Use the facility directory for current contact details because the Sea Point phone listings differ. The pool can confirm when the NSRI instructors will be there.",
     "sourceLinks": [
       {
         "label": "NSRI summer sites announced on 23 November 2026",
@@ -1749,6 +1750,10 @@
       {
         "label": "Sea Point Swimming Pool admission and contact details",
         "href": "https://www.capetown.gov.za/work-and-business/see-all-city-facilities/our-recreational-facilities/swimming-pools/sea-point-swimming-pool/"
+      },
+      {
+        "label": "City swimming pool opening schedule updated 18 December 2026 (PDF)",
+        "href": "https://www.capetown.gov.za/media/umal1jwq/swimming-pools-schedule.pdf"
       }
     ],
     "ctaHeading": "Read the NSRI programme details",
@@ -3721,5 +3726,75 @@
       "Check free access"
     ],
     "exitNote": "Look for the free University Funding eBook. The website also sells other guides."
+  },
+  {
+    "resourceId": "nsri-free-skippers-guide",
+    "provider": "National Sea Rescue Institute (NSRI)",
+    "title": "Free NSRI Skipper’s Guide for the SAMSA exam | FreeHub",
+    "description": "Find the NSRI’s free small vessel Skipper’s Guide on Bravo Bravo, use the module quizzes and check what you still need for the SAMSA examination.",
+    "intro": "If you are preparing for the South African Maritime Safety Authority small vessel skipper exam, the NSRI’s Skipper’s Guide gives you a way to revise at home. Work through the modules in your own time and use each short quiz to decide what needs another look.",
+    "accessHeading": "Find the right course on Bravo Bravo",
+    "accessNote": "Look for Skipper’s Guide in the course catalogue. MEC First Aid is a separate course on the same platform.",
+    "steps": [
+      "Open the NSRI’s Bravo Bravo catalogue and select Skipper’s Guide.",
+      "Sign in or create your own Bravo Bravo account. Check that the course is still free before continuing.",
+      "Start with one module and complete its quiz. Save a short list of topics to revisit before your next session."
+    ],
+    "sections": [
+      {
+        "heading": "How to use the quizzes",
+        "paragraphs": [
+          "Try a section without your notes. For each answer you miss, write down which part of the question changed the answer. Review that part of the module and try again later. A list of recurring mistakes can help you prepare questions for your instructor."
+        ]
+      },
+      {
+        "heading": "What you still need to arrange",
+        "paragraphs": [
+          "Bravo Bravo states that registration does not provide registered certification. Before paying for an exam, check the requirements for your vessel and intended use with the examining authority. Ask separately about practical training, assessment fees and documentation."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to finish in one sitting?",
+        "answer": "No. The NSRI describes this as a self-paced course with a short quiz after each section."
+      },
+      {
+        "question": "Does the free course include a skipper’s certificate?",
+        "answer": "No. The free material is for revision. Passing an online quiz does not authorise you to operate a vessel."
+      }
+    ],
+    "sourceSummary": "The NSRI confirms the free course and the current Bravo Bravo catalogue lists it. FreeHub checked the public catalogue and registration notice. Lessons behind sign-in were not tested.",
+    "sourceLinks": [
+      {
+        "label": "NSRI water safety resources",
+        "href": "https://www.nsri.org.za/water-safety/free-resources-guides"
+      },
+      {
+        "label": "NSRI description of the free course",
+        "href": "https://www.nsri.org.za/2018/10/free-online-skippers-guide-course/"
+      },
+      {
+        "label": "Bravo Bravo course catalogue",
+        "href": "https://bravobravo.co.za/course/index.php?mycourses=1"
+      },
+      {
+        "label": "Registration and certification notice",
+        "href": "https://bravobravo.co.za/login/signup.php"
+      }
+    ],
+    "ctaHeading": "Find the Skipper’s Guide",
+    "ctaText": "Use your own account on Bravo Bravo to access the course.",
+    "ctaLabel": "View the course catalogue",
+    "trustItems": [
+      "Self-paced study",
+      "Account required",
+      "Exam costs separate"
+    ],
+    "exitTrustItems": [
+      "NSRI learning platform",
+      "Check course name"
+    ],
+    "exitNote": "Choose Skipper’s Guide. Registration is on Bravo Bravo."
   }
 ]
