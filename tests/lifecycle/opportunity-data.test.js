@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes Smart Shopper support, School Club worksheets, Exam Survival and the NSRI Skipper’s Guide.
-  assert.equal(legacyResources.length, 120);
+  // Includes the NSRI safety plan and Maritime Emergency Care course.
+  assert.equal(legacyResources.length, 122);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

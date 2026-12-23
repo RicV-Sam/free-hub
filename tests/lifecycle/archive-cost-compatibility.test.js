@@ -204,6 +204,9 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "vplay-grafix-brand-your-business-2027": "Purchase required",
     "kfc-peg-r20000-jbl-go-5-road-trip-2026": "Purchase required",
     "nsri-cars4good-suzuki-jimny-2027": "Paid entry",
+    "ikwekwezi-fm-song-of-the-year-r5000-2026": "Free entry",
+    "asus-router-upgrade-r9000-internet-2027": "Purchase required",
+    "cute-baby-sa-january-2027": "Free entry",
   };
   for (const [id, label] of Object.entries(additions)) {
     const record = competitions.find(row => row.id === id);

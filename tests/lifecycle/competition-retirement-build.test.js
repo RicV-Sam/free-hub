@@ -72,7 +72,9 @@ test("a full build retires an approved synthetic archive, serves a real 404 and 
   assert.equal(linkScope.status, 0, linkScope.stderr);
   assert.equal(JSON.parse(linkScope.stdout).includes(synthetic.id), false,
     "External-link validation must not demand a generated page for a retired archive.");
-  const resultRecord = [...primary, ...archive].find(row => row.resultStatus === "confirmed");
+  // Later campaigns can have confirmed results today but no page at the fixture date.
+  const resultRecord = [...primary, ...archive].find(row => row.resultStatus === "confirmed" &&
+    row.closingDate < "2026-10-04" && (!row.resultPublishedAt || row.resultPublishedAt <= "2026-10-04"));
   assert.ok(resultRecord, "Existing verified result fixture is required.");
   assert.ok(fs.existsSync(path.join(fixture, "competition", resultRecord.id, "index.html")));
   assert.ok(read("app-data/competitions.json").count > 0);

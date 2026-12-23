@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-23",
-  "count": 177,
+  "count": 179,
   "competitions": [
     {
       "id": "tropika-pep-stylo-quantum-weekly-draws-2026",
@@ -27,32 +27,6 @@
       "termsUrl": "https://www.clover.co.za/competitions/pep-stylo-social-media-competition/",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "ecr-mcdonalds-fugitive-december-2026",
-      "title": "East Coast Radio and McDonald’s Fugitive cash competition in KZN",
-      "brand": "East Coast Radio and McDonald’s",
-      "summary": "Follow East Coast Radio’s clues to a mystery McDonald’s in KwaZulu-Natal from 14 to 23 December 2026. The first eligible finder can win R10,000 on a day of play.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-10/ecr-mcdonalds-fugitive-december-2026.webp",
-      "closingDate": "2026-12-23",
-      "closingAt": "2026-12-23T13:00:00+02:00",
-      "category": "Cash",
-      "prizeName": "R10,000 finder prize with a possible R10,000 purchase bonus",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "In person at the mystery KZN restaurant",
-      "eligibility": "Adults aged 18 or older who can attend the selected KZN restaurant in person. One win per participant. Employees, contractors, agencies and immediate families of the organisers are excluded under the rules.",
-      "entrySteps": [
-        "On a scheduled day, use ECR’s morning broadcasts and official social or WhatsApp clues to identify the restaurant. The round ends when a winner is verified or at 13:00.",
-        "At the nominated restaurant, approach the person calmly in the public area and ask “Are you the East Coast Radio Fugitive?” Follow staff instructions. Only a verbal identification counts.",
-        "For the bonus, keep the till slip for a McDonald’s product bought at that branch on the same day before you identify the Fugitive. Have ID ready for verification."
-      ],
-      "officialUrl": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
-      "termsUrl": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-competition/",
-      "lastChecked": "2026-12-18",
-      "isHighValue": true,
       "isClosingSoon": true
     },
     {
@@ -609,6 +583,31 @@
       "termsUrl": "https://woobox.com/of7ync/rules",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "cute-baby-sa-january-2027",
+      "title": "Cute Baby SA January 2027 photo competition",
+      "brand": "Cute Baby SA",
+      "summary": "Parents can enter a baby photo for the January vote. The three highest vote totals win R10,000, R5,000 and R3,000. Read the image rights before uploading.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-23/cute-baby-sa-january-2027.webp",
+      "closingDate": "2026-12-28",
+      "category": "Cash",
+      "prizeName": "R10,000 first prize, R5,000 second and R3,000 third",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "The entrant must be the participating child’s parent, a South African resident and at least 18. The rules give the child’s age range as 0–3 years. The form also refers to under-threes. Confirm eligibility with the organiser first if your child is already three.",
+      "entrySteps": [
+        "Check that the entry form still names January. Read the photo rights, screening rules and privacy policy with anyone who shares responsibility for the child.",
+        "Sign in or register with Cute Baby SA. Use only the child’s first name, add a short description and upload a suitable photograph you have permission to use.",
+        "Submit for approval before the December intake ends. If approved, use the unique voting ID for the 1 to 31 January 2027 voting round."
+      ],
+      "officialUrl": "https://www.cutebaby.co.za/competition-entry",
+      "termsUrl": "https://www.cutebaby.co.za/rules",
+      "lastChecked": "2026-12-23",
+      "isHighValue": true,
       "isClosingSoon": true
     },
     {
@@ -2157,6 +2156,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "ikwekwezi-fm-song-of-the-year-r5000-2026",
+      "title": "Vote for Ikwekwezi FM’s Song of the Year and win R5,000",
+      "brand": "Ikwekwezi FM",
+      "summary": "Choose one of 20 songs in Ikwekwezi FM’s online vote for the track to take listeners into 2027. The station is offering a R5,000 cash prize.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-23/ikwekwezi-fm-song-of-the-year-r5000-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T10:00:00+02:00",
+      "category": "Cash",
+      "prizeName": "R5,000 cash for a listener",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "South Africans aged 18 or older. Anyone who won an Ikwekwezi FM competition within the last three months must sit this one out. Station and SABC staff, sponsors, organisers, contractors and their immediate families are excluded.",
+      "entrySteps": [
+        "Open Ikwekwezi FM’s R5,000 competition and find the SOTY 2026 form below the campaign artwork.",
+        "Choose one song from the list. Fill in the contact fields on the station’s form so it can reach you if you win.",
+        "Check the selection and submit the form before 10:00 on 31 December 2026, South African time."
+      ],
+      "officialUrl": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition/vote-to-stand-a-chance-to-win-r5-000-cash/",
+      "termsUrl": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition-rules/",
+      "lastChecked": "2026-12-23",
+      "isHighValue": true,
+      "isClosingSoon": false
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -2987,6 +3012,33 @@
       "termsUrl": "https://bluffmeatsupply.co.za/competitions-policy/",
       "lastChecked": "2026-12-13",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "asus-router-upgrade-r9000-internet-2027",
+      "title": "ASUS router upgrade draw for ten R9,000 internet prizes",
+      "brand": "ASUS South Africa",
+      "summary": "ASUS will pick ten people to receive R9,000 each towards their internet costs. You need a qualifying new router from a participating or authorised South African retailer.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-23/asus-router-upgrade-r9000-internet-2027.webp",
+      "closingDate": "2027-01-30",
+      "closingAt": "2027-01-30T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "Ten R9,000 internet bill prizes",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18 or older with a South African physical address. Personal purchases only. Business and resale purchases are excluded, as are staff and agents of the promoter, participating retailers and agencies and their immediate families.",
+      "entrySteps": [
+        "Check your exact router model and seller on the ASUS promotion. Buy a qualifying new unit in South Africa from 23 November 2026 within the promotion period.",
+        "Keep the invoice showing the retailer, date, router model and price. Find the product serial number.",
+        "Scroll to the Gleam registration form on the ASUS promotion page and enter your contact details, model, retailer and serial number. Upload proof of purchase and complete the registration.",
+        "Keep the purchase documents. Supply any additional information ASUS requests within seven days."
+      ],
+      "officialUrl": "https://www.asus.com/za/events/infoM/activity_Upgrade-your-ISP-router-to-ASUS%20%20",
+      "termsUrl": "https://www.asus.com/za/events/infoM/activity_Upgrade-your-ISP-router-to-ASUS%20%20",
+      "lastChecked": "2026-12-23",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -3966,11 +4018,12 @@
       "entrySteps": [
         "Choose photo, print, radio or television journalism and check the official rules for the length, format and evidence required.",
         "Select work on regional integration published or broadcast between January and December 2026, then type the requested details on the official form.",
-        "Send the completed entry and supporting material to your national media coordinator by 28 February 2027. The launch page links the coordinator directory and entry form."
+        "For South Africa, upload the completed entry form and supporting work to Google Drive or WeTransfer. Email the link to both mphop@gcis.gov.za and keneilwe@gcis.gov.za. Check that the recipients can open it.",
+        "For delivery by hand or post, follow the GCIS office instructions and mark the package “SADC Media Awards Entry”. Entries from other SADC countries go to their own national coordinator. Submit by 28 February 2027."
       ],
       "officialUrl": "https://www.sadc.int/node/6732",
       "termsUrl": "https://www.sadc.int/node/6732",
-      "lastChecked": "2026-12-05",
+      "lastChecked": "2026-12-23",
       "isHighValue": true,
       "isClosingSoon": false
     },

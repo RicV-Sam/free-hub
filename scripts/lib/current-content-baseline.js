@@ -57,9 +57,9 @@ function getCurrentContentBaseline() {
     // competition detail pages without scheduled opening dates. Scheduled
     // details, active exits, brand hubs, tags and videos vary with inventory.
     // The two validation scripts add the optional offer routes separately.
-    // The 22 December KFC and Cars4Good listings add two unscheduled details to 676.
-    // Their outbound routes are counted separately in active.length.
-    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 678 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    // The 23 December ASUS router and Cute Baby listings add two unscheduled details to 678.
+    // The timed Ikwekwezi vote is counted by scheduledDetailCount. Exits use active.length.
+    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 680 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: Number([...competitions, ...retirementState.archive].some(shared.isIndexableConfirmedResultCompetition)) + resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

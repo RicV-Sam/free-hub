@@ -239,5 +239,12 @@
     "assessmentFee": "The self-study course includes short quizzes at no charge. Confirm formal exam costs separately.",
     "award": "Exam preparation only. Bravo Bravo states that it does not issue registered certification.",
     "sourceUrl": "https://bravobravo.co.za/course/index.php?mycourses=1"
+  },
+  "nsri-maritime-emergency-care-first-aid": {
+    "language": "The public outline and registration page are in English. Check the lesson language after sign-in.",
+    "device": "Use a phone, tablet or computer with internet access and a Bravo Bravo account.",
+    "assessmentFee": "The online learning material is free. Ask separately about costs for practical training and any formal assessment.",
+    "award": "Bravo Bravo offers study material without registered certification.",
+    "sourceUrl": "https://bravobravo.co.za/course/index.php?mycourses=1"
   }
 }

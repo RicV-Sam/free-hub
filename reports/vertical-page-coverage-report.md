@@ -7,14 +7,13 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -39,7 +38,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 13
+- Matching active public competitions: 15
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -49,12 +48,14 @@ Recommended normalisation:
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarBaby South Africa January 2027 photo competition (starbaby-south-africa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarPet South Africa January 2027 photo competition (starpet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | PEP Amplify Amp Up Your Summer instant prize game (pep-amplify-amp-up-your-summer-2026) | 2026-12-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
+| Vote for Ikwekwezi FM’s Song of the Year and win R5,000 (ikwekwezi-fm-song-of-the-year-r5000-2026) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -74,7 +75,6 @@ Recommended normalisation:
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| East Coast Radio and McDonald’s Fugitive cash competition in KZN (ecr-mcdonalds-fugitive-december-2026) | 2026-12-23 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -104,6 +104,7 @@ Recommended normalisation:
 | P&L Hardware Barnes fencing kit draw (pl-hardware-barnes-fencing-draw-2026) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| ASUS router upgrade draw for ten R9,000 internet prizes (asus-router-upgrade-r9000-internet-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -125,7 +126,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 57
+- Matching active public competitions: 58
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -143,6 +144,7 @@ Recommended normalisation:
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |
+| Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Builders Ratings and Reviews Competition 2026 (builders-ratings-reviews-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag | none |
@@ -215,7 +217,7 @@ Recommended normalisation:
 ## Win Data Competitions in South Africa
 
 - URL: /win-data-competitions-south-africa/
-- Matching active public competitions: 5
+- Matching active public competitions: 6
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -225,6 +227,7 @@ Recommended normalisation:
 | Checkers Tinkies Levels 2 Xbox, tablet and speaker draw (checkers-tinkies-levels-2-2026) | 2027-01-04 | purchase-required | yes | yes | Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
 | Win a pre-owned iPhone 11 Pro 256GB with TechExchange (techexchange-iphone-11-pro-256gb-draw) | 2027-01-15 | purchase-required | yes | yes | Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | Data or connectivity tag; Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
+| ASUS router upgrade draw for ten R9,000 internet prizes (asus-router-upgrade-r9000-internet-2027) | 2027-01-30 | purchase-required | yes | yes | Data or connectivity prize text | consider data/connectivity tag only if prize terms confirm |
 | Telkom Datanaire Tap2Win: Cash and Voucher Prizes (telkom-datanaire-tap2win-summer-2026) | 2027-01-31 | purchase-required | yes | yes | Data or connectivity tag | none |
 | Cell C Rewards Platform: One Free Daily Play (cell-c-rewards-platform) | 2027-03-24 | account-required | yes | yes | Data or connectivity tag | none |
 

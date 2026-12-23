@@ -3796,5 +3796,145 @@
       "Check course name"
     ],
     "exitNote": "Choose Skipper’s Guide. Registration is on Bravo Bravo."
+  },
+  {
+    "resourceId": "nsri-water-event-safety-plan",
+    "provider": "National Sea Rescue Institute (NSRI)",
+    "title": "Free NSRI water safety plans for schools and clubs | FreeHub",
+    "description": "Choose the NSRI school outing checklist or the water sport event plan. Find the printable assessment, three-page summary, full guide and blank template.",
+    "intro": "A class visiting a beach and a club running a swim meet need different paperwork. The NSRI has a short school assessment for the first situation and a set of planning documents for the second. The download links below take you directly to the original files.",
+    "accessHeading": "Choose a document for your outing",
+    "accessNote": "For a class trip, open the school checklist in the source links below. The main NSRI event page groups the three club documents.",
+    "steps": [
+      "For a school group, open the waterbody assessment and select the column for a pool, dam, river, beach or lagoon.",
+      "For a club event, read the three-page summary first. Use the 34-page guide for background and the 10-page template to organise the plan.",
+      "Record which questions still need answers, who will follow up and when the organiser will review the completed documents with the venue."
+    ],
+    "sections": [
+      {
+        "heading": "For teachers and school trip organisers",
+        "paragraphs": [
+          "The checklist includes space for a name, date and signature. Give each venue its own copy. If an outing includes both a pool and a beach, flag the questions you still need to put to the people responsible for each location."
+        ]
+      },
+      {
+        "heading": "For clubs running a water sport event",
+        "paragraphs": [
+          "Open the template alongside the full guide. The dark grey headings show the structure of the plan. Blue italic text explains what to supply. Record the author and next review date so volunteers can identify the latest version."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need a login to download the documents?",
+        "answer": "No. The NSRI PDFs are publicly accessible. Data and any printing costs are separate."
+      },
+      {
+        "question": "Does filling in a template give the event approval?",
+        "answer": "No. The organiser still needs to check the venue and local authority requirements and obtain any necessary approvals."
+      }
+    ],
+    "sourceSummary": "The NSRI publishes the school assessment and the three event documents. FreeHub opened all four downloads and checked the titles and contents.",
+    "sourceLinks": [
+      {
+        "label": "School outing risk assessment (PDF)",
+        "href": "https://www.nsri.org.za/assets/banners/Waterbody-Risk-Assessment-Tool-2020.pdf"
+      },
+      {
+        "label": "Event summary (PDF, 3 pages)",
+        "href": "https://www.nsri.org.za/assets/downloads/NSRI-EVENT-GUIDE_Summary.pdf"
+      },
+      {
+        "label": "Full event guide (PDF, 34 pages)",
+        "href": "https://www.nsri.org.za/assets/downloads/NSRI-EVENT-GUIDE_PrinciplesGuidelines.pdf"
+      },
+      {
+        "label": "Safety plan template (PDF, 10 pages)",
+        "href": "https://www.nsri.org.za/assets/downloads/NSRI-EVENT-GUIDE_Template.pdf"
+      }
+    ],
+    "ctaHeading": "Get the NSRI event documents",
+    "ctaText": "Choose the summary, detailed guide or template on the NSRI website.",
+    "ctaLabel": "Open the NSRI event guides",
+    "trustItems": [
+      "Four free PDFs",
+      "No sign-in",
+      "School and club options"
+    ],
+    "exitTrustItems": [
+      "Official NSRI resources",
+      "Free downloads"
+    ],
+    "exitNote": "The event page groups the three water sport documents. The school assessment is linked separately in this guide."
+  },
+  {
+    "resourceId": "nsri-maritime-emergency-care-first-aid",
+    "provider": "National Sea Rescue Institute (NSRI)",
+    "title": "Free NSRI maritime first aid course on Bravo Bravo | FreeHub",
+    "description": "Find the beginner MEC First Aid course on the NSRI’s Bravo Bravo platform. Check sign-in, data costs and the limits of the free online course.",
+    "intro": "On the NSRI learning site, the title to look for is “MEC: First Aid”. MEC stands for Maritime Emergency Care. The beginner course introduces emergency care in a marine setting and lets you work through the online material in your own time.",
+    "accessHeading": "Find the first aid course",
+    "accessNote": "The same catalogue lists skipper preparation and other subjects. Look for the MEC title and the beginner level.",
+    "steps": [
+      "Open the Bravo Bravo course catalogue and select “MEC: First Aid”.",
+      "Sign in with an existing account or use the registration page to create one. Review the platform’s certification notice.",
+      "Check that your course is listed as free. Work through the modules at your own pace and note which skills you want to practise with an instructor."
+    ],
+    "sections": [
+      {
+        "heading": "If your club asks for a certificate",
+        "paragraphs": [
+          "Ask the club what qualification, practical assessment and validity period it accepts before you arrange training. Bravo Bravo describes these modules as learning tools. Completing them does not give you registered first aid certification."
+        ]
+      },
+      {
+        "heading": "If you are preparing for a skipper exam",
+        "paragraphs": [
+          "The separate Skipper’s Guide in the same catalogue covers small vessel exam preparation. Choose it if you need revision material for that exam. The first aid course focuses on maritime emergency care."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I study on a phone?",
+        "answer": "Yes. The NSRI describes its modules as suitable for a phone, tablet or computer. Internet data charges can apply."
+      },
+      {
+        "question": "Can I preview the course before registering?",
+        "answer": "The catalogue description is public. Opening the course itself brings you to the Bravo Bravo sign-in page."
+      }
+    ],
+    "sourceSummary": "The NSRI confirms that online first aid learning is free. FreeHub checked the course description, sign-in page and registration notice. Lessons behind sign-in were not tested.",
+    "sourceLinks": [
+      {
+        "label": "NSRI online learning information",
+        "href": "https://www.nsri.org.za/water-safety/free-resources-guides"
+      },
+      {
+        "label": "Bravo Bravo course catalogue",
+        "href": "https://bravobravo.co.za/course/index.php?mycourses=1"
+      },
+      {
+        "label": "MEC course sign-in",
+        "href": "https://bravobravo.co.za/course/view.php?id=12"
+      },
+      {
+        "label": "Registration and certification notice",
+        "href": "https://bravobravo.co.za/login/signup.php"
+      }
+    ],
+    "ctaHeading": "Start on Bravo Bravo",
+    "ctaText": "Find the beginner Maritime Emergency Care course in the catalogue.",
+    "ctaLabel": "Find MEC First Aid",
+    "trustItems": [
+      "Free learning material",
+      "Beginner level",
+      "Account required"
+    ],
+    "exitTrustItems": [
+      "NSRI learning platform",
+      "Online study"
+    ],
+    "exitNote": "Choose MEC: First Aid in the course catalogue. Registration happens on Bravo Bravo."
   }
 ]

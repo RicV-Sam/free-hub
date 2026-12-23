@@ -2474,9 +2474,15 @@
   "ecr-mcdonalds-fugitive-december-2026": {
     "sections": [
       {
-        "heading": "Who has found the Fugitive?",
+        "heading": "The hunt has ended",
+        "paragraphs": [
+          "East Coast Radio reports R140,000 won over seven days. Sherita P. found the Fugitive at McDonald’s Shelly Beach on 23 December and won the final R20,000."
+        ]
+      },
+      {
+        "heading": "Selected results from the December hunt",
         "table": {
-          "caption": "Each of these finders won R20,000 including the purchase bonus. Open the location for ECR’s report.",
+          "caption": "Each report below names a R20,000 winner. Select a restaurant for East Coast Radio’s report.",
           "headers": [
             "December 2026",
             "Restaurant and ECR report",
@@ -2484,12 +2490,44 @@
           ],
           "rows": [
             [
+              "23 December",
+              {
+                "label": "Shelly Beach",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-wraps-up-r140000-won/"
+              },
+              "Sherita P."
+            ],
+            [
+              "23 December",
+              {
+                "label": "Pietermaritzburg",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/nitesh-roopan-wins-ecr-fugitive-pietermaritzburg/"
+              },
+              "Nitesh R."
+            ],
+            [
+              "22 December",
+              {
+                "label": "Umhlanga Pearls",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/thesan-moodely-finds-ecr-fugitive-umhlanga/"
+              },
+              "Thesan"
+            ],
+            [
+              "21 December",
+              {
+                "label": "Estcourt",
+                "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/alisha-finds-fugitive-mcdonalds-estcourt/"
+              },
+              "Alisha G."
+            ],
+            [
               "17 December",
               {
                 "label": "Amanzimtoti",
                 "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/michelle-kleinhans-wins-r20000-ecr-fugitive/"
               },
-              "Michelle Kleinhans"
+              "Michelle K."
             ],
             [
               "15 December",
@@ -2497,7 +2535,7 @@
                 "label": "Kingsburgh",
                 "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/fugitive-found-mcdonalds-kingsburgh/"
               },
-              "Alvira Pillay"
+              "Alvira P."
             ],
             [
               "14 December",
@@ -2505,21 +2543,15 @@
                 "label": "Umhlanga Rocks",
                 "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/first-fugitive-found-mcdonalds-umhlanga/"
               },
-              "Tiyuran Pillay"
+              "Tiyuran P."
             ]
           ]
         },
         "sources": [
           {
-            "label": "ECR’s latest Fugitive updates",
-            "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/"
+            "label": "Final announcement from East Coast Radio",
+            "href": "https://www.ecr.co.za/the-east-coast-radio-fugitive-with-mcdonalds/ecr-fugitive-mcdonalds-wraps-up-r140000-won/"
           }
-        ]
-      },
-      {
-        "heading": "Before you travel",
-        "paragraphs": [
-          "These restaurants are past finds. Check the station’s live announcements for a scheduled round and whether anyone has already won. An eligible finder can win R10,000 without buying food. For the extra R10,000, the slip must be from that day’s correct restaurant and predate the find."
         ]
       }
     ]
@@ -4374,6 +4406,353 @@
         "heading": "Check the second payment date too",
         "paragraphs": [
           "If your offer includes three free months, note when the first discounted debit will come off and when the full price returns. There is no public coupon code to share."
+        ]
+      }
+    ]
+  },
+  "ikwekwezi-fm-song-of-the-year-r5000-2026": {
+    "sections": [
+      {
+        "heading": "Which form counts?",
+        "paragraphs": [
+          "Look for the 2026 Song of the Year artwork with yellow headphones and the R5,000 prize. The presenter’s studio SMS number elsewhere on the site is a different service. The competition page has its own online ballot."
+        ],
+        "sources": [
+          {
+            "label": "Station competition rules",
+            "href": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition-rules/"
+          }
+        ]
+      },
+      {
+        "heading": "Won a prize on the station recently?",
+        "paragraphs": [
+          "The three-month break covers other competitions hosted or co-hosted by Ikwekwezi FM too. Check the date of your previous win before voting for a prize."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Another online cash competition for parents",
+        "href": "/competition/cute-baby-sa-january-2027/"
+      }
+    ]
+  },
+  "asus-router-upgrade-r9000-internet-2027": {
+    "sections": [
+      {
+        "heading": "Why are there two January dates?",
+        "paragraphs": [
+          "ASUS’s event header lists 1 January 2027. The banner, clause 3.1 and the registration rule in clause 5.1 point to 30 January. The entry form repeats the later date. If your purchase already qualifies, register while the form is open. Check with ASUS before spending money on the strength of the later date."
+        ],
+        "sources": [
+          {
+            "label": "ASUS models, resellers and terms",
+            "href": "https://www.asus.com/za/events/infoM/activity_Upgrade-your-ISP-router-to-ASUS%20%20"
+          },
+          {
+            "label": "Registration section on ASUS",
+            "href": "https://www.asus.com/za/events/infoM/activity_Upgrade-your-ISP-router-to-ASUS%20%20#gleam-section"
+          }
+        ]
+      },
+      {
+        "heading": "Match your purchase to the promotion",
+        "paragraphs": [
+          "Use the model on the invoice and the serial number on the router or its packaging. A receipt for internet service alone cannot establish which router you bought. Second-hand units, grey imports, purchases abroad, refunds, returns and cancellations are excluded."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Check the separate ASUS motherboard game offer",
+        "href": "/deal/asus-intel-motherboard-game-bundle-2026/"
+      }
+    ]
+  },
+  "cute-baby-sa-january-2027": {
+    "sections": [
+      {
+        "heading": "What happens to the photo?",
+        "paragraphs": [
+          "Approved photos appear on a public voting page. The terms assign broad rights, including present and future copyright in the entry and publicity materials, to the organiser. Consider whether you are comfortable with the image being reused before submitting it.",
+          "Choose a photo without visible addresses, school badges or location clues. Leave surnames, contact details and routines out of the public description."
+        ],
+        "sources": [
+          {
+            "label": "Entry and image rights",
+            "href": "https://www.cutebaby.co.za/terms-and-conditions"
+          },
+          {
+            "label": "Voting rules",
+            "href": "https://www.cutebaby.co.za/rules"
+          },
+          {
+            "label": "Individual prizes",
+            "href": "https://www.cutebaby.co.za/prizes/"
+          },
+          {
+            "label": "Privacy policy",
+            "href": "https://www.cutebaby.co.za/privacy-policy"
+          }
+        ]
+      },
+      {
+        "heading": "What could voting cost?",
+        "paragraphs": [
+          "A registered voter can use daily free votes. At R1 to R2 per paid vote, 20 paid votes would cost R20 to R40 before network charges. The bill payer must approve SMS voting. Buying votes cannot guarantee a place in the top three."
+        ]
+      },
+      {
+        "heading": "Has someone at home won recently?",
+        "paragraphs": [
+          "Clause 3.8 allows only one prize worth R1,000 or more per residential address across the promoter’s competitions in a six-month period."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Browse more cash competitions",
+        "href": "/category/cash/"
+      }
+    ]
+  },
+  "groot-phesantekraal-three-small-plates": {
+    "sections": [
+      {
+        "heading": "Where to find the offer",
+        "paragraphs": [
+          "Open the summer à la carte menu at the restaurant link and look for Small Plates on page 5. Choose three dishes from that section. The individual R150 prices add up to R450. The three-plate price brings that down to about R133.33 per plate."
+        ],
+        "sources": [
+          {
+            "label": "Summer menu with the three-plate price (PDF)",
+            "href": "https://cdn.shopify.com/s/files/1/0944/5438/2884/files/Menu_Summer_A_La_Cart.pdf?v=1794324542"
+          },
+          {
+            "label": "Restaurant hours and bookings",
+            "href": "https://grootphesantekraal.co.za/pages/our-food"
+          }
+        ]
+      },
+      {
+        "heading": "Plan around the festive closures",
+        "paragraphs": [
+          "For a visit after Christmas, the first scheduled lunch after the four-day closure is Tuesday 29 December. Check the booking calendar for a table before travelling to Durbanville. The estate’s other menus and tastings have separate prices."
+        ]
+      }
+    ]
+  },
+  "nox-kstar7-caprio2-clearance": {
+    "sections": [
+      {
+        "heading": "What will one pair cost?",
+        "table": {
+          "caption": "For a single pair at the checked price, with no other items in the basket.",
+          "headers": [
+            "Option",
+            "Extra cost",
+            "Total"
+          ],
+          "rows": [
+            [
+              "Collect in Johannesburg",
+              "R0",
+              "R459.99"
+            ],
+            [
+              "Standard delivery",
+              "R129",
+              "R588.99"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "NOX shipping and collection",
+            "href": "https://noxwholesalers.co.za/pages/shipping-info"
+          },
+          {
+            "label": "Returns and exchanges",
+            "href": "https://noxwholesalers.co.za/pages/returns-exchanges"
+          },
+          {
+            "label": "Other clearance items",
+            "href": "https://noxwholesalers.co.za/collections/clearance-sale"
+          }
+        ]
+      },
+      {
+        "heading": "Try the size before you commit",
+        "paragraphs": [
+          "The delivered total is only R21 below the R609.99 comparison price before shipping. If you can collect from 189 Helen Joseph Street, Johannesburg, you keep the full advertised R150 difference before your own travel costs. Wait for collection confirmation. Check the size and sale terms before placing an order."
+        ]
+      }
+    ]
+  },
+  "farfetch-visa-ten-percent-2026": {
+    "sections": [
+      {
+        "heading": "Does your basket reach US$200?",
+        "paragraphs": [
+          "Check the eligible full-price subtotal after removing sale pieces and excluded brands. For example, US$160 of qualifying goods plus a US$60 sale item leaves only US$160 towards the threshold. A qualifying US$220 purchase would save US$22."
+        ],
+        "sources": [
+          {
+            "label": "South African promotion terms",
+            "href": "https://www.farfetch.com/za/promotion-terms-and-conditions/"
+          },
+          {
+            "label": "Delivery and import information",
+            "href": "https://www.farfetch.com/za/orders-and-shipping/"
+          }
+        ]
+      },
+      {
+        "heading": "Check the Visa saving before paying",
+        "paragraphs": [
+          "Set delivery to South Africa, apply VISAH226 and choose an eligible Visa payment. Look for the discount in the final total. Check international card charges, delivery and any import costs before deciding."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the first app order coupon",
+        "href": "/coupon/farfetch-first-app-order-ten-percent/"
+      }
+    ]
+  },
+  "farfetch-first-app-order-ten-percent": {
+    "sections": [
+      {
+        "heading": "The price test applies to each item",
+        "paragraphs": [
+          "Two US$80 items make a US$160 basket, but neither clears the individual US$145 threshold. One eligible full-price item at US$160 would save US$16, bringing the item to US$144 before delivery and any other charges."
+        ],
+        "sources": [
+          {
+            "label": "FARFETCH promotion terms",
+            "href": "https://www.farfetch.com/za/promotion-terms-and-conditions/"
+          },
+          {
+            "label": "Delivery and import information",
+            "href": "https://www.farfetch.com/za/orders-and-shipping/"
+          }
+        ]
+      },
+      {
+        "heading": "Use the app for your first order",
+        "paragraphs": [
+          "Check your account history and delivery country first. Apply NC10FF in the FARFETCH app and look for the discount on each eligible item. If you have ordered from FARFETCH before, check eligibility before making another purchase."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Compare the Visa offer and its US$200 minimum",
+        "href": "/coupon/farfetch-visa-ten-percent-2026/"
+      }
+    ]
+  },
+  "asus-intel-motherboard-game-bundle-2026": {
+    "sections": [
+      {
+        "heading": "Check the seller before buying a board",
+        "paragraphs": [
+          "Ask your South African retailer to confirm the exact model, purchase dates and remaining codes. A matching chipset on its own is insufficient. The game choices are Dying Light: The Beast, Sid Meier’s Civilization VII and HITMAN 3. Check the edition and PC requirements before choosing."
+        ],
+        "sources": [
+          {
+            "label": "ASUS terms and qualifying boards",
+            "href": "https://www.asus.com/za/events/infoM/activity_2026MB_GAME_BUNDLE"
+          },
+          {
+            "label": "Intel bundle guide",
+            "href": "https://softwareoffer.intel.com/offer/26Q2-10/learnmore"
+          },
+          {
+            "label": "Intel redemption deadlines",
+            "href": "https://softwareoffer.intel.com/Campaign/Terms/58ad1f22-3b64-4d0f-aa46-4ee592771758"
+          }
+        ]
+      },
+      {
+        "heading": "There are two steps after purchase",
+        "paragraphs": [
+          "Sign in to ASUS with the invoice, purchase date, seller, serial number and check number. Allow time for approval and the email containing the Master Key. Follow the Intel redemption instructions, complete the survey and select one game.",
+          "Intel lists 15 January 2027 for the purchase verification route and 31 January 2027 for redemption, using US Pacific time. Those January dates do not extend the December purchase window."
+        ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "ASUS router purchase competition",
+        "href": "/competition/asus-router-upgrade-r9000-internet-2027/"
+      }
+    ]
+  },
+  "ebucks-centara-karon-phuket-five-nights": {
+    "sections": [
+      {
+        "heading": "What would two people pay?",
+        "table": {
+          "caption": "Illustrative cost for two people sharing a room at the advertised starting rate.",
+          "headers": [
+            "Item",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "Two people at R19,710",
+              "R39,420"
+            ],
+            [
+              "One international booking fee",
+              "R265"
+            ],
+            [
+              "Starting total for two",
+              "R39,685"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "Package and exclusions",
+            "href": "https://www.ebucks.com/ebweb/travel/packagesfacet/destinations/website-view/far-east/centara-karon-resort-phuket.html"
+          },
+          {
+            "label": "eBucks Travel terms",
+            "href": "https://www.ebucks.com/web/eBucks/legal/termsandconditions/#TRAVEL"
+          }
+        ]
+      },
+      {
+        "heading": "Ask for a quote on your dates",
+        "paragraphs": [
+          "Quote package eB-099-HF. Confirm the return flights, taxes, room and transfers for both travellers before paying. The advertised rate already includes the early discount. A solo traveller may pay a supplement.",
+          "Allow separately for meals beyond breakfast, insurance, travel documents and personal expenses. Check eligible payment methods and the cancellation terms in your quote."
+        ]
+      }
+    ]
+  },
+  "sadc-media-awards-2027": {
+    "sections": [
+      {
+        "heading": "How South African journalists can submit",
+        "paragraphs": [
+          "Use the 2027 form linked in the GCIS notice. The entry year refers to the awards. The submitted work must have appeared in 2026. Select the rules for photo, print, radio or television before preparing the files.",
+          "For a file transfer, check the link expiry date and access permissions. Keep your sent email and a copy of the form. The South African notice also gives postal and hand-delivery options."
+        ],
+        "sources": [
+          {
+            "label": "GCIS submission instructions and form",
+            "href": "https://www.gcis.gov.za/government-communications-announces-launch-of-the-2027-sadc-media-awards-competition"
+          },
+          {
+            "label": "2027 competition rules (PDF)",
+            "href": "https://www.gcis.gov.za/sites/default/files/2027%20Rules%20For%20the%20Media%20Awards%20Competition%20-%20ENGLISH.pdf"
+          }
         ]
       }
     ]

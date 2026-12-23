@@ -2285,5 +2285,43 @@
     "freeDetails": "The NSRI offers self-paced online modules with short quizzes through Bravo Bravo.",
     "requirements": "Create a Bravo Bravo account or sign in. Allow for internet access and data.",
     "watchOut": "This is exam preparation. The platform does not issue registered certification. Check formal training, practical requirements and examination costs separately."
+  },
+  {
+    "id": "nsri-water-event-safety-plan",
+    "detailSlug": "nsri-water-event-safety-plan",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-23",
+    "lastReviewed": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "reviewDueAt": "2027-01-15",
+    "officialUrl": "https://www.nsri.org.za/water-safety/watersports-events-guides",
+    "name": "NSRI water safety plans for school outings and club events",
+    "category": "school-resources",
+    "categoryLabel": "Free school resources",
+    "resourceType": "guide",
+    "bestFor": "Teachers arranging a waterside outing and clubs organising a water sport event in South Africa.",
+    "freeDetails": "Download the NSRI school risk assessment, three-page event summary, full event guide and blank safety plan. The PDFs open without an account.",
+    "requirements": "You need a PDF reader and data. Printing is optional. Credit the NSRI Drowning Prevention Department when sharing its materials.",
+    "watchOut": "The school checklist and the event template have different purposes. Confirm local requirements with your school, venue and event authorities."
+  },
+  {
+    "id": "nsri-maritime-emergency-care-first-aid",
+    "detailSlug": "nsri-maritime-emergency-care-first-aid",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-23",
+    "lastReviewed": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "reviewDueAt": "2027-01-15",
+    "officialUrl": "https://bravobravo.co.za/course/index.php?mycourses=1",
+    "name": "Free NSRI Maritime Emergency Care first aid course",
+    "category": "online-courses",
+    "categoryLabel": "Free online courses",
+    "resourceType": "programme",
+    "bestFor": "Beginner boat users and water sport volunteers looking for an introduction to maritime first aid.",
+    "freeDetails": "The NSRI shares its online first aid learning material for free on Bravo Bravo. Work through the modules at your own pace.",
+    "requirements": "Sign in or create a Bravo Bravo account. You need internet access on a phone, tablet or computer.",
+    "watchOut": "Bravo Bravo states that the courses on the platform do not provide registered certification. Check any practical training or certificate requirements separately."
   }
 ]
