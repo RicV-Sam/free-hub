@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-22
+Generated: 2026-12-23
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -235,14 +235,13 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
@@ -267,14 +266,13 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 28
+- Matching active public competitions: 27
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Find an elf or Santa in your SPAR2U delivery in KZN (spar2u-kzn-find-the-elf-2026) | 2026-12-22 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |

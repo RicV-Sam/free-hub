@@ -1,33 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-22",
-  "count": 179,
+  "asOfDate": "2026-12-23",
+  "count": 178,
   "competitions": [
-    {
-      "id": "spar2u-kzn-find-the-elf-2026",
-      "title": "Find an elf or Santa in your SPAR2U delivery in KZN",
-      "brand": "SPAR KZN / SPAR2U",
-      "summary": "A hidden elf in a participating KwaZulu-Natal SPAR2U delivery wins a R500 SPAR voucher. A hidden Santa wins R2,000.",
-      "imageUrl": "https://freehub.co.za/assets/listings/scan-2026-12-09/spar2u-kzn-find-the-elf-2026.webp",
-      "closingDate": "2026-12-22",
-      "category": "Vouchers",
-      "prizeName": "R500 SPAR voucher for an elf or R2,000 SPAR voucher for a Santa",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "SPAR2U delivery order",
-      "eligibility": "Customers ordering delivery from participating SPAR stores in KwaZulu-Natal. SPAR KZN and participating store employees and their immediate families are excluded. The rules do not name the participating branches. Check with the store serving your address before placing a paid order.",
-      "entrySteps": [
-        "Order through SPAR2U from a participating KwaZulu-Natal store between 1 and 22 December.",
-        "Check your delivery bag for a promotional elf or Santa. Keep the item and your order details as proof.",
-        "SPAR2U contacts winners using their order details. After verification, SPAR sends the voucher by text message."
-      ],
-      "officialUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
-      "termsUrl": "https://www.spar.co.za/competitions/SPAR2U-Find-the-Elf-competition",
-      "lastChecked": "2026-12-10",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "tropika-pep-stylo-quantum-weekly-draws-2026",
       "title": "Tropika and PEP weekly Stylo Quantum smartphone competition",
@@ -709,7 +684,7 @@
       "termsUrl": "https://www.galitos.co.za/terms/birthday-feast/",
       "lastChecked": "2026-10-08",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "cashbuild-qwa-qwa-stationery-2026",
