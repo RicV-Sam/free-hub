@@ -10,10 +10,16 @@ function unitPriceCents(price) {
   return Math.round(price.priceCents * 1000 / price.quantity);
 }
 
+function currentDeliveryNotice(source, asOfDate) {
+  const notice = source.deliveryNotice;
+  return notice && notice.startsAt <= asOfDate && asOfDate <= notice.endsAt ? notice : null;
+}
+
 function getGroceryPages({ preview = false, asOfDate = shared.getReferenceDate(), source = settings } = {}) {
   if (!preview && (source.publicationStatus !== "published" || !source.publishedAt || source.publishedAt > asOfDate)) return [];
   return source.pages.map(page => ({
     ...page, groceryPage: true, requiresOffers: true, noindex: preview,
+    deliveryNotice: currentDeliveryNotice(source, asOfDate),
     article: page.kind !== "hub",
     dateModified: page.contentUpdatedAt && page.contentUpdatedAt <= asOfDate ? page.contentUpdatedAt : source.contentUpdatedAt || source.lastReviewed,
     ...(source.publishedAt ? { datePublished: source.publishedAt } : {}),
@@ -21,6 +27,7 @@ function getGroceryPages({ preview = false, asOfDate = shared.getReferenceDate()
 }
 
 function getGroceryPrices(offers, { asOfDate, preview = false } = {}) {
+  const notice = currentDeliveryNotice(settings, asOfDate);
   return settings.priceChecks.flatMap(price => {
     const offer = offers.find(item => item.id === price.offerId);
     if (!offer) return [];
@@ -31,7 +38,7 @@ function getGroceryPrices(offers, { asOfDate, preview = false } = {}) {
       : offer;
     if (!offerData.isPublicOffer(candidate, { asOfDate })) return [];
     unitPriceCents(price);
-    return [{ ...price, offer }];
+    return [{ ...price, offer, deliveryNotice: notice?.brandSlug === offer.brandSlug ? notice : null }];
   });
 }
 
@@ -99,13 +106,18 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
       <div class="grocery-independence"><strong>Independent information from FreeHub.</strong> We do not sell these products or take grocery payments. These listings are not sponsored and contain no affiliate links. Recheck the retailer's price, pack date and delivery charge before paying.</div>
       </main>${footer}</div>${preview ? "" : '<script src="/shared/discovery-analytics.js" defer></script><script type="module" src="/shared/auth-ui.js?v=20260917-account-save-v2"></script>'}</body></html>`;
   }
+  function deliveryNotice(notice) {
+    if (!notice) return "";
+    return `<div class="grocery-date-note"><strong>${esc(notice.heading)}</strong>${esc(notice.message)} ${link({ ...notice.source, role: "delivery_terms" })}</div>`;
+  }
   function priceCard(price) {
     const item = images[price.offerId];
     return `<article class="grocery-find" data-store="${attr(price.offer.brandSlug)}"><a class="grocery-find__image" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}><img src="${attr(item.src)}" width="${item.width}" height="${item.height}" alt="${attr(item.alt)}" loading="lazy" decoding="async"></a>
       <div class="grocery-find__body"><p class="grocery-kicker">${esc(price.offer.brand)} · ${esc(packSize(price))}</p><h3><a href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}>${esc(price.product)}</a></h3>
       <p class="grocery-price">${money(price.priceCents)} <span>${money(unitPriceCents(price))}/${price.unit === "g" ? "kg" : "litre"}</span></p>
       <p class="grocery-find__checked">${esc(price.priceSource || "Online")} price checked ${esc(date(price.offer.lastChecked))}${price.offer.expiresAt ? `. Offer ends ${esc(date(price.offer.expiresAt))}.` : ""}</p>
-      <p class="grocery-date-note"><strong>Batch date unavailable.</strong> ${esc(price.dateNote)}</p><p class="grocery-small">Delivery extra. Online availability can change.</p>
+      <p class="grocery-date-note"><strong>Batch date unavailable.</strong> ${esc(price.dateNote)}</p>
+      <p class="grocery-small">${price.deliveryNotice ? `<strong>${esc(price.deliveryNotice.shortText)}</strong> ` : ""}Delivery extra. Online availability can change.</p>
       <a class="grocery-text-link" href="${attr(offerData.getOfferPath(price.offer))}"${analytics("card", price.offerId, offerData.getOfferPath(price.offer))}>Price and shopping details <span aria-hidden="true">→</span></a></div></article>`;
   }
   function pricesSection(prices) {
@@ -130,7 +142,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
       actions = `<div class="grocery-actions">${primary}<a class="grocery-text-link" href="/discount-grocery-stores-south-africa/">Read the full store comparison →</a></div>`;
     }
     return `<header class="grocery-hero${page.kind === "hub" ? " grocery-hero--hub" : ""}"><div><p class="grocery-kicker">FreeHub Grocery Savings</p><h1>${esc(page.heading)}</h1><p class="grocery-intro">${esc(page.intro)}</p><p class="grocery-reviewed">Sources checked ${esc(date(settings.lastReviewed))}</p>
-      ${actions}</div>${image(page.imageId, { hero: true })}</header>`;
+      ${actions}</div>${image(page.imageId, { hero: true })}</header>${deliveryNotice(page.deliveryNotice)}`;
   }
   function storeRows() {
     return `<section id="stores-compared" class="grocery-stores" aria-labelledby="stores-heading"><h2 id="stores-heading">Three retailers to compare</h2><p class="grocery-muted">Locations and policies checked on ${esc(date(settings.lastReviewed))}. These are shopping options, not a cheapest-store ranking.</p>${settings.stores.map((store, index) => `<article class="grocery-store"><div><span class="grocery-store__number">0${index + 1}</span><h3>${esc(store.name)}</h3><p class="grocery-store__area">${esc(store.area)}</p></div><div><p>${esc(store.summary)}</p><dl><div><dt>Where to shop</dt><dd>${esc(store.locations)}</dd></div><div><dt>Delivery & collection</dt><dd>${esc(store.delivery)}</dd></div><div><dt>Date information</dt><dd>${esc(store.dates)}</dd></div></dl>${sources(store.links)}${index === 0 ? '<p><a href="/best-before-south-africa-explained/">Read our Best Before explainer →</a></p>' : ""}</div></article>`).join("")}</section>`;
@@ -155,6 +167,7 @@ function createGroceryRenderer({ escapeHtml: esc, escapeAttribute: attr, escapeS
     const offer = price.offer;
     const page = { slug: `deal/${offer.slug}`, kind: "deal", title: `${offer.title} | FreeHub`, heading: `${price.product} · ${packSize(price)}`, description: offer.summary, dateModified: offer.lastChecked };
     const body = `<div class="grocery-product"><div>${image(offer.id, { hero: true })}</div><article><p class="grocery-kicker">${esc(offer.brand)} · ${price.priceSource ? `${esc(price.priceSource.toLowerCase())} price check` : "price checked online"}</p><h1>${esc(page.heading)}</h1><p class="grocery-price grocery-price--large">${money(price.priceCents)} <span>${money(unitPriceCents(price))}/${price.unit === "g" ? "kg" : "litre"}</span></p><p class="grocery-reviewed">Checked ${esc(date(offer.lastChecked))}. Product price excludes delivery.</p>
+      ${deliveryNotice(price.deliveryNotice)}
       <div class="grocery-date-note"><h2>Check the batch date before paying</h2><p>${esc(price.dateNote)} We have not inspected the supplied product or verified its condition.</p></div>
       <dl class="grocery-product-facts"><div><dt>${price.priceSource ? "Availability" : "Online availability"}</dt><dd>${esc(price.availability)}</dd></div><div><dt>Delivery & collection</dt><dd>${esc(price.delivery)}</dd></div><div><dt>End date</dt><dd>${offer.expiresAt ? esc(date(offer.expiresAt)) : "No promotional end date stated. Recheck price and availability before ordering."}</dd></div><div><dt>How we compare</dt><dd>Unit price uses ${price.quantity}${esc(price.unit)} net pack ${price.unit === "g" ? "weight" : "volume"}. This is a checked retailer price, not a verified saving against another supermarket.</dd></div></dl>
       <a class="btn btn--primary" href="${attr(preview ? offer.destinationUrl : offerData.getOfferExitPath(offer))}"${analytics("official-source", offer.id, offer.destinationUrl, "retailer_handoff")} target="_blank" rel="noopener noreferrer">Check current price at ${esc(offer.brand)} <span aria-hidden="true">↗</span></a><p class="grocery-small">Opens the retailer's website. Purchase required; no coupon needed.</p>${sources([{ label: "Product source", href: offer.sourceUrl, id: offer.id, role: "product_source" }, { label: "Delivery terms", href: price.deliveryUrl, id: offer.id, role: "delivery_terms" }])}</article></div><section class="grocery-section grocery-prose"><h2>Conditions recorded in our check</h2><p>${esc(offer.terms)}</p><p><a href="${hub}#price-checked-finds">Back to price-checked grocery finds →</a></p></section>`;

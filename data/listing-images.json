@@ -10331,5 +10331,60 @@
     "sourcePage": "https://www.cfaomobility.co.za/competitions/t-select-and-win-a-fuel-voucher-at-cfao-mobility-toyota-kroonstad",
     "generationPrompt": "Create one portrait 2:3 sheet of SIX high quality separate landscape editorial illustrations arranged in EXACTLY TWO COLUMNS AND THREE ROWS. Equal size cells, each exactly half the width and a third of the height. Straight cuts, no gutters, no border, no shared background, no collage overlap. All six are DIFFERENT standalone illustrations for a South African consumer magazine. Saturated, elegant mid-century travel poster and contemporary screenprint style, tactile paper grain, cut-paper shapes, crisp long shadows. One simple central group per panel leaving the outer 15 percent clear. Absolutely no lettering, text, numbers, currency, logos, brands, labels or people. \nTop left on crimson red: an upright unbranded red and cream striped takeaway paper bag, a small till slip with faint lines and a compact cobalt blue portable speaker with a fabric grille on a counter.\nTop right on sunny yellow: a cobalt school backpack and an exercise book with pencils and a ruler, next to a plain small milk powder pouch.\nMiddle left on pastel teal: a meal of exactly two pieces of crispy fried chicken next to a mini white loaf of bread and one small takeaway soda cup with a straw on a tray, no chips.\nMiddle right on deep green: a woven gift hamper covered with cream wrapping tied with a yellow bow and a small white card with one blank green speech bubble, no contents visible.\nBottom left on bright mint: two chocolate bars peeking from plain dark wrappers beside a red cricket ball with a white seam and a cricket bat on a green pitch. \nBottom right on warm orange: a clean silver motor car brake disc and a pleated car filter alongside a green petrol pump nozzle, simple workshop scene.",
     "provenance": "FreeHub editorial illustration generated with OpenAI image generation on 22 December 2026. Cropped from the lower right of a six-scene sheet. The provider terms had no suitable campaign artwork."
+  },
+  "looters-marino-macaroni-400g": {
+    "src": "/assets/grocery-savings/looters-marino-macaroni-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-23",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/marino-macaroni-dry-pasta/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/06/Marino-Macaroni-Dry-Pasta.webp",
+    "alt": "Marino macaroni 400g as pictured by Looters",
+    "caption": "Official Looters photo. Packaging and batch dates may vary."
+  },
+  "looters-corona-red-split-lentils-500g": {
+    "src": "/assets/grocery-savings/looters-corona-red-split-lentils-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-23",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/corona-red-split-lentils/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/12/New-Template-6.webp",
+    "alt": "Corona red split lentils 500g as pictured by Looters",
+    "caption": "Official Looters photo. Packaging and batch dates may vary."
+  },
+  "looters-corona-red-speckled-beans-500g": {
+    "src": "/assets/grocery-savings/looters-corona-red-speckled-beans-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-23",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/corona-red-speckled-beans/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/12/New-Template-7.webp",
+    "alt": "Corona red speckled beans 500g as pictured by Looters",
+    "caption": "Official Looters photo. Packaging and batch dates may vary."
+  },
+  "best-before-more-jam-mixed-fruit-600g": {
+    "src": "/assets/grocery-savings/best-before-more-jam-mixed-fruit-600g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-23",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/more-jam-mixed-fruit-600g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/01/6009669050795.jpg",
+    "alt": "More Jam mixed fruit 600g as pictured by Best Before",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-la-italiana-smooth-peanut-butter-800g": {
+    "src": "/assets/grocery-savings/best-before-la-italiana-smooth-peanut-butter-800g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-23",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-800g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/10/6009697957691a.jpg",
+    "alt": "La Italiana smooth peanut butter 800g as pictured by Best Before",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }

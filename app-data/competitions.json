@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-23",
-  "count": 178,
+  "count": 177,
   "competitions": [
     {
       "id": "tropika-pep-stylo-quantum-weekly-draws-2026",
@@ -1315,31 +1315,6 @@
       "termsUrl": "https://www.colgate.com/content/dam/cp-sites-aem/oral-care/oral-care-center/en_za/competitions/pdfs/mr-d-competition.pdf",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
-    },
-    {
-      "id": "car-magazine-cat-footwear-december-2026",
-      "title": "Win a pair of CAT shoes with CAR magazine",
-      "brand": "CAR magazine / CAT Footwear",
-      "summary": "One South African reader can choose a pair of CAT shoes, subject to availability. Enter through the official Instagram competition post.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-01/car-magazine-cat-footwear-december-2026.webp",
-      "closingDate": "2026-12-31",
-      "category": "Lifestyle",
-      "prizeName": "One pair of CAT shoes of the winner’s choice, subject to availability",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Instagram",
-      "eligibility": "South African residents aged 18 and over. Employees of CAT Footwear, CAR magazine, their agencies and their immediate families are excluded.",
-      "entrySteps": [
-        "Follow @catfootwearsa and @carmagazinesa on Instagram.",
-        "Like the official competition post.",
-        "Share that post to your Instagram Story and tag both accounts."
-      ],
-      "officialUrl": "https://www.carmag.co.za/sponsored/competition-win-caterpillar-footwear-car-magazine/",
-      "termsUrl": "https://www.carmag.co.za/sponsored/competition-win-caterpillar-footwear-car-magazine/",
-      "lastChecked": "2026-12-01",
-      "isHighValue": true,
       "isClosingSoon": false
     },
     {
