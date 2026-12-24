@@ -5872,5 +5872,84 @@
         "href": "/competitions/"
       }
     ]
+  },
+  {
+    "id": "kearney-africa-super-case-competition-2027",
+    "slug": "guides/kearney-africa-super-case-competition-2027",
+    "title": "Kearney Africa Super Case Competition 2027 application | FreeHub",
+    "heading": "How to apply for Kearney Africa’s 2027 Super Case Competition",
+    "description": "Check who can apply, which transcripts to include with a one-page CV and what Kearney promises winners of its South African consulting case competition.",
+    "intro": "Kearney’s Johannesburg office is inviting students graduating in 2027 and experienced professionals across South Africa to work through a consulting case. Winners get a guaranteed first-round interview. Applying or taking part does not guarantee a job.",
+    "article": true,
+    "datePublished": "2026-12-24",
+    "dateModified": "2026-12-24",
+    "lastReviewed": "2026-12-24",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "Check the application before collecting documents",
+        "paragraphs": [
+          "Search for reference JR100644 on Kearney’s careers site. The Apply button was visible on 24 December 2026. Kearney gave no closing date on the listing, so check that it is still accepting applications before you prepare files.",
+          "The posting lists no application fee. Allow for data costs and check the format, venue and any travel arrangements with Kearney before making plans."
+        ],
+        "sources": [
+          {
+            "label": "Kearney Africa vacancy JR100644",
+            "href": "https://kearney.wd504.myworkdayjobs.com/en-US/External/job/Johannesburg/Kearney-Africa-Super-Case-Competition-2027_JR100644?locale=en"
+          }
+        ]
+      },
+      {
+        "heading": "What to put in the application",
+        "table": {
+          "caption": "Kearney’s document checklist",
+          "headers": [
+            "Required file",
+            "Check before uploading"
+          ],
+          "rows": [
+            [
+              "One-page CV",
+              "Use a short example of a problem you solved, the decision you made and its outcome. Keep the whole CV to one page."
+            ],
+            [
+              "All academic transcripts",
+              "Include your senior certificate or equivalent as well as your academic transcripts. Your latest results slip alone may leave out earlier years."
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What the case tests",
+        "paragraphs": [
+          "The exercise simulates consulting work. You can ask questions, meet consultants and recruiters and get feedback on your performance.",
+          "To practise, take a simple question such as why a busy shop is earning less. Separate the number of sales from the profit on each sale. Decide which figures you would ask for first and explain how they would change your recommendation."
+        ]
+      },
+      {
+        "heading": "Where to send your files",
+        "paragraphs": [
+          "Use Apply on the official Kearney listing. Check the reference and employer first. Keep your CV and academic records off FreeHub and public comment threads."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Check Kearney’s application",
+        "href": "https://kearney.wd504.myworkdayjobs.com/en-US/External/job/Johannesburg/Kearney-Africa-Super-Case-Competition-2027_JR100644?locale=en",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Free 2027 university funding guide",
+        "href": "/resources/exam-survival-university-funding-guide-2027/"
+      },
+      {
+        "label": "Browse South African competitions",
+        "href": "/competitions/"
+      }
+    ]
   }
 ]

@@ -166,69 +166,27 @@
   "durban-festive-lights-2026": {
     "sections": [
       {
-        "heading": "Which Durban light display costs less?",
+        "heading": "Compare the two entry times",
         "paragraphs": [
-          "Compare the ticket price for your date before choosing a venue. At R50 a Trail ticket costs R20 less than the lowest Lights in the Park fare. At R95 it costs R15 more than the highest Park fare."
-        ],
-        "table": {
-          "caption": "Online prices per paying visitor and final dates for the 2026 festive season",
-          "headers": [
-            "Event and venue",
-            "Price",
-            "Last night"
-          ],
-          "rows": [
-            [
-              "Trail of Lights, Durban Botanic Gardens",
-              "R50 to R95",
-              "2 January 2027"
-            ],
-            [
-              "Lights in the Park, Camp Orchards, Hillcrest",
-              "R70 to R80",
-              "22 December 2026"
-            ],
-            [
-              "Lights in the Park, Chris Saunders Park, Umhlanga",
-              "R70 to R80",
-              "28 December 2026"
-            ]
-          ]
-        },
-        "sources": [
-          {
-            "label": "Trail of Lights online and door prices",
-            "href": "https://trailoflights.co.za/"
-          },
-          {
-            "label": "Lights in the Park prices and entry rules",
-            "href": "https://www.webtickets.co.za/V2/EventCategories.aspx?itemid=1606335840"
-          }
-        ]
-      },
-      {
-        "heading": "Budget for parking at the Botanic Gardens",
-        "paragraphs": [
-          "For two adults, a six-year-old and a two-year-old, budget for three tickets. With online tickets and R40 to park one car, the outing costs R190 to R325. Buying at the door would bring that to R400 if tickets were available. Parking at uMphafa field and the Visitors Complex entrance is limited.",
-          "Choose the 18:00 or 19:30 start. You can enter from that time on your ticket date and stay until 22:00. The Trail goes ahead in light rain. Webtickets only offers refunds for officially cancelled nights."
-        ]
-      },
-      {
-        "heading": "When to visit Lights in the Park",
-        "paragraphs": [
-          "Camp Orchards runs from 11 to 22 December. Chris Saunders Park runs from 12 to 28 December and shows no Christmas Day booking. Both open from 18:00 to 22:00 on event nights. Check the calendar for your venue before you travel. Children aged two and under get in free.",
-          "Both the Trail and Lights in the Park prohibit outside food and drinks. Allow extra for refreshments and check parking separately for Hillcrest or Umhlanga."
+          "When checked on 24 December, Webtickets showed R50 to R95 for the 18:00 slot on 26 December and R50 to R85 for 19:30. These ranges cover different tickets. Check the rate for each person and remaining capacity before travelling.",
+          "At R85 each, two standard tickets and R40 parking would come to R210. At the gate the same two R120 tickets plus parking would cost R280 if space remains. Ordinary free daytime admission ends before the trail."
         ],
         "sources": [
           {
-            "label": "Hillcrest dates and tickets",
-            "href": "https://www.webtickets.co.za/V2/EventCategory.aspx?itemid=1606348167"
+            "label": "Trail of Lights visitor questions",
+            "href": "https://trailoflights.co.za/contact-us/#faq"
           },
           {
-            "label": "Umhlanga dates and tickets",
-            "href": "https://www.webtickets.co.za/V2/EventCategory.aspx?itemid=1606347988"
+            "label": "Webtickets event and times",
+            "href": "https://www.webtickets.co.za/v2/event.aspx?itemid=1603559142"
           }
         ]
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Free daytime visits and picnic hours",
+        "href": "/resources/durban-botanic-gardens-free-entry/"
       }
     ]
   }

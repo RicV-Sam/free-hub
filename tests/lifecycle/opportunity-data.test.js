@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes the NSRI safety plan and Maritime Emergency Care course.
-  assert.equal(legacyResources.length, 122);
+  // Includes Durban Botanic Gardens and Bunny Zone. The museum keeps its existing record.
+  assert.equal(legacyResources.length, 124);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

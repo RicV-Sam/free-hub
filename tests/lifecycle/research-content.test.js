@@ -29,6 +29,33 @@ test("SA20 keeps its discovery link through preview, opening and archive without
   }
 });
 
+test("Gagasi school previews open together, keep separate rules and leave the feed after 8 January", () => {
+  const rows = require("../../data/competitions.json").filter(row =>
+    ["gagasi-fm-back-to-school-2027", "gagasi-fm-adopt-a-school-2027"].includes(row.id));
+  assert.equal(rows.length, 2);
+  assert.equal(new Set(rows.map(row => row.termsUrl)).size, 2);
+  try {
+    for (const [date, preview, count] of [
+      ["2026-12-25", true, 0],
+      ["2026-12-26", false, 2],
+      ["2027-01-08", false, 2],
+      ["2027-01-09", false, 0],
+    ]) {
+      shared.setReferenceTime(date + "T12:00:00+02:00");
+      const previews = upcomingPreviews(date);
+      for (const row of rows) {
+        assert.equal(previews.some(guide => guide.slug === "guides/" + row.id), preview);
+        assert.equal(row.url, row.termsUrl);
+        assert.equal(row.entryCostType, "unknown");
+      }
+      assert.equal(shared.getPublishedActiveCompetitions(rows).length, count);
+      assert.equal(buildMobileFeed(rows, { asOfDate: date }).count, count);
+    }
+  } finally {
+    shared.setReferenceTime();
+  }
+});
+
 test("the VW preview stays available for both scheduled builds before the stand opens", () => {
   const row = require("../../data/competitions.json").find(c => c.id === "vw-advanced-driving-sa-camp-fest-2027");
   try {

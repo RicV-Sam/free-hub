@@ -4756,5 +4756,122 @@
         ]
       }
     ]
+  },
+  "gagasi-fm-back-to-school-2027": {
+    "sections": [
+      {
+        "heading": "What to keep ready if selected",
+        "paragraphs": [
+          "For fees, ask the school for a stamped or letterheaded statement of 2027 fees for the learner’s grade and the school’s banking details. The station also asks for proof of income or an unemployment affidavit, a certified birth certificate or ID for the learner and certified parent or guardian ID.",
+          "For a voucher the station asks for the birth certificate, guardian ID and a signed indemnity form. These are follow-up requirements. Check the station’s request before sending them."
+        ],
+        "sources": [
+          {
+            "label": "Gagasi FM general competition rules",
+            "href": "https://gagasiworld.co.za/competition-terms-conditions/"
+          }
+        ]
+      }
+    ]
+  },
+  "gagasi-fm-adopt-a-school-2027": {
+    "sections": [
+      {
+        "heading": "Make the need clear in each photograph",
+        "paragraphs": [
+          "For a broken window, show the damaged frame and where it sits in the classroom. In the motivation, identify the room, what needs replacing and how the problem affects lessons. Ask the school for permission before taking pictures.",
+          "Check the delivery plan with Gagasi FM if selected. The rules refer to a year of assistance and also mention 15 October."
+        ],
+        "sources": [
+          {
+            "label": "Gagasi FM general competition rules",
+            "href": "https://gagasiworld.co.za/competition-terms-conditions/"
+          }
+        ]
+      }
+    ]
+  },
+  "sowetan-whatsapp-tv-air-fryer-2026": {
+    "sections": [
+      {
+        "heading": "Who won each prize?",
+        "paragraphs": [
+          "Sowetan named Elizabeth M. as the winner of a R5,999 Toshiba 55-inch smart TV and Kgabo L. as the winner of a R3,999 Hisense air fryer on 23 December 2026.",
+          "The announcement confirms the result. It does not establish that both prizes have been delivered."
+        ],
+        "sources": [
+          {
+            "label": "Sowetan winner announcement",
+            "href": "https://www.sowetan.co.za/news/2026-12-23-readers-win-big-with-sowetan-whatsapp-channel/"
+          }
+        ]
+      }
+    ]
+  },
+  "aesthetic-x-family-photoshoot-cape-town": {
+    "sections": [
+      {
+        "heading": "Agree on the meeting point before paying",
+        "paragraphs": [
+          "The listing names Stellenbosch Eden Forest as an option but also mentions a surcharge outside Helderberg. Ask the photographer to confirm your exact spot and the final amount in writing. A R200 to R350 location charge would take the total to R499 to R649 before any other extras.",
+          "Up to six people share one session. At six people the R299 base price works out to just under R50 each. The photographer supplies an online gallery for up to one year. Download the edited images while it is available."
+        ],
+        "sources": [
+          {
+            "label": "Photoshoot inclusions and cancellation policy",
+            "href": "https://daddysdeals.co.za/deals/cape-town/vouchers/1-hour-on-location-family-photoshoot-for-up-to-six-people/"
+          },
+          {
+            "label": "Daddy’s Deals voucher terms",
+            "href": "https://daddysdeals.co.za/terms-conditions/"
+          }
+        ]
+      }
+    ]
+  },
+  "ontours-atlantis-dunes-quad-biking-for-two": {
+    "sections": [
+      {
+        "heading": "What two people pay",
+        "table": {
+          "caption": "Minimum cost before transport",
+          "headers": [
+            "Item",
+            "Cost"
+          ],
+          "rows": [
+            [
+              "One voucher for two people",
+              "R999"
+            ],
+            [
+              "Two compulsory permits at R300 each",
+              "R600"
+            ],
+            [
+              "Total for two",
+              "R1,599"
+            ]
+          ]
+        },
+        "sources": [
+          {
+            "label": "OnTours voucher and permit conditions",
+            "href": "https://daddysdeals.co.za/deals/cape-town/vouchers/50-minute-quad-bike-experience-for-2-people-atlantis-dunes/"
+          },
+          {
+            "label": "Daddy’s Deals voucher terms",
+            "href": "https://daddysdeals.co.za/terms-conditions/"
+          }
+        ]
+      },
+      {
+        "heading": "Check the date and rider rules",
+        "paragraphs": [
+          "The guided outing includes a safety briefing at Atlantis Dunes. Check with OnTours how to arrange the permits and whether each person can drive or ride as a passenger. The under-four restriction does not tell you the minimum driving age.",
+          "Ask what happens to the permits if the weather changes. Allow time to rearrange a booking before 31 March."
+        ]
+      }
+    ]
   }
 }

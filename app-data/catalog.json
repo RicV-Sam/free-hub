@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-24",
-  "count": 154,
+  "count": 160,
   "counts": {
-    "freeStuff": 69,
-    "resources": 64,
+    "freeStuff": 72,
+    "resources": 67,
     "opportunities": 5,
-    "offers": 85
+    "offers": 88
   },
   "items": [
     {
@@ -184,6 +184,22 @@
       ],
       "watchOut": "Rules differ by municipality, so confirm eligibility, documents and limits with your own local municipality.",
       "lastChecked": "2026-07-31"
+    },
+    {
+      "id": "durban-natural-science-museum-free-entry",
+      "kind": "resource",
+      "title": "Durban Natural Science Museum: free City Hall galleries",
+      "provider": "Durban Natural Science Museum: free City Hall galleries",
+      "summary": "eThekwini Municipality lists free admission to the Natural Science Museum public galleries, first-floor City Hall cultural block, 234 Anton Lembede Street, Durban. No purchase, app, membership or citizenship requirement is stated for ordinary gallery admission.",
+      "category": "family-support",
+      "categoryLabel": "Free family outings and public services",
+      "officialUrl": "https://www.durban.gov.za/page/parks-recreation-culture-amenities",
+      "bestFor": "Durban visitors and local families looking for free public natural-history galleries",
+      "requirements": [
+        "Use the public galleries on the first floor of the City Hall cultural block. Visitor hours are 08:30 to 15:45 Monday to Saturday and 11:00 to 16:00 on Sundays and public holidays. Confirm festive changes on 031 311 2256. Budget for travel."
+      ],
+      "watchOut": "Do not touch displays unless interactive, disturb visitors, bring weapons or enter while intoxicated. Eating/drinking is limited to designated areas. Flash photography needs prior written consent; publishing photographs or videos also needs the director's prior written consent. The Kwa-Zuzulwazi Centre is temporarily closed and excluded. Research-collection visits have separate booking and permission conditions.",
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "stellenbosch-ai-literacy-access",
@@ -974,7 +990,7 @@
       "kind": "resource",
       "title": "Free 2027 university funding guide for South African students",
       "provider": "Free 2027 university funding guide for South African students",
-      "summary": "Exam Survival offers the 2027 University Funding South Africa PDF as a free download. The guide opened without an account or payment when checked.",
+      "summary": "Exam Survival’s 67-page University Funding South Africa guide for 2027 opened without payment or sign-in on 24 December. Check current deadlines with each funder.",
       "category": "online-courses",
       "categoryLabel": "Learning and career resources",
       "officialUrl": "https://www.examsurvival.co.za/",
@@ -983,7 +999,7 @@
         "A browser or PDF reader and enough data for the download. No application documents are needed to read it."
       ],
       "watchOut": "The provider describes this as today’s free gift and gives no end date. Recheck the price before downloading. Other study packs are sold separately. Verify any opportunity with the funder.",
-      "lastChecked": "2026-12-21"
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "nsri-free-skippers-guide",
@@ -1032,6 +1048,38 @@
       ],
       "watchOut": "Bravo Bravo states that the courses on the platform do not provide registered certification. Check any practical training or certificate requirements separately.",
       "lastChecked": "2026-12-23"
+    },
+    {
+      "id": "durban-botanic-gardens-free-entry",
+      "kind": "resource",
+      "title": "Durban Botanic Gardens free daytime entry",
+      "provider": "Durban Botanic Gardens free daytime entry",
+      "summary": "Ordinary daytime entry to Durban Botanic Gardens is free. Donations are voluntary. An informal family picnic does not need a booking.",
+      "category": "family-support",
+      "categoryLabel": "Free family outings and public services",
+      "officialUrl": "https://durbanbotanicgardens.org.za/visit/general-visitors-information/",
+      "bestFor": "Families and visitors planning a walk or an informal picnic in Berea.",
+      "requirements": [
+        "Use the Visitors Complex at 9A John Zikhali Road. Check the seasonal hours and special event notices before leaving home."
+      ],
+      "watchOut": "Budget for travel, food and any extras. Paid events have their own tickets. Formal functions require booking. No braais, open fires or ball games.",
+      "lastChecked": "2026-12-24"
+    },
+    {
+      "id": "bunny-zone-malvern-free-play",
+      "kind": "resource",
+      "title": "Bunny Zone in Malvern with two free play areas",
+      "provider": "Bunny Zone in Malvern with two free play areas",
+      "summary": "Durban Tourism lists no entrance fee and two free play areas at Bunny Zone on Hopewell Road.",
+      "category": "family-support",
+      "categoryLabel": "Free family outings and public services",
+      "officialUrl": "https://visitdurban.travel/space/bunny-zone",
+      "bestFor": "Parents and carers with toddlers and young children near Malvern, Queensburgh.",
+      "requirements": [
+        "Confirm opening times and access with the venue on 060 320 4877 before you travel. Plan to accompany the children."
+      ],
+      "watchOut": "No festive opening timetable was confirmed. Allow for travel and ask about prices before ordering food or choosing any extras.",
+      "lastChecked": "2026-12-24"
     },
     {
       "id": "two-oceans-aquarium-birthday-entry",
@@ -1873,6 +1921,25 @@
       "isSponsored": false
     },
     {
+      "id": "durban-festive-lights-2026",
+      "kind": "deal",
+      "title": "Durban Trail of Lights tickets online at R50 to R95",
+      "provider": "Durban Botanic Gardens",
+      "summary": "Compare your Webtickets slot with the R120 card-only gate price. Standard admission is advertised from R85. The R50 price depends on the ticket and time. Parking costs R40 per car.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1603559142",
+      "termsUrl": "https://trailoflights.co.za/contact-us/#faq",
+      "requirements": [
+        "Durban Botanic Gardens hosts the Trail of Lights from 18:00 to 22:00 through 2 January 2027, excluding 25 and 31 December. Select the date and entry time on Webtickets and check the ticket type before paying. A login is needed to continue. Gate sales depend on space. Children aged two and younger enter free with a full-paying adult. Everyone else needs a ticket."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-02",
+      "lastChecked": "2026-12-24",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "koodoo-vault-gems-birthday-reward",
       "kind": "deal",
       "title": "KOODOO Vault birthday voucher and Gems rewards",
@@ -2674,6 +2741,44 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-23",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "aesthetic-x-family-photoshoot-cape-town",
+      "kind": "deal",
+      "title": "R299 Aesthetic X family photoshoot for up to six people",
+      "provider": "Daddy’s Deals",
+      "summary": "Book an hour with Aesthetic X Photography in Helderberg or at Stellenbosch Eden Forest. The voucher includes 50 to 100 edited digital images. Confirm the exact spot and any travel charge first.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/1-hour-on-location-family-photoshoot-for-up-to-six-people/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "An adult must buy the voucher through Daddy’s Deals using a registered email address. Contact the operator to reserve a slot. The voucher alone does not confirm a booking. Use by 31 March 2027, subject to weather and availability. One voucher per buyer and per transaction. Give at least 24 hours’ notice to cancel. Late cancellations and no-shows forfeit the offer. Allow R100 per extra person, R200 to R350 for other locations and extra for prints or albums."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2026-12-24",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "ontours-atlantis-dunes-quad-biking-for-two",
+      "kind": "deal",
+      "title": "Atlantis Dunes quad biking for two costs R1,599 with permits",
+      "provider": "Daddy’s Deals",
+      "summary": "The OnTours voucher costs R999. Add two compulsory R300 permits for a total of R1,599 before transport. The first eligible date for the 50-minute ride is 6 January 2027.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/50-minute-quad-bike-experience-for-2-people-atlantis-dunes/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "An adult must buy the voucher through Daddy’s Deals using a registered email address. Contact the operator to reserve a slot. The voucher alone does not confirm a booking. Buy both permits before riding. This Atlantis Dunes voucher excludes 17 December 2026 to 5 January 2027 inclusive. Use from 6 January to 31 March 2027, subject to weather and availability. Limit two vouchers per buyer and transaction. Under-fours are excluded. Confirm driver and passenger requirements with OnTours. Give 72 hours’ notice to cancel. Late cancellations and no-shows forfeit the offer."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2026-12-24",
       "isAffiliate": false,
       "isSponsored": false
     }

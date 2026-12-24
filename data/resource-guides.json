@@ -3698,7 +3698,7 @@
         "answer": "The free PDF opened separately. No paid study pack or school starter bundle was required when checked."
       }
     ],
-    "sourceSummary": "Exam Survival advertises the guide on its homepage. FreeHub checked the edition and access to the file. No funding award or application is offered by FreeHub.",
+    "sourceSummary": "On 24 December 2026, FreeHub opened the 67-page PDF from Exam Survival without logging in or paying. The provider gives no fixed end date for the free gift. Individual bursaries have their own deadlines and applications.",
     "sourceLinks": [
       {
         "label": "Exam Survival free gift listing",
@@ -3936,5 +3936,187 @@
       "Online study"
     ],
     "exitNote": "Choose MEC: First Aid in the course catalogue. Registration happens on Bravo Bravo."
+  },
+  {
+    "resourceId": "durban-botanic-gardens-free-entry",
+    "provider": "Durban Botanic Gardens",
+    "title": "Durban Botanic Gardens free entry and picnic hours | FreeHub",
+    "description": "Plan a free daytime visit to Durban Botanic Gardens in Berea. Check summer and winter hours, the picnic rules and when a separate ticket is needed.",
+    "intro": "For a free family outing, take a picnic to Durban Botanic Gardens during public visiting hours. Use the entrance at the Visitors Complex, 9A John Zikhali Road, Berea. The donation box is optional.",
+    "accessHeading": "Plan around the gates",
+    "accessNote": "The Gardens publish daily hours including public holidays. Special events can change access. Call 031 322 4021 before a long trip, especially during the festive season.",
+    "steps": [
+      "From 16 September to 15 April, plan for 07:30 to 17:45. From 16 April to 15 September the gates close earlier, at 17:15, with the same 07:30 opening time.",
+      "Look for notices about your date. Leave enough time to walk back to the Visitors Complex before closing.",
+      "For a simple family picnic, bring ready-to-eat food. Leave braais, skottles, balloons and ball games at home."
+    ],
+    "sections": [
+      {
+        "heading": "When a picnic needs a booking",
+        "paragraphs": [
+          "An informal family picnic needs no booking. For a formal picnic or function, contact the Functions Department on 031 322 4020 before inviting guests. The rules exclude structures and jumping castles."
+        ]
+      },
+      {
+        "heading": "Daytime entry and night events",
+        "paragraphs": [
+          "An ordinary visit ends at closing time. The Trail of Lights is a separately ticketed evening event. A daytime visit does not let you stay for it. If you only want a walk, check the daytime notices before buying any event ticket."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to donate at the entrance?",
+        "answer": "No. The Gardens welcome voluntary donations."
+      },
+      {
+        "question": "Can we have a braai?",
+        "answer": "No. Open fires, braais and skottles are prohibited. Pack a cold picnic instead."
+      }
+    ],
+    "sourceSummary": "FreeHub checked the Gardens’ visitor page and picnic rules for ordinary admission. Special event prices and access can change.",
+    "sourceLinks": [
+      {
+        "label": "Visitor information and hours",
+        "href": "https://durbanbotanicgardens.org.za/visit/general-visitors-information/"
+      },
+      {
+        "label": "Picnic rules and booking contacts",
+        "href": "https://durbanbotanicgardens.org.za/about/faq/"
+      },
+      {
+        "label": "Public event calendar",
+        "href": "https://durbanbotanicgardens.org.za/events/upcoming-public-events/"
+      }
+    ],
+    "ctaHeading": "Check the date of your visit",
+    "ctaText": "Use the Gardens’ visitor page to confirm the entrance and opening hours.",
+    "ctaLabel": "See visitor information",
+    "trustItems": [
+      "Free daytime admission",
+      "Informal picnics",
+      "Berea, Durban"
+    ],
+    "exitTrustItems": [
+      "Gardens visitor page",
+      "Check event notices"
+    ],
+    "exitNote": "Check for changes to daytime access. Evening events are separate."
+  },
+  {
+    "resourceId": "bunny-zone-malvern-free-play",
+    "provider": "Durban Tourism",
+    "title": "Bunny Zone Malvern free play areas and directions | FreeHub",
+    "description": "Durban Tourism lists two free play areas for young children at Bunny Zone in Malvern. Get the Hopewell Road location and check what to ask before a visit.",
+    "intro": "Bunny Zone on Hopewell Road in Malvern, Queensburgh, has two play areas for toddlers and young children. Durban Tourism lists both play areas and entrance as free.",
+    "accessHeading": "Phone before setting out",
+    "accessNote": "Call 060 320 4877 and ask whether both areas are open on your chosen day. The tourism listing does not confirm a festive timetable.",
+    "steps": [
+      "Use the Hopewell Road, Malvern address on Durban Tourism’s venue page. Check the map before arranging a lift.",
+      "Tell the venue the ages of the children. Ask about suitable equipment, adult supervision and any restrictions on your date.",
+      "Confirm whether you need to book and what, if anything, costs extra. Keep travel, food and optional purchases in a separate budget."
+    ],
+    "sections": [
+      {
+        "heading": "What the free visit covers",
+        "paragraphs": [
+          "You can plan around free entrance and play. If you are going with several children, ask which activities are in the two free areas and check any extra charge per child before agreeing to it."
+        ]
+      },
+      {
+        "heading": "If you are planning a group outing",
+        "paragraphs": [
+          "Check group sizes and arrangements directly. Ordinary free play access alone does not establish that a party, dedicated space or refreshments are included."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does Durban Tourism give a closing date?",
+        "answer": "No fixed end date is shown for free play. Check current access with the venue."
+      },
+      {
+        "question": "Is Bunny Zone open on Christmas Day?",
+        "answer": "FreeHub could not confirm Christmas Day hours. Call the venue before travelling."
+      }
+    ],
+    "sourceSummary": "Durban Tourism is the source for the address, contact number and two free play areas. Holiday hours need a direct check.",
+    "sourceLinks": [
+      {
+        "label": "Bunny Zone on Durban Tourism",
+        "href": "https://visitdurban.travel/space/bunny-zone"
+      }
+    ],
+    "ctaHeading": "Find the venue",
+    "ctaText": "Check the map and contact details on the Durban Tourism listing.",
+    "ctaLabel": "See Bunny Zone details",
+    "trustItems": [
+      "Two free play areas",
+      "Young children",
+      "Malvern, Queensburgh"
+    ],
+    "exitTrustItems": [
+      "Durban Tourism",
+      "Call ahead"
+    ],
+    "exitNote": "Ask the venue about holiday hours and any extras."
+  },
+  {
+    "resourceId": "durban-natural-science-museum-free-entry",
+    "provider": "eThekwini Municipality",
+    "title": "Durban Natural Science Museum free entry and hours | FreeHub",
+    "description": "Find the free City Hall galleries at Durban Natural Science Museum, check public visiting hours and see which areas and activities have separate rules.",
+    "intro": "For a free indoor outing, head to the first floor of the City Hall cultural block at 234 Anton Lembede Street in Durban. The Natural Science Museum’s public galleries are free to enter.",
+    "accessHeading": "Use the gallery visiting hours",
+    "accessNote": "The municipality lists operating hours and visitor hours separately. Plan around the visitor times below and confirm festive arrangements on 031 311 2256.",
+    "steps": [
+      "Monday to Saturday, allow time for a visit between 08:30 and 15:45. On Sundays and public holidays, the published visitor times are 11:00 to 16:00.",
+      "Look for the Natural Science Museum public galleries at City Hall. The research collections have different access arrangements.",
+      "Leave displays untouched unless marked interactive. Use only designated areas for food and drinks."
+    ],
+    "sections": [
+      {
+        "heading": "Which parts can you visit?",
+        "paragraphs": [
+          "Plan a self-guided visit to the public galleries. The municipal page lists the Kwa-Zuzulwazi Centre as temporarily closed. For a research collection visit, arrange permission and a booking separately."
+        ]
+      },
+      {
+        "heading": "What to check before taking pictures",
+        "paragraphs": [
+          "Flash photography requires prior written consent. Publishing photographs or video also requires the director’s prior written consent. Check with staff before photographing exhibits or planning a public post."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can we visit on a public holiday?",
+        "answer": "The published public holiday hours are 11:00 to 16:00. Confirm the particular holiday by phone before travelling."
+      },
+      {
+        "question": "Is this a free research collection tour?",
+        "answer": "Free admission covers the City Hall public galleries. Ask the museum about access to research collections."
+      }
+    ],
+    "sourceSummary": "FreeHub checked the Natural Science Museum entry on the municipality’s amenities page, including visiting times and the temporary centre closure.",
+    "sourceLinks": [
+      {
+        "label": "eThekwini museums and amenities",
+        "href": "https://www.durban.gov.za/page/parks-recreation-culture-amenities"
+      }
+    ],
+    "ctaHeading": "Confirm City Hall access",
+    "ctaText": "Find Natural Science Museum under museums on the municipal page.",
+    "ctaLabel": "Check the museum listing",
+    "trustItems": [
+      "Free public galleries",
+      "Durban City Hall",
+      "Check holiday hours"
+    ],
+    "exitTrustItems": [
+      "eThekwini Municipality",
+      "Visitor timetable"
+    ],
+    "exitNote": "Look for the public galleries at 234 Anton Lembede Street."
   }
 ]
