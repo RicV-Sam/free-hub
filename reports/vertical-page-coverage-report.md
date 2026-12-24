@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-23
+Generated: 2026-12-24
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -68,14 +68,13 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 44
+- Matching active public competitions: 43
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a gaming PC with Logitech G and Computer Mania (logitech-g-computer-mania-gaming-pc) | 2026-12-25 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -126,14 +125,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 58
+- Matching active public competitions: 57
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Clicks 12 Days of Festive calendar competition (clicks-12-days-of-festive-2026) | 2026-12-23 | membership-required | yes | yes | Online entry mentioned in entry text | none |
 | CTM Year-End Sale: Win an Australia Trip for Two (ctm-australia-trip-competition-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
 | 1Life Hellopeter December R2,000 review competition (1life-hellopeter-december-2026) | 2026-12-24 | free-entry | yes | yes | Online entry tag | none |
 | Win R100,000 cash in the Computer Mania Festive Gift Guide draw (computer-mania-festive-gift-guide-2026) | 2026-12-24 | purchase-required | yes | yes | Online entry tag | none |
@@ -238,14 +236,13 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 17
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
@@ -269,14 +266,13 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 27
+- Matching active public competitions: 26
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Aramex Store-to-Door R5,000 Checkers voucher draw (aramex-checkers-store-to-door-2026) | 2026-12-23 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |

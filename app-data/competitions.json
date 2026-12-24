@@ -1,110 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-23",
-  "count": 179,
+  "asOfDate": "2026-12-24",
+  "count": 175,
   "competitions": [
-    {
-      "id": "tropika-pep-stylo-quantum-weekly-draws-2026",
-      "title": "Tropika and PEP weekly Stylo Quantum smartphone competition",
-      "brand": "Clover / Tropika / PEP",
-      "summary": "Clover is giving away two Stylo Quantum phones in each weekly round of its Tropika Island of Treasure social campaign. Each phone is valued at R1,499.",
-      "imageUrl": "https://freehub.co.za/assets/listings/tropika-pep-stylo-quantum-weekly-draws-2026.webp",
-      "closingDate": "2026-12-23",
-      "closingAt": "2026-12-23T23:00:00+02:00",
-      "category": "Tech",
-      "prizeName": "Stylo Quantum smartphone worth R1,499",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "Permanent South African residents aged 18 or older with valid 13-digit South African ID. Follow the official @MyTropika account on the platform used to enter.",
-      "entrySteps": [
-        "Use the profile links in Clover’s rules to find @MyTropika on Facebook, Instagram, X or TikTok.",
-        "Follow the account, locate the current PEP Stylo competition post and answer its weekly question in a comment.",
-        "Include both #Tropika and #IslandofTreasure. The final round runs from 21:00 SAST on 16 December to 23:00 SAST on 23 December 2026. Use the question on that round’s post."
-      ],
-      "officialUrl": "https://www.clover.co.za/competitions/pep-stylo-social-media-competition/",
-      "termsUrl": "https://www.clover.co.za/competitions/pep-stylo-social-media-competition/",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "aramex-checkers-store-to-door-2026",
-      "title": "Aramex Store-to-Door R5,000 Checkers voucher draw",
-      "brand": "Aramex South Africa",
-      "summary": "The Checkers sleeve is only the first step. To qualify for the R5,000 grocery voucher, you also need an accepted shipment and an Instagram follow that lasts until the draw.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-12/aramex-checkers-store-to-door-2026.webp",
-      "closingDate": "2026-12-23",
-      "closingAt": "2026-12-23T23:59:00+02:00",
-      "category": "Vouchers",
-      "prizeName": "One R5,000 Checkers grocery voucher",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Paid shipment and Instagram follow",
-      "eligibility": "Ordinary South African residents aged 18+ with a valid SA identity document or passport and accurate contact details. Campaign staff, suppliers, agents and their immediate families are excluded.",
-      "entrySteps": [
-        "Buy a qualifying Aramex Store-to-Door flyer bag at Checkers. Keep the receipt. Other retailers selling sleeves are outside this draw.",
-        "Create and pay for the shipment through Aramex during the competition. It must be accepted for carriage. Cancelled, refunded or disputed shipments do not qualify.",
-        "Follow @aramexsouthafrica on Instagram during the campaign and stay a follower until the draw. Keep proof of the follow and shipment."
-      ],
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/store-to-door-competition-ts-cs.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/store-to-door-competition-ts-cs.pdf",
-      "lastChecked": "2026-12-12",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "clicks-12-days-of-festive-2026",
-      "title": "Clicks 12 Days of Festive calendar competition",
-      "brand": "Clicks",
-      "summary": "Clicks is opening two prize doors a day over six days. Each question has its own entry window and the full calendar has a separate qualification rule.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/clicks-12-days-of-festive-2026.webp",
-      "closingDate": "2026-12-23",
-      "category": "Shopping",
-      "prizeName": "a Clicks festive door prize or the full calendar",
-      "entryCostType": "membership_required",
-      "entryCostLabel": "Membership required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents aged 18 or over with a Clicks ClubCard, email address and Facebook and Instagram accounts. The rules exclude connected staff and their families.",
-      "entrySteps": [
-        "Open the official Clicks calendar and select a door that is accepting answers. Look again later in the day for the second question.",
-        "Answer the question and enter your details, including the same 13-digit ClubCard number each time. Read the marketing consent before you submit.",
-        "Submit once per door. Check your messages regularly as winners have one working day to respond."
-      ],
-      "officialUrl": "https://mc1w6lkhr1jv2sf1t3qpvl2nk42y.pub.sfmc-content.com/qgicxe4ge0p",
-      "termsUrl": "https://woobox.com/chvxhv/rules",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "clicks-festive-beauty-box-2026",
-      "title": "Win one of 20 Clicks Festive Beauty Boxes",
-      "brand": "Clicks",
-      "summary": "Clicks has twenty R2,000 beauty boxes to give away. Pick your social platform carefully because the Facebook entry needs a photo.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/clicks-festive-beauty-box-2026.webp",
-      "closingDate": "2026-12-23",
-      "category": "Beauty",
-      "prizeName": "one of 20 R2,000 Clicks Festive Beauty Boxes",
-      "entryCostType": "membership_required",
-      "entryCostLabel": "Membership required",
-      "purchaseRequired": false,
-      "entryMethod": "Social",
-      "eligibility": "South African residents aged 18 or over with a Clicks ClubCard, email address and Facebook and Instagram accounts. The rules exclude connected staff and their families.",
-      "entrySteps": [
-        "Read the ClubCard rules and marketing clause. Find the Festive Beauty Box giveaway on the official Clicks social pages.",
-        "On Facebook, share a photo of your wishlist and tag a friend. On Instagram, comment with your wishlist and tag a friend. Choose the route for your platform.",
-        "Keep your ClubCard and email details current and check for a winner notification."
-      ],
-      "officialUrl": "https://clicks.co.za/clubcard/competitions/festive-beauty-box-competition",
-      "termsUrl": "https://woobox.com/6qqwck/rules",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "ctm-australia-trip-competition-2026",
       "title": "CTM Year-End Sale: Win an Australia Trip for Two",
@@ -708,7 +606,7 @@
       "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=470",
       "lastChecked": "2026-11-29",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "buco-festive-hilux-2026",
@@ -731,7 +629,7 @@
       "termsUrl": "https://www.buco.co.za/buco-win-a-toyota-hilux",
       "lastChecked": "2026-12-01",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "fnb-connect-vodacom-be-a-winner-2026",
@@ -755,7 +653,7 @@
       "termsUrl": "https://www.online.fnb.co.za/downloads/terms/2026/Vodacom-Be-a-Winner-Terms-and-Conditions.pdf",
       "lastChecked": "2026-11-22",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "capitec-pay-canva-pro-november-2026",
@@ -779,7 +677,7 @@
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/capitec-pay-canva-competition-tcs.pdf",
       "lastChecked": "2026-11-29",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "alpha-pharm-alpha-52-cash-2026",
@@ -804,7 +702,7 @@
       "termsUrl": "https://alpha52.co.za/terms-and-conditions/",
       "lastChecked": "2026-07-10",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "volkswagen-easydrive-maintenance-plan-2026",
@@ -830,7 +728,7 @@
       "termsUrl": "https://www.vw.co.za/idhub/content/dam/onehub_pkw/importers/za/editorials/owners-services-4-0/Ts-and-Cs-EasyDrive-Competition-2026-Final.pdf",
       "lastChecked": "2026-06-27",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "capitec-tactical-flexi-voucher-2026",
@@ -855,7 +753,7 @@
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/capitec-tactical-flexi-voucher-competition-tcs.pdf",
       "lastChecked": "2026-07-31",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "era-bin-it-to-win-it-2026",
@@ -879,7 +777,7 @@
       "termsUrl": "https://eranpc.co.za/terms-conditions-bin-it-to-win-it/",
       "lastChecked": "2026-10-11",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "four-paws-paws-for-a-cause-raffle-2026",
@@ -903,7 +801,7 @@
       "termsUrl": "https://donate.four-paws.org.za/s/terms-and-conditions",
       "lastChecked": "2026-08-28",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "builders-ratings-reviews-2026",
@@ -929,7 +827,7 @@
       "termsUrl": "https://www.builders.co.za/ratings-reviews-terms-conditions",
       "lastChecked": "2026-09-17",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "clicks-energizer-cashback-october-december-2026",
@@ -956,7 +854,7 @@
       "termsUrl": "https://woobox.com/wgoqn2/rules",
       "lastChecked": "2026-10-03",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "oxford-half-million-october-december-2026",
@@ -981,7 +879,7 @@
       "termsUrl": "https://www.oxfordfreshmarket.co.za/competitions/win-a-share-of-half-a-million",
       "lastChecked": "2026-10-03",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "playgolf-parys-srixon-driver-2026",
@@ -1006,7 +904,7 @@
       "termsUrl": "https://playgolfapp.co.za/parys",
       "lastChecked": "2026-10-03",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "dis-chem-energizer-october-december-2026",
@@ -1031,7 +929,7 @@
       "termsUrl": "https://www.dischem.co.za/energizer-october-2026-competition",
       "lastChecked": "2026-10-03",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "powerade-rwc-2026",
@@ -1057,7 +955,7 @@
       "termsUrl": "https://www.coca-cola.com/za/en/legal/terms-and-conditions-powerade-rwc-2026",
       "lastChecked": "2026-10-08",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "gotyme-five-transactions-2026",
@@ -1081,7 +979,7 @@
       "termsUrl": "https://gotyme.co.za/personal/terms-and-conditions-for-campaigns",
       "lastChecked": "2026-10-08",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "jwd-win-a-website-2026",
@@ -1108,7 +1006,7 @@
       "termsUrl": "https://www.jwd.co.za/win-a-website/",
       "lastChecked": "2026-10-21",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "tropika-island-treasure-engen-2026",
@@ -1135,7 +1033,7 @@
       "termsUrl": "https://www.clover.co.za/competitions/tropika-island-of-treasure-engen-competition/",
       "lastChecked": "2026-10-21",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "sparletta-local-jewels-2026",
@@ -1160,7 +1058,7 @@
       "termsUrl": "https://www.coca-cola.com/za/en/legal/terms-and-conditions-sparletta-2026",
       "lastChecked": "2026-10-30",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "bic-summer-braai-2026",
@@ -1185,7 +1083,7 @@
       "termsUrl": "https://mea.bic.com/en-za/lighters/bic-summer-braai-competition-terms-and-conditions",
       "lastChecked": "2026-10-30",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "haier-unlock-match-day-2026",
@@ -1212,7 +1110,7 @@
       "termsUrl": "https://docs.google.com/document/d/1rQeZjxEaDAzvxDJI-76r4zcdUPeJ78WY/edit",
       "lastChecked": "2026-11-09",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "cashbuild-protea-glen-tembisa-back-to-school-2026",
@@ -1238,7 +1136,7 @@
       "termsUrl": "https://www.cashbuild.co.za/module/smartblog/download?id=465",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "penguin-post-issue-45-book-stack-2026",
@@ -1263,7 +1161,7 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-pp45-win-a-book-stack/",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "fnb-festive-spend-100-million-ebucks-2026",
@@ -1289,7 +1187,7 @@
       "termsUrl": "https://www.rmbprivatebank.com/downloads/terms/RMB/Win-your-share-of-100-million-eBucks.pdf",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "colgate-mr-d-voucher-quiz-2026",
@@ -1314,7 +1212,7 @@
       "termsUrl": "https://www.colgate.com/content/dam/cp-sites-aem/oral-care/oral-care-center/en_za/competitions/pdfs/mr-d-competition.pdf",
       "lastChecked": "2026-11-26",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "nu-metro-absa-grocery-vouchers-december-2026",
@@ -1339,7 +1237,7 @@
       "termsUrl": "https://numetro.co.za/a-season-of-rewards-with-absa/",
       "lastChecked": "2026-12-01",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "absolute-pets-cat-in-the-hat-spend-and-win-2026",
@@ -1364,7 +1262,7 @@
       "termsUrl": "https://www.absolutepets.com/cat-in-the-hat-competition",
       "lastChecked": "2026-12-02",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beautysouthafrica-lamelle-summer-skincare-2026",
@@ -1390,7 +1288,7 @@
       "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
       "lastChecked": "2026-12-02",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beautysouthafrica-bio-sculpture-festive-nail-care-2026",
@@ -1416,7 +1314,7 @@
       "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
       "lastChecked": "2026-12-02",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "sa-rugby-magazine-cat-footwear-december-2026",
@@ -1441,7 +1339,7 @@
       "termsUrl": "https://www.sarugbymag.co.za/win-pair-cat-footwear/",
       "lastChecked": "2026-12-03",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "house-and-home-festive-giveaways-2026",
@@ -1466,7 +1364,7 @@
       "termsUrl": "https://www.houseandhome.co.za/documents/HH-FESTIVE-GIVEAWAYS-2026-COMPETITION-TsCs.pdf",
       "lastChecked": "2026-12-03",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "radio-2000-iyouth-endala-vip-tickets-2026",
@@ -1492,7 +1390,7 @@
       "termsUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
       "lastChecked": "2026-12-04",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "bluff-meat-supply-spin-and-win-december-2026",
@@ -1518,7 +1416,7 @@
       "termsUrl": "https://bluffmeatsupply.co.za/spin-win-2/",
       "lastChecked": "2026-12-04",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "link-cape-town-ride-credit-2026",
@@ -1544,7 +1442,7 @@
       "termsUrl": "https://www.getlink.co.za/win",
       "lastChecked": "2026-12-06",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "cute-pet-sa-january-2027",
@@ -1569,7 +1467,7 @@
       "termsUrl": "https://www.cutepet.co.za/rules",
       "lastChecked": "2026-12-06",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "starbaby-south-africa-january-2027",
@@ -1594,7 +1492,7 @@
       "termsUrl": "https://www.star-baby.co.za/terms-and-conditions",
       "lastChecked": "2026-12-06",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "starpet-sa-january-2027",
@@ -1619,7 +1517,7 @@
       "termsUrl": "https://www.star-pet.co.za/terms-and-conditions",
       "lastChecked": "2026-12-07",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ukhozi-fm-ingoma-ehlukanisa-unyaka-2026",
@@ -1645,7 +1543,7 @@
       "termsUrl": "https://www.sabc.co.za/sabc/ukhozi-fm-releases-top-20-songs-for-ingoma-ehlukanisa-unyaka-2026/",
       "lastChecked": "2026-12-16",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beares-washington-dining-suite-december-2026",
@@ -1670,7 +1568,7 @@
       "termsUrl": "https://www.beares.co.za/beares-facebook-competition-terms-conditions-rsa-december-2026",
       "lastChecked": "2026-12-10",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beares-russell-hobbs-microwave-air-fryer-december-2026",
@@ -1695,7 +1593,7 @@
       "termsUrl": "https://www.beares.co.za/beares-instagram-competition-terms-conditions-rsa-december-2026",
       "lastChecked": "2026-12-10",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "huletts-festive-table-2026",
@@ -1720,7 +1618,7 @@
       "termsUrl": "https://www.hulettssugar.co.za/competition-rules/huletts-festive-table-competition-ts-and-cs/",
       "lastChecked": "2026-12-09",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "marc-anthony-grow-long-haircare-hamper-2026",
@@ -1746,7 +1644,7 @@
       "termsUrl": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
       "lastChecked": "2026-12-11",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "checkers-hyper-eden-meander-groceries-2026",
@@ -1771,7 +1669,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-hyper-eden-meander.pdf",
       "lastChecked": "2026-12-12",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "penguin-breedekloof-camino-making-healthy-happen-2026",
@@ -1796,7 +1694,7 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-win-making-healthy-happen/",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "penguin-isibindi-wild-escape-2026",
@@ -1822,7 +1720,7 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-pick-your-wild-escape/",
       "lastChecked": "2026-12-15",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "tiger-brands-add-a-twist-philips-2026",
@@ -1848,7 +1746,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/add-a-twist-retail-promotional-ts-cs.pdf",
       "lastChecked": "2026-12-16",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "team-vitality-summer-runs-2026",
@@ -1873,7 +1771,7 @@
       "termsUrl": "https://www.discovery.co.za/assets/template-resources/terms-and-conditions/bank/terms-and-conditions-superbank-summer-competition-discovery-ai.pdf",
       "lastChecked": "2026-12-17",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "admyt-festive-referral-2026",
@@ -1899,7 +1797,7 @@
       "termsUrl": "https://support.admyt.com/hc/en-us/articles/41249962314013-Festive-Referral-Competition-Terms-and-Conditions-December-2026",
       "lastChecked": "2026-12-18",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "admyt-win10k-inactive-user-2026",
@@ -1925,7 +1823,7 @@
       "termsUrl": "https://support.admyt.com/hc/en-us/articles/41250080858525-Inactive-User-Competition-Terms-Conditions-December-2026",
       "lastChecked": "2026-12-18",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "huawei-appgallery-festive-spin-2026",
@@ -1950,7 +1848,7 @@
       "termsUrl": "https://consumer.huawei.com/za/community/details/topicId-310335/",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beauty-sa-fom-nina-pebble-bag-2026",
@@ -1976,7 +1874,7 @@
       "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "beauty-sa-collagen-lift-paris-hair-duo-2026",
@@ -2002,7 +1900,7 @@
       "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "woman-inc-december-book-draw-2026",
@@ -2028,7 +1926,7 @@
       "termsUrl": "https://womaninc.co.za/competition-terms/",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "pep-amplify-amp-up-your-summer-2026",
@@ -2053,7 +1951,7 @@
       "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/Terms_and_Conditions_-_Amplify_Amp_Up_Your_Summer_Competition.docx.pdf?v=1792737699",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "pep-account-balance-draw-2026",
@@ -2078,7 +1976,7 @@
       "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/PEP_Account_Card_-_Clear_your_Account_Balance_Competition_T_Cs_Final.docx_1.pdf?v=1795073825",
       "lastChecked": "2026-12-19",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "samsung-december-rate-and-review-2026",
@@ -2103,7 +2001,7 @@
       "termsUrl": "https://www.samsung.com/za/offer/rate-and-review/",
       "lastChecked": "2026-12-20",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "leroy-merlin-cornubia-vouchers-2026",
@@ -2128,7 +2026,7 @@
       "termsUrl": "https://leroymerlin.co.za/terms-and-conditions#comp-homeowner",
       "lastChecked": "2026-12-20",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "liberty-midlands-mall-tiktok-gift-card-2026",
@@ -2153,7 +2051,7 @@
       "termsUrl": "https://midlandsmall.co.za/wp-content/uploads/2026/01/TikTok-Competition-Ts-and-Cs.pdf",
       "lastChecked": "2026-12-21",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ikwekwezi-fm-song-of-the-year-r5000-2026",
@@ -2179,7 +2077,7 @@
       "termsUrl": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition-rules/",
       "lastChecked": "2026-12-23",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "writers-of-the-future-q1-2027",

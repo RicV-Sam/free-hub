@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-23",
-  "count": 155,
+  "asOfDate": "2026-12-24",
+  "count": 154,
   "counts": {
     "freeStuff": 69,
     "resources": 64,
     "opportunities": 5,
-    "offers": 86
+    "offers": 85
   },
   "items": [
     {
@@ -2234,25 +2234,6 @@
         "Select the beef five-pack at R20. It works out to R4 per sachet. A single sachet is listed at R5. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "best-before-summit-peach-slices-in-juice-3x410g",
-      "kind": "deal",
-      "title": "Summit peach slices in juice 3 × 410g for R45.00 at Best Before",
-      "provider": "Best Before",
-      "summary": "On 23 December, Best Before showed Summit peach slices in juice at R45.00 for 3 × 410g (R36.59/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
-      "category": "groceries",
-      "categoryLabel": "Groceries",
-      "officialUrl": "https://www.best-before.co.za/product/summit-peach-slices-410g/",
-      "termsUrl": "https://www.best-before.co.za/shipping-information/",
-      "requirements": [
-        "Buy three 410g tins for R45 in the 17–23 December offer. That works out to R15 per tin. One tin bought separately costs R19. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-23",
       "lastChecked": "2026-12-23",
       "isAffiliate": false,
       "isSponsored": false
