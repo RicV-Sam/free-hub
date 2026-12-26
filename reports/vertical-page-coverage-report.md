@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -21,6 +21,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
+| Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Bluff Meat Supply and Mndeni pension draw (bluff-meat-supply-mndeni-pension-draw-2027) | 2027-01-30 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -66,7 +67,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 41
+- Matching active public competitions: 44
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -91,6 +92,8 @@ Recommended normalisation:
 | Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | PEP Account Card balance competition for 50 shoppers (pep-account-balance-draw-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win up to R50,000 in Leroy Merlin Cornubia vouchers (leroy-merlin-cornubia-vouchers-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
+| Win one of 27 EcoFlow power stations with Lunch Bar at Shoprite (lunch-bar-shoprite-ecoflow-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -107,6 +110,7 @@ Recommended normalisation:
 | Choose R10,000 in Gray-Nicolls cricket gear (cricket-company-gray-nicolls-giveaway-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
+| AMKA Back to School vouchers and R15,000 cash bursary (amka-back-to-school-shoprite-checkers-2027) | 2027-02-01 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Toughees Tough Like Us draw for a share of R200,000 (toughees-tough-like-us-back-to-school-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Col’Cacchio Italian Summer – win an Italy tour for two or a Vespa (colcacchio-italian-summer-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
@@ -184,7 +188,7 @@ Recommended normalisation:
 ## Win Airtime Competitions in South Africa
 
 - URL: /win-airtime-competitions-south-africa/
-- Matching active public competitions: 5
+- Matching active public competitions: 6
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -192,6 +196,7 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Sparletta Local Jewels Airtime, Fuel and Trolley Dash Competition (sparletta-local-jewels-2026) | 2026-12-31 | purchase-required | yes | yes | Airtime prize text | consider airtime or recharge tag if prize terms confirm |
+| Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | Airtime tag; Airtime prize text | none |
 | Win R50,000 with Flash and Telkom Homemaker (flash-telkom-homemaker-airtime-competition) | 2027-01-07 | purchase-required | yes | yes | Airtime tag; Airtime prize text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | Airtime prize text | consider airtime or recharge tag if prize terms confirm |
 | Telkom Datanaire Tap2Win: Cash and Voucher Prizes (telkom-datanaire-tap2win-summer-2026) | 2027-01-31 | purchase-required | yes | yes | Airtime tag; Airtime prize text | none |
@@ -224,7 +229,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 18
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -239,10 +244,12 @@ Recommended normalisation:
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Refer a new admyt user to win a R10,000 shopping voucher (admyt-festive-referral-2026) | 2026-12-31 | account-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | admyt WIN10K draw for selected returning users (admyt-win10k-inactive-user-2026) | 2026-12-31 | app-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
+| Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| AMKA Back to School vouchers and R15,000 cash bursary (amka-back-to-school-shoprite-checkers-2027) | 2027-02-01 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
@@ -254,7 +261,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 26
+- Matching active public competitions: 28
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -270,6 +277,7 @@ Recommended normalisation:
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| Win one of 27 EcoFlow power stations with Lunch Bar at Shoprite (lunch-bar-shoprite-ecoflow-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Supermarket or grocery entry text | none |
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
@@ -283,6 +291,7 @@ Recommended normalisation:
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Heinz and Checkers PS5 Slim Digital Edition competition (heinz-checkers-ps5-slim-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| Nominate a school for Shoprite cinema equipment (shoprite-school-cinema-donations-2027) | 2027-01-31 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |

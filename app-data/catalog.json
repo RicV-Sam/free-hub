@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-26",
-  "count": 161,
+  "count": 164,
   "counts": {
     "freeStuff": 70,
     "resources": 67,
     "opportunities": 3,
-    "offers": 91
+    "offers": 94
   },
   "items": [
     {
@@ -172,18 +172,18 @@
     {
       "id": "resource-consumer-support-free-basic-municipal-services",
       "kind": "resource",
-      "title": "Free basic municipal services",
-      "provider": "Free basic municipal services",
-      "summary": "Government guidance on free basic water, electricity, sanitation or other municipal support for qualifying households.",
+      "title": "Free basic municipal services and prepaid electricity tokens",
+      "provider": "Free basic municipal services and prepaid electricity tokens",
+      "summary": "Municipal support can cover basic electricity, water, sanitation and other services. Qualifying prepaid households can collect a monthly Free Basic Electricity token without buying electricity.",
       "category": "consumer-support",
       "categoryLabel": "Consumer support",
       "officialUrl": "https://www.gov.za/services/place-live/municipal-services",
-      "bestFor": "Low-income households checking whether they qualify for municipal indigent support",
+      "bestFor": "Households checking municipal support or collecting an approved prepaid electricity allocation.",
       "requirements": [
-        "Usually means-tested through the local municipality; extra usage can still be billed."
+        "Ask your municipality about local income, registration and meter requirements. The municipality determines eligibility and the allocation."
       ],
-      "watchOut": "Rules differ by municipality, so confirm eligibility, documents and limits with your own local municipality.",
-      "lastChecked": "2026-07-31"
+      "watchOut": "Collect and load the token in the same calendar month. Unused monthly allocations do not roll over. You pay for usage above the allowance.",
+      "lastChecked": "2026-12-26"
     },
     {
       "id": "durban-natural-science-museum-free-entry",
@@ -2790,6 +2790,62 @@
       "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
         "This price is for one 250ml bottle of lemon juice. The 2 litre bottle is a separate listing. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-26",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "shoprite-knect-grocery-airtime-december-2026",
+      "kind": "deal",
+      "title": "Get R10 to R100 in k’nect airtime with selected Shoprite groceries",
+      "provider": "Shoprite",
+      "summary": "Buy one qualifying pack by 27 December and swipe your activated Xtra Savings card. Keep the extra receipt and redeem on a k’nect mobile SIM by 28 December. The reward depends on the product and size.",
+      "category": "mobile-data",
+      "categoryLabel": "Mobile & Data",
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-mobile-free-airtime-promotion.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-mobile-free-airtime-promotion.pdf",
+      "requirements": [
+        "Available from 7 to 27 December 2026 at selected South African Shoprite stores while stocks last. South African residents need their own phone and number, an active Xtra Savings card and a k’nect SIM. Use the unique USSD instructions on the extra till slip. Check any session charge with your network. Limit five rewards of each value per SIM over the promotion. Allow up to 48 hours for loading. The airtime lasts four years from loading."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-27",
+      "lastChecked": "2026-12-26",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "shoprite-toy-price-beat-2026",
+      "kind": "deal",
+      "title": "Shoprite beats qualifying toy prices by 10% in store",
+      "provider": "Shoprite",
+      "summary": "Take the original printed advert to the till before buying. If a matching toy is on promotion for R200 at an eligible competitor and Shoprite’s price is higher after savings, the qualifying price is R180.",
+      "category": "baby-kids",
+      "categoryLabel": "Baby & Kids",
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-toy-price-beat-guarantee-2026.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-toy-price-beat-guarantee-2026.pdf",
+      "requirements": [
+        "For shoppers aged 18 or older at South African Shoprite stores, 30 November to 27 December 2026 while stocks last. The other retailer must be a VAT-registered physical shop in South Africa and have the identical toy in stock on promotion. Limit two of the same toy. Online-only, incorrect, one-day and Black Friday prices are excluded. Closing-down stores, damaged goods and copies do not qualify. Shoprite checks the evidence before agreeing the price."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-27",
+      "lastChecked": "2026-12-26",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "salomon-summit-rewards-r100-welcome-credit",
+      "kind": "deal",
+      "title": "Salomon Summit Rewards gives new members R100 in wallet credit",
+      "provider": "Salomon",
+      "summary": "Join Salomon South Africa’s Summit Rewards online or in store. The welcome credit goes into the rewards wallet. Check the balance and expiry before choosing anything to buy.",
+      "category": "sports-outdoors",
+      "categoryLabel": "Sports & Outdoors",
+      "officialUrl": "https://salomonsports.co.za/pages/loyalty",
+      "termsUrl": "https://salomonsports.co.za/pages/salomon-summit-rewards-terms-conditions",
+      "requirements": [
+        "Sign up with Salomon using your name, email, date of birth and mobile number. No joining fee is listed. Bonuses are valid for 30 days. Standard earned rewards last one calendar year. A purchase is needed to spend the credit, and data or delivery charges can apply. Sale items, promotions, gift card purchases, instant savings and some products are excluded from earning rewards. Returns can reduce the balance."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-26",

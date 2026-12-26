@@ -2,7 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const shared = require("../../shared/page-data.js");
 const { getReviewedGuides, upcomingPreviews } = require("../../scripts/lib/research-guides.js");
-const { promotedDiscoverySlugs } = require("../../scripts/lib/inventory-routes.js");
+const { discoveryAliasFor, promotedDiscoverySlugs } = require("../../scripts/lib/inventory-routes.js");
 const { createEditorialSectionsRenderer } = require("../../scripts/lib/editorial-sections.js");
 const { buildMobileFeed } = require("../../scripts/lib/mobile-feed.js");
 
@@ -27,6 +27,36 @@ test("SA20 keeps its discovery link through preview, opening and archive without
   } finally {
     shared.setReferenceTime();
   }
+});
+
+test("Shoprite school purchases start on 28 December and the preview never counts as an entry", () => {
+  const id = "shoprite-back-to-school-bursaries-vouchers-2027";
+  const row = require("../../data/competitions.json").find(item => item.id === id);
+  assert.equal(row.purchaseRequired, true);
+  try {
+    for (const [date, preview, count] of [
+      ["2026-12-27", true, 0],
+      ["2026-12-28", false, 1],
+      ["2027-02-07", false, 1],
+      ["2027-02-08", false, 0],
+    ]) {
+      shared.setReferenceTime(date + "T12:00:00+02:00");
+      assert.equal(upcomingPreviews(date).some(guide => guide.id === id), preview, date);
+      assert.equal(shared.getPublishedActiveCompetitions([row]).length, count, date);
+      assert.equal(buildMobileFeed([row], { asOfDate: date }).count, count, date);
+    }
+  } finally {
+    shared.setReferenceTime();
+  }
+});
+
+test("the old Nola discovery link follows the verified entry and its archive", () => {
+  const id = "nola-whatsapp-summer-2026";
+  const row = require("../../data/competitions.json").find(item => item.id === id);
+  assert.equal(require("../../data/unverified-competitions.json").some(item => item.id === id), false);
+  assert.equal(discoveryAliasFor(id), "nola-summer-drive-2026");
+  assert.deepEqual(promotedDiscoverySlugs([row], []), [id]);
+  assert.deepEqual(promotedDiscoverySlugs([], [row]), [id]);
 });
 
 test("Gagasi school previews open together, keep separate rules and leave the feed after 8 January", () => {

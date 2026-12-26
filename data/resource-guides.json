@@ -4118,5 +4118,82 @@
       "Visitor timetable"
     ],
     "exitNote": "Look for the public galleries at 234 Anton Lembede Street."
+  },
+  {
+    "resourceId": "resource-consumer-support-free-basic-municipal-services",
+    "provider": "South African Government",
+    "title": "Free Basic Electricity tokens and municipal support | FreeHub",
+    "description": "Find out who approves Free Basic Electricity, where to collect a prepaid token without buying units and what to do if your meter number is rejected.",
+    "intro": "If your household qualifies for Free Basic Electricity (FBE), you can collect a prepaid token without first buying electricity. Claim and load it before the end of each calendar month.",
+    "accessHeading": "How to get your monthly token",
+    "accessNote": "Start with your municipality if you have never received an allocation. A supermarket can issue an approved token, but only the municipality decides who qualifies.",
+    "steps": [
+      "Ask your municipal office or ward councillor about the local indigent register, documents and application process. Confirm that the right meter is linked to your approved household.",
+      "Use a participating electricity vendor. Shoprite Money Market lists kiosks at Shoprite, Checkers, OK Food and Usave, the Money Market website and the Shoprite app. Ask for Free Basic Electricity or select FBE.",
+      "Check your prepaid meter number and give it only to the official provider. Enter the token into your own meter promptly. Keep the receipt private and check the balance afterwards."
+    ],
+    "sections": [
+      {
+        "heading": "What happens at month-end?",
+        "paragraphs": [
+          "The monthly token is available from the first day of the month. For example, load a December token by 31 December. An unused token expires at month-end. A second household member collecting a token cannot double the allocation on one meter.",
+          "The municipality sets the allowance. Once you have used it, you pay for additional electricity. Allow for data or travel if you use a provider’s app or visit a kiosk."
+        ]
+      },
+      {
+        "heading": "What if the number is rejected?",
+        "paragraphs": [
+          "Check the meter number against your own meter or a previous successful purchase. If it is correct, contact your municipality to check the registration and meter link. Money Market cannot approve a household or replace a lost token. Keep your number and token off public forums."
+        ]
+      },
+      {
+        "heading": "Other free basic municipal services",
+        "paragraphs": [
+          "Ask the same municipal office about basic water, sanitation and refuse removal support. Local rules, available services and limits differ. On a conventional electricity account, look for an allocation on the bill instead of collecting a prepaid code."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to buy electricity to collect my free units?",
+        "answer": "No. Eskom says an eligible prepaid customer can request the monthly token without buying additional units."
+      },
+      {
+        "question": "Can I claim two months together?",
+        "answer": "No. Each calendar month has a separate allocation. A token you leave unused until the next month expires."
+      },
+      {
+        "question": "Can I apply through FreeHub?",
+        "answer": "Apply with your municipality. FreeHub does not need your meter number, identity documents or token."
+      }
+    ],
+    "sourceSummary": "The South African Government explains municipal assistance. Eskom covers prepaid and conventional supply, and Shoprite Money Market sets out its collection channels and expiry rules.",
+    "sourceLinks": [
+      {
+        "label": "Government guide to free basic municipal services",
+        "href": "https://www.gov.za/services/place-live/municipal-services"
+      },
+      {
+        "label": "Eskom Free Basic Electricity guidance",
+        "href": "https://www.eskom.co.za/distribution/free-basic-electricity/"
+      },
+      {
+        "label": "Shoprite Money Market token collection instructions",
+        "href": "https://www.termsconditions.co.za/content/dam/ShopriteGroup/Terms/PDFS/Money-Market-Free-Basic-Electricity.pdf"
+      }
+    ],
+    "ctaHeading": "Check eligibility with your municipality",
+    "ctaText": "Use the government guide to find the municipal office that handles applications where you live.",
+    "ctaLabel": "Check municipal support",
+    "trustItems": [
+      "Local eligibility rules",
+      "Monthly prepaid token",
+      "No purchase needed to claim"
+    ],
+    "exitTrustItems": [
+      "Government information",
+      "Municipal contacts"
+    ],
+    "exitNote": "Use the municipal contact information to confirm eligibility, application documents and local limits."
   }
 ]

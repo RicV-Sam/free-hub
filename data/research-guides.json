@@ -5951,5 +5951,76 @@
         "href": "/competitions/"
       }
     ]
+  },
+  {
+    "id": "ott-first-move-shoprite-vouchers-2027",
+    "slug": "guides/ott-first-move-shoprite-vouchers-2027",
+    "title": "OTT First Move 2027 draw for 12 Shoprite vouchers | FreeHub",
+    "heading": "OTT First Move of 2027 voucher draw from 1 January",
+    "description": "Find out when to comment on OTT’s January post, who can enter and how the 12 winners of R1,000 Shoprite vouchers will be selected.",
+    "intro": "Twelve people can win a R1,000 Shoprite voucher each. Wait for OTT’s official First Move of 2027 social post on 1 January before commenting.",
+    "article": true,
+    "datePublished": "2026-12-26",
+    "dateModified": "2026-12-26",
+    "lastReviewed": "2026-12-26",
+    "expiresAt": "2027-01-06",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "When can you enter?",
+        "paragraphs": [
+          "On 1 January, check OTT’s official social pages for the First Move of 2027 post. The terms page itself does not accept entries.",
+          "Check the closing time in the post. The published rules give 6 January at 23:59 unless the post specifies a different deadline.",
+          "Leave a comment on that post describing your first move of the year. Keep private contact and banking details out of your comment. Check the official pages for the result after closing."
+        ]
+      },
+      {
+        "heading": "Who can take part?",
+        "paragraphs": [
+          "Individuals legally resident in South Africa who are over 18. Use one account only. OTT staff, affiliates, participating suppliers, partners and relatives covered by the standard exclusions cannot enter.",
+          "No entry fee or purchase. A social account and internet access are needed. Normal data charges may apply."
+        ]
+      },
+      {
+        "heading": "Which comment counts?",
+        "paragraphs": [
+          "A reply to an earlier OTT giveaway, a shared screenshot or a FreeHub post is outside the entry instructions. Start at OTT’s site and use its social links to find the January competition. Check the post name and date before you comment."
+        ],
+        "sources": [
+          {
+            "label": "OTT First Move rules",
+            "href": "https://ottvoucher.com/ott-first-move-of-2027-social-competition/"
+          },
+          {
+            "label": "OTT general eligibility and exclusions",
+            "href": "https://ottvoucher.com/wp-content/uploads/2026/01/Competition-Terms.pdf"
+          }
+        ]
+      },
+      {
+        "heading": "What can you win?",
+        "paragraphs": [
+          "OTT will draw 12 winners at random after closing. Each gets one R1,000 Shoprite voucher. OTT says it will announce winners on its official social pages and its support team may contact them within seven days of closing."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Read OTT’s competition rules",
+        "href": "https://ottvoucher.com/ott-first-move-of-2027-social-competition/",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Shoprite’s separate bursary and voucher draw",
+        "href": "/guides/shoprite-back-to-school-bursaries-vouchers-2027/"
+      },
+      {
+        "label": "Browse current competitions",
+        "href": "/competitions/"
+      }
+    ]
   }
 ]

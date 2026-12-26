@@ -206,6 +206,13 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "nsri-cars4good-suzuki-jimny-2027": "Paid entry",
     "ikwekwezi-fm-song-of-the-year-r5000-2026": "Free entry",
     "asus-router-upgrade-r9000-internet-2027": "Purchase required",
+    "shoprite-back-to-school-bursaries-vouchers-2027": "Purchase required",
+    "amka-back-to-school-shoprite-checkers-2027": "Purchase required",
+    "shoprite-school-cinema-donations-2027": "Free entry",
+    "lunch-bar-shoprite-ecoflow-2026": "Purchase required",
+    "thorp-table-bay-takealot-test-drive-2026": "Free entry",
+    "nola-whatsapp-summer-2026": "Purchase required",
+    "shoprite-community-network-2027": "Paid entry",
     "cute-baby-sa-january-2027": "Free entry",
   };
   for (const [id, label] of Object.entries(additions)) {

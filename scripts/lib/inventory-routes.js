@@ -8,10 +8,16 @@ function featuredVideoSlugs(competitions) {
   ).map(video => video.slug));
 }
 
+// A verified campaign may cover only one part of a former discovery lead.
+function discoveryAliasFor(slug) {
+  return slug === "nola-whatsapp-summer-2026" ? "nola-summer-drive-2026" : slug;
+}
+
 // Old discovery links should keep working while their verified detail pages exist.
 function promotedDiscoverySlugs(active, archived, previews = []) {
   const published = new Set([...active, ...archived, ...previews].map(row => row.id));
   return [
+    "nola-whatsapp-summer-2026",
     "betway-sa20-catch-five-million-season-5",
     "ok-furniture-win-more-this-christmas-2026",
     "penguin-starbucks-pick-a-drink-2026",
@@ -58,4 +64,4 @@ function removeExpiredVideoPages(directory, knownSlugs, activeSlugs) {
     if (fs.readdirSync(target).length === 0) fs.rmdirSync(target);
   }
 }
-module.exports = { featuredVideoSlugs, inventorySitemapCount, promotedDiscoverySlugs, removeExpiredVideoPages };
+module.exports = { discoveryAliasFor, featuredVideoSlugs, inventorySitemapCount, promotedDiscoverySlugs, removeExpiredVideoPages };

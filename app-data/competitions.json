@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-26",
-  "count": 166,
+  "count": 172,
   "competitions": [
     {
       "id": "maynards-kaboom-spar-rewards-2026",
@@ -1826,6 +1826,83 @@
       "isClosingSoon": true
     },
     {
+      "id": "lunch-bar-shoprite-ecoflow-2026",
+      "title": "Win one of 27 EcoFlow power stations with Lunch Bar at Shoprite",
+      "brand": "Cadbury Lunch Bar",
+      "summary": "Two qualifying Lunch Bars and a Shoprite Xtra Savings swipe enter the draw for an EcoFlow River Pro portable power station. Check the flavour and weight before paying.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/lunch-bar-shoprite-ecoflow-2026.webp",
+      "closingDate": "2026-12-31",
+      "category": "Tech",
+      "prizeName": "EcoFlow River Pro portable power station",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Shoprite Xtra Savings swipe at checkout",
+      "eligibility": "South African citizens or legal residents aged 18+ with accepted identification must live in or be present in South Africa throughout the campaign, draw and handover. Promoter and participating store staff, agencies, organisers, their immediate families and connected business partners are excluded.",
+      "entrySteps": [
+        "Check the pack. Lunch Bar Original qualifies in 44 g or 57 g. Lunch Bar Dream and Caramilk qualify in 44 g only.",
+        "Buy two eligible bars together at Shoprite while stocks last. Swipe your Shoprite Xtra Savings card for the entry and keep the till slip.",
+        "Check that your contact details are current. Each repeat entry needs another qualifying purchase and swipe. The promoter makes three contact attempts over three days."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/lunchbar-shoprite-competition.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/lunchbar-shoprite-competition.pdf",
+      "lastChecked": "2026-12-26",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "thorp-table-bay-takealot-test-drive-2026",
+      "title": "Thorp Table Bay test drive for Takealot vouchers",
+      "brand": "Thorp OMODA & JAECOO",
+      "summary": "Three Takealot vouchers worth R10,000, R6,000 and R4,000 are available at Thorp Table Bay in Cape Town. Complete a qualifying test drive by 31 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/thorp-table-bay-takealot-test-drive-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Vouchers",
+      "prizeName": "A Takealot voucher worth R10,000, R6,000 or R4,000",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "In-person test drive at Thorp Table Bay",
+      "eligibility": "Drivers aged 18 or older with a valid South African driving licence. Thorp Motor Group employees, their immediate families, agencies, suppliers and others directly involved are excluded.",
+      "entrySteps": [
+        "Use Thorp’s Test Drive and Win page to request a drive in an OMODA C5 SHS or C9 SHS, or a JAECOO J5 HEV, J5 EV or J7 SHS.",
+        "Confirm the model and an available appointment at Thorp Table Bay, 2B Celtis Street, Sandown, Cape Town. Bring your valid licence and complete the drive during dealership hours by 31 December.",
+        "Supply the required entry details to the dealership. Keep your contact number available after closing. Thorp may redraw if a winner cannot be reached within seven days."
+      ],
+      "officialUrl": "https://www.thorpomodajaecoo.co.za/activations/test-drive-and-win",
+      "termsUrl": "https://www.thorpomodajaecoo.co.za/activations/test-drive-and-win/terms-and-conditions",
+      "lastChecked": "2026-12-26",
+      "isHighValue": false,
+      "isClosingSoon": true
+    },
+    {
+      "id": "nola-whatsapp-summer-2026",
+      "title": "Nola Summer Drive WhatsApp draw for cash, vouchers and airtime",
+      "brand": "Nola",
+      "summary": "Enter with a dated receipt for any Nola mayonnaise purchased in South Africa. The national WhatsApp draw closes on 31 December. The in-store Spin & Win ended on 19 December.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/nola-whatsapp-summer-2026.webp",
+      "closingDate": "2026-12-31",
+      "closingAt": "2026-12-31T23:59:00+02:00",
+      "category": "Cash",
+      "prizeName": "R2,000 cash, a R1,000 eVoucher or R50 airtime",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "WhatsApp",
+      "eligibility": "People in South Africa aged 18+ with a valid South African ID, passport or proof of South African residence. The airtime and voucher categories require a registered South African prepaid cellphone. Promoter staff, connected parties and suppliers, their immediate families and partners are excluded.",
+      "entrySteps": [
+        "Buy any Nola mayonnaise at a South African retailer or wholesaler within the campaign dates. Keep the original till slip, including the date and product line.",
+        "Check the number against the official rules. Scan the Nola campaign QR code or WhatsApp NOLA to 071 370 7149. Use your own registered prepaid number to qualify for airtime or vouchers.",
+        "Answer the prompts and send a clear photo of the full receipt through the promoter’s private channel. Never post it publicly. Keep the original for verification. A receipt can only be used once."
+      ],
+      "officialUrl": "https://nola.co.za/",
+      "termsUrl": "https://rclfoods.com/wp-content/uploads/2019/06/2026.10.14-Nola-Summer-Drive-Competition-TCs-final.pdf",
+      "lastChecked": "2026-12-26",
+      "isHighValue": true,
+      "isClosingSoon": true
+    },
+    {
       "id": "writers-of-the-future-q1-2027",
       "title": "Writers of the Future 2027 First Quarter",
       "brand": "Writers of the Future",
@@ -3295,6 +3372,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "shoprite-school-cinema-donations-2027",
+      "title": "Nominate a school for Shoprite cinema equipment",
+      "brand": "Shoprite",
+      "summary": "Adults can nominate a registered South African school with at least 100 learners. Shoprite will choose up to 100 schools for equipment donations after reviewing their needs and its budget.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/shoprite-school-cinema-donations-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Community",
+      "prizeName": "Cinema equipment for selected schools",
+      "entryCostType": "free_entry",
+      "entryCostLabel": "Free entry",
+      "purchaseRequired": false,
+      "entryMethod": "Online",
+      "eligibility": "Nominators must be 18 or older. The school must be registered in South Africa, have at least 100 enrolled learners and be reasonably accessible for delivery. Selection depends on the nomination, logistics and available funding.",
+      "entrySteps": [
+        "Confirm the school’s registration, learner numbers and delivery address. Agree who at the school can answer a verification call.",
+        "Open Shoprite’s initiative page and choose the school nomination button. Provide your name, phone number and email, plus the school’s name, address, phone number and contact person.",
+        "Write a short paragraph explaining how the school would use the equipment. Submit directly to Shoprite by 31 January. Leave out individual learners’ names and personal histories."
+      ],
+      "officialUrl": "https://www.shoprite.co.za/merchandised-page/darion-heart-piece-6b17a8c0a68caccd8307bb6a",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-school-cinema-equipment-donation-initiative.pdf",
+      "lastChecked": "2026-12-26",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "clicks-new-at-clicks-hamper-december-january-clubcard-magazine",
       "title": "Win a R500 Wanderflower hamper with Clicks",
       "brand": "Clicks",
@@ -3517,6 +3619,31 @@
       "termsUrl": "https://woobox.com/8zjn47/rules",
       "lastChecked": "2026-12-15",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "amka-back-to-school-shoprite-checkers-2027",
+      "title": "AMKA Back to School vouchers and R15,000 cash bursary",
+      "brand": "AMKA",
+      "summary": "AMKA has 725 vouchers and one cash bursary across weekly and final draws. Buy two listed products together at a participating Shoprite, Checkers or Checkers Hyper store.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/amka-back-to-school-shoprite-checkers-2027.webp",
+      "closingDate": "2027-02-01",
+      "category": "Education",
+      "prizeName": "a shopping voucher or a R15,000 school bursary",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "USSD",
+      "eligibility": "South African residents aged 18 or over. AMKA and Shoprite Checkers directors, employees, agents, consultants, participating agencies and service providers and their immediate families are excluded.",
+      "entrySteps": [
+        "Check the exact product, variant and size in Annexure A of the 2026/2027 terms. Shop in a participating South African Shoprite, Checkers or Checkers Hyper store.",
+        "Pay for two listed products in a single transaction. Follow the USSD prompts on the receipt and submit your contact details before the deadline.",
+        "Keep the original slip until prizes have been awarded. One qualifying pair gives one entry. Make a separate qualifying purchase for another entry. Cancelled or refunded purchases do not count."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/amka-back-to-school-2027.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/amka-back-to-school-2027.pdf",
+      "lastChecked": "2026-12-26",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
@@ -4101,6 +4228,32 @@
       "officialUrl": "https://supersportpredictor.com/",
       "termsUrl": "https://supersportpredictor.com/newtcs1.pdf",
       "lastChecked": "2026-12-15",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "shoprite-community-network-2027",
+      "title": "Nominate a project for a R12,000 Shoprite Community Network card",
+      "brand": "Shoprite",
+      "summary": "Each of 12 participating radio stations announces one community project a month for a R12,000 Shoprite gift card. The nominated project receives the support.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-26/shoprite-community-network-2027.webp",
+      "closingDate": "2027-06-17",
+      "closingAt": "2027-06-17T17:00:00+02:00",
+      "category": "Community",
+      "prizeName": "R12,000 Shoprite gift card for a community project",
+      "entryCostType": "paid_entry",
+      "entryCostLabel": "Paid entry",
+      "purchaseRequired": false,
+      "entryMethod": "USSD",
+      "eligibility": "Anyone can nominate except Shoprite employees, its promotional and advertising agencies, associated companies and their immediate families. The project needs to benefit its community and show how it can keep doing so over time.",
+      "entrySteps": [
+        "Ask the project team to confirm its name, location and contact details. Think of a specific example showing how the work helps people and how it can continue.",
+        "Check the participating stations below. Dial *120*189# on your phone, follow the prompts and check the details before submitting. The rules allow just one entry per caller for the initiative.",
+        "Listen for the station’s monthly announcement. Shoprite also calls the chosen projects, so keep the contact details current."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/scn-rules-2026-2027.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/scn-rules-2026-2027.pdf",
+      "lastChecked": "2026-12-26",
       "isHighValue": false,
       "isClosingSoon": false
     },

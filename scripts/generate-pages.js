@@ -1,7 +1,7 @@
 const fs = require("fs");
 const { renderAirtimeDash, renderAirtimeDashAdmin } = require("./lib/airtime-dash-renderer.js");
 const airtimeDashSettings = require("../data/airtime-dash.json");
-const { featuredVideoSlugs, promotedDiscoverySlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
+const { discoveryAliasFor, featuredVideoSlugs, promotedDiscoverySlugs, removeExpiredVideoPages } = require("./lib/inventory-routes.js");
 const whatsappChannel = require("./lib/whatsapp-channel.js");
 const advertising = require("./lib/advertising.js");
 const winners = require("./lib/competition-winners.js");
@@ -2714,7 +2714,7 @@ function main() {
       });
       continue;
     }
-    writeCompetitionRedirect(slug, slug, "unverified-competitions");
+    writeCompetitionRedirect(discoveryAliasFor(slug), slug, "unverified-competitions");
   }
   for (const row of [...activeCompetitions, ...expiredArchiveCompetitions]) {
     if (row.previewBeforeOpening === true) {

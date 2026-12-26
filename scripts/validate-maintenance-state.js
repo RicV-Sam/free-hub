@@ -5,7 +5,7 @@ const { validateEditorialFreshness } = require("./lib/editorial-freshness.js");
 const { getEditorialHealth } = require("./lib/editorial-picks.js");
 const { applyCompetitionRetirements } = require("./lib/competition-retirements.js");
 
-const { promotedDiscoverySlugs } = require("./lib/inventory-routes.js");
+const { discoveryAliasFor, promotedDiscoverySlugs } = require("./lib/inventory-routes.js");
 
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_PATH = path.join(ROOT_DIR, "data", "competitions.json");
@@ -93,7 +93,7 @@ function isArchivedCompetitionRedirect(relativePath, html, archived, promotedAli
   if (!archived || !shared.isIndexableClosedCompetition(archived)) return false;
   const slug = getCompetitionSlug(archived);
   const isPreview = archived.previewBeforeOpening === true && relativePath === `guides/${slug}/index.html`;
-  const isDiscovery = promotedAliasSlugs.has(slug) && relativePath === `unverified-competitions/${slug}/index.html`;
+  const isDiscovery = promotedAliasSlugs.has(slug) && relativePath === `unverified-competitions/${discoveryAliasFor(slug)}/index.html`;
   if (!isPreview && !isDiscovery) return false;
 
   const target = `/competition/${slug}/`;
