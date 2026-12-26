@@ -31,6 +31,13 @@ function upcomingPreviews(asOfDate) {
   }));
 }
 
+// Preview URLs start on dateAdded and become redirects when entry opens.
+function futurePreviewPaths(asOfDate) {
+  return new Set(competitions
+    .filter(row => row.previewBeforeOpening === true && row.dateAdded > asOfDate)
+    .map(row => `/guides/${shared.getCompetitionSlug(row)}/`));
+}
+
 function getReviewedGuides(asOfDate) {
   return guides.map((guide) => {
     const expired = guide.expiresAt && guide.expiresAt < asOfDate;
@@ -51,4 +58,4 @@ function getReviewedGuides(asOfDate) {
   }).concat(upcomingPreviews(asOfDate));
 }
 
-module.exports = { getReviewedGuides, upcomingPreviews };
+module.exports = { getReviewedGuides, upcomingPreviews, futurePreviewPaths };

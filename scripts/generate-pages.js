@@ -22,7 +22,7 @@ const listingEditorialDetails = {
   ...require("../data/listing-discovery-details.json"),
   ...require("../data/listing-family-holidays.json"),
 };
-const { getReviewedGuides, upcomingPreviews } = require("./lib/research-guides.js");
+const { getReviewedGuides, upcomingPreviews, futurePreviewPaths } = require("./lib/research-guides.js");
 const grocery = require("./lib/grocery-savings.js");
 const { createEditorialSectionsRenderer } = require("./lib/editorial-sections.js");
 const { createFuelRewardsRenderer } = require("./lib/fuel-rewards.js");
@@ -301,6 +301,7 @@ const opportunityRouteRenderer = createOpportunityRouteRenderer({
   getDetailPath: opportunityData.getOpportunityDetailPath,
   getExitPath: opportunityData.getOpportunityExitPath,
 });
+const FUTURE_PREVIEW_PATHS = futurePreviewPaths(LIFECYCLE_REFERENCE_DATE_ISO);
 const editorialSections = createEditorialSectionsRenderer({ escapeHtml, escapeAttribute, isLinkAvailable: isEditorialLinkAvailable });
 const fuelRewardsRenderer = createFuelRewardsRenderer({ escapeHtml, escapeAttribute, escapeScript,
   isOfferAvailable: (id) => publicOffers.some((offer) => offer.id === id),
@@ -10932,6 +10933,7 @@ function getTrustPageUsefulLinks(page) {
 function isEditorialLinkAvailable(link) {
   if (link.requiresOffers && !OFFERS_ENABLED) return false;
   const route = String(link.href || "").split(/[?#]/)[0];
+  if (FUTURE_PREVIEW_PATHS.has(route)) return false;
   if (route.startsWith(unverifiedCompetitionData.PUBLIC_PATH) && route !== unverifiedCompetitionData.PUBLIC_PATH) {
     return publicUnderReviewCompetitions.some((record) => unverifiedCompetitionData.getDetailPath(record) === route);
   }

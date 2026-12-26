@@ -1,7 +1,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const shared = require("../../shared/page-data.js");
-const { getReviewedGuides, upcomingPreviews } = require("../../scripts/lib/research-guides.js");
+const { getReviewedGuides, upcomingPreviews, futurePreviewPaths } = require("../../scripts/lib/research-guides.js");
 const { discoveryAliasFor, promotedDiscoverySlugs } = require("../../scripts/lib/inventory-routes.js");
 const { createEditorialSectionsRenderer } = require("../../scripts/lib/editorial-sections.js");
 const { buildMobileFeed } = require("../../scripts/lib/mobile-feed.js");
@@ -27,6 +27,13 @@ test("SA20 keeps its discovery link through preview, opening and archive without
   } finally {
     shared.setReferenceTime();
   }
+});
+
+test("Shoprite preview links are withheld only before the guide exists", () => {
+  const shoprite = "/guides/shoprite-back-to-school-bursaries-vouchers-2027/";
+  assert.ok(futurePreviewPaths("2026-12-25").has(shoprite));
+  assert.ok(!futurePreviewPaths("2026-12-26").has(shoprite));
+  assert.ok(!futurePreviewPaths("2026-12-28").has(shoprite));
 });
 
 test("Shoprite school purchases start on 28 December and the preview never counts as an entry", () => {
