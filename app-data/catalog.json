@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-25",
-  "count": 117,
+  "asOfDate": "2026-12-26",
+  "count": 114,
   "counts": {
-    "freeStuff": 72,
+    "freeStuff": 70,
     "resources": 67,
-    "opportunities": 5,
-    "offers": 45
+    "opportunities": 3,
+    "offers": 44
   },
   "items": [
     {
@@ -1120,23 +1120,6 @@
       "lastChecked": "2026-12-22"
     },
     {
-      "id": "zeitz-mocaa-free-access",
-      "kind": "opportunity",
-      "title": "Free birthday and Wednesday entry at Zeitz MOCAA",
-      "provider": "Zeitz MOCAA",
-      "summary": "Show a South African ID or African passport with your birth date for free birthday-month entry in Cape Town. African citizens also have a free Wednesday window. Under-18s enter free with ID.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://zeitzmocaa.museum/buy-tickets/",
-      "requirements": [
-        "For birthday entry bring a valid South African ID or African passport showing your birth date. Visit on an open day in your birthday month.",
-        "For Africa Wednesday, African citizens must arrive between 10:00 and 13:00 with a South African ID or African passport. You may stay after 13:00. There is no re-entry.",
-        "Under-18s enter free with identification. The museum is closed on 25 December 2026 and 1 January 2027."
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-18"
-    },
-    {
       "id": "ster-kinekor-sk-club-birthday-ticket",
       "kind": "opportunity",
       "title": "Ster-Kinekor SK Club free birthday movie ticket",
@@ -1153,27 +1136,6 @@
       ],
       "watchOut": "Availability and provider approval can change.",
       "lastChecked": "2026-12-22"
-    },
-    {
-      "id": "galileo-birthday-ticket-2026-2027",
-      "kind": "opportunity",
-      "title": "Free birthday movie ticket at The Galileo",
-      "provider": "The Galileo Open Air Cinema",
-      "summary": "South Africans can book one free standard movie ticket during their birthday month in the 2026/27 season. Reserve a place online and take your ID.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://thegalileo.co.za/free-birthday-ticket-special/",
-      "imageUrl": "https://freehub.co.za/assets/listings/galileo-birthday-ticket-2026-2027.webp",
-      "requirements": [
-        "Use a valid South African ID number when booking and bring the same ID for admission. Film age restrictions still apply.",
-        "Choose an eligible show during your birthday month and within the season ending 15 May 2027. One free entry per person per season.",
-        "Pre-book the Free Birthday Ticket through Webtickets. Places are limited. The birthday message form does not reserve a seat.",
-        "Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise.",
-        "Standard entry only. Renting a backrest or blanket costs extra. You may bring a blanket, but outside chairs and backrests are prohibited."
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "expiresAt": "2027-05-15",
-      "lastChecked": "2026-12-18"
     },
     {
       "id": "mr-price-app-first-order-r100-off",
@@ -1867,24 +1829,6 @@
       "termsUrl": "https://cdn.shopify.com/s/files/1/0944/5438/2884/files/Menu_Summer_A_La_Cart.pdf?v=1794324542",
       "requirements": [
         "Small plates are served Tuesday to Sunday from 12:00 to 15:30, subject to kitchen availability. The restaurant is closed 25–28 December 2026 and 1 January 2027. Drinks cost extra. A 12.5% gratuity is added for groups of eight or more."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "nox-kstar7-caprio2-clearance",
-      "kind": "deal",
-      "title": "KStar7 Caprio2 boots for R459.99 at NOX",
-      "provider": "NOX Wholesalers",
-      "summary": "The beige and olive Caprio2 is R150 below its R609.99 comparison price. Size 5 was available when checked. Confirm your size before paying.",
-      "category": "fashion",
-      "categoryLabel": "Fashion",
-      "officialUrl": "https://noxwholesalers.co.za/products/kstar7-capriou-2-boot-beige-olive",
-      "termsUrl": "https://noxwholesalers.co.za/pages/returns-exchanges",
-      "requirements": [
-        "Selected clearance stock only. Collection in central Johannesburg is free. Standard delivery for this pair alone is R129. NOX restricts returns and exchanges on sale goods. Check its separate process for a faulty item."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-23",

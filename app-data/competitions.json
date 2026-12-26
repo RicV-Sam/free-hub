@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-25",
-  "count": 166,
+  "asOfDate": "2026-12-26",
+  "count": 168,
   "competitions": [
-    {
-      "id": "logitech-g-computer-mania-gaming-pc",
-      "title": "Win a gaming PC with Logitech G and Computer Mania",
-      "brand": "Logitech G and Computer Mania",
-      "summary": "Buy a qualifying Logitech G product from Computer Mania and enter with your invoice. The promoter closes entries at 23:59 SAST on Christmas Day.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-05/logitech-g-computer-mania-gaming-pc.webp",
-      "closingDate": "2026-12-25",
-      "closingAt": "2026-12-25T23:59:00+02:00",
-      "category": "Tech",
-      "prizeName": "A gaming PC",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African residents aged 18+. A qualifying Computer Mania invoice is required. One entry per person. Promoter-related parties are excluded.",
-      "entrySteps": [
-        "Check your product against the qualifying list before buying in a participating Computer Mania store or online. Keep the invoice.",
-        "Send CMLogiPC26 on WhatsApp to 081 843 4861. Follow the prompts, name the store and upload an unaltered photo or PDF of the original invoice.",
-        "Submit by 23:59 SAST on 25 December. Keep the original invoice for verification."
-      ],
-      "officialUrl": "https://nexusmedia.co.za/logitechconnect-computermania",
-      "termsUrl": "https://nexusmedia.co.za/logitechconnect-computermania",
-      "lastChecked": "2026-12-05",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "maynards-kaboom-spar-rewards-2026",
       "title": "Maynards Kaboom: Win R200 SPAR Vouchers",
@@ -2204,6 +2178,56 @@
       "isClosingSoon": false
     },
     {
+      "id": "gagasi-fm-back-to-school-2027",
+      "title": "Gagasi FM Back to School 2027 support for KZN learners",
+      "brand": "Gagasi FM",
+      "summary": "From 26 December 2026 to 8 January 2027, Gagasi FM will take applications for school fees, uniforms or stationery for 15 learners in KwaZulu-Natal. Check the learner’s grade in 2026 before preparing the documents.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-24/gagasi-fm-back-to-school-2027.webp",
+      "closingDate": "2027-01-08",
+      "category": "Education",
+      "prizeName": "School fee contribution or uniform or stationery voucher",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Email or fax",
+      "eligibility": "Disadvantaged learners based in KwaZulu-Natal who were in Grades 3 to 11 in 2026 need a strong academic record and extracurricular activities. A parent or legal guardian can apply for a minor. The general rules normally require entrants to be at least 18. Gagasi FM’s general exclusions cover people connected to the campaign, their families and households that won a Gagasi FM prize in the previous three months.",
+      "entrySteps": [
+        "Write a letter explaining the need and the type of help requested. Include the final 2026 report on school letterhead and proof of the parent’s or guardian’s income, or an affidavit if unemployed.",
+        "Check the 2027 rules before sending anything. The separate upload form shows an older year. Between 26 December and 8 January, use school@gagasi995.co.za or fax 031 566 6801 as listed in the 2027 rules. No closing hour is given. Keep personal documents off FreeHub.",
+        "Gagasi FM will phone successful applicants from 11 to 15 January 2027. Those selected must provide further documents and attend a handover. Verify any request with the station before sharing identity documents."
+      ],
+      "officialUrl": "https://gagasiworld.co.za/geleza-negagasi-back-to-school-initiative-terms-and-conditions-2027/",
+      "termsUrl": "https://gagasiworld.co.za/geleza-negagasi-back-to-school-initiative-terms-and-conditions-2027/",
+      "lastChecked": "2026-12-24",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "gagasi-fm-adopt-a-school-2027",
+      "title": "Gagasi FM Adopt a School 2027 for R30,000 in KZN school improvements",
+      "brand": "Gagasi FM",
+      "summary": "Nominate a KwaZulu-Natal school for R30,000 in practical support from 26 December 2026 to 8 January 2027. Photos of the areas needing work are part of the application.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-24/gagasi-fm-adopt-a-school-2027.webp",
+      "closingDate": "2027-01-08",
+      "category": "Community",
+      "prizeName": "R30,000 in school goods or repairs",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Email or fax",
+      "eligibility": "A disadvantaged school in KwaZulu-Natal must show serious need. The school, a parent or guardian, a teacher, the principal or a community member can apply. The general rules require entrants to be at least 18 unless the campaign specifies an exception. Gagasi FM’s general exclusions cover people connected to the campaign, their families and households that won a Gagasi FM prize in the previous three months.",
+      "entrySteps": [
+        "Agree the priority with the principal. Write a motivation describing the problem and the work or supplies needed. Photograph the school and damaged areas, keeping identifiable children out of the pictures.",
+        "Give the school’s name, physical address, principal’s name, school contact details and the nominator’s contact details. From 26 December to 8 January, send the nomination to adopt@gagasi995.co.za or fax 031 566 6801. The rules give no closing hour.",
+        "Gagasi FM will phone successful applicants between 11 and 15 January 2027. The selected school needs a stamped or letterheaded request and a sworn affidavit confirming registration with the Department of Education and naming the principal. Applicants must attend the handover."
+      ],
+      "officialUrl": "https://gagasiworld.co.za/geleza-negagasi/",
+      "termsUrl": "https://gagasiworld.co.za/geleza-negagasi/",
+      "lastChecked": "2026-12-24",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "discovery-bank-superbank-summer-2027",
       "title": "Discovery Bank Superbank your Summer – win a trip to Mauritius or a Vespa",
       "brand": "Discovery Bank",
@@ -2604,6 +2628,31 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nivea-little-luxuries.pdf",
       "lastChecked": "2026-12-16",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "pep-plusmore-local-money-transfers-2027",
+      "title": "PEP +more local transfers | 40 chances to win R5,000",
+      "brand": "PEP",
+      "summary": "Only qualifying in-store transfers from 26 December 2026 to 27 January 2027 count. PEP is sharing R200,000 between 40 winners.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/pep-plusmore-local-money-transfers-2027.webp",
+      "closingDate": "2027-01-27",
+      "category": "Cash",
+      "prizeName": "one of 40 R5,000 cash prizes",
+      "entryCostType": "membership_required",
+      "entryCostLabel": "Membership required",
+      "purchaseRequired": false,
+      "entryMethod": "In-store",
+      "eligibility": "South African citizens or permanent residents aged 18 or over with a valid ID or permanent residence permit. PEP’s staff and related-party exclusions apply. You must carry out the transfer yourself and own the registered +more profile.",
+      "entrySteps": [
+        "From 26 December, use a participating PEP, PEP HOME or PEP CELL store for a transfer you already need. Standard Bank or Absa sends and withdrawals qualify. You can also withdraw funds sent from the Standard Bank, Capitec, Nedbank or FNB eWallet apps.",
+        "Scan your registered digital +more card in that transaction. An earlier transfer or someone else’s card will not qualify. Keep the receipt.",
+        "If contacted, verify the claim with PEP before providing the ID and bank letter required from winners. Never put these documents in a public comment."
+      ],
+      "officialUrl": "https://www.pepstores.com/pages/stand-to-win-your-share-of-r200-000",
+      "termsUrl": "https://cdn.shopify.com/s/files/1/0918/6256/5160/files/WK13_Local_Money_Transfers_Stand_to_win_your_share_of_R200_000_T_Cs_FINAL.pdf?v=1797493683",
+      "lastChecked": "2026-12-19",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
