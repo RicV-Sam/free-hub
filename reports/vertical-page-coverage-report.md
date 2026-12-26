@@ -37,7 +37,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 15
+- Matching active public competitions: 14
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -58,7 +58,6 @@ Recommended normalisation:
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
-| Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 
 Recommended normalisation:
 - Preserve the practical guide when inventory falls; show only qualifying live listings and an honest availability notice.
@@ -122,7 +121,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 50
+- Matching active public competitions: 49
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -160,7 +159,6 @@ Recommended normalisation:
 | Food&Home two-night stay at Pullman Cape Town (pullman-cape-town-food-and-home-2027) | 2027-01-15 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a Citroën Basalt Plus with FlySafair and First Car Rental (flysafair-first-car-rental-citroen-basalt) | 2027-01-24 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | STAEDTLER school quiz with a R100,000 travel voucher (staedtler-back-to-school-quiz-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
-| Flight Centre Mauritius holiday draw for new email subscribers (flight-centre-paradise-cove-mauritius-2026) | 2027-01-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win one of five R500 Jockey online vouchers (beauty-sa-jockey-vouchers-2027) | 2027-01-31 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Win a R500 Wanderflower hamper with Clicks (clicks-new-at-clicks-hamper-december-january-clubcard-magazine) | 2027-02-01 | membership-required | yes | yes | Online entry tag | none |

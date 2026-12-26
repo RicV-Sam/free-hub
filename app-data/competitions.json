@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-26",
-  "count": 168,
+  "count": 166,
   "competitions": [
     {
       "id": "maynards-kaboom-spar-rewards-2026",
@@ -2128,31 +2128,6 @@
       "isClosingSoon": false
     },
     {
-      "id": "flight-centre-jumanji-bush-break-2026",
-      "title": "Flight Centre Jumanji bush break worth up to R50,000",
-      "brand": "Flight Centre South Africa",
-      "summary": "Pay in store for a travel deal shown on Flight Centre’s Jumanji campaign page for a chance to win a South African bush break for two adults.",
-      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-13/flight-centre-jumanji-bush-break-2026.webp",
-      "closingDate": "2027-01-08",
-      "category": "Travel",
-      "prizeName": "One South African bush break for two adults, worth up to R50,000",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Paid booking at a named Flight Centre branch",
-      "eligibility": "South African citizens who are permanent residents, over 18 under the written rules, with a valid South African ID. Promoter-connected people and their immediate family are excluded.",
-      "entrySteps": [
-        "Choose a deal currently displayed on the official Jumanji campaign page.",
-        "Book and pay at one of the 12 branches named in clause 2.2.2. An eligible booking enters automatically. Online bookings do not count.",
-        "Keep your qualifying booking in place through the draw. One entry per person. The promoter lists the draw for 20 January 2027."
-      ],
-      "officialUrl": "https://www.flightcentre.co.za/deals/jumanji-open-world",
-      "termsUrl": "https://www.flightcentre.co.za/deals/jumanji-open-world",
-      "lastChecked": "2026-12-13",
-      "isHighValue": false,
-      "isClosingSoon": false
-    },
-    {
       "id": "plush-suede-party-time-2027",
       "title": "Plush Suede Party Time | Win a R1,000 Cash Rewards voucher",
       "brand": "Plush",
@@ -3065,31 +3040,6 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/energizer-competition.pdf",
       "lastChecked": "2026-12-12",
       "isHighValue": false,
-      "isClosingSoon": false
-    },
-    {
-      "id": "flight-centre-paradise-cove-mauritius-2026",
-      "title": "Flight Centre Mauritius holiday draw for new email subscribers",
-      "brand": "Flight Centre South Africa",
-      "summary": "Join Flight Centre’s marketing email list for a chance to win seven nights for two adults in Mauritius, with return flights from Johannesburg. Existing subscribers are excluded.",
-      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-13/flight-centre-paradise-cove-mauritius-2026.webp",
-      "closingDate": "2027-01-31",
-      "category": "Travel",
-      "prizeName": "One seven-night Paradise Cove Boutique Hotel holiday for two adults",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African citizens who are permanent residents, over 18 under the written rules, with valid South African ID. Existing Flight Centre marketing subscribers, promoter-connected people and their immediate family are excluded.",
-      "entrySteps": [
-        "Use Flight Centre’s official subscription form and a valid email address to join its marketing email list.",
-        "Submit one entry per person and per email. The online form has a separate SMS alerts option.",
-        "Watch for Flight Centre’s draw on 10 February 2027. The selected entrant has seven days from first notification to claim."
-      ],
-      "officialUrl": "https://www.flightcentre.co.za/p/subscribe",
-      "termsUrl": "https://www.flightcentre.co.za/p/subscribe",
-      "lastChecked": "2026-12-13",
-      "isHighValue": true,
       "isClosingSoon": false
     },
     {

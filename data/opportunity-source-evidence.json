@@ -2148,5 +2148,45 @@
     "verifiedAt": "2026-12-22",
     "expiresAt": "2026-12-29",
     "evidenceSummary": "The current club terms confirm the birthday window, prior transaction and eligible 2D or 3D films. A personal account is required. Age, membership and availability restrictions apply. Glasses are separate."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "sourceUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/buy-tickets/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-26",
+    "expiresAt": "2027-01-02",
+    "evidenceSummary": "Zeitz MOCAA confirms free admission during the birthday month with a South African ID or African passport showing the birth date. African citizens with ID can arrive free on Wednesdays from 10 am to 1 pm. Under-18s with ID enter free."
+  },
+  {
+    "recordId": "zeitz-mocaa-free-access",
+    "field": "termsUrl",
+    "hostname": "zeitzmocaa.museum",
+    "url": "https://zeitzmocaa.museum/frequently-asked-questions/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-26",
+    "expiresAt": "2027-01-02",
+    "evidenceSummary": "The museum FAQ says Africa Wednesday visitors can stay beyond 1 pm and cannot re-enter after leaving. This verification covers admission conditions only. Confirm holiday opening dates separately before reactivation."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "sourceUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-26",
+    "expiresAt": "2027-01-02",
+    "evidenceSummary": "The Galileo confirms a free standard movie ticket for South Africans during their birthday month in the season from 15 October 2026 to 15 May 2027. Book on Webtickets with a valid ID number and show ID on arrival."
+  },
+  {
+    "recordId": "galileo-birthday-ticket-2026-2027",
+    "field": "termsUrl",
+    "hostname": "thegalileo.co.za",
+    "url": "https://thegalileo.co.za/free-birthday-ticket-special/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-26",
+    "expiresAt": "2027-01-02",
+    "evidenceSummary": "The birthday conditions limit redemption to once per season and places are limited. Rentals cost extra. The birthday page lists themed and Royale exclusions. The provider's general terms also classify live rugby as a special show."
   }
 ]

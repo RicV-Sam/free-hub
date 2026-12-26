@@ -435,6 +435,30 @@
     },
     {
       "sourceType": "competition",
+      "recordId": "raimondi-birthday-retail-promotion-2-2026",
+      "field": "url",
+      "reason": "expired_archive_500",
+      "url": "https://thebeveragecompany.co.za/raimondis-birthday-retail-promotion-1-23oct-to-12-nov-2026/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "raimondi-retail-1-october-2026",
+      "field": "termsUrl",
+      "reason": "expired_archive_500",
+      "url": "https://thebeveragecompany.co.za/general-terms-conditions/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "raimondi-retail-1-october-2026",
+      "field": "url",
+      "reason": "expired_archive_500",
+      "url": "https://thebeveragecompany.co.za/raimondi-birthday-retail-promotion-1/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
       "recordId": "red-bull-symphonic-be-the-maestro",
       "field": "url",
       "reason": "expired_archive_404",
@@ -495,6 +519,14 @@
       "field": "url",
       "reason": "expired_archive_404",
       "url": "https://www.sunlight.co.za/win-a-kitchen-makeover.html",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "super-c-super-charge-your-squad-2026",
+      "field": "url",
+      "reason": "expired_archive_500",
+      "url": "https://thebeveragecompany.co.za/super-charge-your-squad/",
       "lifecycle": "expired-archive"
     },
     {
