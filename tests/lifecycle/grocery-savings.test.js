@@ -36,8 +36,8 @@ test("approved grocery pages and offers appear only from their publication date"
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-22" }).length, 35);
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-23" }).length, 40);
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-24" }).length, 39);
-  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-26" }).length, 47);
-  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-27" }).length, 47);
+  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-26" }).length, 51);
+  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-27" }).length, 51);
   assert.deepEqual(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }), []);
   assert.deepEqual(grocery.getGroceryPrices(offers, { asOfDate: "2026-09-08" }), []);
 });
@@ -66,7 +66,7 @@ test("preview is read-only and still withholds overdue or unverified prices", ()
   // Draft previews start at lastChecked. Only the expired peach bundle retains a 23 December check.
   assert.deepEqual(previewIds("2026-12-23"), ["best-before-summit-peach-slices-in-juice-3x410g"]);
   assert.deepEqual(previewIds("2026-12-25"), []);
-  assert.equal(previewIds("2026-12-26").length, 47);
+  assert.equal(previewIds("2026-12-26").length, 51);
   assert.deepEqual(previewIds("2026-12-27"), previewIds("2026-12-26"));
   assert.deepEqual(previewIds("2026-12-28"), []);
   const changed = drafts.map(offer => ({ ...offer, verificationStatus: "unverified" }));
@@ -272,6 +272,10 @@ test("26 December packs keep the advertised sizes, rates and online availability
     "looters-apollo-wok-cooking-noodles-400g": [400, "g", 1290, 3225],
     "best-before-importers-rooibos-tea-100g": [100, "g", 2200, 22000],
     "best-before-boston-lemon-juice-250ml": [250, "ml", 1200, 4800],
+    "best-before-la-italiana-elbow-500g": [500, "g", 1600, 3200],
+    "best-before-mayfair-tomato-onion-mix-410g": [410, "g", 1600, 3902],
+    "best-before-mayfair-four-bean-mix-400g": [400, "g", 1900, 4750],
+    "best-before-sailors-shredded-tuna-170g": [170, "g", 1900, 11176],
   });
   for (const price of prices) {
     assert.equal(price.offer.lastChecked, "2026-12-26");
@@ -281,6 +285,8 @@ test("26 December packs keep the advertised sizes, rates and online availability
   const find = id => renderer.renderOffer(prices.find(price => price.offerId === id));
   assert.match(find("best-before-boston-brown-spirit-vinegar-2l"), /R14\.50\/litre/);
   assert.match(find("best-before-hommi-boerewors-noodles-5x73g"), /three five-packs left online/);
+  assert.match(find("best-before-mayfair-four-bean-mix-400g"), /includes the brine/);
+  assert.match(find("best-before-sailors-shredded-tuna-170g"), /170g including water/);
   assert.doesNotMatch(find("best-before-farmgirl-baked-beans-410g"), /Future Dated/);
   assert.match(find("looters-apollo-wok-cooking-noodles-400g"), /09 06 27/);
   assert.match(find("looters-apollo-wok-cooking-noodles-400g"), /batch you’ll receive are unconfirmed/);

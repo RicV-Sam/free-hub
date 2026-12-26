@@ -10885,5 +10885,49 @@
     "sourcePage": "https://www.eskom.co.za/distribution/free-basic-electricity/",
     "generationPrompt": "One TALL portrait 9:16 sheet which is a vertical stack of THREE full-width independent LANDSCAPE 16:9 illustrations. Three equal height strips separated exactly at 1/3 and 2/3 of the height. Absolutely no frames gaps borders or overlap. Each strip has one separate visual story, full bleed, centre-weighted objects well clear of strip edges. High-end tactile cut-paper editorial illustration for South African consumer service journalism. Sunlit crisp dimensional shapes, warm soft cast shadows, saturated sophisticated colours, authentic details. NO writing, letters, numbers, currency, logos, brands, QR codes, readable text, barcodes, captions or watermarks anywhere.\nTop horizontal third: First comment of a new year. A tilted smartphone with one large turquoise speech bubble containing only three round dots, a plain coral gift card with a simple ribbon, a very small amount of festive golden confetti on deep indigo. Keep everything centred and free of text.\nMiddle horizontal third: A neighbourhood radio station supporting community gardens. Vintage bright yellow radio with antenna and music-free curved sound lines in front of green rows of leafy vegetables and small warm South African township houses, golden sky, a watering can. No people.\nBottom horizontal third: A South African home prepaid electricity token guide. Close up of a white domestic wall-mounted prepaid electricity keypad with three columns of plain rounded keys and small dark LCD with no symbols and a separate off-white folded blank token slip. A warm lit reading lamp on a sideboard in the background, blue-green home interior. No money.",
     "provenance": "FreeHub editorial illustration generated with OpenAI image generation on 26 December 2026. Panel 3 of three, from top to bottom. No suitable campaign hero on the reviewed provider pages. The illustration is representative and shows no specific model or winning entry."
+  },
+  "best-before-la-italiana-elbow-500g": {
+    "src": "/assets/grocery-savings/best-before-la-italiana-elbow-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-26",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/la-italiana-elbow-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6009697957103.jpg",
+    "alt": "Red La Italiana Elbows bag showing the 500g net weight.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-mayfair-tomato-onion-mix-410g": {
+    "src": "/assets/grocery-savings/best-before-mayfair-tomato-onion-mix-410g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-26",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/mayfair-tomato-onion-mix-410g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/06/6001097451106.jpeg.webp",
+    "alt": "Blue and orange Mayfair Tomato & Onion Mix tin.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-mayfair-four-bean-mix-400g": {
+    "src": "/assets/grocery-savings/best-before-mayfair-four-bean-mix-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-26",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/mayfair-four-bean-mix-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/06/6001097502907.jpg.webp",
+    "alt": "Mayfair Four Bean Mix tin with the words In Brine on its blue label.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-sailors-shredded-tuna-170g": {
+    "src": "/assets/grocery-savings/best-before-sailors-shredded-tuna-170g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-26",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/sailors-shredded-tuna-170g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/04/6009697952665.jpg",
+    "alt": "Blue Sailors light meat shredded tuna tin marked In water – salt added.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }
