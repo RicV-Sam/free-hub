@@ -11034,5 +11034,38 @@
     "sourcePage": "https://www.deckleedge.co.za/promotions-competitions-terms-and-conditions/",
     "generationPrompt": "Create one landscape 16:9 production contact sheet with FOUR independent equally sized full-bleed 16:9 landscape editorial illustrations in a precise 2 by 2 grid. Edge to edge, no gaps or borders, seams exactly on centre lines. Each scene has a different solid background and central subject, ample space around objects within its own quadrant. Vibrant sophisticated cut-paper collage with tactile paper grain and dimensional soft shadows, for South African consumer journalism. Absolutely no text, lettering, numerals, brand logos, recognisable models, money, watermarks or people. TOP LEFT: teal background, a blank blue digital voucher with a ribbon floating above a stack of school exercise books, yellow pencil and a small wifi symbol. TOP RIGHT: deep violet background, a generic dark smartphone with just a protective shield icon on its screen and an orange shopping bag, suggesting online security software shopping. BOTTOM LEFT: ochre background, an artist's academic kit of pencils and paintbrushes in a canvas roll with a plain blank ribboned gift card. BOTTOM RIGHT: turquoise background, a bright pink metal vault with a round handle on a sunny beach with a palm frond, no contents visible. Keep each scene visually independent.",
     "panel": "bottom left"
+  },
+  "best-before-auson-chicken-alfredo-fettuccine-100g": {
+    "src": "/assets/grocery-savings/best-before-auson-chicken-alfredo-fettuccine-100g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-27",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/auson-chicken-alfredo-fettuccine-100g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/05/6009801262611.jpg",
+    "alt": "Yellow Auson pasta and sauce packet marked chicken Alfredo flavoured fettuccine, 100g.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-serena-whole-peeled-tomatoes-400g": {
+    "src": "/assets/grocery-savings/best-before-serena-whole-peeled-tomatoes-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-27",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/serena-whole-peeled-tomatoes-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/05/6004791001073.jpg",
+    "alt": "Serena tin of Italian whole peeled tomatoes in tomato juice.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-craft-pure-honey-500g": {
+    "src": "/assets/grocery-savings/best-before-craft-pure-honey-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-27",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/craft-pure-honey-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/04/6009711380818.jpg",
+    "alt": "Clear Craft honey bottle with a yellow cap and a honeycomb on the label.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }
