@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-26",
-  "count": 168,
+  "asOfDate": "2026-12-27",
+  "count": 157,
   "counts": {
-    "freeStuff": 70,
-    "resources": 67,
+    "freeStuff": 60,
+    "resources": 57,
     "opportunities": 3,
-    "offers": 98
+    "offers": 97
   },
   "items": [
     {
@@ -282,134 +282,6 @@
       "lastChecked": "2026-12-22"
     },
     {
-      "id": "fsca-unclaimed-retirement-benefits-search",
-      "kind": "resource",
-      "title": "FSCA unclaimed retirement benefits search",
-      "provider": "FSCA unclaimed retirement benefits search",
-      "summary": "Search for a possible match in the Financial Sector Conduct Authority’s unclaimed benefits records for free.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://www.fsca.co.za/Unclaimed-Benefits-Search/",
-      "bestFor": "Former members of South African retirement funds, beneficiaries and authorised representatives.",
-      "requirements": [
-        "Use the official form with the member’s identification details. Provide consent when enquiring on another person’s behalf."
-      ],
-      "watchOut": "A match points you to the fund, which must establish entitlement and handle any payment.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "safps-protective-registration",
-      "kind": "resource",
-      "title": "SAFPS protective registration for lost or compromised identity documents",
-      "provider": "SAFPS protective registration for lost or compromised identity documents",
-      "summary": "Free protective registration alerts participating organisations to take additional steps when checking your identity.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://www.safps.org.za/Home/OurServices_ApplyProtectiveRegistration",
-      "bestFor": "South African consumers whose identity document or passport was lost or stolen, or whose identity may be used fraudulently.",
-      "requirements": [
-        "Apply directly with SAFPS and provide the identity verification and supporting documents it requests."
-      ],
-      "watchOut": "An alert reaches participating organisations. Report any fraudulent account separately to the institution concerned.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "nid-south-african-sign-language-storybooks",
-      "kind": "resource",
-      "title": "Free South African Sign Language storybooks from NID",
-      "provider": "Free South African Sign Language storybooks from NID",
-      "summary": "Watch signed story videos and use the free interactive educational books linked by the National Institute for the Deaf.",
-      "category": "childrens-books",
-      "categoryLabel": "Free children’s books",
-      "officialUrl": "https://nid.org.za/deaf-resources/",
-      "bestFor": "Deaf learners, their families and educators looking for signed stories and digital books.",
-      "requirements": [
-        "Use a device with internet access. Select a grade, story or language from the resource hub."
-      ],
-      "watchOut": "Video streaming and online books can use mobile data. The separate NID dictionary has its own access fee.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "western-cape-provincial-library-digital-loans",
-      "kind": "resource",
-      "title": "Western Cape Provincial Library e-books and audiobooks",
-      "provider": "Western Cape Provincial Library e-books and audiobooks",
-      "summary": "Borrow digital titles through the provincial OverDrive collection or Libby using an eligible library card.",
-      "category": "family-support",
-      "categoryLabel": "Free family information and support",
-      "officialUrl": "https://westerncape.overdrive.com/",
-      "bestFor": "Registered patrons of participating Western Cape public libraries who want to borrow books online.",
-      "requirements": [
-        "Sign in with your participating library and card details. Ask your branch to check your membership if sign-in fails."
-      ],
-      "watchOut": "Availability varies by title. You can place a hold on a title already on loan. Downloads use internet data.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "airloom-carpet-sample-loan",
-      "kind": "resource",
-      "title": "Airloom carpet samples with a R300 refundable deposit",
-      "provider": "Airloom carpet samples with a R300 refundable deposit",
-      "summary": "Choose up to 15 eligible samples to inspect for a week. Airloom supplies a prepaid return waybill and refunds the R300 deposit after return.",
-      "category": "samples",
-      "categoryLabel": "Free samples",
-      "officialUrl": "https://www.airloom.co.za/order-samples",
-      "bestFor": "Shoppers in serviced delivery areas who want to see carpet colours and textures at home.",
-      "requirements": [
-        "Pay the deposit when ordering and return the sample pack using Airloom’s collection instructions."
-      ],
-      "watchOut": "The pieces are on loan. Check delivery charges for your address before checkout. Refunds are processed on Fridays after receipt.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "play-sa-early-childhood-development",
-      "kind": "resource",
-      "title": "PLAY SA free early childhood development courses",
-      "provider": "PLAY SA free early childhood development courses",
-      "summary": "Choose a free play-based learning course for the age group you teach. Course activities, evaluation and the completion certificate are included.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://playsa.org/",
-      "bestFor": "Crèche staff, childminders, playgroup facilitators and Foundation Phase teachers in South Africa",
-      "requirements": [
-        "Register with PLAY, choose an age group and work through the online sessions. The provider suggests setting aside about two hours each week."
-      ],
-      "watchOut": "PLAY describes the credits as continuing professional development for educators. Allow for internet access when watching videos.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "xero-level-1-associate-certification",
-      "kind": "resource",
-      "title": "Xero Level 1 Associate certification",
-      "provider": "Xero Level 1 Associate certification",
-      "summary": "Follow Xero’s self-paced beginner training and take the free Level 1 assessment. Passing earns a digital badge and a downloadable certificate.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://learning.central.xero.com/student/path/4554",
-      "bestFor": "People learning to use Xero in a bookkeeping, accounts or office administration role",
-      "requirements": [
-        "Sign in to Xero Learning with a Xero login. The course covers sales, purchases and reconciling bank statement lines."
-      ],
-      "watchOut": "The award records skills using Xero software and is valid for 12 months. The South African certification page lists separate annual renewal requirements.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "mastering-whatsapp-isixhosa",
-      "kind": "resource",
-      "title": "Mastering WhatsApp in isiXhosa for Android",
-      "provider": "Mastering WhatsApp in isiXhosa for Android",
-      "summary": "Ten free video lessons cover setting up WhatsApp, messages, calls, taking photos and managing privacy settings.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://s2l.online/whatsapp-isixhosa/",
-      "bestFor": "Android beginners who prefer to learn in isiXhosa",
-      "requirements": [
-        "Register with a name and email address to receive a sign-in link. The provider requires account holders to be at least 13 and asks under-18s to have parental or guardian permission."
-      ],
-      "watchOut": "Videos use internet data. The course page gives no details of a certificate or a separate assessment.",
-      "lastChecked": "2026-11-26"
-    },
-    {
       "id": "nsri-free-survival-swimming",
       "kind": "resource",
       "title": "Free NSRI survival swimming lessons at participating pools",
@@ -424,38 +296,6 @@
       ],
       "watchOut": "Pool admission is separate. Ask whether an entry fee applies to participants and accompanying adults.",
       "lastChecked": "2026-12-22"
-    },
-    {
-      "id": "nbt-free-practice-questions",
-      "kind": "resource",
-      "title": "Free National Benchmark Test practice questions in English and Afrikaans",
-      "provider": "Free National Benchmark Test practice questions in English and Afrikaans",
-      "summary": "Download four official sample-question PDFs in English and Afrikaans from UCT's National Benchmark Test Project.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.nbt.ac.za/content/what-nbts",
-      "bestFor": "University applicants preparing for the Academic and Quantitative Literacy (AQL) or Mathematics (MAT) test.",
-      "requirements": [
-        "Use a phone or computer that can open PDFs. The practice files are public and require no registration."
-      ],
-      "watchOut": "Sitting the actual test requires a separate booking and fee. Check the requirements for the degree you want to study.",
-      "lastChecked": "2026-11-26"
-    },
-    {
-      "id": "western-cape-rental-housing-tribunal",
-      "kind": "resource",
-      "title": "Western Cape Rental Housing Tribunal free dispute resolution",
-      "provider": "Western Cape Rental Housing Tribunal free dispute resolution",
-      "summary": "The provincial tribunal offers free dispute resolution, including for a withheld deposit or a failure to carry out maintenance.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://www.westerncape.gov.za/complaint-forms-rental-housing-tribunal",
-      "bestFor": "Tenants and landlords dealing with a dispute about residential rental property in the Western Cape.",
-      "requirements": [
-        "Use the main complaint form and the annexure for your issue. Send the signed forms and copies of the supporting documents directly to the tribunal."
-      ],
-      "watchOut": "The tribunal screens each complaint. A deposit refund depends on the case and the evidence.",
-      "lastChecked": "2026-11-26"
     },
     {
       "id": "paarl-free-health-and-wellness-workshops",
@@ -1478,25 +1318,6 @@
         "Use your mSenior card or sign in with your registered mSenior profile. Have a South African ID or passport ready. Discounts are capped at 5% on selected food and 10% on selected general merchandise, subject to Makro’s approved cost floor. Check the final invoice. Personal purchases only. Excludes promotions, Marketplace sellers, delivery, liquor, tobacco, cellular, gift and prepaid products, financial products, LPG, motor oil, pool chemicals, copier paper and baby formula. Makro lists delivery at R70 for orders below R650 and free for orders above R650. Confirm the charge at exactly R650."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-22",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "dstv-open-time-2026",
-      "kind": "deal",
-      "title": "DStv Open Time extended to 3 January 2027",
-      "provider": "DStv",
-      "summary": "Paid-up South African Starter, Select, Sports and Movies & Series customers get all live DStv channels at their usual subscription price from 25 November 2026 to 3 January 2027.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.dstv.com/en-za/news/152272/dstv-open-time-2026/",
-      "termsUrl": "https://www.dstv.com/en-za/news/152272/dstv-open-time-2026/",
-      "requirements": [
-        "DStv activates extra live channels automatically for eligible satellite and DStv Stream subscribers. Keep your qualifying package paid up. EasyView and customers who downgrade during the promotion are excluded. Catch Up follows your usual package and streaming uses data. DStv’s 12 December update extends Open Time to 3 January. Some older FAQ text still mentions a return to normal channels on 26 December. Check the live guide before relying on a specific programme."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-03",
       "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false

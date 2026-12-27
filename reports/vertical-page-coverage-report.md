@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -38,14 +38,13 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 14
+- Matching active public competitions: 13
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -67,14 +66,13 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 44
+- Matching active public competitions: 43
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Easy Build Dezemba Ready: Win R2,000 or R4,000 Vouchers (easy-build-dezemba-ready-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -125,14 +123,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 49
+- Matching active public competitions: 48
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Online entry tag | none |
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |
 | Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
@@ -229,14 +226,13 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
@@ -261,14 +257,13 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 28
+- Matching active public competitions: 27
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Maynards Kaboom: Win R200 SPAR Vouchers (maynards-kaboom-spar-rewards-2026) | 2026-12-26 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Petshop Science Christmas draw for three R100,000 cash prizes (petshop-science-christmas-cash-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Today pies and pastries draw for 100 Checkers vouchers (today-checkers-grocery-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Lurpak draw for ten R2,000 Checkers vouchers (lurpak-checkers-vouchers-2026) | 2026-12-27 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |

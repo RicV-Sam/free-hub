@@ -1,34 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-26",
-  "count": 172,
+  "asOfDate": "2026-12-27",
+  "count": 171,
   "competitions": [
-    {
-      "id": "maynards-kaboom-spar-rewards-2026",
-      "title": "Maynards Kaboom: Win R200 SPAR Vouchers",
-      "brand": "Maynards / SPAR",
-      "summary": "Buy any two participating Maynards products in one transaction at a participating SPAR and swipe your SPAR Rewards card for automatic entry. There are 1,250 R200 digital vouchers in the R250,000 total pool.",
-      "imageUrl": "https://freehub.co.za/assets/listings/maynards-kaboom-spar-rewards-2026.webp",
-      "closingDate": "2026-12-26",
-      "category": "Vouchers",
-      "prizeName": "R200 SPAR digital voucher",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Purchase and Rewards Card Swipe",
-      "eligibility": "South African citizens aged 18+ with valid South African identification and a SPAR Rewards card. Promoter, co-promoter, guild, supplier and related employee/family exclusions apply.",
-      "entrySteps": [
-        "Read SPAR’s campaign schedule and confirm the participating Maynards products and store before buying.",
-        "Buy any two participating Maynards products in a single qualifying transaction during 12 October–26 December 2026.",
-        "Swipe your SPAR Rewards card at the till for automatic entry. Keep your receipt and ensure your registered mobile details are correct.",
-        "Check SMS notifications. Winners must verify identity and claim within six months of notification; the voucher code is delivered by SMS."
-      ],
-      "officialUrl": "https://www.spar.co.za/competitions/maynards-SPAR-Rewards-competition",
-      "termsUrl": "https://www.spar.co.za/competitions/maynards-SPAR-Rewards-competition",
-      "lastChecked": "2026-12-01",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "easy-build-dezemba-ready-2026",
       "title": "Easy Build Dezemba Ready: Win R2,000 or R4,000 Vouchers",
@@ -1951,7 +1925,7 @@
       "termsUrl": "https://www.boxer.co.za/storage/web/source/2026/Competition%20T&Cs/Boxer%20&%20Nivea%20Ts&Cs.pdf?_t=1793972150",
       "lastChecked": "2026-11-13",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "imana-christmas-recipe-2026",
@@ -1976,7 +1950,7 @@
       "termsUrl": "https://www.imana.co.za/imana-christmas-competition",
       "lastChecked": "2026-12-06",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "checkers-outdoor-ultimate-setup-2026",
@@ -2001,7 +1975,7 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-outdoor-christmas.pdf",
       "lastChecked": "2026-12-12",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "bargain-books-christmas-hampers-2027",
@@ -2026,7 +2000,7 @@
       "termsUrl": "https://bargainbooks.co.za/competitions",
       "lastChecked": "2026-12-17",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "vitality-ster-kinekor-cat-in-the-hat-2027",
@@ -2051,7 +2025,7 @@
       "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/terms-and-conditions/sk-cat-in-the-hat.pdf",
       "lastChecked": "2026-12-17",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "mahindra-fusion-fest-art-2027",
