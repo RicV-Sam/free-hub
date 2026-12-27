@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-27",
-  "count": 157,
+  "count": 158,
   "counts": {
-    "freeStuff": 60,
-    "resources": 57,
+    "freeStuff": 61,
+    "resources": 58,
     "opportunities": 3,
     "offers": 97
   },
@@ -152,6 +152,22 @@
       ],
       "watchOut": "Treat loan and credit offers as advertising or eligibility guidance, not approval.",
       "lastChecked": "2026-07-27"
+    },
+    {
+      "id": "coloplast-south-africa-samples",
+      "kind": "resource",
+      "title": "Coloplast South Africa Samples",
+      "provider": "Coloplast South Africa Samples",
+      "summary": "Request an eligible ostomy sample through Coloplast’s online basket. For a continence sample, call 011 700 5000 or email dtcsaorders@coloplast.com. Approved samples are delivered free.",
+      "category": "samples",
+      "categoryLabel": "Free samples and product testing",
+      "officialUrl": "https://products.coloplast.co.za/webshop/requesting-samples/",
+      "bestFor": "People in South Africa looking for selected ostomy or continence care samples",
+      "requirements": [
+        "For an online request, choose a sample pack and complete checkout with Coloplast. A Care Advisor calls to check suitability before approving dispatch."
+      ],
+      "watchOut": "Coloplast excludes wound-care products from its consumer sample service. Healthcare professionals can contact Coloplast directly about its professional sample route.",
+      "lastChecked": "2026-12-27"
     },
     {
       "id": "resource-consumer-support-national-consumer-commission-complaints-portal",

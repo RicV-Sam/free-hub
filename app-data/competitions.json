@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-27",
-  "count": 171,
+  "count": 173,
   "competitions": [
     {
       "id": "easy-build-dezemba-ready-2026",
@@ -2279,6 +2279,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "imana-pnp-queensburgh-potjie-dash-2027",
+      "title": "IMANA Pick n Pay Queensburgh Potjie Dash",
+      "brand": "IMANA Foods / Pick n Pay Queensburgh",
+      "summary": "Spend R500 at Pick n Pay Queensburgh including two qualifying IMANA sachets and put your original receipt in the entry box by 10 January.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-27/imana-pnp-queensburgh-potjie-dash-2027.webp",
+      "closingDate": "2027-01-10",
+      "category": "Groceries",
+      "prizeName": "One two-minute Potjie Dash with up to R5,000 in groceries",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "In-store",
+      "eligibility": "South African residents aged 18+. The rules exclude people connected to IMANA or Pick n Pay, including staff, suppliers, contractors and their friends, relatives and household members. The winner or substitute participates at their own risk and agrees to ongoing unpaid promotional use of their image and voice.",
+      "entrySteps": [
+        "Shop at Pick n Pay Queensburgh. Include two IMANA Super-Sheba Potjie Mix sachets in one transaction of at least R500.",
+        "Write clear contact details on the original till slip and place it in the store’s competition box. Use a separate qualifying slip for each entry.",
+        "Watch for the announcement on 17 January. The winner has 48 hours from contact to respond and claim."
+      ],
+      "officialUrl": "https://www.imana.co.za/competition-south-africa",
+      "termsUrl": "https://www.imana.co.za/pnp-queensburgh-potjie-dash-competition",
+      "lastChecked": "2026-12-27",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "kfc-peg-r20000-jbl-go-5-road-trip-2026",
       "title": "KFC road trip draw for R20,000 and JBL Go 5 speakers",
       "brand": "KFC",
@@ -3997,6 +4022,31 @@
       "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-groblersdal-riverside-mall-storegrocery-trolley-competition.pdf",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/checkers-groblersdal-riverside-mall-storegrocery-trolley-competition.pdf",
       "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "gentle-day-checkers-2027",
+      "title": "Gentle Day Checkers slip draw for 24 packs of pads",
+      "brand": "GSJ Enterprise / Gentle Day South Africa",
+      "summary": "Buy any Gentle Day product at a participating Checkers, Checkers Hyper or on Sixty60 and upload the whole receipt. The first draw closes on 15 January.",
+      "imageUrl": "https://freehub.co.za/assets/listings/weekly-2026-12-27/gentle-day-checkers-2027.webp",
+      "closingDate": "2027-03-15",
+      "category": "Lifestyle",
+      "prizeName": "Three prizes of 24 packs of Gentle Day pads, valued at R2,136 each",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Online",
+      "eligibility": "South African residents aged 18+. Promoter staff, connected parties, competition suppliers and their spouses, partners and immediate families are excluded.",
+      "entrySteps": [
+        "Buy during the relevant round and keep your original receipt or Sixty60 confirmation. Check stock first. One entry per slip or order, in the round of purchase only.",
+        "Cover any card numbers before photographing the whole slip. Leave the store, date, product and receipt or order number visible. Use an uncropped, unedited photo of up to 10 MB.",
+        "Upload it on the official page with your name, mobile, email, province and store type. Confirm eligibility and accept the rules. Keep the original for verification."
+      ],
+      "officialUrl": "https://gentleday.co.za/pages/win",
+      "termsUrl": "https://gentleday.co.za/pages/win",
+      "lastChecked": "2026-12-27",
       "isHighValue": false,
       "isClosingSoon": false
     },
