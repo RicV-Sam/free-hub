@@ -57,9 +57,10 @@ function getCurrentContentBaseline() {
     // competition detail pages without scheduled opening dates. Scheduled
     // details, active exits, brand hubs, tags and videos vary with inventory.
     // The two validation scripts add the optional offer routes separately.
-    // Two additional unscheduled details on 27 December (IMANA and Gentle Day).
+    // The 28 December Multisport hold removes one unscheduled detail.
+    // Its exit is already excluded by the active competition count.
     // The new under-review details are counted separately by underReviewCount.
-    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 686 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
+    generatedFileCount: previewRedirectCount + discoveryAliases.length + resourceGuideCount * 2 + groceryPageCount + 685 + scheduledDetailCount + underReviewCount + shared.TAG_SLUGS.filter(slug => shared.TAG_HUB_SLUGS[slug] || shared.getTagFilteredCompetitions(active, slug).length > 0).length + featuredVideoSlugs(active).size + shared.getGeneratedBrandPageDefinitions(core).length + getReviewedGuides(buildDate).length - retiredDetailCount + active.length + read('data/student-guide.json').offers.length + detailOpportunities.length + publicOpportunities.length,
     sitemapUrlCount: Number([...competitions, ...retirementState.archive].some(shared.isIndexableConfirmedResultCompetition)) + resourceGuideCount + groceryPageCount + underReviewCount + read('tests/baselines/seo-baseline.json').staticSitemapUrlCount + getReviewedGuides(buildDate).filter(page => !page.noindex).length + inventorySitemapCount(active, read('tests/baselines/seo-baseline.json').canonicalAliases) + new Set([...active.map(shared.getCompetitionSlug), ...resultSlugs]).size + publicOpportunities.length + (read('data/airtime-dash.json').enabled ? 1 : 0),
   };
 }

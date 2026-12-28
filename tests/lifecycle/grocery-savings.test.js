@@ -38,8 +38,9 @@ test("approved grocery pages and offers appear only from their publication date"
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-24" }).length, 39);
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-26" }).length, 51);
   assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-27" }).length, 54);
-  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }).length, 54);
-  assert.deepEqual(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }), []);
+  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }).length, 59);
+  assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }).length, 59);
+  assert.deepEqual(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-30" }), []);
   assert.deepEqual(grocery.getGroceryPrices(offers, { asOfDate: "2026-09-08" }), []);
 });
 
@@ -68,9 +69,10 @@ test("preview is read-only and still withholds overdue or unverified prices", ()
   assert.deepEqual(previewIds("2026-12-23"), ["best-before-summit-peach-slices-in-juice-3x410g"]);
   assert.deepEqual(previewIds("2026-12-25"), []);
   assert.deepEqual(previewIds("2026-12-26"), []);
-  assert.equal(previewIds("2026-12-27").length, 54);
-  assert.deepEqual(previewIds("2026-12-28"), previewIds("2026-12-27"));
-  assert.deepEqual(previewIds("2026-12-29"), []);
+  assert.deepEqual(previewIds("2026-12-27"), []);
+  assert.equal(previewIds("2026-12-28").length, 59);
+  assert.deepEqual(previewIds("2026-12-29"), previewIds("2026-12-28"));
+  assert.deepEqual(previewIds("2026-12-30"), []);
   const changed = drafts.map(offer => ({ ...offer, verificationStatus: "unverified" }));
   assert.equal(grocery.getGroceryPrices(changed, { asOfDate: "2026-10-19", preview: true }).length, 0);
   assert.equal(JSON.stringify(drafts), before);
@@ -140,8 +142,8 @@ test("14 December grocery additions follow the selected packs and distinguish th
   for (const id of [flakes, porridge]) {
     assert.ok(!on("2026-12-13").some(price => price.offerId === id));
     assert.ok(on("2026-12-15").some(price => price.offerId === id));
-    assert.ok(on("2026-12-28").some(price => price.offerId === id));
-    assert.ok(!on("2026-12-29").some(price => price.offerId === id));
+    assert.ok(on("2026-12-29").some(price => price.offerId === id));
+    assert.ok(!on("2026-12-30").some(price => price.offerId === id));
   }
   const current = new Map(on("2026-12-14").map(price => [price.offerId, price]));
   assert.equal(current.get("best-before-pride-brown-lentils-500g").priceCents, 2200);
@@ -158,8 +160,8 @@ test("renewed groceries and the new peach multi-buy respect both review and sale
   for (const id of ids) {
     assert.ok(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-22" }).some(price => price.offerId === id));
     assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-26" }).some(price => price.offerId === id), id !== ids[1]);
-    assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }).some(price => price.offerId === id), id !== ids[1]);
-    assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }).some(price => price.offerId === id));
+    assert.equal(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }).some(price => price.offerId === id), id !== ids[1]);
+    assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-12-30" }).some(price => price.offerId === id));
   }
   for (const id of ids.slice(1)) {
     assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-11-27" }).some(price => price.offerId === id));
@@ -184,8 +186,8 @@ test("December additions and the restored Serena listing respect their publicati
   for (const id of ids) {
     assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-12-06" }).some(price => price.offerId === id));
     assert.ok(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-22" }).some(price => price.offerId === id));
-    assert.ok(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }).some(price => price.offerId === id));
-    assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }).some(price => price.offerId === id));
+    assert.ok(grocery.getGroceryPrices(offers, { asOfDate: "2026-12-29" }).some(price => price.offerId === id));
+    assert.ok(!grocery.getGroceryPrices(offers, { asOfDate: "2026-12-30" }).some(price => price.offerId === id));
   }
   const id = "best-before-serena-chopped-tomatoes-400g";
   for (const preview of [false, true]) {
@@ -198,8 +200,8 @@ test("December additions and the restored Serena listing respect their publicati
     assert.equal(grocery.unitPriceCents(restored), 5000);
     assert.match(restored.availability, /Add to basket/);
     assert.doesNotMatch(renderer.renderOffer(restored), /sold out|Future Dated|unavailable online/i);
-    assert.equal(serena("2026-12-28").priceCents, 2000);
-    assert.equal(serena("2026-12-29"), undefined);
+    assert.equal(serena("2026-12-29").priceCents, 2000);
+    assert.equal(serena("2026-12-30"), undefined);
   }
 });
 
@@ -262,7 +264,7 @@ test("23 December packs have distinct prices and pictured dates never set the ba
   });
   for (const price of added) {
     assert.equal(price.bestBefore, null);
-    assert.equal(price.offer.reviewDueAt, "2026-12-28");
+    assert.equal(price.offer.reviewDueAt, "2026-12-29");
     if (price.offerId.startsWith("looters-corona-")) assert.match(price.dateNote, /photo.*2028.*bag you receive/);
   }
 });
@@ -293,7 +295,7 @@ test("26 December packs keep the advertised sizes, rates and online availability
   assert.match(find("looters-apollo-wok-cooking-noodles-400g"), /batch you’ll receive are unconfirmed/);
 });
 
-test("27 December renewals have a one-day review window and three new Best Before packs use net weight", () => {
+test("27 December Best Before additions retain their net weights and publication dates", () => {
   const prices = grocery.getGroceryPrices(offers, { asOfDate: "2026-12-27" });
   const added = prices.filter(price => price.offer.publishedAt === "2026-12-27");
   assert.deepEqual(Object.fromEntries(added.map(p => [p.offerId, [p.quantity, p.unit, p.priceCents, grocery.unitPriceCents(p)]])), {
@@ -301,12 +303,6 @@ test("27 December renewals have a one-day review window and three new Best Befor
     "best-before-serena-whole-peeled-tomatoes-400g": [400, "g", 2200, 5500],
     "best-before-craft-pure-honey-500g": [500, "g", 6500, 13000],
   });
-  for (const price of prices) {
-    assert.equal(price.offer.lastChecked, "2026-12-27");
-    assert.equal(price.offer.reviewDueAt, "2026-12-28");
-    assert.equal(price.bestBefore, null);
-    assert.ok(price.checkedAt.startsWith(price.offer.lastChecked));
-  }
   for (const price of added) {
     assert.equal(offerData.isPublicOffer(price.offer, { asOfDate: "2026-12-26" }), false);
     assert.match(price.availability, /Branch stock and checkout availability are unconfirmed/);
@@ -314,8 +310,39 @@ test("27 December renewals have a one-day review window and three new Best Befor
   }
 });
 
+test("28 December groceries keep the five packs distinct and renew benefits separately", () => {
+  const prices = grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" });
+  const added = prices.filter(price => price.offer.publishedAt === "2026-12-28");
+  assert.deepEqual(Object.fromEntries(added.map(p => [p.offerId, [p.quantity, p.unit, p.priceCents, grocery.unitPriceCents(p)]])), {
+    "best-before-pride-instant-maize-porridge-original-1kg": [1000, "g", 2500, 2500],
+    "best-before-sealand-fine-salt-1kg": [1000, "g", 800, 800],
+    "best-before-sunshine-sugar-white-2kg": [2000, "g", 4900, 2450],
+    "looters-premium-medium-iodated-salt-500g": [500, "g", 590, 1180],
+    "best-before-qualifresh-mixed-herbs-50g": [50, "g", 1000, 20000],
+  });
+  for (const price of prices) {
+    assert.equal(price.offer.lastChecked, "2026-12-28");
+    assert.equal(price.offer.reviewDueAt, "2026-12-29");
+    assert.equal(price.bestBefore, null);
+    assert.ok(price.checkedAt.startsWith(price.offer.lastChecked));
+  }
+  for (const price of added) {
+    assert.equal(offerData.isPublicOffer(price.offer, { asOfDate: "2026-12-27" }), false);
+    assert.equal(images[price.offerId].sourcePage, price.sourceUrl);
+    assert.match(price.availability, /Branch stock and checkout availability are unconfirmed/);
+  }
+  const salt = added.find(price => price.offer.brandSlug === "looters");
+  assert.match(renderer.renderOffer(salt), /photo shows a best-before date of 3 March 2028/);
+  for (const id of ["bluff-meat-supply-pensioner-discount", "makro-msenior-discount", "snapnsave-grocery-cashback"]) {
+    const offer = offers.find(item => item.id === id);
+    assert.equal(offer.lastChecked, "2026-12-28");
+    assert.equal(offerData.isPublicOffer(offer, { asOfDate: "2027-01-03" }), true);
+    assert.equal(offerData.isPublicOffer(offer, { asOfDate: "2027-01-04" }), false);
+  }
+});
+
 test("holiday information appears on all three guides and only Best Before cards and details during the break", () => {
-  const asOfDate = "2026-12-27";
+  const asOfDate = "2026-12-28";
   const prices = grocery.getGroceryPrices(offers, { asOfDate });
   for (const page of grocery.getGroceryPages({ asOfDate })) {
     const html = renderer.renderPage(page, prices);
@@ -336,19 +363,21 @@ test("holiday information appears on all three guides and only Best Before cards
 });
 
 test("grocery discovery retains area-first navigation and the renewed guide review date", () => {
-  const page = grocery.getGroceryPages({ asOfDate: "2026-12-26" })[0];
-  const html = renderer.renderPage(page, grocery.getGroceryPrices(offers, { asOfDate: "2026-12-26" }));
-  assert.equal(page.dateModified, "2026-12-26");
-  assert.equal(grocery.settings.lastReviewed, "2026-12-26");
-  assert.equal(grocery.settings.reviewDueAt, "2026-12-28");
+  const page = grocery.getGroceryPages({ asOfDate: "2026-12-28" })[0];
+  const html = renderer.renderPage(page, grocery.getGroceryPrices(offers, { asOfDate: "2026-12-28" }));
+  assert.equal(page.dateModified, "2026-12-28");
+  assert.equal(grocery.settings.lastReviewed, "2026-12-28");
+  assert.equal(grocery.settings.reviewDueAt, "2026-12-30");
   assert.match(html, /Foodeez links to an app that advertises delivery from nearby stores/);
-  const guides = grocery.getGroceryPages({ asOfDate: "2026-12-26" });
+  const guides = grocery.getGroceryPages({ asOfDate: "2026-12-28" });
   const stores = renderer.renderPage(guides.find(item => item.kind === "stores"), []);
   assert.match(stores, /foodeez\.co\.za\/follow-us/);
   assert.match(stores, /Looters says products should not be sold or consumed after their use-by date/);
   const explainer = renderer.renderPage(guides.find(item => item.kind === "explainer"), []);
   assert.match(explainer, /parent or guardian/);
   assert.match(explainer, /guest checkout/);
+  assert.match(explainer, /showed no batch date on 28 December/);
+  assert.match(stores, /Locations and policies checked on 28 December 2026/);
   for (const guide of [html, stores]) {
     assert.match(guide, /Retreat closes on 1 January\. Its usual hours are 08:30–18:00/);
     assert.doesNotMatch(guide, /Retreat closes on 25 and 26 December/);

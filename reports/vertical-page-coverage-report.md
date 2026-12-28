@@ -121,7 +121,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 48
+- Matching active public competitions: 47
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -129,7 +129,6 @@ Recommended normalisation:
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
 | Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
-| SuperSport Multisport R5,000 sporting moment vote (supersport-multisport-moment-2026) | 2026-12-28 | free-entry | yes | yes | Online entry tag | none |
 | Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-28",
-  "count": 169,
+  "count": 168,
   "competitions": [
     {
       "id": "cute-kid-sa-january-2027",
@@ -25,31 +25,6 @@
       "officialUrl": "https://www.cutekid.co.za/competition-entry",
       "termsUrl": "https://www.cutekid.co.za/rules",
       "lastChecked": "2026-12-13",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "supersport-multisport-moment-2026",
-      "title": "SuperSport Multisport R5,000 sporting moment vote",
-      "brand": "SuperSport and World Sports Betting",
-      "summary": "Vote for your sporting moment of the week by 28 December. SuperSport draws the R5,000 winners from people who picked the most popular moment.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-14/supersport-multisport-moment-2026.webp",
-      "closingDate": "2026-12-28",
-      "category": "Cash",
-      "prizeName": "R5,000 cash for the sporting moment of the week",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South Africa only, age 18 or older. MultiChoice excludes its personnel, competition suppliers and their listed relatives and associates. A MultiChoice win in the past three months normally disqualifies you, with an exception for Rewards members.",
-      "entrySteps": [
-        "Find World Sports Betting – Multisport on SuperSport. Read the week’s shortlist and select your favourite sporting moment.",
-        "Use the SuperSport competition form for the R5,000 draw. Enter your contact details, ID or passport number, town and country. Read the terms and submit your vote.",
-        "Keep to one entry per person each day across SuperSport and DStv Rewards. If your choice wins the poll, your entry goes into the electronic draw. Watch for an email or call from SuperSport."
-      ],
-      "officialUrl": "https://campaigns.supersport.com/competitions/3534",
-      "termsUrl": "https://supersport.com/competitions/terms-and-conditions",
-      "lastChecked": "2026-12-14",
       "isHighValue": true,
       "isClosingSoon": true
     },

@@ -11067,5 +11067,60 @@
     "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/04/6009711380818.jpg",
     "alt": "Clear Craft honey bottle with a yellow cap and a honeycomb on the label.",
     "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-instant-maize-porridge-original-1kg": {
+    "src": "/assets/grocery-savings/best-before-pride-instant-maize-porridge-original-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-28",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-instant-maize-porridge-original-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6002310015020.jpg",
+    "alt": "Pride original instant maize porridge in a cream and green 1kg bag.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-sealand-fine-salt-1kg": {
+    "src": "/assets/grocery-savings/best-before-sealand-fine-salt-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-28",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/sealand-fine-salt-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/05/6006846000079.jpg",
+    "alt": "Blue and white bag of Sealand iodated fine salt marked 1kg.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-sunshine-sugar-white-2kg": {
+    "src": "/assets/grocery-savings/best-before-sunshine-sugar-white-2kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-28",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/sunshine-sugar-white-2kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/11/6009803525103.jpg",
+    "alt": "Blue, orange and white Sunshine white sugar bag marked 2kg.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "looters-premium-medium-iodated-salt-500g": {
+    "src": "/assets/grocery-savings/looters-premium-medium-iodated-salt-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-28",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/looters-premium-medium-iodated-salt/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/04/Standard-Template-2026-04-18T154440.997.webp",
+    "alt": "Clear pouch labelled Premium Medium Iodated Salt, R5.90, 500g.",
+    "caption": "Official Looters photo. Packaging and batch dates may vary."
+  },
+  "best-before-qualifresh-mixed-herbs-50g": {
+    "src": "/assets/grocery-savings/best-before-qualifresh-mixed-herbs-50g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-28",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/qualifresh-mixed-herbs-50g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6004401001714.jpg",
+    "alt": "Green and cream Qualifresh mixed herbs carton with two wooden spoons.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }
