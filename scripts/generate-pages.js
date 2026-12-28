@@ -169,6 +169,8 @@ const OPPORTUNITY_ALLOWED_SOURCE_HOSTS = Object.freeze([
   "www.norvalfoundation.org",
   "thegalileo.co.za",
   "freedomadventurepark.co.za",
+  "yogurtland.co.za",
+  "www.yogurtland.co.za",
 ]);
 const VOUCHER_DISCOVERY_RESOURCE_HOSTS = Object.freeze({
   "absa-advantage-meal-vouchers": "www.absa.co.za",
@@ -1706,7 +1708,7 @@ const TRUST_PAGE_DEFINITIONS = [
       "Compare recurring South African birthday benefits that Freehub has checked against official provider sources. Every listing explains whether you need an app, club membership, prior activity, identification or advance registration before travelling.",
     article: true,
     datePublished: "2026-08-18",
-    dateModified: "2026-10-11",
+    dateModified: "2026-12-28",
     sections: [
       {
         heading: "Quick answer: the best birthday freebies",
@@ -1720,6 +1722,17 @@ const TRUST_PAGE_DEFINITIONS = [
         paragraphs: [
           "Club and app rewards often need a correct date of birth before the birthday. City Sightseeing asks for registration at least two weeks ahead, while the Cape Wheel issues its voucher only to people already registered for the Birthday Club.",
           "Do not create duplicate profiles or change a birth date to trigger a reward. Providers can refuse or cancel benefits where the profile or identification does not match."
+        ]
+      },
+      {
+        heading: "Add your birthday to Sportsmans Rewards",
+        paragraphs: [
+          "Adults aged 18 or older can join Sportsmans Warehouse’s free programme with an email address and mobile number. Add your date of birth to earn an annual voucher without a purchase.",
+          "Check the voucher for its value, expiry and any minimum spend. You can opt out of marketing and remain a member, although this may affect how you receive benefits. FreeHub checked the programme on 28 December 2026."
+        ],
+        sources: [
+          { label: "How Sportsmans Rewards works", href: "https://www.sportsmanswarehouse.co.za/expert-advice/article/sportsmans-rewards-explained-what-you-get-how-it-works-and-what-it-costs-to-join/" },
+          { label: "Sportsmans Warehouse terms, section 17", href: "https://www.sportsmanswarehouse.co.za/help/terms/" }
         ]
       },
       {
@@ -3897,7 +3910,7 @@ function writeResourceGuidePages() {
     images: listingImages, stylesheetHref: getStylesheetHref("/"),
     guestAdsScript: GUEST_ADS_SCRIPT, outboundHandoffScript: OUTBOUND_HANDOFF_SCRIPT,
     renderTopNavigation, renderModernHero, renderSiteFooter, renderDatacostPromo,
-    renderHeroImage: resource => renderListingHeroImage(resource).replace(">Image source<", ">Provider information<"), renderFaq: renderTrustFaqSection,
+    renderHeroImage: resource => renderListingHeroImage(resource, "Provider information"), renderFaq: renderTrustFaqSection,
     renderAnalyticsHead: (pageType, resource) => renderGoogleTagManagerHead(`{ page_type: ${escapeScript(JSON.stringify(pageType))}, content_id: ${escapeScript(JSON.stringify(resource.id))} }`) + renderMetaPixelHead(),
     renderAnalyticsBody: () => renderGoogleTagManagerNoScript() + renderMetaPixelNoScript(),
   });
@@ -3910,10 +3923,11 @@ function writeResourceGuidePages() {
   }
 }
 
-function renderListingHeroImage(listing) {
+function renderListingHeroImage(listing, sourceLabel) {
   const image = listingImages[listing.id];
   if (!image) return "";
-  return `<figure class="listing-hero-image"><img src="${escapeAttribute(image.src)}" width="${image.width}" height="${image.height}" alt="${escapeAttribute(image.alt)}" loading="lazy" decoding="async" /><figcaption>${escapeHtml(image.caption)}${image.sourcePage ? ` <a href="${escapeAttribute(image.sourcePage)}" target="_blank" rel="noopener noreferrer">Image source</a>` : ""}</figcaption></figure>`;
+  const label = sourceLabel || (image.kind === "editorial-generated" ? "Provider information" : "Image source");
+  return `<figure class="listing-hero-image"><img src="${escapeAttribute(image.src)}" width="${image.width}" height="${image.height}" alt="${escapeAttribute(image.alt)}" loading="lazy" decoding="async" /><figcaption>${escapeHtml(image.caption)}${image.sourcePage ? ` <a href="${escapeAttribute(image.sourcePage)}" target="_blank" rel="noopener noreferrer">${escapeHtml(label)}</a>` : ""}</figcaption></figure>`;
 }
 
 function renderOfferDetailPage(offer) {

@@ -55,6 +55,12 @@ test("education resource guides use their own conditions and safe official citat
   assert.match(html, /Certificate terms/);
   assert.match(html, /The provider manages your learning account/);
   assert.doesNotMatch(html, /streams|watch or hear|viewing|Legal Disclaimer/);
+  const download = { label: "Print & read", href: "https://example.org/guide.pdf", quickLink: true };
+  const withLinks = { ...guide, quickLinksHeading: "Choose a download", sourceLinks: [download, ...guide.sourceLinks] };
+  const linked = renderer.renderDetail(getPublicResourceGuides([education], [withLinks])[0]);
+  assert.match(linked, /Choose a download[\s\S]*Print &amp; read[\s\S]*Best for[\s\S]*Official information and review scope[\s\S]*Certificate terms/);
+  assert.equal(linked.split('href="https://example.org/guide.pdf"').length, 2);
+  assert.throws(() => getPublicResourceGuides([education], [{ ...guide, sourceLinks: [{ ...download, quickLink: "false" }] }]), /quick link/);
   for (const href of ["javascript:alert(1)", "https://user:password@example.org/", "/local-only"]) {
     assert.throws(() => getPublicResourceGuides([education], [{ ...guide, sourceLinks: [{ label: "Unsafe", href }] }]), /source link/);
   }

@@ -47,8 +47,15 @@ function createResourceGuideRenderer(ctx) {
 `;
   }
 
+  function renderSourceLinks(links) {
+    if (!links.length) return "";
+    return `<ul>${links.map(link => `<li><a href="${attr(link.href)}" target="_blank" rel="nofollow noopener">${text(link.label)}</a></li>`).join("")}</ul>`;
+  }
+
   function renderDetail(guide) {
     const resource = guide.resource;
+    const quickLinks = (guide.sourceLinks || []).filter(link => link.quickLink);
+    const sources = (guide.sourceLinks || []).filter(link => !link.quickLink);
     const path = getResourceDetailPath(resource);
     const canonical = origin + path;
     const image = ctx.images[resource.id];
@@ -79,7 +86,7 @@ function createResourceGuideRenderer(ctx) {
       }),
       content: `<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true"> / </span><a href="/free-stuff-south-africa/">Free Stuff</a><span aria-hidden="true"> / </span><span aria-current="page">${text(guide.provider)}</span></nav>
         <section class="state-card resource-detail__facts" aria-labelledby="resource-quick-facts">
-          <h2 id="resource-quick-facts">Before you open ${text(guide.provider)}</h2>
+          <h2 id="resource-quick-facts">${text(guide.quickLinksHeading || `Before you open ${guide.provider}`)}</h2>${quickLinks.length ? `<div class="resource-detail__links">${renderSourceLinks(quickLinks)}</div>` : ""}
           <dl class="free-resource-card__facts">${[["Best for", resource.bestFor], ["What is free", resource.freeDetails], ["Requirements", resource.requirements], ["Check first", resource.watchOut]].map(([label, value]) => `<div><dt>${label}</dt><dd>${text(value)}</dd></div>`).join("")}</dl>
           <p class="resource-detail__review">Official information reviewed ${text(ctx.formatDate(resource.lastReviewed))}. Next review due ${text(ctx.formatDate(resource.reviewDueAt))}.</p>
         </section>
@@ -88,7 +95,7 @@ function createResourceGuideRenderer(ctx) {
           <article><h2>${text(guide.accessHeading || "South African access check")}</h2><p>${text(guide.accessNote)}</p></article>
           <article><h2>How to get started</h2><ol class="resource-detail__steps">${guide.steps.map(step => `<li>${text(step)}</li>`).join("")}</ol></article>
           ${guide.sections.map(section => `<article><h2>${text(section.heading)}</h2>${section.paragraphs.map(paragraph => `<p>${text(paragraph)}</p>`).join("")}</article>`).join("\n")}
-          <article><h2>Official information and review scope</h2>${guide.sourceSummary ? `<p>${text(guide.sourceSummary)}</p>` : `<p>Our summary uses the About, FAQ, Legal Disclaimer and privacy information available through <a href="${attr(resource.officialUrl)}" target="_blank" rel="nofollow noopener">${text(guide.provider)}'s official website</a>, checked on ${text(ctx.formatDate(resource.lastReviewed))}. FreeHub is an independent guide; individual stream rights and future availability have not been independently verified.</p>`}${guide.sourceLinks?.length ? `<ul>${guide.sourceLinks.map(link => `<li><a href="${attr(link.href)}" target="_blank" rel="nofollow noopener">${text(link.label)}</a></li>`).join("")}</ul>` : ""}</article>
+          <article><h2>Official information and review scope</h2>${guide.sourceSummary ? `<p>${text(guide.sourceSummary)}</p>` : `<p>Our summary uses the About, FAQ, Legal Disclaimer and privacy information available through <a href="${attr(resource.officialUrl)}" target="_blank" rel="nofollow noopener">${text(guide.provider)}'s official website</a>, checked on ${text(ctx.formatDate(resource.lastReviewed))}. FreeHub is an independent guide; individual stream rights and future availability have not been independently verified.</p>`}${renderSourceLinks(sources)}</article>
         </section>
         ${ctx.renderFaq(guide.faq)}
         <section class="state-card" aria-labelledby="resource-open-title"><h2 id="resource-open-title">${text(guide.ctaHeading || "Ready to explore?")}</h2><p>${guide.ctaText ? text(guide.ctaText) : `Open the external ${text(guide.provider)} website and choose what to watch or hear. Normal internet costs apply.`}</p>${cta}<p><a href="/free-stuff-south-africa/">Find more free resources in South Africa</a></p></section>

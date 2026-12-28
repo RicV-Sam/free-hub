@@ -11122,5 +11122,93 @@
     "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6004401001714.jpg",
     "alt": "Green and cream Qualifresh mixed herbs carton with two wooden spoons.",
     "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "standard-bank-mymo-tuition-2027": {
+    "src": "/assets/listings/alerts-2026-12-28/standard-bank-mymo-tuition-2027.webp",
+    "width": 600,
+    "height": 300,
+    "bytes": 7592,
+    "reviewedAt": "2026-12-28",
+    "alt": "A learner wearing a backpack raises a phone in Standard Bank’s school fees artwork.",
+    "kind": "official-source",
+    "caption": "Standard Bank’s MyMo school fees campaign.",
+    "sourcePage": "https://www.standardbank.co.za/southafrica/personal/products-and-services/bank-with-us/bank-accounts/our-accounts/mymo-account",
+    "sourceImage": "https://www.standardbank.co.za/static_file/SBG/Assets/Img/SA/Personal/Mymo2_Sum1_School_fees2_600X300.jpg"
+  },
+  "somerset-mall-mi-cape-town-2027": {
+    "src": "/assets/listings/alerts-2026-12-28/somerset-mall-mi-cape-town-2027.webp",
+    "width": 1220,
+    "height": 686,
+    "bytes": 141598,
+    "reviewedAt": "2026-12-28",
+    "alt": "Three MI Cape Town cricketers on the Somerset Mall tickets and signed merchandise poster.",
+    "kind": "official-source",
+    "caption": "Somerset Mall’s MI Cape Town competition artwork.",
+    "sourcePage": "https://www.somersetmall.co.za/competition/mi-cape-town-competition",
+    "sourceImage": "https://cdn.hyprop.co.za/image/2026/12/22/2cd824c7-567f-4864-b7eb-f849a33f2126/1c784c09-75cc-426e-877d-878a8d9c6749.png?w=1220&webp"
+  },
+  "gimme-first-app-order-r100-off": {
+    "src": "/assets/listings/alerts-2026-12-28/gimme-first-app-order-r100-off.webp",
+    "width": 1200,
+    "height": 676,
+    "bytes": 54162,
+    "reviewedAt": "2026-12-28",
+    "alt": "FreeHub editorial illustration. A shopping app, a parcel and a discount ticket.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "sourcePage": "https://gimmeonline.co.za/download-app/",
+    "generationMethod": "OpenAI image generation",
+    "generationPrompt": "Wide landscape 16:9 editorial illustration for a South African first-order app coupon. A slightly tilted dark smartphone with an orange screen displaying just a cream shopping basket symbol, overlapping an unmarked lime-green perforated discount ticket with a percent symbol, and a small closed kraft parcel in the background. Arrange all three together in the centre on a rich midnight teal background, warm sunlit shadows, striking tactile cut-paper editorial illustration with fine grain, legible at thumbnail size. No words, letters, numbers, logos, currency, promotional claims, people or other products. Leave generous space around the grouping. Full bleed.",
+    "provenance": "FreeHub illustration created on 28 December 2026. The coupon page showed logos and app store buttons. The store screenshots were portrait views of unrelated products."
+  },
+  "beyoutique-massage-century-city": {
+    "src": "/assets/listings/alerts-2026-12-28/beyoutique-massage-century-city.webp",
+    "width": 1000,
+    "height": 600,
+    "bytes": 34192,
+    "reviewedAt": "2026-12-28",
+    "alt": "A client receiving a massage in the Be’YOU’Tique promotion.",
+    "kind": "official-source",
+    "caption": "Be’YOU’Tique offer image from Daddy’s Deals.",
+    "sourcePage": "https://daddysdeals.co.za/deals/cape-town/vouchers/60-minute-swedish-or-deep-tissue-massage-for-1/",
+    "sourceImage": "https://daddysdeals.co.za/wp-content/uploads/2026/04/BeYOUTique.png"
+  },
+  "yogurtland-birthday-voucher": {
+    "src": "/assets/listings/alerts-2026-12-28/yogurtland-birthday-voucher.webp",
+    "width": 1200,
+    "height": 676,
+    "bytes": 93126,
+    "reviewedAt": "2026-12-28",
+    "alt": "FreeHub editorial illustration. A birthday voucher with a frozen yoghurt symbol in a ribboned envelope.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration.",
+    "sourcePage": "https://yogurtland.co.za/rewards/",
+    "generationMethod": "OpenAI image generation",
+    "generationPrompt": "Create a wide 16:9 South African consumer guide editorial illustration for a frozen yogurt shop's birthday voucher. Centre a celebratory blank teal gift envelope with a coral ribbon and a small cream voucher peeking out, on the voucher a simple flat pink frozen yogurt swirl icon. Tiny paper confetti and one curled streamer, warm butter-yellow background, bold cut-paper illustration with fine texture, dimensional paper shadows, fresh elegant graphic design, full bleed. Gift envelope clearly the main subject, no actual food or promised serving. No people, lettering, logos, words, prices, QR codes, barcodes or numbers. Keep the envelope and icon away from edges for mobile crop.",
+    "provenance": "FreeHub illustration created on 28 December 2026. The reward page used brand marks without a birthday voucher image."
+  },
+  "south-africa-printable-calendars-2027": {
+    "src": "/assets/listings/alerts-2026-12-28/south-africa-printable-calendars-2027.webp",
+    "width": 900,
+    "height": 1275,
+    "bytes": 63376,
+    "reviewedAt": "2026-12-28",
+    "alt": "DDM’s 2027 school calendar with a grid for each month and school dates below.",
+    "kind": "official-source",
+    "caption": "Preview of the DDM Planners calendar. Use the PDF for printing.",
+    "sourcePage": "https://www.ddmtech.co.za/planners",
+    "sourceImage": "https://www.ddmtech.co.za/planners/free-calendar-cover.webp"
+  },
+  "pelagos-welcome-pizza": {
+    "src": "/assets/listings/alerts-2026-12-28/pelagos-welcome-pizza.webp",
+    "width": 1200,
+    "height": 456,
+    "bytes": 127126,
+    "reviewedAt": "2026-12-28",
+    "alt": "Diners sharing pizzas around a table at Pelagos.",
+    "kind": "official-source",
+    "caption": "Pelagos restaurant photograph. The welcome voucher covers one Margherita per table.",
+    "sourcePage": "https://pelagos.co.za/",
+    "sourceImage": "https://assets.cdn.filesafe.space/bxUk4uT0e7RKG24HOWXs/media/6992e4843b3cc9546edd71e0.jpg"
   }
 }

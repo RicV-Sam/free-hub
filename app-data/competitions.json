@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-28",
-  "count": 168,
+  "count": 170,
   "competitions": [
     {
       "id": "cute-kid-sa-january-2027",
@@ -2203,6 +2203,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "somerset-mall-mi-cape-town-2027",
+      "title": "Cape Town residents can win MI Cape Town tickets at Somerset Mall",
+      "brand": "Somerset Mall",
+      "summary": "One Cape Town resident wins a pair of tickets to each MI Cape Town group-stage home match, a signed cricket bat and a signed jersey.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-28/somerset-mall-mi-cape-town-2027.webp",
+      "closingDate": "2027-01-13",
+      "category": "Sports",
+      "prizeName": "Two tickets per MI Cape Town group-stage home match, a signed bat and a signed jersey",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "QR",
+      "eligibility": "Cape Town residents aged 18 or older who are South African citizens or legal residents. The rules exclude promoter staff, service providers, certain relatives and associates, and anyone who won a promoter competition in the three months before opening.",
+      "entrySteps": [
+        "Spend at least R300 at a Somerset Mall store between 24 December 2026 and 13 January 2027. Keep your till slip.",
+        "Scan the QR code displayed in the mall. Complete the form yourself with your own email address and phone number. Entering includes consent to marketing from the promoter.",
+        "Upload a clear photo of the till slip and submit before closing. Only one entry per person is allowed. Keep the original slip.",
+        "Watch for an email or call. The rules require proof of identity from finalists or the winner. Confirm any request with mall management before sending documents."
+      ],
+      "officialUrl": "https://www.somersetmall.co.za/competition/mi-cape-town-competition",
+      "termsUrl": "https://cdn.hyprop.co.za/document/2026/12/22/14654b7c-4e7a-453b-988a-a75a6cca924b/f7524c7d-09c5-4bdc-b396-d33cc0d64fe3.pdf",
+      "lastChecked": "2026-12-28",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "doctalk-suzuki-s-presso-2027",
       "title": "DocTalk: Win a 2026 Suzuki S-Presso",
       "brand": "DocTalk",
@@ -3242,6 +3268,31 @@
       "officialUrl": "https://www.shoprite.co.za/merchandised-page/darion-heart-piece-6b17a8c0a68caccd8307bb6a",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-school-cinema-equipment-donation-initiative.pdf",
       "lastChecked": "2026-12-26",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "standard-bank-mymo-tuition-2027",
+      "title": "Standard Bank MyMo draw for up to R60,000 in tuition",
+      "brand": "Standard Bank",
+      "summary": "Standard Bank will pay up to R60,000 towards a year of tuition for each of five winners aged 16 to 25. Each person can enter once.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-28/standard-bank-mymo-tuition-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Education",
+      "prizeName": "Up to R60,000 per winner for one year of tuition",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "App",
+      "eligibility": "Permanent residents of South Africa aged 16 to 25. New MyMo applicants must also be South African citizens. Bank directors, staff, agents, consultants, their immediate families and suppliers to the competition are excluded.",
+      "entrySteps": [
+        "Choose the route that matches your bank account. New Standard Bank customers must open a MyMo account and deposit R50 during the competition period.",
+        "Existing MyMo customers must use the Standard Bank app to buy airtime, data or vouchers worth R50 or more. A deposit alone will not qualify an existing customer.",
+        "Keep the transaction record. You can enter once. The bank plans to draw five winners by 7 February and call them by 15 February 2027. Accept within three days of contact to avoid losing the prize."
+      ],
+      "officialUrl": "https://www.standardbank.co.za/southafrica/personal/products-and-services/bank-with-us/bank-accounts/our-accounts/mymo-account",
+      "termsUrl": "https://www.standardbank.co.za/static_file/South%20Africa/PDF/Terms%20and%20Conditions/MyMo_School_Fees_Terms_and_Conditions.pdf",
+      "lastChecked": "2026-12-28",
       "isHighValue": false,
       "isClosingSoon": false
     },

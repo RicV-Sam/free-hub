@@ -199,6 +199,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "pl-hardware-barnes-fencing-draw-2026": "Purchase required",
     "imana-pnp-queensburgh-potjie-dash-2027": "Purchase required",
     "gentle-day-checkers-2027": "Purchase required",
+    "standard-bank-mymo-tuition-2027": "Account required",
+    "somerset-mall-mi-cape-town-2027": "Purchase required",
     "betway-sa20-catch-five-million-season-5": "Venue access required",
     "leroy-merlin-cornubia-vouchers-2026": "Purchase required",
     "leroy-merlin-cornubia-pro-hilux-2027": "Purchase required",

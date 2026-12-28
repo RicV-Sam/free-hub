@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // Includes Durban Botanic Gardens and Bunny Zone. The museum keeps its existing record.
-  assert.equal(legacyResources.length, 124);
+  // The four calendar providers share a single guide. Pelagos adds one app programme.
+  assert.equal(legacyResources.length, 126);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 
@@ -455,12 +455,13 @@ test("the tracked Opportunity registry contains the reviewed sample and product-
       "galileo-birthday-ticket-2026-2027",
       "freedom-adventure-park-birthday-pass",
       "tilt-architectural-screen-samples",
+      "yogurtland-birthday-voucher",
     ]
   );
   assert.equal(opportunityData.validateOpportunityRegistry(registry).valid, true);
   assert.equal(registry.filter((record) => record.type === "free_sample").length, 8);
   assert.equal(registry.filter((record) => record.type === "product_testing").length, 17);
-  assert.equal(registry.filter((record) => record.type === "birthday_freebie").length, 18);
+  assert.equal(registry.filter((record) => record.type === "birthday_freebie").length, 19);
 
   const generatedOutput = JSON.parse(
     fs.readFileSync(path.join(rootDir, "tests", "baselines", "opportunity-generated-output.json"), "utf8")

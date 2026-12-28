@@ -4,6 +4,10 @@
 .free-resource-card__detail .free-resource-card__image img { border-radius: var(--radius-md); }
 .resource-detail .trust-page__content { grid-template-columns: 1fr; }
 .resource-detail__facts h2 { margin-top: 0; }
+.resource-detail__links ul { display: grid; gap: .5rem; padding: 0; list-style: none; }
+.resource-detail__links a { display: block; padding: .75rem 1rem; line-height: 1.45; font-weight: 700; color: #115e59; background: #f0fdfa; border: 1px solid #99d5cf; border-radius: var(--radius-md); text-decoration: underline; text-underline-offset: .16em; }
+.resource-detail__links a:hover, .resource-detail__links a:focus-visible { background: #ccfbf1; }
+@media (min-width: 720px) { .resource-detail__links ul { grid-template-columns: 1fr 1fr; } .resource-detail__links a { height: 100%; } }
 .resource-detail__review { color: #475569; font-size: .875rem; }
 .resource-detail__steps { padding-left: 1.5rem; line-height: 1.7; }
 .resource-detail__steps li + li { margin-top: .75rem; }

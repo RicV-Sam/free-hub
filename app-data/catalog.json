@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-28",
-  "count": 159,
+  "count": 164,
   "counts": {
-    "freeStuff": 60,
-    "resources": 57,
-    "opportunities": 3,
-    "offers": 99
+    "freeStuff": 63,
+    "resources": 59,
+    "opportunities": 4,
+    "offers": 101
   },
   "items": [
     {
@@ -922,6 +922,38 @@
       "lastChecked": "2026-12-24"
     },
     {
+      "id": "south-africa-printable-calendars-2027",
+      "kind": "resource",
+      "title": "Free printable 2027 calendars for South Africa",
+      "provider": "Free printable 2027 calendars for South Africa",
+      "summary": "All four providers have a free option. DDM includes English and Afrikaans in one PDF. Craftersworld fits the year on a single page.",
+      "category": "school-resources",
+      "categoryLabel": "School calendars and planners",
+      "officialUrl": "https://www.ddmtech.co.za/planners",
+      "bestFor": "Families and teachers choosing between a school calendar, a public holiday planner and a monthly page with space for notes.",
+      "requirements": [
+        "Download the year views without signing up. The Craftersworld monthly pack needs email confirmation. Allow for data, paper and ink."
+      ],
+      "watchOut": "Public school learners start on 13 January. The break on 26 April is a special school holiday. Check your own school’s dates before booking travel.",
+      "lastChecked": "2026-12-28"
+    },
+    {
+      "id": "pelagos-welcome-pizza",
+      "kind": "resource",
+      "title": "Pelagos welcome pizza voucher for new app members",
+      "provider": "Pelagos welcome pizza voucher for new app members",
+      "summary": "Pelagos loads a Margherita pizza voucher into the app when you join. A table can use one welcome voucher, even if several diners are new members.",
+      "category": "rewards",
+      "categoryLabel": "Restaurant app rewards",
+      "officialUrl": "https://pelagos.co.za/",
+      "bestFor": "New Pelagos loyalty members planning a visit to a participating restaurant within 30 days of joining.",
+      "requirements": [
+        "Download Pelagos Restaurants, register and check the voucher in the app. You need to visit a participating restaurant. Data and travel can cost extra."
+      ],
+      "watchOut": "The welcome terms give no minimum spend. Confirm any conditions with the branch before travelling. The R1,000 previous-year spend applies to a separate birthday benefit.",
+      "lastChecked": "2026-12-28"
+    },
+    {
       "id": "two-oceans-aquarium-birthday-entry",
       "kind": "opportunity",
       "title": "Two Oceans Aquarium free birthday-month entry",
@@ -976,6 +1008,24 @@
       ],
       "watchOut": "Availability and provider approval can change.",
       "lastChecked": "2026-12-22"
+    },
+    {
+      "id": "yogurtland-birthday-voucher",
+      "kind": "opportunity",
+      "title": "Yogurtland Rewards birthday voucher",
+      "provider": "Yogurtland",
+      "summary": "Join Yogurtland Rewards at least seven days before your birthday. Look for an email on the day with your voucher value and expiry date. You have 14 days to use it in store.",
+      "category": "birthday_freebie",
+      "categoryLabel": "Birthday freebies",
+      "officialUrl": "https://yogurtland.co.za/rewards/",
+      "requirements": [
+        "Join for free at least seven days in advance. Supply your mobile number, a working email address and your date of birth. Join later and your first eligible birthday will be next year.",
+        "If you are under 18, get permission from a parent or legal guardian before joining.",
+        "Check that your South African store participates. Show the QR code or read out the voucher code before you pay for food or drinks in store.",
+        "One single-use voucher per member per calendar year. Use it within 14 days of your birthday. You pay any difference and lose any unused credit. Members born on 29 February receive it on 28 February in other years."
+      ],
+      "watchOut": "Availability and provider approval can change.",
+      "lastChecked": "2026-12-28"
     },
     {
       "id": "mr-price-app-first-order-r100-off",
@@ -2770,6 +2820,44 @@
       "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
         "The 50g carton of mixed herbs works out to R2 per 10g. Check the net weight on the box. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-28",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "gimme-first-app-order-r100-off",
+      "kind": "coupon",
+      "title": "R100 off your first Gimme app order of R1,000 or more",
+      "provider": "Gimme Online",
+      "summary": "Use WELCOME100 in the Gimme Online app by 31 December 2026. A qualifying R1,000 basket comes to R900 before delivery.",
+      "category": "home-garden",
+      "categoryLabel": "Home & Garden",
+      "officialUrl": "https://gimmeonline.co.za/download-app/",
+      "termsUrl": "https://gimmeonline.co.za/delivery-information-returns-policy/",
+      "couponCode": "WELCOME100",
+      "requirements": [
+        "One use per customer on a first app order. The code will not work at the website checkout. Enter it in the app and check that R100 comes off before you pay. Delivery charges depend on the items and South African delivery address. The separate delivery promotion has exclusions. Gimme may end the offer early. FreeHub checked the advertised code without placing an order."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-31",
+      "lastChecked": "2026-12-28",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "beyoutique-massage-century-city",
+      "kind": "deal",
+      "title": "R199 for a 60-minute Be’YOU’Tique massage in Century City",
+      "provider": "Daddy’s Deals",
+      "summary": "Choose a Swedish or deep-tissue massage for one in Century City, Cape Town. Use the voucher by 31 March 2027. Check appointment times before buying.",
+      "category": "beauty-health",
+      "categoryLabel": "Beauty & Health",
+      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/60-minute-swedish-or-deep-tissue-massage-for-1/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "Daddy’s Deals quotes R490 as the reference price. A registered buyer aged 18 or older must purchase online while stock lasts. The guest must be at least 13. Buy up to eight vouchers per person and per transaction. Contact Be’YOU’Tique with your voucher code to book. Slots depend on availability. Give at least 48 hours’ notice to cancel. Late cancellations lose the refund and missed appointments forfeit the voucher. The March deadline is for using the voucher. Sales may end sooner."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-28",

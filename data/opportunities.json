@@ -2756,5 +2756,71 @@
     },
     "withdrawnAt": "2026-12-10",
     "withdrawalReason": "On 10 December 2026 TILT offered physical samples to professionals working on a project. It directs homeowners to online colours or its showroom. FreeHub withdrew the household sample listing."
+  },
+  {
+    "id": "yogurtland-birthday-voucher",
+    "slug": "yogurtland-birthday-voucher",
+    "type": "birthday_freebie",
+    "title": "Yogurtland Rewards birthday voucher",
+    "summary": "Join Yogurtland Rewards at least seven days before your birthday. Look for an email on the day with your voucher value and expiry date. You have 14 days to use it in store.",
+    "provider": "Yogurtland",
+    "sourceUrl": "https://yogurtland.co.za/rewards/",
+    "termsUrl": "https://www.yogurtland.co.za/rewards-terms.html",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
+    "country": "ZA",
+    "regions": [
+      "Participating Yogurtland stores in South Africa"
+    ],
+    "lastVerifiedAt": "2026-12-28",
+    "reviewDueAt": "2027-01-04",
+    "publishedAt": "2026-12-28",
+    "updatedAt": "2026-12-28",
+    "availabilityKind": "recurring",
+    "costClassification": "membership_required",
+    "requirements": [
+      {
+        "kind": "membership",
+        "required": true,
+        "label": "Join for free at least seven days in advance. Supply your mobile number, a working email address and your date of birth. Join later and your first eligible birthday will be next year."
+      },
+      {
+        "kind": "age",
+        "required": true,
+        "label": "If you are under 18, get permission from a parent or legal guardian before joining."
+      },
+      {
+        "kind": "location",
+        "required": true,
+        "label": "Check that your South African store participates. Show the QR code or read out the voucher code before you pay for food or drinks in store."
+      },
+      {
+        "kind": "other",
+        "required": true,
+        "label": "One single-use voucher per member per calendar year. Use it within 14 days of your birthday. You pay any difference and lose any unused credit. Members born on 29 February receive it on 28 February in other years."
+      }
+    ],
+    "categories": [
+      "birthday-freebies",
+      "free-food-and-drink"
+    ],
+    "tags": [
+      "national",
+      "birthday",
+      "loyalty"
+    ],
+    "details": {
+      "signupLeadDays": 7,
+      "birthdayWindow": {
+        "beforeDays": 0,
+        "afterDays": 14
+      },
+      "membershipRequired": true,
+      "appRequired": false,
+      "identityRequired": false,
+      "branchAvailability": "participating_branches",
+      "recurrence": "annual",
+      "voucherDelivery": "email"
+    }
   }
 ]

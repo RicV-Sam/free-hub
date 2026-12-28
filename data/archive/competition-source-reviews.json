@@ -374,5 +374,21 @@
     ],
     "unavailableSourceLabel": "original King Price Win the Fuel competition page",
     "evidence": "The competition closed on 18 October 2026. On 23 December 2026 the campaign and terms URL repeatedly returned HTTP 404 in Chrome and displayed a page not found message. No result was inferred."
+  },
+  "kaya-959-festive-reading-treat-2026": {
+    "reviewedAt": "2026-12-28",
+    "unavailableUrls": [
+      "https://www.kaya959.co.za/competitions/win-a-festive-reading-treat-with-kaya-959/"
+    ],
+    "unavailableSourceLabel": "original Kaya 959 campaign page",
+    "evidence": "On 28 December 2026, repeated requests returned HTTP 404 and Kaya 959’s page not found message. The closed listing retains the station’s separate general terms."
+  },
+  "kaya-959-the-last-laugh-gold-reef-city-2026": {
+    "reviewedAt": "2026-12-28",
+    "unavailableUrls": [
+      "https://www.kaya959.co.za/competitions/win-double-tickets-to-the-last-laugh-with-skhumba-and-friends/"
+    ],
+    "unavailableSourceLabel": "original Kaya 959 campaign page",
+    "evidence": "On 28 December 2026, repeated requests returned HTTP 404 and Kaya 959’s page not found message. The closed listing retains the station’s separate general terms."
   }
 }

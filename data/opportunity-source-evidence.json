@@ -2188,5 +2188,25 @@
     "verifiedAt": "2026-12-26",
     "expiresAt": "2027-01-02",
     "evidenceSummary": "The birthday conditions limit redemption to once per season and places are limited. Rentals cost extra. The birthday page lists themed and Royale exclusions. The provider's general terms also classify live rugby as a special show."
+  },
+  {
+    "recordId": "yogurtland-birthday-voucher",
+    "field": "sourceUrl",
+    "hostname": "yogurtland.co.za",
+    "url": "https://yogurtland.co.za/rewards/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-28",
+    "expiresAt": "2027-01-04",
+    "evidenceSummary": "The South African registration page offers free membership. It confirms a birthday email for members who joined at least seven days earlier and a 14-day validity period."
+  },
+  {
+    "recordId": "yogurtland-birthday-voucher",
+    "field": "termsUrl",
+    "hostname": "www.yogurtland.co.za",
+    "url": "https://www.yogurtland.co.za/rewards-terms.html",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-28",
+    "expiresAt": "2027-01-04",
+    "evidenceSummary": "Sections 7 and 8 confirm one voucher each year, the value and expiry in the email, in-store food and drink only, single use and loss of the balance. Minors need permission from a parent or guardian."
   }
 ]
