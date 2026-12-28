@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-27",
-  "count": 161,
+  "asOfDate": "2026-12-28",
+  "count": 154,
   "counts": {
-    "freeStuff": 61,
-    "resources": 58,
+    "freeStuff": 60,
+    "resources": 57,
     "opportunities": 3,
-    "offers": 100
+    "offers": 94
   },
   "items": [
     {
@@ -840,22 +840,6 @@
       ],
       "watchOut": "Check the grade, date, subject and page count inside the file. School Club allows personal, educational and non-commercial use. Share the provider’s links and leave the files on its website.",
       "lastChecked": "2026-12-21"
-    },
-    {
-      "id": "exam-survival-university-funding-guide-2027",
-      "kind": "resource",
-      "title": "Free 2027 university funding guide for South African students",
-      "provider": "Free 2027 university funding guide for South African students",
-      "summary": "Exam Survival’s 67-page University Funding South Africa guide for 2027 opened without payment or sign-in on 24 December. Check current deadlines with each funder.",
-      "category": "online-courses",
-      "categoryLabel": "Learning and career resources",
-      "officialUrl": "https://www.examsurvival.co.za/",
-      "bestFor": "School leavers, students and parents organising a bursary application, preparing a motivation letter or practising an interview.",
-      "requirements": [
-        "A browser or PDF reader and enough data for the download. No application documents are needed to read it."
-      ],
-      "watchOut": "The provider describes this as today’s free gift and gives no end date. Recheck the price before downloading. Other study packs are sold separately. Verify any opportunity with the funder.",
-      "lastChecked": "2026-12-24"
     },
     {
       "id": "nsri-free-skippers-guide",
@@ -1848,62 +1832,6 @@
       "isSponsored": false
     },
     {
-      "id": "capitec-tap-to-win-r50-digital-wallet",
-      "kind": "deal",
-      "title": "Capitec Tap to Win R50 voucher on a first wallet purchase of R100+",
-      "provider": "Capitec",
-      "summary": "The first eligible Capitec Mastercard wallet payment must be at least R100 in one purchase. Capitec awards R50 Flexi Vouchers in order of qualification, subject to a monthly cap. Remaining vouchers are unconfirmed.",
-      "category": "banking-rewards",
-      "categoryLabel": "Banking & Rewards",
-      "officialUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/capitec-tap-to-win-digital-wallet-first-use-campaign-competition-tcs.pdf",
-      "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/capitec-tap-to-win-digital-wallet-first-use-campaign-competition-tcs.pdf",
-      "requirements": [
-        "For South African residents aged 18+ with a qualifying SA-issued Capitec Mastercard debit or credit card in good standing. Add it to Apple Pay, Google Wallet or Samsung Wallet on an NFC device. The first wallet transaction on that card during the campaign must qualify. One voucher per person across the full campaign, from 1 December 2026 to 28 February 2027 at 23:59 SAST, subject to earlier closure."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-02-28",
-      "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "capitec-famous-brands-r150-app-invite",
-      "kind": "deal",
-      "title": "Capitec R150 Famous Brands voucher for invited app clients",
-      "provider": "Capitec",
-      "summary": "Check your Capitec app for a personal invitation before paying. Only the first 1,055 qualifying customers per service can get the R150 voucher. Allocations may run out before 31 December.",
-      "category": "banking-rewards",
-      "categoryLabel": "Banking & Rewards",
-      "officialUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/famous-brands-giveaway-tcs.pdf",
-      "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/famous-brands-giveaway-tcs.pdf",
-      "requirements": [
-        "For South African residents over 18 who are not Capitec employees. Clause 13 requires a direct in-app message for the assigned service. Complete that transaction for the first time in the app from 7 to 31 December 2026 while vouchers remain. Purchase amounts and service fees vary. One voucher per client."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
-      "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "capitec-connect-summer-5gb-50-minutes",
-      "kind": "deal",
-      "title": "Capitec Connect Summer Deal with 5GB and 50 minutes for R45",
-      "provider": "Capitec Connect",
-      "summary": "The R45 Summer Deal gives Capitec Connect subscribers 5GB and 50 any-network minutes for seven days. Look for the named bundle in the app before paying.",
-      "category": "mobile-data",
-      "categoryLabel": "Mobile & Data",
-      "officialUrl": "https://www.capitecbank.co.za/blog/articles/best-way-to-bank/sas-best-data-deals/",
-      "termsUrl": "https://www.capitecbank.co.za/personal/connect/capitec-bundles/",
-      "requirements": [
-        "You need a Capitec account and active, RICA-registered Connect SIM. A new SIM costs R10 once off. Check the bundle name, price and validity in your app. Capitec gives no fixed closing date for this offer."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "capitec-connect-phone-5gb-each-month",
       "kind": "deal",
       "title": "Capitec Connect phones with 5GB a month for 12 months",
@@ -1917,25 +1845,6 @@
         "Handset purchase required. Prices and stock vary by device. Confirm the model and data benefit before paying and use an active RICA-registered Connect SIM. The offer page gives no fixed end date. A SIM purchase on its own does not qualify."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "samsung-store-r500-retail-insight-gift-card",
-      "kind": "deal",
-      "title": "Samsung Store R500 gift card on qualifying purchases of R10,000+",
-      "provider": "Samsung",
-      "summary": "Ask your Samsung Store whether any of its 40 Retail Insight gift cards remain before you pay. Qualifying devices must total R10,000 or more at one of 16 participating stores. The R500 card carries a monthly fee.",
-      "category": "electronics-appliances",
-      "categoryLabel": "Electronics & Appliances",
-      "officialUrl": "https://www.samsung.com/za/samsung-experience-store/about/",
-      "termsUrl": "https://www.samsung.com/za/offer/samsung-store-november-promo-terms/",
-      "requirements": [
-        "Buy from 1 November 2026 to 31 January 2027 and redeem in store by 14 February 2027. Both deadlines are 23:59 SAST, subject to store hours and stock. At the start of the promotion, participants must have been at least 18, living in South Africa and either citizens or legal residents with a valid SA ID or residency permit. One card per person, first 40 redemptions per store."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-31",
       "lastChecked": "2026-12-20",
       "isAffiliate": false,
       "isSponsored": false
@@ -2630,44 +2539,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-27",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "shoprite-knect-grocery-airtime-december-2026",
-      "kind": "deal",
-      "title": "Get R10 to R100 in k’nect airtime with selected Shoprite groceries",
-      "provider": "Shoprite",
-      "summary": "Buy one qualifying pack by 27 December and swipe your activated Xtra Savings card. Keep the extra receipt and redeem on a k’nect mobile SIM by 28 December. The reward depends on the product and size.",
-      "category": "mobile-data",
-      "categoryLabel": "Mobile & Data",
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-mobile-free-airtime-promotion.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-mobile-free-airtime-promotion.pdf",
-      "requirements": [
-        "Available from 7 to 27 December 2026 at selected South African Shoprite stores while stocks last. South African residents need their own phone and number, an active Xtra Savings card and a k’nect SIM. Use the unique USSD instructions on the extra till slip. Check any session charge with your network. Limit five rewards of each value per SIM over the promotion. Allow up to 48 hours for loading. The airtime lasts four years from loading."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-27",
-      "lastChecked": "2026-12-26",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "shoprite-toy-price-beat-2026",
-      "kind": "deal",
-      "title": "Shoprite beats qualifying toy prices by 10% in store",
-      "provider": "Shoprite",
-      "summary": "Take the original printed advert to the till before buying. If a matching toy is on promotion for R200 at an eligible competitor and Shoprite’s price is higher after savings, the qualifying price is R180.",
-      "category": "baby-kids",
-      "categoryLabel": "Baby & Kids",
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-toy-price-beat-guarantee-2026.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/shoprite-toy-price-beat-guarantee-2026.pdf",
-      "requirements": [
-        "For shoppers aged 18 or older at South African Shoprite stores, 30 November to 27 December 2026 while stocks last. The other retailer must be a VAT-registered physical shop in South Africa and have the identical toy in stock on promotion. Limit two of the same toy. Online-only, incorrect, one-day and Black Friday prices are excluded. Closing-down stores, damaged goods and copies do not qualify. Shoprite checks the evidence before agreeing the price."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-27",
-      "lastChecked": "2026-12-26",
       "isAffiliate": false,
       "isSponsored": false
     },
