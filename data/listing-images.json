@@ -11210,5 +11210,60 @@
     "caption": "Pelagos restaurant photograph. The welcome voucher covers one Margherita per table.",
     "sourcePage": "https://pelagos.co.za/",
     "sourceImage": "https://assets.cdn.filesafe.space/bxUk4uT0e7RKG24HOWXs/media/6992e4843b3cc9546edd71e0.jpg"
+  },
+  "best-before-early-morning-quick-oats-1kg": {
+    "src": "/assets/grocery-savings/best-before-early-morning-quick-oats-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/early-morning-quick-oats-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/08/6009900475660.jpg",
+    "alt": "Yellow Morning quick cooking oats bag marked 1kg with a bowl of oats.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-sailors-middlecut-in-brine-400g": {
+    "src": "/assets/grocery-savings/best-before-sailors-middlecut-in-brine-400g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/sailors-middlecut-in-brine-400g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6009697955048.jpg",
+    "alt": "White Sailors Middlecut in Brine tin with a red and blue anchor.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-noody-instant-noodles-beef-5x65g": {
+    "src": "/assets/grocery-savings/best-before-noody-instant-noodles-beef-5x65g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/noody-instant-noodles-beef-5x65g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6009712761104.jpg",
+    "alt": "Yellow and brown Noody beef flavour value pack marked 5 × 65g.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-everyday-apricot-jam-520g": {
+    "src": "/assets/grocery-savings/best-before-everyday-apricot-jam-520g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/everyday-apricot-jam-520g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2024/02/6004976004615.jpg",
+    "alt": "Everyday apricot jam tin marked 520g.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "looters-craft-peach-slices-in-syrup-410g": {
+    "src": "/assets/grocery-savings/looters-craft-peach-slices-in-syrup-410g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "sourcePage": "https://looters.co.za/products/craft-peach-slices-in-syrup/",
+    "sourceImage": "https://looters.co.za/wp-content/uploads/2026/05/Craft-Peach-Slices-in-Syrup.webp",
+    "alt": "Craft peach slices in syrup tin with an illustration of sliced peaches.",
+    "caption": "Official Looters photo. Packaging and batch dates may vary."
   }
 }
