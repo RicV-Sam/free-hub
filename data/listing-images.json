@@ -11265,5 +11265,56 @@
     "sourceImage": "https://looters.co.za/wp-content/uploads/2026/05/Craft-Peach-Slices-in-Syrup.webp",
     "alt": "Craft peach slices in syrup tin with an illustration of sliced peaches.",
     "caption": "Official Looters photo. Packaging and batch dates may vary."
+  },
+  "nsri-pink-rescue-buoy-finder": {
+    "src": "/assets/listings/alerts-2026-12-29/nsri-pink-rescue-buoy-finder.webp",
+    "width": 1200,
+    "height": 630,
+    "bytes": 65700,
+    "reviewedAt": "2026-12-29",
+    "kind": "official-source",
+    "alt": "A pink NSRI rescue buoy mounted on its information board beside the sea.",
+    "caption": "Pink Rescue Buoy and location board. Photograph from the NSRI.",
+    "sourcePage": "https://www.nsri.org.za/water-safety/pink-rescue-buoys",
+    "sourceImage": "https://www.nsri.org.za/assets/banners/_1200x630_crop_center-center_82_none/Pink-Rescue-Buoy-01-1.jpg?mtime=1688650573"
+  },
+  "haleon-shoprite-checkers-groceries-2027": {
+    "src": "/assets/listings/alerts-2026-12-29/haleon-shoprite-checkers-groceries-2027.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 122990,
+    "reviewedAt": "2026-12-29",
+    "alt": "FreeHub editorial illustration. A basket of groceries and a till slip on a shop counter.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration. The basket represents the grocery prize. See Annexure A for eligible purchases.",
+    "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/haleon-back-to-school.pdf",
+    "generationPrompt": "Create a premium landscape 16:9 editorial illustration for a South African consumer website. A vivid turquoise hand basket of everyday groceries, golden baguette, red apples, green leaves, milk carton, next to a long curling blank till receipt, on a warm cream and sunset orange supermarket counter. Suggest the grocery prize without illustrating qualifying items. No medicines or packaged brands. Sophisticated handcrafted cut-paper collage with crisp shapes, tactile paper grain, dimensional shadows and strong midday light. Make the tableau immediately recognisable even as a thumbnail. Keep all key subjects in the central two thirds, generous breathing room at all edges for responsive crops. No people, readable writing, numbers, logos, watermarks, borders, or typography. This is an editorial concept image, not a branded advertisement.",
+    "provenance": "Created with OpenAI image generation on 29 December 2026. The official retail terms and campaign PDF provided no suitable hero artwork."
+  },
+  "typek-unboxed-set-the-beat-2027": {
+    "src": "/assets/listings/alerts-2026-12-29/typek-unboxed-set-the-beat-2027.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 96128,
+    "reviewedAt": "2026-12-29",
+    "alt": "FreeHub editorial illustration. A phone on a tabletop tripod facing a wrapped ream of paper with two musical notes above it.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration. The picture illustrates the video challenge. Entrants must film their own work.",
+    "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/typek-ts-cs.pdf",
+    "generationPrompt": "Create a premium landscape 16:9 editorial illustration for a South African consumer website. A neatly stacked ream of brilliant white office paper with a plain red paper wrapper partly peeled back, being filmed by a phone on a small black desktop tripod on the left facing the stack on the right, bright blue studio tabletop, pale sky backdrop. Two or three simple floating musical notes hint at a creative video challenge. No sheet music or actual notation. The phone's plain back with camera faces viewer. Sophisticated handcrafted cut-paper collage with crisp shapes, tactile paper grain, dimensional shadows and strong midday light. Make the tableau immediately recognisable even as a thumbnail. Keep all key subjects in the central two thirds, generous breathing room at all edges for responsive crops. No people, readable writing, numbers, logos, watermarks, borders, or typography. This is an editorial concept image, not a branded advertisement.",
+    "provenance": "Created with OpenAI image generation on 29 December 2026. The official retail terms and campaign PDF provided no suitable hero artwork."
+  },
+  "shoprite-pritt-knect-airtime-2027": {
+    "src": "/assets/listings/alerts-2026-12-29/shoprite-pritt-knect-airtime-2027.webp",
+    "width": 1200,
+    "height": 675,
+    "bytes": 127422,
+    "reviewedAt": "2026-12-29",
+    "alt": "FreeHub editorial illustration. A glue stick with a mobile phone, school supplies and an extra till slip.",
+    "kind": "editorial-generated",
+    "caption": "FreeHub editorial illustration. The published rules specify a 43 g Pritt Glue Stick.",
+    "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-non-foods-back-to-school.pdf",
+    "generationPrompt": "Create a premium landscape 16:9 editorial illustration for a South African consumer website. A large plain red and white glue stick standing upright with its cap lying beside it and a small section of white glue showing, a mobile phone showing just a simple white signal-strength icon and a curled second receipt on a cobalt blue desk. Sunny yellow paper, scissors and a few coloured pencils suggest school supplies. No price or digits. Sophisticated handcrafted cut-paper collage with crisp shapes, tactile paper grain, dimensional shadows and strong midday light. Make the tableau immediately recognisable even as a thumbnail. Keep all key subjects in the central two thirds, generous breathing room at all edges for responsive crops. No people, readable writing, numbers, logos, watermarks, borders, or typography. This is an editorial concept image, not a branded advertisement.",
+    "provenance": "Created with OpenAI image generation on 29 December 2026. The official retail terms and campaign PDF provided no suitable hero artwork."
   }
 }

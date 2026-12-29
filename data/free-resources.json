@@ -1549,9 +1549,9 @@
     "availability": "active",
     "verificationStatus": "verified",
     "datePublished": "2026-11-26",
-    "lastReviewed": "2026-12-22",
-    "reviewDueAt": "2026-12-29",
-    "dateModified": "2026-12-22"
+    "lastReviewed": "2026-12-29",
+    "reviewDueAt": "2027-01-05",
+    "dateModified": "2026-12-29"
   },
   {
     "id": "nbt-free-practice-questions",
@@ -2401,5 +2401,24 @@
     "freeDetails": "Pelagos loads a Margherita pizza voucher into the app when you join. A table can use one welcome voucher, even if several diners are new members.",
     "requirements": "Download Pelagos Restaurants, register and check the voucher in the app. You need to visit a participating restaurant. Data and travel can cost extra.",
     "watchOut": "The welcome terms give no minimum spend. Confirm any conditions with the branch before travelling. The R1,000 previous-year spend applies to a separate birthday benefit."
+  },
+  {
+    "id": "nsri-pink-rescue-buoy-finder",
+    "detailSlug": "nsri-pink-rescue-buoy-finder",
+    "name": "NSRI Pink Rescue Buoy Finder and beach safety guide",
+    "resourceType": "directory",
+    "category": "family-support",
+    "categoryLabel": "Free family information and support",
+    "officialUrl": "https://www.nsri.org.za/water-safety/pink-rescue-buoys",
+    "bestFor": "Families and groups planning a visit to a South African beach, dam or river.",
+    "freeDetails": "Use the NSRI’s public map to check listed buoy locations and download its two-page beach guide. Both are free to view without signing up.",
+    "requirements": "Use a browser with mobile data or Wi-Fi for the map. Save the PDF before leaving home if reception may be poor. Data and optional printing can cost extra.",
+    "watchOut": "A marker cannot tell you whether the buoy is still in place, whether lifeguards are on duty or whether it is safe to swim.",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-29",
+    "lastReviewed": "2026-12-29",
+    "reviewDueAt": "2027-01-28",
+    "dateModified": "2026-12-29"
   }
 ]

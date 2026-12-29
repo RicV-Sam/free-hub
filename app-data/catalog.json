@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-29",
-  "count": 163,
+  "count": 166,
   "counts": {
-    "freeStuff": 62,
-    "resources": 58,
+    "freeStuff": 63,
+    "resources": 59,
     "opportunities": 4,
-    "offers": 101
+    "offers": 103
   },
   "items": [
     {
@@ -311,7 +311,7 @@
         "Ask your pool about the next NSRI visit and book a place. A pool can be open without a lesson taking place."
       ],
       "watchOut": "Pool admission is separate. Ask whether an entry fee applies to participants and accompanying adults.",
-      "lastChecked": "2026-12-22"
+      "lastChecked": "2026-12-29"
     },
     {
       "id": "paarl-free-health-and-wellness-workshops",
@@ -936,6 +936,22 @@
       ],
       "watchOut": "The welcome terms give no minimum spend. Confirm any conditions with the branch before travelling. The R1,000 previous-year spend applies to a separate birthday benefit.",
       "lastChecked": "2026-12-28"
+    },
+    {
+      "id": "nsri-pink-rescue-buoy-finder",
+      "kind": "resource",
+      "title": "NSRI Pink Rescue Buoy Finder and beach safety guide",
+      "provider": "NSRI Pink Rescue Buoy Finder and beach safety guide",
+      "summary": "Use the NSRI’s public map to check listed buoy locations and download its two-page beach guide. Both are free to view without signing up.",
+      "category": "family-support",
+      "categoryLabel": "Free family information and support",
+      "officialUrl": "https://www.nsri.org.za/water-safety/pink-rescue-buoys",
+      "bestFor": "Families and groups planning a visit to a South African beach, dam or river.",
+      "requirements": [
+        "Use a browser with mobile data or Wi-Fi for the map. Save the PDF before leaving home if reception may be poor. Data and optional printing can cost extra."
+      ],
+      "watchOut": "A marker cannot tell you whether the buoy is still in place, whether lifeguards are on duty or whether it is safe to swim.",
+      "lastChecked": "2026-12-29"
     },
     {
       "id": "two-oceans-aquarium-birthday-entry",
@@ -1642,6 +1658,25 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-08",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "huawei-service-month-december-2026",
+      "kind": "deal",
+      "title": "Huawei Service Month savings on repair labour and selected parts",
+      "provider": "Huawei",
+      "summary": "Save up to R350 on labour for an eligible first repair and up to 30% on selected spare parts at participating Huawei authorised centres through 10 January 2027. Ask for a quote before approving work.",
+      "category": "electronics-appliances",
+      "categoryLabel": "Electronics & Appliances",
+      "officialUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+      "termsUrl": "https://consumer.huawei.com/za/support/service-month-2026/",
+      "requirements": [
+        "South African residents aged 18 or older need a valid SA ID or smart card and a qualifying device. The labour offer covers eligible first repairs for out-of-warranty or accidentally damaged devices. Parts can still cost extra. Compare Huawei Care with the discounts as you cannot combine them. Eligible postal repairs include collection and return. Participating centres offer one free screen protector per qualifying device while stocks last, excluding foldable inner films. Call SSS Cellular Boksburg before travelling. Clause 5(e) ties a protector to a repair there, while clause 11 excludes the branch. Boksburg also excludes promotional gifts."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-10",
+      "lastChecked": "2026-12-29",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2842,6 +2877,25 @@
         "One 410g tin of peach slices in syrup. The unit price uses the full tin contents, including the syrup. No coupon, membership or minimum spend was shown. Account requirements were not tested. Delivery costs extra. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-29",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "shoprite-pritt-knect-airtime-2027",
+      "kind": "deal",
+      "title": "Get R20 in K’nect Mobile airtime with a 43 g Pritt Glue Stick",
+      "provider": "Shoprite",
+      "summary": "Buy the 43 g stick at a selected Shoprite and swipe your activated Xtra Savings card by 7 February 2027, while stocks last. Keep the extra till slip and redeem on a K’nect Mobile SIM by 21 February.",
+      "category": "mobile-data",
+      "categoryLabel": "Mobile & Data",
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-non-foods-back-to-school.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-non-foods-back-to-school.pdf",
+      "requirements": [
+        "South African residents need their own mobile phone and number. Buy in store from 28 December 2026. Check that you have the extra slip before leaving. Dial its unique USSD code from your K’nect Mobile SIM. The rules do not specify a USSD fee. Allow up to 48 hours for the airtime to load. Each SIM can receive up to five R20 loads across the promotion, worth R100 in total. Airtime lasts four years from loading. For help, call 135 from K’nect Mobile."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-02-07",
       "lastChecked": "2026-12-29",
       "isAffiliate": false,
       "isSponsored": false

@@ -5784,14 +5784,14 @@
   {
     "id": "nespray-fortigrow-back-to-school-2027",
     "slug": "guides/nespray-fortigrow-back-to-school-2027",
-    "title": "NESPRAY school vouchers from 28 December 2026 | FreeHub",
-    "heading": "NESPRAY FORTIGROW Back to School 2027 competition preview",
-    "description": "Check which NESPRAY packs count, the receipt rules and the 28 December start for 220 school fee and supply vouchers worth R2,500 or R25,000.",
-    "intro": "Keep the start date in mind before buying. Only purchases from 00:00 on 28 December 2026 to 23:59 on 28 February 2027 qualify. Nestlé lists 220 cash vouchers for school fees and supplies. A till slip dated before 28 December cannot be used.",
+    "title": "NESPRAY FORTIGROW school vouchers and draw dates | FreeHub",
+    "heading": "NESPRAY FORTIGROW Back to School 2027 competition",
+    "description": "Enter with a qualifying NESPRAY receipt by 28 February 2027. Check the pack barcodes, WhatsApp number and draw dates for 220 school vouchers worth R1 million.",
+    "intro": "Nestlé is giving away 220 cash vouchers for school fees and supplies. The first draw period ends on 10 January 2027 and includes 25 vouchers of R2,500 and two of R25,000. Buy a qualifying pack and send your receipt between 00:00 on 28 December 2026 and 23:59 on 28 February 2027.",
     "article": true,
     "datePublished": "2026-12-22",
-    "dateModified": "2026-12-22",
-    "lastReviewed": "2026-12-22",
+    "dateModified": "2026-12-29",
+    "lastReviewed": "2026-12-29",
     "expiresAt": "2027-02-28",
     "adsAllowed": false,
     "skipTopicNavigation": true,
@@ -5805,6 +5805,10 @@
           {
             "label": "Nestlé competition rules and pack barcodes",
             "href": "https://www.nestle-esar.com/nespray-fortigrow-back-to-school-2027-competition"
+          },
+          {
+            "label": "Competition terms and weekly prize tables (PDF)",
+            "href": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nestle-nespray-fortigrow-back-to-school-2027-competition.pdf"
           }
         ]
       },
@@ -5841,17 +5845,73 @@
         }
       },
       {
-        "heading": "How to keep a usable receipt",
+        "heading": "How to enter on WhatsApp",
         "paragraphs": [
-          "The full, uncropped receipt must show the product name or barcode, purchase date and store name or location. Photograph it while the print is clear. Keep the original.",
-          "During the competition period, check the official WhatsApp number in clause 4.1.1 before sending the image and following the prompts. The published number is +27 73 097 6335. FreeHub does not take entries."
+          "Photograph the whole original till slip while the print is clear. Show the product name or barcode, purchase date and store name or location. Keep the original. Nestlé rejects cropped, altered, incomplete and blurred images.",
+          "Check the number against clause 4.1.1 and send the image to Nestlé on WhatsApp at 073 097 6335. Follow the prompts. You can enter again with a different qualifying receipt. Standard data charges apply."
         ]
       },
       {
-        "heading": "How the R1 million is split",
+        "heading": "Which draw will your entry go into?",
         "paragraphs": [
-          "The first R2,500 draw period runs from 28 December to 10 January. Seven weekly periods follow through 28 February. There are 25 winners per period, making 200 vouchers of R2,500 in total. A valid entry goes into the period in which Nestlé receives it.",
-          "The second tier has 20 vouchers worth R25,000 each. Across both tiers a person can win only once. The vouchers go towards school costs. There is no bursary application on this page."
+          "The date Nestlé receives your valid entry decides the draw period. For example, a receipt from 9 January sent on 11 January goes into the second period. Winners are drawn at random. Each person can win once across both prize tiers."
+        ],
+        "table": {
+          "caption": "Nestlé’s R1 million prize split covers 200 vouchers of R2,500 and 20 of R25,000. All January and February dates are in 2027.",
+          "headers": [
+            "Entry period",
+            "R2,500 winners",
+            "R25,000 winners"
+          ],
+          "rows": [
+            [
+              "28 Dec 2026 – 10 Jan 2027",
+              "25",
+              "2"
+            ],
+            [
+              "11–17 Jan",
+              "25",
+              "2"
+            ],
+            [
+              "18–24 Jan",
+              "25",
+              "3"
+            ],
+            [
+              "25–31 Jan",
+              "25",
+              "3"
+            ],
+            [
+              "1–7 Feb",
+              "25",
+              "2"
+            ],
+            [
+              "8–14 Feb",
+              "25",
+              "2"
+            ],
+            [
+              "15–21 Feb",
+              "25",
+              "3"
+            ],
+            [
+              "22–28 Feb",
+              "25",
+              "3"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "If Nestlé contacts you",
+        "paragraphs": [
+          "Watch for a WhatsApp message or call. You can lose the prize after three unsuccessful attempts to reach you within three working days of the draw.",
+          "You have 48 hours from the request to provide the required documents. These can include the original slip, ID and proof of your address and phone number ownership. Verify the sender before sharing anything. FreeHub does not take entries or collect documents."
         ]
       }
     ],

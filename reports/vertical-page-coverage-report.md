@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 19
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -28,6 +28,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Home Assist: win an installed smart geyser controller (home-assist-geyser-rewards-summer-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
+| Win R10,000 in the Typek 2027 Unboxed video competition (typek-unboxed-set-the-beat-2027) | 2027-01-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Shoprite Back to School 2027 bursaries and instant vouchers (shoprite-back-to-school-bursaries-vouchers-2027) | 2027-02-07 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Milton and Everysun school fees and cash competition (milton-everysun-school-fees-2027) | 2027-02-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -64,7 +65,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 41
+- Matching active public competitions: 43
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -102,8 +103,10 @@ Recommended normalisation:
 | Choose R10,000 in Gray-Nicolls cricket gear (cricket-company-gray-nicolls-giveaway-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Vital Soy.What? Challenge for R5,000 Yuppiechef vouchers (vital-soy-what-yuppiechef-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
+| Win R10,000 in the Typek 2027 Unboxed video competition (typek-unboxed-set-the-beat-2027) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | AMKA Back to School vouchers and R15,000 cash bursary (amka-back-to-school-shoprite-checkers-2027) | 2027-02-01 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Shoprite Back to School 2027 bursaries and instant vouchers (shoprite-back-to-school-bursaries-vouchers-2027) | 2027-02-07 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| Win R1,000 in groceries with Haleon at Shoprite or Checkers (haleon-shoprite-checkers-groceries-2027) | 2027-02-10 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win a Chery Tiggo Cross with Mochachos Viva La Summer (mochachos-viva-la-summer-chery-tiggo-cross) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Toughees Tough Like Us draw for a share of R200,000 (toughees-tough-like-us-back-to-school-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Col’Cacchio Italian Summer – win an Italy tour for two or a Vespa (colcacchio-italian-summer-2027) | 2027-02-28 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
@@ -248,7 +251,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 26
+- Matching active public competitions: 27
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -276,6 +279,7 @@ Recommended normalisation:
 | Heinz and Checkers PS5 Slim Digital Edition competition (heinz-checkers-ps5-slim-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Nominate a school for Shoprite cinema equipment (shoprite-school-cinema-donations-2027) | 2027-01-31 | free-entry | yes | yes | Supermarket brand or retail partner | none |
 | Shoprite Back to School 2027 bursaries and instant vouchers (shoprite-back-to-school-bursaries-vouchers-2027) | 2027-02-07 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
+| Win R1,000 in groceries with Haleon at Shoprite or Checkers (haleon-shoprite-checkers-groceries-2027) | 2027-02-10 | purchase-required | yes | yes | Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | SPAR Rewards OMO liquids voucher draw (spar-omo-liquid-vouchers-2027) | 2027-02-21 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win grocery vouchers for you and your champion with Algoa FM (algoa-pnp-care-like-champion-2026) | 2027-02-25 | free-entry | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Checkers Groblersdal and Riverside Mall R10,000 voucher draw (checkers-groblersdal-riverside-mall-vouchers-2027) | 2027-03-07 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |

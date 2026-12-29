@@ -201,6 +201,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "gentle-day-checkers-2027": "Purchase required",
     "standard-bank-mymo-tuition-2027": "Account required",
     "somerset-mall-mi-cape-town-2027": "Purchase required",
+    "haleon-shoprite-checkers-groceries-2027": "Purchase required",
+    "typek-unboxed-set-the-beat-2027": "Purchase required",
     "betway-sa20-catch-five-million-season-5": "Venue access required",
     "leroy-merlin-cornubia-vouchers-2026": "Purchase required",
     "leroy-merlin-cornubia-pro-hilux-2027": "Purchase required",

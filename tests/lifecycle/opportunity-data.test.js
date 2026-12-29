@@ -135,8 +135,8 @@ test("runtime validators enforce strict contracts and legacy FreeResource compat
   assert.equal(unsupported.typeSupported, false);
 
   const legacyResources = JSON.parse(fs.readFileSync(path.join(rootDir, "data", "free-resources.json"), "utf8"));
-  // The four calendar providers share a single guide. Pelagos adds one app programme.
-  assert.equal(legacyResources.length, 126);
+  // The NSRI map and beach guide share one resource, separate from swimming lessons.
+  assert.equal(legacyResources.length, 127);
   assert.equal(opportunityData.validateFreeResourceRegistry(legacyResources, { legacy: true }).valid, true);
   assert.equal(opportunityData.validateFreeResource(legacyResources[0]).valid, false);
 

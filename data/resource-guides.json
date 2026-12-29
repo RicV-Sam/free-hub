@@ -1724,7 +1724,7 @@
       {
         "heading": "Which pools did the NSRI name for summer?",
         "paragraphs": [
-          "The City of Cape Town schedule updated on 18 December 2026 lists Sea Point, Muizenberg, Strand Indoor and Wynberg as open. The NSRI names these four sites for summer lessons for children and adults, usually on Saturdays. Confirm a place for a specific date. The pool season does not guarantee a lesson every Saturday.",
+          "The City of Cape Town’s 24 December 2026 schedule lists Sea Point, Muizenberg, Strand Indoor and Wynberg as open. The NSRI named these four pools for children and adults, usually on Saturdays. The City publishes pool hours separately from lesson times. Confirm a place with the pool for the date you want.",
           "The same announcement listed school-based programmes in Kenton-on-Sea, Dysselsdorp and River Hamlet. Those sessions serve learners at participating schools."
         ]
       },
@@ -1752,7 +1752,7 @@
         "href": "https://www.capetown.gov.za/work-and-business/see-all-city-facilities/our-recreational-facilities/swimming-pools/sea-point-swimming-pool/"
       },
       {
-        "label": "City swimming pool opening schedule updated 18 December 2026 (PDF)",
+        "label": "City swimming pool opening schedule updated 24 December 2026 (PDF)",
         "href": "https://www.capetown.gov.za/media/umal1jwq/swimming-pools-schedule.pdf"
       }
     ],
@@ -4362,5 +4362,67 @@
       "Check your branch"
     ],
     "exitNote": "Find your restaurant and confirm that it accepts your welcome voucher. The app store links are on the FreeHub guide."
+  },
+  {
+    "resourceId": "nsri-pink-rescue-buoy-finder",
+    "provider": "National Sea Rescue Institute (NSRI)",
+    "title": "NSRI Pink Rescue Buoy Finder and beach guide | FreeHub",
+    "description": "Find listed NSRI rescue buoys by province, save a free beach safety PDF and learn which location number to give rescuers in an emergency.",
+    "intro": "Planning a trip to the coast or an inland swimming spot? The NSRI’s map shows where it has placed pink rescue buoys at selected beaches, dams and rivers across South Africa.",
+    "accessHeading": "How to find a buoy near your destination",
+    "accessNote": "The finder is partway down the NSRI page, below the information about sponsorship. You can go straight to the map without donating.",
+    "steps": [
+      "Open the NSRI page and scroll to Pink Rescue Buoy Finder. Give the map a moment to load.",
+      "Select a province, such as Eastern Cape, to narrow the list. Zoom in to check the landmarks near your destination. Choose View All to reset the filter.",
+      "Save the beach guide to your phone. When you arrive, look for the actual pink buoy and its sign. Check local warnings and where lifeguards are on duty."
+    ],
+    "sections": [
+      {
+        "heading": "What to look for on the sign",
+        "paragraphs": [
+          "The NSRI gives each buoy station a unique location number. In an emergency, call for help first on 112 or the NSRI’s 087 094 9774. Give the operator your location and the number on the information board.",
+          "The NSRI advises throwing the buoy to the person in difficulty from a safe position if possible. Stay out of the water and follow the emergency operator’s instructions."
+        ]
+      },
+      {
+        "heading": "What the map can tell you",
+        "paragraphs": [
+          "A map pin shows a recorded installation. Equipment can be missing and conditions can change. At the beach, swim where and when lifeguards are on duty.",
+          "The public map and guide are free. Sponsoring equipment is a separate paid option. The buoys at the water’s edge are shared emergency equipment."
+        ]
+      }
+    ],
+    "faq": [],
+    "quickLinksHeading": "Save these before you leave",
+    "sourceSummary": "The NSRI maintains the map and explains how its rescue stations work. Its beach guide can be read offline once downloaded.",
+    "sourceLinks": [
+      {
+        "label": "Beach safety guide (two-page PDF)",
+        "href": "https://www.nsri.org.za/assets/downloads/Beach-Safety_2021-03-16-132302.pdf",
+        "quickLink": true
+      },
+      {
+        "label": "NSRI advice on using a pink buoy",
+        "href": "https://www.nsri.org.za/2026/12/270-rescues-and-counting-the-power-of-pink-rescue-buoys/",
+        "quickLink": true
+      },
+      {
+        "label": "NSRI account of a rescue at Jeffreys Bay",
+        "href": "https://www.nsri.org.za/2026/12/nsri-jeffreys-bay-monday-28-december-a-teenager-good-samaritan-using-an-nsri-pink-rescue-buoy-saves-a-mans-life/"
+      }
+    ],
+    "ctaHeading": "Check your destination",
+    "ctaText": "Open the official NSRI page and scroll to the finder to choose your province.",
+    "ctaLabel": "Open the NSRI buoy finder",
+    "exitNote": "The NSRI page includes the public map and optional sponsorship information.",
+    "trustItems": [
+      "Free public map",
+      "No sign-up",
+      "Save the PDF"
+    ],
+    "exitTrustItems": [
+      "National Sea Rescue Institute (NSRI)",
+      "Official provider website"
+    ]
   }
 ]

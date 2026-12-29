@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-29",
-  "count": 166,
+  "count": 168,
   "competitions": [
     {
       "id": "clicks-feel-good-summer-cashback-2026",
@@ -3196,6 +3196,34 @@
       "isClosingSoon": false
     },
     {
+      "id": "typek-unboxed-set-the-beat-2027",
+      "title": "Win R10,000 in the Typek 2027 Unboxed video competition",
+      "brand": "Typek",
+      "summary": "Sappi will choose one R10,000 winner in each of four categories. Students, teachers, parents and organisations can enter an original video featuring Typek paper.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-29/typek-unboxed-set-the-beat-2027.webp",
+      "closingDate": "2027-01-31",
+      "closingAt": "2027-01-31T20:00:00+02:00",
+      "category": "Other",
+      "prizeName": "R10,000 per category winner",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Judged video with proof of purchase",
+      "eligibility": "Individuals must be over 18. South African schools and organisations can also qualify. A business must use an authorised representative. Rule 11 excludes Sappi group staff, directors, agents, their immediate families, life partners, business partners and associates, and people involved in running the competition.",
+      "entrySteps": [
+        "Choose Students, Teachers, Parents or Organisations/Businesses. Check rule 46 for school and organisation vetting, including a description and evidence of educational programmes and their impact.",
+        "Locate the official 2027 Unboxed campaign sound on Typek’s own social pages. Buy a qualifying Typek ream or box during the competition, which opened at 09:00 on 28 December 2026. Keep the original store receipt.",
+        "Make an original video using that sound with the ream or box clearly visible. Get permission for every person, performance, image and other material you include. The video must be suitable for public display.",
+        "Check the number in rule 12. Send your own video, a clear photo of the receipt, your category and the requested details to Typek on WhatsApp at 060 017 5954. Allow time for the upload to arrive before closing.",
+        "If selected, respond within two working days of contact and provide the requested ID, purchase and category or business evidence. Verify the sender before sharing documents."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/typek-ts-cs.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/typek-ts-cs.pdf",
+      "lastChecked": "2026-12-29",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "clicks-new-at-clicks-hamper-december-january-clubcard-magazine",
       "title": "Win a R500 Wanderflower hamper with Clicks",
       "brand": "Clicks",
@@ -3548,6 +3576,32 @@
       "officialUrl": "https://signup.ifaw.org/en/art-contest-2027",
       "termsUrl": "https://signup.ifaw.org/en-au/art-contest-2027",
       "lastChecked": "2026-11-26",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "haleon-shoprite-checkers-groceries-2027",
+      "title": "Win R1,000 in groceries with Haleon at Shoprite or Checkers",
+      "brand": "Haleon",
+      "summary": "Haleon has 150 grocery prizes worth R1,000 each. Shoprite and Checkers have separate draws with 75 prizes apiece.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-29/haleon-shoprite-checkers-groceries-2027.webp",
+      "closingDate": "2027-02-10",
+      "category": "Groceries",
+      "prizeName": "Groceries worth R1,000",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic entry with an Xtra Savings swipe",
+      "eligibility": "South African residents aged 18 or older. Directors, employees, agents and consultants of Haleon, Shoprite Checkers and their participating agencies and service providers are excluded, along with their immediate families.",
+      "entrySteps": [
+        "Check the exact item against Annexure A in the official PDF. It lists Sensodyne Pronamel Kids 0–6 years 50 ml, selected Calpol 50 ml and 100 ml syrups and two Centrum Kids 20-packs. Match the variant as well as the size.",
+        "Check your Xtra Savings contact details. At a participating South African Shoprite or Checkers, swipe your card at checkout and pay in full between 28 December 2026 and 10 February 2027.",
+        "Keep your till slip until prizes are awarded. Two qualifying items on one slip earn one entry. A separate qualifying purchase earns another. Cancelled, reversed or refunded purchases may be excluded.",
+        "Watch the contact details on your card account. The promoter may try up to three times. If notified, verify the request and supply any required proof of identity, age, residence, card details and purchase within seven calendar days. There is no prize release fee."
+      ],
+      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/haleon-back-to-school.pdf",
+      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/haleon-back-to-school.pdf",
+      "lastChecked": "2026-12-29",
       "isHighValue": false,
       "isClosingSoon": false
     },
