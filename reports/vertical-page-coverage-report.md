@@ -1,6 +1,6 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-28
+Generated: 2026-12-29
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
@@ -39,15 +39,13 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 12
+- Matching active public competitions: 10
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
-| Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarBaby South Africa January 2027 photo competition (starbaby-south-africa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -66,14 +64,13 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 42
+- Matching active public competitions: 41
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Clicks Feel Good Summer \| Win R1,000 in ClubCard cashback (clicks-feel-good-summer-cashback-2026) | 2026-12-29 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -122,16 +119,13 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 47
+- Matching active public competitions: 44
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Cute Kid SA January 2027 photo competition (cute-kid-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
-| Cute Baby SA January 2027 photo competition (cute-baby-sa-january-2027) | 2026-12-28 | free-entry | yes | yes | Online entry mentioned in entry text | none |
-| OK Furniture Christmas draw for R150,000 in products (ok-furniture-win-more-this-christmas-2026) | 2026-12-29 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Builders Ratings and Reviews Competition 2026 (builders-ratings-reviews-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry tag | none |
 | JWD Giveaway: Win a R10,000 Website (jwd-win-a-website-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag; Online entry mentioned in entry text | none |

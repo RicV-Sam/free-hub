@@ -1,109 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-28",
-  "count": 170,
+  "asOfDate": "2026-12-29",
+  "count": 166,
   "competitions": [
-    {
-      "id": "cute-kid-sa-january-2027",
-      "title": "Cute Kid SA January 2027 photo competition",
-      "brand": "Cute Kid SA",
-      "summary": "South African parents can enter a child aged 0–9 for the January vote. Online entry is free. The highest vote total wins R5,000 from the R20,000 monthly pool.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-07/cute-kid-sa-january-2027.webp",
-      "closingDate": "2026-12-28",
-      "category": "Cash",
-      "prizeName": "A share of R20,000 in cash prizes, with R5,000 for the most votes",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "A South African resident aged 18 or older who is the participating child’s parent and legal guardian. Children must be aged 0–9. The promoter may check guardianship before paying a winner.",
-      "entrySteps": [
-        "Check the form says January. The organiser closes entries three days before month-end, so aim to enter before 28 December. Enter your child’s first name, upload a photo and complete the form.",
-        "Create an account or sign in to finish entering. The organiser checks submissions before a voting ID is issued.",
-        "January voting runs from 1 to 31 January. The top three vote totals earn R5,000, R3,000 and R2,000 respectively."
-      ],
-      "officialUrl": "https://www.cutekid.co.za/competition-entry",
-      "termsUrl": "https://www.cutekid.co.za/rules",
-      "lastChecked": "2026-12-13",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "clicks-la-roche-posay-anthelios-sun-2026",
-      "title": "Clicks La Roche-Posay sunscreen and consultation competition",
-      "brand": "Clicks and La Roche-Posay",
-      "summary": "Buy two Anthelios products together in store and swipe your ClubCard. Each of 20 winners gets 12 full-size sunscreens and a dermatologist consultation.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-15/clicks-la-roche-posay-anthelios-sun-2026.webp",
-      "closingDate": "2026-12-28",
-      "category": "Beauty",
-      "prizeName": "A dermatology consultation worth R2,500 and 12 Anthelios sunscreens worth R4,800 per winner",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Automatic entry with a ClubCard swipe in store",
-      "eligibility": "South African residents aged 18 or older with an active Clicks ClubCard. Clicks excludes its staff, related companies and agencies, their partners and immediate families. Winners must prove their identity.",
-      "entrySteps": [
-        "Choose two La Roche-Posay Anthelios products at a South African Clicks store. Check that both are in the Anthelios range.",
-        "Pay for both at once, swipe your ClubCard at checkout. The rules specify an in-store transaction.",
-        "Answer the winner call within one working day. Follow the brand representative’s booking instructions and attend within three months of notification."
-      ],
-      "officialUrl": "https://clicks.co.za/clubcard/competitions/la-roche-posay-sun-competition",
-      "termsUrl": "https://woobox.com/of7ync/rules",
-      "lastChecked": "2026-12-15",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "cute-baby-sa-january-2027",
-      "title": "Cute Baby SA January 2027 photo competition",
-      "brand": "Cute Baby SA",
-      "summary": "Parents can enter a baby photo for the January vote. The three highest vote totals win R10,000, R5,000 and R3,000. Read the image rights before uploading.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-23/cute-baby-sa-january-2027.webp",
-      "closingDate": "2026-12-28",
-      "category": "Cash",
-      "prizeName": "R10,000 first prize, R5,000 second and R3,000 third",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "The entrant must be the participating child’s parent, a South African resident and at least 18. The rules give the child’s age range as 0–3 years. The form also refers to under-threes. Confirm eligibility with the organiser first if your child is already three.",
-      "entrySteps": [
-        "Check that the entry form still names January. Read the photo rights, screening rules and privacy policy with anyone who shares responsibility for the child.",
-        "Sign in or register with Cute Baby SA. Use only the child’s first name, add a short description and upload a suitable photograph you have permission to use.",
-        "Submit for approval before the December intake ends. If approved, use the unique voting ID for the 1 to 31 January 2027 voting round."
-      ],
-      "officialUrl": "https://www.cutebaby.co.za/competition-entry",
-      "termsUrl": "https://www.cutebaby.co.za/rules",
-      "lastChecked": "2026-12-23",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "ok-furniture-win-more-this-christmas-2026",
-      "title": "OK Furniture Christmas draw for R150,000 in products",
-      "brand": "OK Furniture",
-      "summary": "One qualifying R1,000 invoice can enter the festive draw. Ten shoppers receive R10,000 in products each and one receives R50,000 in products.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/ok-furniture-win-more-this-christmas-2026.webp",
-      "closingDate": "2026-12-29",
-      "closingAt": "2026-12-29T00:00:00+02:00",
-      "category": "Home",
-      "prizeName": "Ten R10,000 product prizes and one R50,000 product prize",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "Online",
-      "eligibility": "People lawfully resident in South Africa with acceptable identity or residency documents. Under-18s need full guardian assistance. Promoter staff, agents and related parties are excluded.",
-      "entrySteps": [
-        "Keep your invoice for a single qualifying purchase. For collection or a normal in-store purchase, complete the official campaign form with your invoice details.",
-        "The rules say qualifying cash or credit purchases with paid delivery enter automatically. Qualifying purchases from 14 to 20 December earn two entries.",
-        "Check your phone and email in January. Winners must produce their letter and supporting documents at their nearest branch. Delivery of a prize can cost extra."
-      ],
-      "officialUrl": "https://www.okfurniture.co.za/christmas-competition",
-      "termsUrl": "https://www.okfurniture.co.za/documents/OKF-THE-CHRISTMAS-2026-MAKE-SPACE-FOR-MORE-COMPETITION-TsCs.pdf",
-      "lastChecked": "2026-12-11",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "clicks-feel-good-summer-cashback-2026",
       "title": "Clicks Feel Good Summer | Win R1,000 in ClubCard cashback",
@@ -1952,7 +1851,7 @@
       "termsUrl": "https://www.worldphoto.org/sony-world-photography-awards/single-image",
       "lastChecked": "2026-10-06",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "ofm-summerfull-cruise-2027",

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-28",
-  "count": 164,
+  "asOfDate": "2026-12-29",
+  "count": 159,
   "counts": {
-    "freeStuff": 63,
-    "resources": 59,
+    "freeStuff": 62,
+    "resources": 58,
     "opportunities": 4,
-    "offers": 101
+    "offers": 97
   },
   "items": [
     {
@@ -810,22 +810,6 @@
       "lastChecked": "2026-12-20"
     },
     {
-      "id": "pick-n-pay-missed-smart-shopper-points",
-      "kind": "resource",
-      "title": "How to claim missed Pick n Pay Smart Shopper points",
-      "provider": "How to claim missed Pick n Pay Smart Shopper points",
-      "summary": "Pick n Pay offers a review of your original purchase. It lists no claim fee or additional purchase requirement. Eligible benefits are credited as points.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer guides",
-      "officialUrl": "https://picknpayinvestor.co.za/media/pick-n-pays-asap-app-and-website-back-online-following-successful-security-review",
-      "bestFor": "Smart Shopper members who shopped while the asap! app was offline in December 2026 and could not use their virtual card.",
-      "requirements": [
-        "Your till slip, transaction details, internet access and the information Pick n Pay requests on its support form. Data costs may apply."
-      ],
-      "watchOut": "Check your account first. Only Pick n Pay can confirm the amount, and the notice gives no final date for requests. Keep receipts and identity details private.",
-      "lastChecked": "2026-12-21"
-    },
-    {
       "id": "pick-n-pay-school-club-worksheets",
       "kind": "resource",
       "title": "Free Pick n Pay School Club worksheets and activities",
@@ -1026,25 +1010,6 @@
       ],
       "watchOut": "Availability and provider approval can change.",
       "lastChecked": "2026-12-28"
-    },
-    {
-      "id": "mr-price-app-first-order-r100-off",
-      "kind": "coupon",
-      "title": "R100 off your first Mr Price app purchase of R500 or more",
-      "provider": "Mr Price",
-      "summary": "Use MRP100 on your first qualifying Mr Price app order of R500 or more. Check that R100 comes off before you pay.",
-      "category": "fashion",
-      "categoryLabel": "Fashion",
-      "officialUrl": "https://www.mrp.com/en_za/features/how-to-shop-online",
-      "termsUrl": "https://www.mrp.com/en_za/customer-service/ecommerce-terms-and-conditions/",
-      "couponCode": "MRP100",
-      "requirements": [
-        "Use your account in the South African Mr Price app. Gift vouchers and eGift vouchers are excluded under clause 6.7. Delivery or collection fees can affect the final total. Mr Price advertises the code without a fixed end date. FreeHub checked the published offer but did not place an order."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-21",
-      "isAffiliate": false,
-      "isSponsored": false
     },
     {
       "id": "zeitz-mocaa-african-citizen-onsite-rate",
@@ -1735,25 +1700,6 @@
       "isSponsored": false
     },
     {
-      "id": "durban-festive-lights-2026",
-      "kind": "deal",
-      "title": "Durban Trail of Lights tickets online at R50 to R95",
-      "provider": "Durban Botanic Gardens",
-      "summary": "Compare your Webtickets slot with the R120 card-only gate price. Standard admission is advertised from R85. The R50 price depends on the ticket and time. Parking costs R40 per car.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1603559142",
-      "termsUrl": "https://trailoflights.co.za/contact-us/#faq",
-      "requirements": [
-        "Durban Botanic Gardens hosts the Trail of Lights from 18:00 to 22:00 through 2 January 2027, excluding 25 and 31 December. Select the date and entry time on Webtickets and check the ticket type before paying. A login is needed to continue. Gate sales depend on space. Children aged two and younger enter free with a full-paying adult. Everyone else needs a ticket."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-02",
-      "lastChecked": "2026-12-24",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "koodoo-vault-gems-birthday-reward",
       "kind": "deal",
       "title": "KOODOO Vault birthday voucher and Gems rewards",
@@ -1914,42 +1860,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "fishaways-hake-meal-platter-for-four",
-      "kind": "deal",
-      "title": "Fishaways hake meal for R49.90 or platter for four for R279.90",
-      "provider": "Fishaways",
-      "summary": "Choose hake, rice and chips for one, or a sharing platter. The R49.90 meal alone falls below the delivery minimum.",
-      "category": "restaurants-takeaways",
-      "categoryLabel": "Restaurants & Takeaways",
-      "officialUrl": "https://fishaways.co.za/promo/",
-      "termsUrl": "https://fishaways.co.za/terms-conditions/",
-      "requirements": [
-        "Fishaways lists both meals nationally in South Africa. No coupon code or closing date is shown. Confirm the price and availability at your branch. Direct delivery requires a basket of at least R65 and a minimum R15 fee within the designated 3 km area. Other ordering platforms may charge differently."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-21",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "king-pie-two-double-filla-pies-r60",
-      "kind": "deal",
-      "title": "Two King Pie Double Filla pies for R60",
-      "provider": "King Pie",
-      "summary": "The Ama Price Ayawa offer works out to R30 per pie at selected branches. Sticky Rib is excluded.",
-      "category": "restaurants-takeaways",
-      "categoryLabel": "Restaurants & Takeaways",
-      "officialUrl": "https://kingpie.co.za/wp-content/uploads/2026/10/Prices-Ayawa-Ts-Cs-Updated.pdf",
-      "termsUrl": "https://kingpie.co.za/wp-content/uploads/2026/10/Prices-Ayawa-Ts-Cs-Updated.pdf",
-      "requirements": [
-        "Available during trading hours throughout the week at participating King Pie stores while stocks last. Choose two qualifying Double Filla pies. No code or fixed end date is listed. The terms also mention Mr D and Uber Eats. Check prices and fees on the platform before ordering."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-21",
       "isAffiliate": false,
       "isSponsored": false
     },
