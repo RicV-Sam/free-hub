@@ -11457,5 +11457,53 @@
     "caption": "FreeHub editorial illustration. The designs are examples created for this guide. See the shop for available prints.",
     "generationPrompt": "An original 3:2 landscape editorial illustration for a South African art print shopping guide. Overhead studio table in warm pale oak with two overlapping fine-art paper prints with prominent white borders. One print depicts a high-contrast monochrome empty concert stage with sweeping beams of light in haze, the other a stylised abstract black and white close-up of a guitar, no characters. A partly unrolled kraft paper tube alongside. Fresh natural window light, elegant gouache editorial style with subtle ink texture. Centre the subjects, leave air on all sides. No lettering, musicians, logos, brands, watermark or prices. Invent entirely original compositions, do not copy any photograph or artist.",
     "provenance": "Created with OpenAI image generation on 30 December 2026. The retailer restricts commercial reuse of its photographs. The illustration uses original designs."
+  },
+  "lapa-jeugromankompetisie-2027": {
+    "src": "/assets/listings/za-2026-12-30/lapa-jeugromankompetisie-2027.webp",
+    "width": 1519,
+    "height": 285,
+    "bytes": 79014,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.lapa.co.za/kompetisiereels-lapa-jeugromankompetisie-2026",
+    "sourceImage": "https://www.lapa.co.za/media/wysiwyg/JRK_2027_1519_x_285_px_.jpg",
+    "alt": "LAPA’s 2027 Jeugromankompetisie banner with a typewriter, a beam of light and the R80 000 prize pool.",
+    "caption": "LAPA’s official artwork for its 2027 Afrikaans youth novel competition."
+  },
+  "crazy-plastics-buy-one-get-one-free-december-2026": {
+    "src": "/assets/listings/za-2026-12-30/crazy-plastics-buy-one-get-one-free-december-2026.webp",
+    "width": 1200,
+    "height": 628,
+    "bytes": 27166,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.crazyplastics.co.za/buy-one-get-one-free",
+    "sourceImage": "https://www.crazyplastics.co.za/__l5e/assets-v1/c4bd8a3b-0e1b-4456-b7b1-69a8825dcb54/buy-one-get-one-free-2026.png",
+    "alt": "Crazy Plastics buy one, get one free sign for marked products, subject to stock.",
+    "caption": "Crazy Plastics’ nationwide offer applies to marked items until 31 December 2026."
+  },
+  "crazy-plastics-back-to-school-2027": {
+    "src": "/assets/listings/za-2026-12-30/crazy-plastics-back-to-school-2027.webp",
+    "width": 1520,
+    "height": 634,
+    "bytes": 70354,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.crazyplastics.co.za/back-to-school-promos",
+    "sourceImage": "https://www.crazyplastics.co.za/__l5e/assets-v1/5b72cea3-a14f-41de-942a-1cc1725053f7/back-to-school-header-opt.webp",
+    "alt": "Crazy Plastics back-to-school banner with stationery and a child holding a lunch box.",
+    "caption": "Crazy Plastics’ school promotion runs from 1 December 2026 to 31 January 2027."
+  },
+  "aheers-greytown-rewards-cashback": {
+    "src": "/assets/listings/za-2026-12-30/aheers-greytown-rewards-cashback.webp",
+    "width": 675,
+    "height": 1200,
+    "bytes": 86860,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.aheers.co.za/rewards-programme/",
+    "sourceImage": "https://www.aheers.co.za/images/0/25147416/Signupinstore--SqqShZyyta9KItL_s_ofQ.jpg",
+    "alt": "Aheers staff member holding a rewards card beside the Infinity self-service terminal in store.",
+    "caption": "Aheers shows where shoppers can register their rewards card in store."
   }
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-30",
-  "count": 168,
+  "count": 171,
   "counts": {
     "freeStuff": 65,
     "resources": 61,
     "opportunities": 4,
-    "offers": 103
+    "offers": 106
   },
   "items": [
     {
@@ -2926,6 +2926,62 @@
       "termsUrl": "https://schutteprints.co.za/za/terms",
       "requirements": [
         "Use the merchandise subtotal before delivery. Exactly R1,200 qualifies for free standard shipping only. Add physical prints to your basket and check both savings at checkout. Free standard shipping within South Africa starts at R750. Gift cards and digital products do not count towards the shipping threshold unless checkout states otherwise. No code is needed. You can combine discounts only if the shop expressly allows it. Allow time for production and delivery after the holiday break ends on 11 January. No end date is listed."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "crazy-plastics-buy-one-get-one-free-december-2026",
+      "kind": "deal",
+      "title": "Crazy Plastics buy one, get one free on marked products",
+      "provider": "Crazy Plastics",
+      "summary": "Look for the buy one, get one free signs in Crazy Plastics stores nationwide. The offer ends on 31 December 2026 or when your branch runs out of stock.",
+      "category": "home-garden",
+      "categoryLabel": "Home & Garden",
+      "officialUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
+      "termsUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
+      "requirements": [
+        "Take both marked items to the till and confirm they qualify together before you pay. Crazy Plastics does not specify whether you can mix products. Check that the receipt shows one item free. For example, if two identical qualifying items normally cost R60 each, you would pay R60 for the pair. Selection varies by store. The promotion runs in store from 9 November to 31 December 2026. The January deadline applies only to the separate school specials."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2026-12-31",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "crazy-plastics-back-to-school-2027",
+      "kind": "deal",
+      "title": "Crazy Plastics back-to-school deals on stationery and lunch boxes",
+      "provider": "Crazy Plastics",
+      "summary": "Two blue BIC pens at R19.99 a pack plus a three-pack of Bostik glue sticks at R59.99 total R79.98. In stores nationwide until 31 January 2027, while stocks last.",
+      "category": "baby-kids",
+      "categoryLabel": "Baby & Kids",
+      "officialUrl": "https://www.crazyplastics.co.za/back-to-school-promos",
+      "termsUrl": "https://www.crazyplastics.co.za/back-to-school-promos",
+      "requirements": [
+        "Match the pack size and item number to your school list before buying. Look for BIC pens 168043 and Bostik glue sticks 159135. The two prices apply separately, so you can buy just the pack you need. The catalogue also shows the Casio fx-82ZA PLUS II calculator at R399.99. Check the model your school specifies. Only items pictured in the promotion qualify, from 1 December 2026 to 31 January 2027. Range and stock vary by branch. Confirm the shelf price in store as online prices may differ."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-31",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "aheers-greytown-rewards-cashback",
+      "kind": "deal",
+      "title": "Aheers Rewards in Greytown gives 1% back on qualifying groceries",
+      "provider": "Aheers Supermarket",
+      "summary": "Join for free at Aheers in Greytown, KwaZulu-Natal. Swipe your card at checkout to earn R5 towards a future shop for every R500 in qualifying purchases.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.aheers.co.za/rewards-programme/",
+      "termsUrl": "https://www.infinityrewards.co.za/wp-content/uploads/2025/09/CARDHOLDER-TERMS-AND-CONDITIONS.pdf",
+      "requirements": [
+        "Ask for the card at 93 Voortrekker Street, Greytown. Under-18s need a parent or guardian’s consent. Aheers decides which items qualify. Present your card to earn or spend rewards on eligible goods. You cannot withdraw the balance as cash. Check your balance at the till or in the Infinity Rewards app, which also holds a digital card. A balance SMS may cost R2. Infinity may suspend or close an account after 12 months without card use. Aheers lists no end date."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-30",

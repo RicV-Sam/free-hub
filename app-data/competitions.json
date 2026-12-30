@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-30",
-  "count": 166,
+  "count": 167,
   "competitions": [
     {
       "id": "galitos-birthday-feast-2026",
@@ -4137,6 +4137,32 @@
       "termsUrl": "https://www.1life.co.za/competitions/winning-weds2",
       "lastChecked": "2026-07-08",
       "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "lapa-jeugromankompetisie-2027",
+      "title": "LAPA Afrikaans youth novel competition 2027",
+      "brand": "LAPA Uitgewers",
+      "summary": "LAPA is offering R40,000 for the winning Afrikaans novel and R20,000 each for two runners-up. Write for readers aged 11 to 18 and email your original, unpublished manuscript by 30 June 2027.",
+      "imageUrl": "https://freehub.co.za/assets/listings/za-2026-12-30/lapa-jeugromankompetisie-2027.webp",
+      "closingDate": "2027-06-30",
+      "category": "Cash",
+      "prizeName": "R40,000 or one of two R20,000 prizes for an Afrikaans youth novel",
+      "entryCostType": "unclear",
+      "entryCostLabel": "Entry requirements unclear",
+      "purchaseRequired": false,
+      "entryMethod": "Judged writing competition",
+      "eligibility": "New and established writers can enter. The 11 to 18 age range applies to the readers. LAPA gives no age or residency restriction for writers. Employees of LAPA Uitgewers and Penguin Random House South Africa are excluded.",
+      "entrySteps": [
+        "Choose a readership. LAPA suggests 20,000 to 25,000 words for ages 11 to 13, 30,000 to 40,000 for ages 13 to 15 and up to 45,000 for ages 15 to 18.",
+        "Submit your own unpublished work in Afrikaans. LAPA has first option to publish it. Do not submit a story already offered to another publisher or send it elsewhere while LAPA considers it. LAPA discourages AI-written work and asks you to disclose any AI use in the writing process.",
+        "Use numbered, single-sided A4 pages, double spacing and a legible font. Put your full name, title, word count, email address and phone number on page one. If you write under a pen name, include it there alongside your real name. Remove author names from all other pages.",
+        "Keep a copy and email the manuscript to lapacompetitions@penguinrandomhouse.co.za. Put JEUGROMANKOMPETISIE and the manuscript title in the subject line. Send it by 30 June 2027. LAPA gives no cutoff time and accepts no late entries."
+      ],
+      "officialUrl": "https://www.lapa.co.za/kompetisiereels-lapa-jeugromankompetisie-2026",
+      "termsUrl": "https://www.lapa.co.za/kompetisiereels-lapa-jeugromankompetisie-2026",
+      "lastChecked": "2026-12-30",
+      "isHighValue": true,
       "isClosingSoon": false
     },
     {
