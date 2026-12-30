@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-29",
-  "count": 166,
+  "asOfDate": "2026-12-30",
+  "count": 157,
   "counts": {
-    "freeStuff": 63,
+    "freeStuff": 60,
     "resources": 59,
-    "opportunities": 4,
-    "offers": 103
+    "opportunities": 1,
+    "offers": 97
   },
   "items": [
     {
@@ -954,62 +954,6 @@
       "lastChecked": "2026-12-29"
     },
     {
-      "id": "two-oceans-aquarium-birthday-entry",
-      "kind": "opportunity",
-      "title": "Two Oceans Aquarium free birthday-month entry",
-      "provider": "Two Oceans Aquarium",
-      "summary": "South African citizens and permanent residents aged 4 and up get one free visit to Two Oceans Aquarium in Cape Town during their birthday month. Under-4s already enter free.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
-      "requirements": [
-        "Collect and use your ticket in person on the same day at the Aquarium. No advance bookings or exchanges",
-        "Adults need photo ID showing an SA ID number, such as a Smart ID, green ID book or South African driving licence",
-        "For under-18s, bring an SA birth certificate or a clinic or medical aid card with birth date and SA ID number",
-        "Children aged 13 and under need an adult ticket holder with them",
-        "Regular admission only. Excludes pre-booked groups, other specials, tours, animal encounters and memberships"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-22"
-    },
-    {
-      "id": "cape-wheel-birthday-club-ride",
-      "kind": "opportunity",
-      "title": "Cape Wheel Birthday Club Free Ride",
-      "provider": "Cape Wheel",
-      "summary": "Join the Cape Wheel Birthday Club before your birthday for a free standard ride in Cape Town. Members must be over 12. The voucher arrives by email on your birthday.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://capewheel.co.za/clubs/",
-      "requirements": [
-        "Register before your birthday with your name, email address and birth date. Review the club terms and privacy notice",
-        "Show ID with your birth date at the ticket booth. Only the named member can ride free",
-        "Bring the printed voucher and ID. Cape Wheel says both 30 days and one month, so check the expiry on your voucher. Without a printout, you can only claim with ID on your birthday.",
-        "Children must be with a parent or guardian",
-        "Standard rides only. Excludes VIP, Sky Dining and other specials. The A3 photo requires a separate pack or book purchase and depends on availability"
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-22"
-    },
-    {
-      "id": "ster-kinekor-sk-club-birthday-ticket",
-      "kind": "opportunity",
-      "title": "Ster-Kinekor SK Club free birthday movie ticket",
-      "provider": "Ster-Kinekor",
-      "summary": "Members with at least one SK Club transaction since joining can sign in online and redeem one free eligible 2D or 3D movie ticket within 30 days from their birthday.",
-      "category": "birthday_freebie",
-      "categoryLabel": "Birthday freebies",
-      "officialUrl": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
-      "requirements": [
-        "Personal SK Club membership. Staff and immediate family exclusions apply.",
-        "At least one previous transaction using your SK Club membership since joining. Signing up alone is insufficient.",
-        "Sign in to redeem online within 30 days from your birthday. Check membership messages, film age limits, seat availability and extra charges for 3D glasses.",
-        "South African adults register using a valid SA ID. Minors need consent from a parent or guardian."
-      ],
-      "watchOut": "Availability and provider approval can change.",
-      "lastChecked": "2026-12-22"
-    },
-    {
       "id": "yogurtland-birthday-voucher",
       "kind": "opportunity",
       "title": "Yogurtland Rewards birthday voucher",
@@ -1046,60 +990,6 @@
       "isSponsored": false
     },
     {
-      "id": "ster-kinekor-sk-club-half-price-tuesday",
-      "kind": "deal",
-      "title": "Ster-Kinekor SK Club half-price Tuesdays",
-      "provider": "Ster-Kinekor",
-      "summary": "SK Club members get 50% off one ticket per distinct Tuesday showtime, including IMAX and Cine Prestige. A companion needs their own eligible membership to get the discount.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "requirements": [
-        "Book a Tuesday screening and check the member price before paying. The rules restrict repeat viewings of the same film on one membership number. Choose between the half-price ticket and the Epic Deal. The discounts cannot be combined. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-22",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "ster-kinekor-seniors-twenty-percent-ticket-saving",
-      "kind": "deal",
-      "title": "Ster-Kinekor Seniors 20% ticket saving",
-      "provider": "Ster-Kinekor",
-      "summary": "SK Seniors Club members aged 60 and over get 20% off eligible tickets on six days of the week. On Tuesdays the half-price ticket benefit applies instead.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "requirements": [
-        "The 20% discount does not stack with Half-Price Tuesday. Seniors get the saving in place of ordinary SK Club points. The rules say to redeem your existing points in the seven days before moving to Seniors or lose the balance. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-22",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "ster-kinekor-epic-deal-weekday-ticket-combo",
-      "kind": "deal",
-      "title": "Ster-Kinekor weekday Epic Deal for R169.90",
-      "provider": "Ster-Kinekor",
-      "summary": "From Monday to Friday, R169.90 buys an SK Club member one eligible 2D or 3D ticket, regular popcorn and a regular drink.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "termsUrl": "https://www.sterkinekor.com/club-terms-and-conditions",
-      "requirements": [
-        "Choose a regular soda, water or Slush. IMAX, Cine Prestige, APEX and D-Box are excluded. On Tuesday compare the cost of a half-price ticket plus the snacks you actually want with the R169.90 bundle. You can use only one option. Use your own SK Club number. South African adults need a valid SA ID to register. Minors need guardian consent. Employee and immediate family exclusions, communication terms, seat availability and film age limits apply. 3D glasses cost extra."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-22",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "kirstenbosch-south-african-senior-free-tuesday",
       "kind": "deal",
       "title": "Free Tuesdays at Kirstenbosch for South African residents over 60",
@@ -1114,25 +1004,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "vodacom-summer-scratch-win-2026",
-      "kind": "deal",
-      "title": "Vodacom Summer Scratch & Win with up to three free plays a day",
-      "provider": "Vodacom",
-      "summary": "Eligible Vodacom customers who opt into VodaBucks can play up to three times a day for free through 31 March 2027. One free USSD play leaves up to two in VodaPay. Optional extra plays cost VodaBucks. Rewards vary.",
-      "category": "mobile-data",
-      "categoryLabel": "Mobile & Data",
-      "officialUrl": "https://www.vodacom.co.za/vodacom/shopping/summer",
-      "termsUrl": "https://www.vodacom.co.za/vodacom/terms/promotions/summer-2026",
-      "requirements": [
-        "Eligible prepaid, hybrid, contract and qualifying business customers need a registered Vodacom SIM and VodaBucks membership. Open VodaPay or dial *133# or *135#. You can take up to one free USSD play daily. That leaves up to two free app plays before 23:59 that day. Unused free plays expire. Up to five extra plays a day cost one VodaBuck each. Upsize offers cost extra and are optional. Keep your original reward if you decline. Check the SMS or app for the reward expiry and conditions. Claim and bank any VodaBucks that require it by midnight on Friday of the same week. Normal connectivity and out-of-bundle charges may apply. Rewards are for use in South Africa. Review how the programme processes your usage information and manages marketing preferences before opting in."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-03-31",
-      "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1476,24 +1347,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-28",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "capitec-takealotmore-membership",
-      "kind": "deal",
-      "title": "Capitec TakealotMORE membership savings",
-      "provider": "Capitec / Takealot",
-      "summary": "Capitec’s TakealotMORE discount depends on the card, plan and whether you already subscribe. New Standard members using credit can get up to 12 months free including the trial.",
-      "category": "banking-rewards",
-      "categoryLabel": "Banking & Rewards",
-      "officialUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
-      "termsUrl": "https://www.capitecbank.co.za/rewards/partners/takealotmore/",
-      "requirements": [
-        "Use an active Capitec card in good standing. Open Rewards in the Capitec app, choose TakealotMORE and check your personal offer. Sign in to Takealot and confirm the plan, payment method, renewal price and billing date. You may claim once. You cannot switch from the debit offer to the credit offer after claiming. Changing plans or cancelling ends the discount. Normal subscription charges resume when the offer ends."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2166,25 +2019,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-29",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "kfc-streetwise-mania-r40-meals",
-      "kind": "deal",
-      "title": "KFC Streetwise Mania meals for R40",
-      "provider": "KFC",
-      "summary": "Choose one of four R40 meals at a participating South African KFC from 11:01 daily until 15 January 2027, while stocks last.",
-      "category": "restaurants-takeaways",
-      "categoryLabel": "Restaurants & Takeaways",
-      "officialUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
-      "termsUrl": "https://order.kfc.co.za/PromotionCompetitionTC",
-      "requirements": [
-        "Available from 10 November 2026 to 15 January 2027 between 11:01 and 23:59 during branch trading hours. Use a kiosk, the front counter or the drive-thru. App orders and delivery are excluded. No free upgrades or combining offers. Check the R40 price and what is in your meal before paying."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-15",
-      "lastChecked": "2026-12-22",
       "isAffiliate": false,
       "isSponsored": false
     },

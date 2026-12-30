@@ -1,33 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-29",
-  "count": 168,
+  "asOfDate": "2026-12-30",
+  "count": 167,
   "competitions": [
-    {
-      "id": "clicks-feel-good-summer-cashback-2026",
-      "title": "Clicks Feel Good Summer | Win R1,000 in ClubCard cashback",
-      "brand": "Clicks",
-      "summary": "Clicks is giving 100 shoppers R1,000 each in cashback. Two participating products must go through the till together with your ClubCard.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/clicks-feel-good-summer-cashback-2026.webp",
-      "closingDate": "2026-12-29",
-      "category": "Shopping",
-      "prizeName": "R1,000 in Clicks cashback",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "South African residents aged 18 or over with a Clicks ClubCard. The competition’s marketing and connected-party exclusions apply.",
-      "entrySteps": [
-        "Ask staff to check the exact products and sizes against the Feel Good Summer promotion.",
-        "Buy two participating items on a single in-store receipt. Swipe your ClubCard before payment is complete.",
-        "Keep the receipt and check your contact details. There is no separate entry form. Review the marketing terms."
-      ],
-      "officialUrl": "https://clicks.co.za/clubcard/competitions/its-a-feel-good-summer-competition",
-      "termsUrl": "https://woobox.com/skhypo/rules",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "galitos-birthday-feast-2026",
       "title": "Win R30,000 in the Galito’s Birthday Feast weekly draw",
