@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-30",
-  "count": 164,
+  "count": 168,
   "counts": {
-    "freeStuff": 64,
-    "resources": 60,
+    "freeStuff": 65,
+    "resources": 61,
     "opportunities": 4,
-    "offers": 100
+    "offers": 103
   },
   "items": [
     {
@@ -968,6 +968,22 @@
       ],
       "watchOut": "A marker cannot tell you whether the buoy is still in place, whether lifeguards are on duty or whether it is safe to swim.",
       "lastChecked": "2026-12-29"
+    },
+    {
+      "id": "zerotoollab-discount-calculators",
+      "kind": "resource",
+      "title": "ZeroToolLab discount calculators for South African shoppers",
+      "provider": "ZeroToolLab discount calculators for South African shoppers",
+      "summary": "Check a single discount or two successive discounts in rand for free. Both browser tools worked without an account or a purchase.",
+      "category": "consumer-support",
+      "categoryLabel": "Free shopping tools",
+      "officialUrl": "https://www.zerotoollab.com/business/discount-calculator",
+      "bestFor": "Shoppers comparing a single sale price with an extra percentage off at checkout.",
+      "requirements": [
+        "Use a phone or computer with a browser and internet access. Normal data charges may apply. You only need the price and percentages."
+      ],
+      "watchOut": "Choosing ZAR changes how the amount appears. It does not convert another currency to rand. Check that the shop lets you combine the discounts, then add delivery separately.",
+      "lastChecked": "2026-12-30"
     },
     {
       "id": "two-oceans-aquarium-birthday-entry",
@@ -2854,6 +2870,62 @@
       "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
         "One 100g pack of wholewheat crackers. Compare by weight when checking the price against a larger pack. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "esjay-giba-gorge-5km-2027",
+      "kind": "deal",
+      "title": "Esjay Giba Gorge 5 km entry includes a T-shirt and 20% off shorts",
+      "provider": "Esjay Sportswear",
+      "summary": "The 30 January 2027 run or walk in KwaZulu-Natal costs R190 through 31 December 2026, then R220. Paid entrants get an event T-shirt and 20% off one pair of Esjay loose shorts or short tights.",
+      "category": "sports-outdoors",
+      "categoryLabel": "Sports & Outdoors",
+      "officialUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
+      "termsUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
+      "requirements": [
+        "Choose the 5 km run or walk and your T-shirt size on the Natal Adventure and Trail form. The early price saves R30. Registration closes at noon on 29 January 2027. The event starts at 08:00 on 30 January at Giba Gorge and welcomes all paces. Allow for travel. The form lists ladies’ T-shirts in sizes XS to XXL. The organiser gives no public code, redemption deadline or minimum age. Ask how to claim the clothing discount before buying shorts, and check with the organiser before registering a child."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-29",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "majesty-first-order-10-off",
+      "kind": "coupon",
+      "title": "10% off your first Majesty South Africa fragrance order",
+      "provider": "Majesty South Africa",
+      "summary": "First-time buyers can use WELCOME10 at Majesty’s South African online shop. A qualifying R600 order would save R60 before delivery.",
+      "category": "beauty-health",
+      "categoryLabel": "Beauty & Health",
+      "officialUrl": "https://majestysa.co.za/collections/all",
+      "termsUrl": "https://majestysa.co.za/policies/terms-of-service",
+      "couponCode": "WELCOME10",
+      "requirements": [
+        "Enter WELCOME10 at checkout on your first order and check that the discount appears before paying. Majesty delivers within South Africa. Delivery charges depend on your address and order and appear at checkout. The retailer gives no expiry date or minimum spend for this code and does not confirm whether you can combine it with sale prices. FreeHub checked the advertised code without placing an order."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "schutte-prints-volume-discount",
+      "kind": "deal",
+      "title": "10% off Schutte Prints orders over R1,200 with free standard shipping",
+      "provider": "Schutte Prints",
+      "summary": "The South African store takes 10% off automatically when your print subtotal exceeds R1,200. At R1,300 you save R130 and pay R1,170 with free standard shipping. Printing and dispatch resume from 11 January 2027.",
+      "category": "home-garden",
+      "categoryLabel": "Home & Garden",
+      "officialUrl": "https://schutteprints.co.za/za",
+      "termsUrl": "https://schutteprints.co.za/za/terms",
+      "requirements": [
+        "Use the merchandise subtotal before delivery. Exactly R1,200 qualifies for free standard shipping only. Add physical prints to your basket and check both savings at checkout. Free standard shipping within South Africa starts at R750. Gift cards and digital products do not count towards the shipping threshold unless checkout states otherwise. No code is needed. You can combine discounts only if the shop expressly allows it. Allow time for production and delivery after the holiday break ends on 11 January. No end date is listed."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-30",

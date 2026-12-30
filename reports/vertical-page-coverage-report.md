@@ -64,7 +64,7 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 41
+- Matching active public competitions: 42
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -91,6 +91,7 @@ Recommended normalisation:
 | Win your Waltons shopping back up to R5,000 (waltons-win-your-shopping-back-2027) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | P&L Hardware Barnes fencing kit draw (pl-hardware-barnes-fencing-draw-2026) | 2027-01-17 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
+| TOPS at SPAR and Diageo draw for 50 R1,000 vouchers (tops-spar-diageo-vouchers-2027) | 2027-01-24 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | PEP +more local transfers \| 40 chances to win R5,000 (pep-plusmore-local-money-transfers-2027) | 2027-01-27 | membership-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | ASUS router upgrade draw for ten R9,000 internet prizes (asus-router-upgrade-r9000-internet-2027) | 2027-01-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Schweppes Made Social competition 2026 (schweppes-made-social-2026) | 2027-01-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -218,7 +219,7 @@ Recommended normalisation:
 ## Win Grocery Vouchers in South Africa
 
 - URL: /win-grocery-vouchers-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 17
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -232,6 +233,7 @@ Recommended normalisation:
 | admyt WIN10K draw for selected returning users (admyt-win10k-inactive-user-2026) | 2026-12-31 | app-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
+| TOPS at SPAR and Diageo draw for 50 R1,000 vouchers (tops-spar-diageo-vouchers-2027) | 2027-01-24 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Energizer Max draw for 20 Checkers vouchers of R2,500 (energizer-max-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | consider grocery/supermarket tag only if prize terms confirm |
 | Coca-Cola Zero Caffeine Zero Sugar R1,000 Checkers vouchers (coca-cola-zero-caffeine-checkers-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Grocery or supermarket voucher intent | none |
@@ -248,7 +250,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 27
+- Matching active public competitions: 29
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -265,9 +267,11 @@ Recommended normalisation:
 | Win a Checkers Outdoor camping and braai set worth about R67,000 (checkers-outdoor-ultimate-setup-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Checkers Tinkies Levels 2 Xbox, tablet and speaker draw (checkers-tinkies-levels-2-2026) | 2027-01-04 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | IMANA Pick n Pay Queensburgh Potjie Dash (imana-pnp-queensburgh-potjie-dash-2027) | 2027-01-10 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| SPAR2U TOPS and Amarula draw for five SMEG fridges (spar2u-tops-amarula-smeg-fridges-2027) | 2027-01-10 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Win one of 400 Gordon’s × BOS retro coolers at TOPS at SPAR (tops-spar-gordons-bos-retro-cooler-2026) | 2027-01-15 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | NIVEA at Shoprite till discounts and December draws (shoprite-nivea-back-to-school-2026) | 2027-01-24 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | NIVEA Little Luxuries R5,000 Forage & Feast coupons (nivea-little-luxuries-checkers-2027) | 2027-01-24 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
+| TOPS at SPAR and Diageo draw for 50 R1,000 vouchers (tops-spar-diageo-vouchers-2027) | 2027-01-24 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | Coca-Cola Returnables: Win Grocery Vouchers (coca-cola-returnables-2026) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Standard Bank Achieva Evolve Checkers trolley dash (standard-bank-achieva-evolve-checkers-trolley-dash-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |

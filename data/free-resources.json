@@ -2420,5 +2420,24 @@
     "lastReviewed": "2026-12-29",
     "reviewDueAt": "2027-01-28",
     "dateModified": "2026-12-29"
+  },
+  {
+    "id": "zerotoollab-discount-calculators",
+    "detailSlug": "zerotoollab-discount-calculators",
+    "name": "ZeroToolLab discount calculators for South African shoppers",
+    "resourceType": "platform",
+    "category": "consumer-support",
+    "categoryLabel": "Free shopping tools",
+    "officialUrl": "https://www.zerotoollab.com/business/discount-calculator",
+    "bestFor": "Shoppers comparing a single sale price with an extra percentage off at checkout.",
+    "freeDetails": "Check a single discount or two successive discounts in rand for free. Both browser tools worked without an account or a purchase.",
+    "requirements": "Use a phone or computer with a browser and internet access. Normal data charges may apply. You only need the price and percentages.",
+    "watchOut": "Choosing ZAR changes how the amount appears. It does not convert another currency to rand. Check that the shop lets you combine the discounts, then add delivery separately.",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-30",
+    "lastReviewed": "2026-12-30",
+    "reviewDueAt": "2027-01-29",
+    "dateModified": "2026-12-30"
   }
 ]

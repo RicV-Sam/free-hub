@@ -6082,5 +6082,74 @@
         "href": "/competitions/"
       }
     ]
+  },
+  {
+    "id": "giantit-january-move-challenge-2027",
+    "slug": "guides/giantit-january-move-challenge-2027",
+    "title": "giantIT January Move Challenge 2027 and R10,000 prize | FreeHub",
+    "heading": "giantIT January Move Challenge on Strava",
+    "description": "Register free by 24 January 2027 for giantIT’s R10,000 distance challenge. See which GPS walks, runs and hikes count and how to qualify for weekly draws.",
+    "intro": "Register by 12:21 on 24 January 2027 to join the giantIT Move Challenge. Once you’ve signed up, you can keep logging outdoor runs, walks and hikes until 31 January. The person with the most qualifying kilometres wins R10,000.",
+    "article": true,
+    "datePublished": "2026-12-30",
+    "dateModified": "2026-12-30",
+    "lastReviewed": "2026-12-30",
+    "expiresAt": "2027-01-31",
+    "adsAllowed": false,
+    "skipTopicNavigation": true,
+    "sections": [
+      {
+        "heading": "How to register for R0",
+        "paragraphs": [
+          "Follow and share giantIT on LinkedIn, Instagram or Facebook. Use a free Strava account and a GPS phone or watch. Allow for data charges.",
+          "Choose the R0 Strava competition on Natal Adventure and Trail’s entry form. Enter your details there and accept the indemnity. The page says no payment is needed, even though the note below the form mentions payment.",
+          "Select Connect with Strava on the confirmation page or in your email. Review the access request and approve it to sync activities to the leaderboard."
+        ],
+        "sources": [
+          {
+            "label": "Official rules and R0 registration form",
+            "href": "https://www.naat.co.za/event.php?event=giantIT%20Strava%20Competition&id=28"
+          },
+          {
+            "label": "Natal Adventure and Trail event calendar",
+            "href": "https://www.naat.co.za/events.php"
+          }
+        ]
+      },
+      {
+        "heading": "Which kilometres count?",
+        "paragraphs": [
+          "Record outdoor walks, runs and hikes with GPS from 1 to 31 January 2027. Cycling, treadmill sessions and manual entries are excluded. Activities marked Only You on Strava cannot count.",
+          "If you join late, the organiser counts eligible activities from up to seven days before you enter, starting no earlier than 1 January. For example, if you enter on 10 January, check that activities from 3 January onwards have synced."
+        ]
+      },
+      {
+        "heading": "What if you are aiming for a weekly draw?",
+        "paragraphs": [
+          "Follow giantIT on social media and log at least one eligible activity that week. You can qualify for a weekly draw even if you are well behind the distance leader. The organiser gives no weekly prize values.",
+          "If two people tie for first place overall, they share the R10,000. The organiser uses the contact details on your entry to reach winners."
+        ]
+      },
+      {
+        "heading": "Check eligibility and route privacy",
+        "paragraphs": [
+          "The South African organiser shows the registration cut-off as 12:21 on 24 January, without stating a time zone, minimum age or residency rule. Check directly with the organiser before entering if any of these affect you.",
+          "Check what other people can see on your Strava profile and maps. giantIT may ask to follow you to verify GPS routes. Declining the check could affect prize eligibility."
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "label": "Check the registration form and rules",
+        "href": "https://www.naat.co.za/event.php?event=giantIT%20Strava%20Competition&id=28",
+        "className": "btn--primary"
+      }
+    ],
+    "links": [
+      {
+        "label": "Browse current competitions",
+        "href": "/competitions/"
+      }
+    ]
   }
 ]

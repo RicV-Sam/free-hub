@@ -4424,5 +4424,67 @@
       "National Sea Rescue Institute (NSRI)",
       "Official provider website"
     ]
+  },
+  {
+    "resourceId": "zerotoollab-discount-calculators",
+    "provider": "ZeroToolLab",
+    "title": "Free discount calculators in rand for sale prices | FreeHub",
+    "description": "Use ZeroToolLab to check one discount or two successive reductions in rand. See why R800 less 20% and then 10% comes to R576 before delivery.",
+    "intro": "A shop offers 20% off an item priced at R800, then another 10% at checkout. What should you pay? The second discount comes off R640, so the final price is R576. You save R224, or 28% overall.",
+    "accessHeading": "How to check a price in rand",
+    "accessNote": "Use Discount Calculator for one reduction. Choose Stacked discounts if a retailer also accepts a percentage coupon on the reduced price.",
+    "steps": [
+      "Open Regional preferences and select ZAR as the preferred currency. Enter a price that is already in rand.",
+      "For one discount, enter 500 under Price and 20 under Discount %. Choose Get result. You should see a saving of R100 and a price of R400.",
+      "For two discounts, open Stacked discounts and enter the original price and both percentages. Compare the result with the items on your checkout screen before adding any delivery charge."
+    ],
+    "sections": [
+      {
+        "heading": "Is 20% off plus 10% as good as 30% off?",
+        "paragraphs": [
+          "On R800, a straight 30% discount brings the price to R560. Taking 20% off first saves R160. The next 10% saves R64 on the remaining R640. That leaves you paying R576, which is R16 more.",
+          "A delivery charge can change which shop costs less. If the R560 shop charges R60 for delivery, the total is R620. The R576 offer with free delivery would save you R44."
+        ]
+      },
+      {
+        "heading": "What if the calculator and checkout disagree?",
+        "paragraphs": [
+          "Check whether the coupon excludes sale items or requires a minimum spend. If only some items qualify, calculate the discount on those items first and add the rest at full price.",
+          "Keep your card details, address and coupon code out of the calculators. Only the retailer can confirm the amount it will charge."
+        ]
+      }
+    ],
+    "faq": [],
+    "quickLinksHeading": "Choose a calculator",
+    "sourceSummary": "FreeHub tested both calculations in a browser on 30 December 2026. ZeroToolLab provides estimates and a guide to checking results.",
+    "sourceLinks": [
+      {
+        "label": "Stacked discounts for two reductions",
+        "href": "https://www.zerotoollab.com/home/stacked-discounts",
+        "quickLink": true
+      },
+      {
+        "label": "ZeroToolLab’s worked discount examples",
+        "href": "https://www.zerotoollab.com/guides/check-a-discount",
+        "quickLink": true
+      },
+      {
+        "label": "ZeroToolLab terms",
+        "href": "https://www.zerotoollab.com/terms"
+      }
+    ],
+    "ctaHeading": "Check one discount",
+    "ctaText": "Use the original price and the percentage shown by the shop.",
+    "ctaLabel": "Open the discount calculator",
+    "exitNote": "The link opens ZeroToolLab’s free calculator in your browser.",
+    "trustItems": [
+      "Free to use",
+      "No sign-in",
+      "Rand display"
+    ],
+    "exitTrustItems": [
+      "ZeroToolLab",
+      "Official calculator"
+    ]
   }
 ]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-30",
-  "count": 164,
+  "count": 166,
   "competitions": [
     {
       "id": "galitos-birthday-feast-2026",
@@ -2002,6 +2002,32 @@
       "isClosingSoon": false
     },
     {
+      "id": "spar2u-tops-amarula-smeg-fridges-2027",
+      "title": "SPAR2U TOPS and Amarula draw for five SMEG fridges",
+      "brand": "TOPS at SPAR / Amarula",
+      "summary": "Five winners will each receive a 270-litre SMEG fridge. This draw is exclusive to SPAR2U TOPS orders with SPAR Rewards. South African citizens aged 18+ only.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-30/spar2u-tops-amarula-smeg-fridges-2027.webp",
+      "closingDate": "2027-01-10",
+      "category": "Home",
+      "prizeName": "270-litre SMEG fridge",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic entry with SPAR Rewards",
+      "eligibility": "South African citizens aged 18 or older with valid ID. The rules exclude members, shareholders, directors, employees, partners, agents and consultants of SPAR, Heineken Beverages, the SPAR and Build it Guilds, their members and the relevant prize or product suppliers. The exclusion extends to their life partners, business partners and immediate families.",
+      "entrySteps": [
+        "Check that SPAR2U TOPS delivers to your address. The competition accepts ages 18 and up, while the online payment terms require the cardholder placing the order to be over 18.",
+        "Check your mobile number and active SPAR Rewards card before ordering. The promotion covers any 750 ml or 1 litre bottle of Amarula ordered through SPAR2U TOPS from 16 November 2026 to 10 January 2027.",
+        "Check the R100 minimum order, delivery charge and any temporary card hold for substitutions at checkout. Entry is automatic with the qualifying purchase and Rewards card. Keep the order confirmation.",
+        "Have proof of age ready for delivery. Winners need a valid South African green ID book or ID card. If contacted, verify the caller with SPAR before sharing documents."
+      ],
+      "officialUrl": "https://www.topsatspar.co.za/Party-Central/Competitions/View/Amarula-SPAR-Rewards-Competition",
+      "termsUrl": "https://www.topsatspar.co.za/Party-Central/Competitions/View/Amarula-SPAR-Rewards-Competition",
+      "lastChecked": "2026-12-30",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "kfc-peg-r20000-jbl-go-5-road-trip-2026",
       "title": "KFC road trip draw for R20,000 and JBL Go 5 speakers",
       "brand": "KFC",
@@ -2402,6 +2428,32 @@
       "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nivea-little-luxuries.pdf",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/nivea-little-luxuries.pdf",
       "lastChecked": "2026-12-16",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "tops-spar-diageo-vouchers-2027",
+      "title": "TOPS at SPAR and Diageo draw for 50 R1,000 vouchers",
+      "brand": "TOPS at SPAR / Diageo",
+      "summary": "South African citizens aged 18+ can enter for one of 50 digital SPAR vouchers worth R1,000 each. Only participating TOPS stores in six regions qualify.",
+      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-30/tops-spar-diageo-vouchers-2027.webp",
+      "closingDate": "2027-01-24",
+      "category": "Vouchers",
+      "prizeName": "R1,000 SPAR digital voucher",
+      "entryCostType": "purchase_required",
+      "entryCostLabel": "Purchase required",
+      "purchaseRequired": true,
+      "entryMethod": "Automatic entry with SPAR Rewards",
+      "eligibility": "South African citizens aged 18 or older with valid ID. The rules exclude members, shareholders, directors, employees, partners, agents and consultants of SPAR, Diageo South Africa, the SPAR and Build it Guilds, their members and the relevant prize or product suppliers. The exclusion extends to their life partners, business partners and immediate families.",
+      "entrySteps": [
+        "Check whether your TOPS store participates in KwaZulu-Natal, South Rand, North Rand, Western Cape, Eastern Cape or Lowveld. The draw covers both in-store and online purchases in these regions.",
+        "Match the product and can size to the official poster. It lists Smirnoff Ice 440 ml, Gordon’s & Tonic 440 ml, Johnnie Walker & Lemonade 300 ml and Captain Morgan & Cola 500 ml.",
+        "From 21 December 2026 to 24 January 2027, swipe your active SPAR Rewards card at checkout or confirm it applies to the online order. Each qualifying six-pack counts once. Cases of participating products also qualify.",
+        "Keep the till slip confirming entry. Check that SPAR Rewards has your current mobile number so you can receive a voucher if you win. Winners must show a valid South African green ID book or ID card."
+      ],
+      "officialUrl": "https://www.topsatspar.co.za/Party-Central/Competitions/View/Diageo-Ready-to-Drink-Summer-Competition",
+      "termsUrl": "https://www.topsatspar.co.za/Party-Central/Competitions/View/Diageo-Ready-to-Drink-Summer-Competition",
+      "lastChecked": "2026-12-30",
       "isHighValue": false,
       "isClosingSoon": false
     },
