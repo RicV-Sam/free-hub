@@ -2208,5 +2208,65 @@
     "verifiedAt": "2026-12-28",
     "expiresAt": "2027-01-04",
     "evidenceSummary": "Sections 7 and 8 confirm one voucher each year, the value and expiry in the email, in-store food and drink only, single use and loss of the balance. Minors need permission from a parent or guardian."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "sourceUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "One standard visit in the birthday month for South African citizens or permanent residents aged four or over. Under-fours enter free. Collect in person and use the ticket on the same day."
+  },
+  {
+    "recordId": "two-oceans-aquarium-birthday-entry",
+    "field": "termsUrl",
+    "hostname": "www.aquarium.co.za",
+    "url": "https://www.aquarium.co.za/specials/free-entry-on-your-birthday",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "The ID and terms panels require proof of an SA ID number, with photo ID for adults. Children aged 13 or younger need an adult ticket holder. Pre-booked groups, combined offers, special experiences and memberships are excluded."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "sourceUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "Join before the birthday to receive the standard ride voucher by email. Bring a printout and ID. Without a printout the member can redeem with ID on the birthday only."
+  },
+  {
+    "recordId": "cape-wheel-birthday-club-ride",
+    "field": "termsUrl",
+    "hostname": "capewheel.co.za",
+    "url": "https://capewheel.co.za/clubs/",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "Members must be over 12. The page gives both 30 days and one month, so check the voucher expiry. Children require a parent or guardian. VIP, Sky Dining and other specials are excluded. A photo requires a separate purchase."
+  },
+  {
+    "recordId": "ster-kinekor-sk-club-birthday-ticket",
+    "field": "sourceUrl",
+    "hostname": "www.sterkinekor.com",
+    "url": "https://www.sterkinekor.com/ster-kinekor-club-terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "Clause 8.1.4 offers an eligible 2D or 3D movie ticket within 30 days of the birthday. Members must have used their SK Club membership for a transaction since joining. Sign in and redeem online."
+  },
+  {
+    "recordId": "ster-kinekor-sk-club-birthday-ticket",
+    "field": "termsUrl",
+    "hostname": "www.sterkinekor.com",
+    "url": "https://www.sterkinekor.com/club-terms-and-conditions",
+    "reason": "official_source_manually_reviewed",
+    "verifiedAt": "2026-12-30",
+    "expiresAt": "2027-01-06",
+    "evidenceSummary": "The second club terms page confirms the 30-day window and previous transaction requirement. Personal membership and age conditions apply. Employees and immediate family are excluded. Glasses are separate."
   }
 ]

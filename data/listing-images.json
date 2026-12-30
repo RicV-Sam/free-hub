@@ -11316,5 +11316,60 @@
     "sourcePage": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/knect-non-foods-back-to-school.pdf",
     "generationPrompt": "Create a premium landscape 16:9 editorial illustration for a South African consumer website. A large plain red and white glue stick standing upright with its cap lying beside it and a small section of white glue showing, a mobile phone showing just a simple white signal-strength icon and a curled second receipt on a cobalt blue desk. Sunny yellow paper, scissors and a few coloured pencils suggest school supplies. No price or digits. Sophisticated handcrafted cut-paper collage with crisp shapes, tactile paper grain, dimensional shadows and strong midday light. Make the tableau immediately recognisable even as a thumbnail. Keep all key subjects in the central two thirds, generous breathing room at all edges for responsive crops. No people, readable writing, numbers, logos, watermarks, borders, or typography. This is an editorial concept image, not a branded advertisement.",
     "provenance": "Created with OpenAI image generation on 29 December 2026. The official retail terms and campaign PDF provided no suitable hero artwork."
+  },
+  "best-before-pride-instant-maize-porridge-vanilla-1kg": {
+    "src": "/assets/grocery-savings/best-before-pride-instant-maize-porridge-vanilla-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-instant-maize-porridge-vanilla-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6002310015037.jpg",
+    "alt": "Turquoise and white Pride vanilla instant maize porridge bag marked 1kg.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-hommi-cheese-noodles-5x73g": {
+    "src": "/assets/grocery-savings/best-before-hommi-cheese-noodles-5x73g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/hommi-cheese-noodles-5x73g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/02/799559037499.jpg.webp",
+    "alt": "Yellow Hommi cheese noodles multipack in clear wrapping.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-craft-nutty-muesli-1kg": {
+    "src": "/assets/grocery-savings/best-before-craft-nutty-muesli-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/craft-nutty-muesli-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/06/6009711380283.jpg.webp",
+    "alt": "Clear bag labelled Craft Nutty Muesli, 1kg.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-cirio-napoli-pasta-sauce-340g": {
+    "src": "/assets/grocery-savings/best-before-cirio-napoli-pasta-sauce-340g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/cirio-napoli-pasta-sauce-340g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/08/8001440136498.jpg",
+    "alt": "Blue Cirio Napoli Vegetables pasta sauce carton with Italian tomatoes, 340g.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-saltine-snax-wholewheat-100g": {
+    "src": "/assets/grocery-savings/best-before-saltine-snax-wholewheat-100g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-30",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/saltine-snax-wholewheat-100g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/06/6004873003100.jpg.webp",
+    "alt": "Gold Saltine Snax Wholewheat cracker packet.",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }

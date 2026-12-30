@@ -1513,10 +1513,10 @@
     "regions": [
       "Cape Town, Western Cape"
     ],
-    "lastVerifiedAt": "2026-12-22",
-    "reviewDueAt": "2026-12-29",
+    "lastVerifiedAt": "2026-12-30",
+    "reviewDueAt": "2027-01-06",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-30",
     "availabilityKind": "recurring",
     "costClassification": "completely_free",
     "requirements": [
@@ -1584,10 +1584,10 @@
     "regions": [
       "Cape Town, Western Cape"
     ],
-    "lastVerifiedAt": "2026-12-22",
-    "reviewDueAt": "2026-12-29",
+    "lastVerifiedAt": "2026-12-30",
+    "reviewDueAt": "2027-01-06",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-30",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [
@@ -2025,10 +2025,10 @@
     "regions": [
       "Participating Ster-Kinekor cinemas in South Africa"
     ],
-    "lastVerifiedAt": "2026-12-22",
-    "reviewDueAt": "2026-12-29",
+    "lastVerifiedAt": "2026-12-30",
+    "reviewDueAt": "2027-01-06",
     "publishedAt": "2026-08-18",
-    "updatedAt": "2026-12-22",
+    "updatedAt": "2026-12-30",
     "availabilityKind": "recurring",
     "costClassification": "membership_required",
     "requirements": [

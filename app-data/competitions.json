@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-30",
-  "count": 167,
+  "count": 164,
   "competitions": [
     {
       "id": "galitos-birthday-feast-2026",
@@ -119,7 +119,7 @@
       ],
       "officialUrl": "https://www.capitecbank.co.za/personal/transact/capitec-pay/win-a-1-year-canva-pro-subscription/",
       "termsUrl": "https://www.capitecbank.co.za/globalassets/pages/competition-and-conditions/competitions/2026/capitec-pay-canva-competition-tcs.pdf",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-30",
       "isHighValue": false,
       "isClosingSoon": true
     },
@@ -832,32 +832,6 @@
       ],
       "officialUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
       "termsUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
-      "lastChecked": "2026-12-04",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "bluff-meat-supply-spin-and-win-december-2026",
-      "title": "Bluff Meat Supply Spin & Win rewards",
-      "brand": "Bluff Meat Supply",
-      "summary": "Log into the Bluff Meat Supply app for one free welcome spin. Further spins come from eligible shopping or account loads. Prizes include store credit and spices.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/bluff-meat-supply-spin-and-win-december-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T23:59:00+02:00",
-      "category": "Shopping",
-      "prizeName": "BMS rewards credit and spice prizes",
-      "entryCostType": "app_required",
-      "entryCostLabel": "App required",
-      "purchaseRequired": false,
-      "entryMethod": "App",
-      "eligibility": "BMS app customers using a rewards card or registered cellphone number at the till. Involved staff, suppliers, directors, agents and immediate families are excluded as set out in the rules.",
-      "entrySteps": [
-        "Log in during December to receive your welcome spin. Use it within seven days.",
-        "For extra spins, use your rewards card or registered cellphone number when you shop or load money. Shopping spins are limited to one per day and three per week.",
-        "Check My Prizes in the app. Collect spice prizes in a BMS store by 30 January 2027."
-      ],
-      "officialUrl": "https://bluffmeatsupply.co.za/spin-win-2/",
-      "termsUrl": "https://bluffmeatsupply.co.za/spin-win-2/",
       "lastChecked": "2026-12-04",
       "isHighValue": false,
       "isClosingSoon": true
@@ -2510,31 +2484,6 @@
       "isClosingSoon": false
     },
     {
-      "id": "bluff-meat-supply-mndeni-pension-draw-2027",
-      "title": "Bluff Meat Supply and Mndeni pension draw",
-      "brand": "Bluff Meat Supply and Mndeni",
-      "summary": "Draw your SASSA grant in store and spend at least R150 for a chance to win up to R1,000 on a store card. Existing members can get an extra R200.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/bluff-meat-supply-mndeni-pension-draw-2027.webp",
-      "closingDate": "2027-01-30",
-      "category": "Shopping",
-      "prizeName": "Up to R1,000 in store credit plus R200 for existing members",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "For South African residents who withdraw their grant at Bluff Meat Supply or Mndeni and make a qualifying purchase. Staff, organisers, sponsors and connected people and relatives are excluded under Bluff Meat Supply’s competition rules.",
-      "entrySteps": [
-        "Check the current pension draw with your branch before withdrawing your grant. The retailer draws winners after pension pay dates and gives no separate monthly entry hour.",
-        "Withdraw the grant at the store and spend at least R150 there. Write your name on the till slip. The rules mention a contact number on the slip, so confirm with staff how they will contact you.",
-        "Use the WhatsApp number on the official campaign page to send a photo of your shopping slip. One entry per slip. Keep your grant card, PIN, withdrawal receipt and bank details private."
-      ],
-      "officialUrl": "https://bluffmeatsupply.co.za/pension-draw/",
-      "termsUrl": "https://bluffmeatsupply.co.za/competitions-policy/",
-      "lastChecked": "2026-12-13",
-      "isHighValue": false,
-      "isClosingSoon": false
-    },
-    {
       "id": "asus-router-upgrade-r9000-internet-2027",
       "title": "ASUS router upgrade draw for ten R9,000 internet prizes",
       "brand": "ASUS South Africa",
@@ -3729,31 +3678,6 @@
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/milton-and-everysun-back-to-school-competition.pdf",
       "lastChecked": "2026-12-10",
       "isHighValue": true,
-      "isClosingSoon": false
-    },
-    {
-      "id": "bluff-meat-supply-win-your-shopping-back-2027",
-      "title": "Bluff Meat Supply Win Your Shopping Back",
-      "brand": "Bluff Meat Supply",
-      "summary": "One shopper a month gets the value of one transaction back on their Meat Your Rewards card, up to R3,000. Swipe when you pay.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-13/bluff-meat-supply-win-your-shopping-back-2027.webp",
-      "closingDate": "2027-02-28",
-      "category": "Shopping",
-      "prizeName": "Up to R3,000 in Meat Your Rewards card credit",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "In-store",
-      "eligibility": "For South African residents shopping at Bluff Meat Supply with a Meat Your Rewards card. Staff, organisers, sponsors and connected people and relatives are excluded under Bluff Meat Supply’s competition rules.",
-      "entrySteps": [
-        "Join Meat Your Rewards free at a Bluff Meat Supply till if you are not yet a member. Check that the phone number on your profile is current.",
-        "Shop at Bluff Meat Supply and swipe your own Meat Your Rewards card at the till. Keep the slip so you can match the transaction if selected.",
-        "Check your rewards balance if you win. The credit covers one transaction up to R3,000 and cannot be collected as a cash refund."
-      ],
-      "officialUrl": "https://bluffmeatsupply.co.za/win-your-shopping-back/",
-      "termsUrl": "https://bluffmeatsupply.co.za/competitions-policy/",
-      "lastChecked": "2026-12-13",
-      "isHighValue": false,
       "isClosingSoon": false
     },
     {
