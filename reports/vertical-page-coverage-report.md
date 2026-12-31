@@ -1,26 +1,24 @@
 # Vertical Page Coverage Report
 
-Generated: 2026-12-30
+Generated: 2026-12-31
 
 Only active, published, public-safe competitions are counted. Held, unverified, expired and doNotPublish records do not contribute to publication decisions.
 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 18
+- Matching active public competitions: 16
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Powerade Rugby World Cup 2027 Trip Competition (powerade-rwc-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
-| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -39,14 +37,13 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 10
+- Matching active public competitions: 9
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win iYouth Endala VIP tickets with Radio 2000 (radio-2000-iyouth-endala-vip-tickets-2026) | 2026-12-31 | sms-rate | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarBaby South Africa January 2027 photo competition (starbaby-south-africa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarPet South Africa January 2027 photo competition (starpet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -64,21 +61,19 @@ Recommended normalisation:
 ## Till Slip Competitions in South Africa
 
 - URL: /till-slip-competitions-south-africa/
-- Matching active public competitions: 42
+- Matching active public competitions: 40
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
 
 | Competition | Closing date | Entry cost type | Source | Terms | Match reasons | Data notes |
 |---|---:|---|---|---|---|---|
-| Win R30,000 in the Galito’s Birthday Feast weekly draw (galitos-birthday-feast-2026) | 2026-12-30 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BUCO festive draw: win a Toyota Hilux (buco-festive-hilux-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Powerade Rugby World Cup 2027 Trip Competition (powerade-rwc-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | BIC Summer Braai Voucher Competition (bic-summer-braai-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
-| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | PEP Account Card balance competition for 50 shoppers (pep-account-balance-draw-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
 | Win up to R50,000 in Leroy Merlin Cornubia vouchers (leroy-merlin-cornubia-vouchers-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt tag; Till slip or receipt mentioned in entry text | none |
 | Win one of 27 EcoFlow power stations with Lunch Bar at Shoprite (lunch-bar-shoprite-ecoflow-2026) | 2026-12-31 | purchase-required | yes | yes | Till slip or receipt mentioned in entry text | consider explicit till-slip or receipt tag if terms confirm |
@@ -250,7 +245,7 @@ Recommended normalisation:
 ## Supermarket Competitions in South Africa
 
 - URL: /supermarket-competitions-south-africa/
-- Matching active public competitions: 29
+- Matching active public competitions: 28
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -260,7 +255,6 @@ Recommended normalisation:
 | Sparletta Local Jewels Airtime, Fuel and Trolley Dash Competition (sparletta-local-jewels-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner | none |
 | Win grocery vouchers with Absa Rewards and Nu Metro (nu-metro-absa-grocery-vouchers-december-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Eden Meander R10,000 grocery voucher and whole lamb draw (checkers-hyper-eden-meander-groceries-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery tag; Supermarket or grocery entry text | none |
-| Tiger Brands Add a Twist competition for 120 Philips kitchen sets (tiger-brands-add-a-twist-philips-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery tag; Supermarket or grocery entry text | none |
 | Win one of 27 EcoFlow power stations with Lunch Bar at Shoprite (lunch-bar-shoprite-ecoflow-2026) | 2026-12-31 | purchase-required | yes | yes | Supermarket or grocery entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | Supermarket brand or retail partner; Supermarket or grocery entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | Supermarket or grocery entry text | none |

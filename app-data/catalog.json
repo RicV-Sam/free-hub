@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-30",
-  "count": 171,
+  "asOfDate": "2026-12-31",
+  "count": 165,
   "counts": {
-    "freeStuff": 65,
-    "resources": 61,
+    "freeStuff": 64,
+    "resources": 60,
     "opportunities": 4,
-    "offers": 106
+    "offers": 101
   },
   "items": [
     {
@@ -232,22 +232,6 @@
       ],
       "watchOut": "Do not touch displays unless interactive, disturb visitors, bring weapons or enter while intoxicated. Eating/drinking is limited to designated areas. Flash photography needs prior written consent; publishing photographs or videos also needs the director's prior written consent. The Kwa-Zuzulwazi Centre is temporarily closed and excluded. Research-collection visits have separate booking and permission conditions.",
       "lastChecked": "2026-12-24"
-    },
-    {
-      "id": "stellenbosch-ai-literacy-access",
-      "kind": "resource",
-      "title": "Free AI Literacy Learning for SU Staff and Students",
-      "provider": "Free AI Literacy Learning for SU Staff and Students",
-      "summary": "Stellenbosch University offers free AI learning access to its staff and students who register with a university email address. Course access is advertised as free for eligible SU users. Device and internet access remain necessary.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.su.ac.za/en/staff/services/teaching/learning-technologies/short-courses-upskilling-learning-units-ulus",
-      "bestFor": "Stellenbosch University staff and students using an @sun.ac.za email address",
-      "requirements": [
-        "SU staff/students using an @sun.ac.za address. This is not an open-to-everyone South African course. Open the university’s official course page. Choose the specific AI course offered to your staff/student group and follow its official registration link. Register with your @sun.ac.za address. The university states access is normally granted within 24–48 business hours. Complete the course requirements within the access period; the page describes approximately 90 days for the listed short-course access."
-      ],
-      "watchOut": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
-      "lastChecked": "2026-11-30"
     },
     {
       "id": "dreamweaver-wallpaper-samples",
@@ -1658,24 +1642,6 @@
       "isSponsored": false
     },
     {
-      "id": "koodoo-vault-gems-birthday-reward",
-      "kind": "deal",
-      "title": "KOODOO Vault birthday voucher and Gems rewards",
-      "provider": "KOODOO",
-      "summary": "Free KOODOO Vault membership includes a yearly R100 birthday voucher. New members earn 5,000 Gems, halfway to a R100 discount.",
-      "category": "banking-rewards",
-      "categoryLabel": "Banking & Rewards",
-      "officialUrl": "https://koodoo.co.za/pages/rewards",
-      "termsUrl": "https://koodoo.co.za/pages/koodoo-vault-ts-cs",
-      "requirements": [
-        "For South African personal account holders aged 18 or older. Add your birthday to your profile. A birthday within 30 days of joining or updating the date delays the award until one month after you entered the date. The birthday voucher lasts one month from issue. A purchase is needed to use a discount. It is limited to one birthday award per year."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "discovery-vitality-ster-kinekor-movies",
       "kind": "deal",
       "title": "Vitality at Ster-Kinekor – save 50% or 25% on movie tickets",
@@ -2183,44 +2149,6 @@
       "isSponsored": false
     },
     {
-      "id": "groot-phesantekraal-three-small-plates",
-      "kind": "deal",
-      "title": "Three small plates for R400 at Groot Phesantekraal",
-      "provider": "Groot Phesantekraal",
-      "summary": "Choose three R150 small plates from the Durbanville restaurant’s summer menu for R400. That saves R50 on the food bill.",
-      "category": "restaurants-takeaways",
-      "categoryLabel": "Restaurants & Takeaways",
-      "officialUrl": "https://grootphesantekraal.co.za/pages/our-food",
-      "termsUrl": "https://cdn.shopify.com/s/files/1/0944/5438/2884/files/Menu_Summer_A_La_Cart.pdf?v=1794324542",
-      "requirements": [
-        "Small plates are served Tuesday to Sunday from 12:00 to 15:30, subject to kitchen availability. The restaurant is closed 25–28 December 2026 and 1 January 2027. Drinks cost extra. A 12.5% gratuity is added for groups of eight or more."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "farfetch-visa-ten-percent-2026",
-      "kind": "coupon",
-      "title": "10% off eligible FARFETCH orders with Visa",
-      "provider": "FARFETCH",
-      "summary": "Use VISAH226 with an eligible Visa card on qualifying full-price items totalling at least US$200. The maximum discount is US$300.",
-      "category": "fashion",
-      "categoryLabel": "Fashion",
-      "officialUrl": "https://www.farfetch.com/za/promotion-terms-and-conditions/",
-      "termsUrl": "https://www.farfetch.com/za/promotion-terms-and-conditions/",
-      "couponCode": "VISAH226",
-      "requirements": [
-        "Eligible Visa payments only. Use the code up to twice during the promotion, through 31 December 2026 GMT. Product and brand exclusions apply. Discounts cannot be combined. Delivery and any duties can change the total."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "farfetch-first-app-order-ten-percent",
       "kind": "coupon",
       "title": "10% off a first FARFETCH app order",
@@ -2236,43 +2164,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-03-01",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "asus-intel-motherboard-game-bundle-2026",
-      "kind": "deal",
-      "title": "Claim one PC game with a qualifying ASUS motherboard",
-      "provider": "ASUS",
-      "summary": "Already bought a new qualifying ASUS Z890 or B860 motherboard? Check whether your retailer participates in the Intel bundle before claiming one of three PC games.",
-      "category": "electronics-appliances",
-      "categoryLabel": "Electronics & Appliances",
-      "officialUrl": "https://www.asus.com/za/events/infoM/activity_2026MB_GAME_BUNDLE",
-      "termsUrl": "https://softwareoffer.intel.com/Campaign/Terms/58ad1f22-3b64-4d0f-aa46-4ee592771758",
-      "requirements": [
-        "New eligible boards bought from participating sellers from 30 June to 31 December 2026, while codes last. Retailer dates can be shorter. Limit one offer per order and one per person. ASUS and Intel accounts, proof of purchase and an Intel survey are required. No stacking."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
-      "lastChecked": "2026-12-23",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "ebucks-centara-karon-phuket-five-nights",
-      "kind": "deal",
-      "title": "Five nights in Phuket from R19,710 per person sharing",
-      "provider": "eBucks Travel",
-      "summary": "The Centara Karon Resort package includes return economy flights from Johannesburg, transfers and breakfast. The 10% early booking discount is already in the advertised price.",
-      "category": "travel",
-      "categoryLabel": "Travel",
-      "officialUrl": "https://www.ebucks.com/ebweb/travel/packagesfacet/destinations/website-view/far-east/centara-karon-resort-phuket.html",
-      "termsUrl": "https://www.ebucks.com/web/eBucks/legal/termsandconditions/#TRAVEL",
-      "requirements": [
-        "Travel from 1 March to 30 April 2027. Book at least 30 days ahead for the early rate. For eligible South African nationals or residents using eBucks or a qualifying FNB or RMB Private Bank credit or cheque card. Add R265 per booking. Rates depend on dates and availability."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-23",
       "isAffiliate": false,
       "isSponsored": false

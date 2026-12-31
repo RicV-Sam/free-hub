@@ -1,32 +1,8 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-30",
-  "count": 167,
+  "asOfDate": "2026-12-31",
+  "count": 164,
   "competitions": [
-    {
-      "id": "galitos-birthday-feast-2026",
-      "title": "Win R30,000 in the Galito’s Birthday Feast weekly draw",
-      "brand": "Galito’s",
-      "summary": "Win R30,000 in the Galito’s Birthday Feast weekly draw. R299 qualifying SA Birthday Feast and WhatsApp data. Closes 2026-12-30.",
-      "imageUrl": "https://freehub.co.za/assets/listings/galitos-birthday-feast-2026.webp",
-      "closingDate": "2026-12-30",
-      "category": "Cash",
-      "prizeName": "A R30,000 weekly cash prize for a qualifying SA purchase",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "Ordinary residents of SA or Lesotho aged 18+, purchasing in their country of residence. See the full restrictions below.",
-      "entrySteps": [
-        "Buy the qualifying R299 Birthday Feast in South Africa, then WhatsApp Galito’s Birthday Feast to 065 083 0838 and submit the receipt. Keep the original Galito’s receipt.",
-        "Qualifying Birthday Feast purchase and WhatsApp data required."
-      ],
-      "officialUrl": "https://www.galitos.co.za/terms/birthday-feast/",
-      "termsUrl": "https://www.galitos.co.za/terms/birthday-feast/",
-      "lastChecked": "2026-10-08",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
     {
       "id": "cashbuild-qwa-qwa-stationery-2026",
       "title": "Cashbuild Qwa Qwa: win a R1,000 stationery pack",
@@ -811,32 +787,6 @@
       "isClosingSoon": true
     },
     {
-      "id": "radio-2000-iyouth-endala-vip-tickets-2026",
-      "title": "Win iYouth Endala VIP tickets with Radio 2000",
-      "brand": "Radio 2000",
-      "summary": "Choose one of five summer music events in Gauteng, North West, KwaZulu-Natal or Limpopo. Each SMS entry costs R1.50.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-04/radio-2000-iyouth-endala-vip-tickets-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T00:00:00+02:00",
-      "category": "Lifestyle",
-      "prizeName": "VIP tickets to one iYouth Endala Summer Experience event",
-      "entryCostType": "paid_entry",
-      "entryCostLabel": "Paid entry",
-      "purchaseRequired": false,
-      "entryMethod": "SMS",
-      "eligibility": "Radio 2000 listeners can win for one location. Station employees and their immediate family and friends are excluded. Check admission requirements for the venue.",
-      "entrySteps": [
-        "Choose the keyword for the event you can attend. Send it to 45690 before that event.",
-        "Use iYouthEndalaGP for Disoufeng on 5 December, iYouthEndalaNW for Hartbeespoort on 12 December, iYouthEndalaKZN for Durban on 19 December or iYouthEndalaLMP for Mokopane on 26 December.",
-        "For the 31 December Midrand countdown, send iYouthEndalaNYE. The station lists midnight at the start of 31 December as its overall cutoff. Keep your phone available for a call."
-      ],
-      "officialUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
-      "termsUrl": "https://www.radio2000.co.za/radio2000/competition/iyouth-endla-summer-experience-vip-tickets-competition/",
-      "lastChecked": "2026-12-04",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
       "id": "link-cape-town-ride-credit-2026",
       "title": "Link Cape Town ride-credit draw",
       "brand": "Link",
@@ -1138,32 +1088,6 @@
       "termsUrl": "https://www.penguinrandomhouse.co.za/tos/tscs-pick-your-wild-escape/",
       "lastChecked": "2026-12-15",
       "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "tiger-brands-add-a-twist-philips-2026",
-      "title": "Tiger Brands Add a Twist competition for 120 Philips kitchen sets",
-      "brand": "Tiger Brands",
-      "summary": "Each Philips set includes an air fryer, toaster and kettle. A qualifying receipt must show three participating brands in the specified sizes. Finish by 30 December to beat the midnight cut-off.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-16/tiger-brands-add-a-twist-philips-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T00:00:00+02:00",
-      "category": "Home",
-      "prizeName": "Philips air fryer, toaster and kettle set",
-      "entryCostType": "purchase_required",
-      "entryCostLabel": "Purchase required",
-      "purchaseRequired": true,
-      "entryMethod": "WhatsApp",
-      "eligibility": "South African citizens or permanent residents aged 18 or older. The promoter excludes its directors, employees, agents and consultants, their partners and immediate families, and competition suppliers.",
-      "entrySteps": [
-        "Check clause 5.1.1 for the eligible packs. Buy any three of the participating brands together and keep the dated receipt.",
-        "Scan the pack QR code or send HI to 065 532 7910 on WhatsApp. Follow the prompts and upload a clear photo of the full till slip. Each entry needs a different receipt.",
-        "Keep the original slip for verification. Watch for a call or WhatsApp message. Winners have seven business days from notification to redeem the prize."
-      ],
-      "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/add-a-twist-retail-promotional-ts-cs.pdf",
-      "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/add-a-twist-retail-promotional-ts-cs.pdf",
-      "lastChecked": "2026-12-16",
-      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -1825,7 +1749,7 @@
       "termsUrl": "https://www.ofm.co.za/content/10/competition-rules",
       "lastChecked": "2026-12-02",
       "isHighValue": false,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "flash-telkom-homemaker-airtime-competition",
@@ -1849,7 +1773,7 @@
       "termsUrl": "https://flash.co.za/news/telkom-airtime-competition-homemaker",
       "lastChecked": "2026-12-09",
       "isHighValue": true,
-      "isClosingSoon": false
+      "isClosingSoon": true
     },
     {
       "id": "fortress-disney-holiday-hamper-2026",
