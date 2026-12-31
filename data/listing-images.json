@@ -11505,5 +11505,53 @@
     "sourceImage": "https://www.aheers.co.za/images/0/25147416/Signupinstore--SqqShZyyta9KItL_s_ofQ.jpg",
     "alt": "Aheers staff member holding a rewards card beside the Infinity self-service terminal in store.",
     "caption": "Aheers shows where shoppers can register their rewards card in store."
+  },
+  "cardies-christmas-vouchers-2027": {
+    "src": "/assets/listings/za-2026-12-31/cardies-christmas-vouchers-2027.webp",
+    "width": 1200,
+    "height": 1025,
+    "bytes": 122070,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://cardies.co.za/",
+    "sourceImage": "https://cardies.co.za/wp-content/uploads/2026/11/cardies-gifts-home-1200.webp",
+    "alt": "Two Cardies gift boxes tied with red and gold ribbons.",
+    "caption": "Cardies festive gift display. Each winner receives a voucher to spend in store."
+  },
+  "thecakehub-sweet-start-2027": {
+    "src": "/assets/listings/za-2026-12-31/thecakehub-sweet-start-2027.webp",
+    "width": 768,
+    "height": 1024,
+    "bytes": 57990,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.cakehub.co.za/competition",
+    "sourceImage": "https://www.cakehub.co.za/cakes/coquette-1.jpg",
+    "alt": "A tall pink cake with piped icing and satin bows on a cake stand.",
+    "caption": "An example from TheCakeHub. Winners choose from available qualifying designs."
+  },
+  "yellow-sub-trading-app10": {
+    "src": "/assets/listings/za-2026-12-31/yellow-sub-trading-app10.webp",
+    "width": 1108,
+    "height": 1100,
+    "bytes": 34006,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+    "sourceImage": "https://www.yellowsubtrading.co.za/cdn/shop/collections/Dresses.jpg",
+    "alt": "A model wearing a long rust-coloured dress from Yellow Sub Trading.",
+    "caption": "Yellow Sub Trading’s dress collection. Check the price and availability in the app."
+  },
+  "chieta-smart-skills-centres": {
+    "src": "/assets/listings/za-2026-12-31/chieta-smart-skills-centres.webp",
+    "width": 966,
+    "height": 966,
+    "bytes": 109920,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://ssc.chieta.org.za/SSC.html",
+    "sourceImage": "https://ssc.chieta.org.za/images/PE-smartskills.jpeg",
+    "alt": "Individual computer workstations at the Eastern Cape Smart Skills Centre.",
+    "caption": "CHIETA’s Smart Skills Centre at PE College, Iqhayiya Campus."
   }
 }

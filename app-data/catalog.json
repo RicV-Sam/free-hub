@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-31",
-  "count": 165,
+  "count": 167,
   "counts": {
-    "freeStuff": 64,
-    "resources": 60,
+    "freeStuff": 65,
+    "resources": 61,
     "opportunities": 4,
-    "offers": 101
+    "offers": 102
   },
   "items": [
     {
@@ -968,6 +968,22 @@
       ],
       "watchOut": "Choosing ZAR changes how the amount appears. It does not convert another currency to rand. Check that the shop lets you combine the discounts, then add delivery separately.",
       "lastChecked": "2026-12-30"
+    },
+    {
+      "id": "chieta-smart-skills-centres",
+      "kind": "resource",
+      "title": "CHIETA Smart Skills Centres for free training and job applications",
+      "provider": "CHIETA Smart Skills Centres for free training and job applications",
+      "summary": "CHIETA offers free computer access, internet, CV printing and digital training at centres in all nine provinces. You can apply for jobs without enrolling on a course.",
+      "category": "consumer-support",
+      "categoryLabel": "Free community services",
+      "officialUrl": "https://ssc.chieta.org.za/SSC.html",
+      "bestFor": "Jobseekers who need a computer, an internet connection or a quiet place for an online interview, and anyone learning digital skills.",
+      "requirements": [
+        "Visit a centre in person. Check workstation availability before travelling. Take your CV and the documents the employer requests. Bring ID or a student card if you have one."
+      ],
+      "watchOut": "A free workstation may be in use when you arrive. Ask about a private pod ahead of a scheduled interview. Travel to the centre is at your own expense.",
+      "lastChecked": "2026-12-31"
     },
     {
       "id": "two-oceans-aquarium-birthday-entry",
@@ -2876,6 +2892,25 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "yellow-sub-trading-app10",
+      "kind": "coupon",
+      "title": "Save 10% on your first Yellow Sub Trading app order",
+      "provider": "Yellow Sub Trading",
+      "summary": "Use APP10 in the mobile app, even if you have shopped on the website before. A sale item marked down to R450 drops to R405 before delivery.",
+      "category": "fashion",
+      "categoryLabel": "Fashion",
+      "officialUrl": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+      "termsUrl": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+      "couponCode": "APP10",
+      "requirements": [
+        "Follow the download link in Yellow Sub Trading’s help article on your phone. Enter APP10 at checkout on your first app order. Sale items qualify. Only one code applies per order, so compare the saving before replacing any other code. Check the discount and delivery charge before paying. The retailer gives no end date. FreeHub checked the published terms without placing an order."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2026-12-31",
       "isAffiliate": false,
       "isSponsored": false
     }

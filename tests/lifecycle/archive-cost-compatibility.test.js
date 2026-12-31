@@ -205,6 +205,8 @@ test("all active competition labels match the reviewed compact snapshot", () => 
     "typek-unboxed-set-the-beat-2027": "Purchase required",
     "tops-spar-diageo-vouchers-2027": "Purchase required",
     "spar2u-tops-amarula-smeg-fridges-2027": "Purchase required",
+    "cardies-christmas-vouchers-2027": "Account required",
+    "thecakehub-sweet-start-2027": "Account required",
     "lapa-jeugromankompetisie-2027": "Entry requirements unclear",
     "betway-sa20-catch-five-million-season-5": "Venue access required",
     "leroy-merlin-cornubia-vouchers-2026": "Purchase required",

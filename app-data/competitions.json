@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-31",
-  "count": 157,
+  "count": 159,
   "competitions": [
     {
       "id": "cashbuild-qwa-qwa-stationery-2026",
@@ -1795,6 +1795,31 @@
       "isClosingSoon": false
     },
     {
+      "id": "cardies-christmas-vouchers-2027",
+      "title": "Win one of three R3,000 Cardies vouchers on Instagram",
+      "brand": "Cardies",
+      "summary": "Follow @cardies_sa and leave a comment on the Christmas competition post for a chance to win a R3,000 in-store voucher. No purchase is needed. A poll vote alone does not count.",
+      "imageUrl": "https://freehub.co.za/assets/listings/za-2026-12-31/cardies-christmas-vouchers-2027.webp",
+      "closingDate": "2027-01-11",
+      "category": "Vouchers",
+      "prizeName": "A R3,000 Cardies in-store voucher for each of three winners",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Follow and comment on Instagram",
+      "eligibility": "South African residents aged 18 or older can enter. Cardies excludes its staff, directors, agents, consultants, agencies, suppliers and others involved in the draw, along with their spouses, life partners, business partners and immediate families.",
+      "entrySteps": [
+        "Follow @cardies_sa on Instagram. Find the Christmas competition post for three R3,000 vouchers.",
+        "Leave your own comment on that post. You can skip the poll and extra comments give you no extra entries.",
+        "Enter once between 11 December 2026 and 23:59 SAST on 11 January 2027. Keep an eye on your Instagram inbox after the draw."
+      ],
+      "officialUrl": "https://cardies.co.za/terms-conditions/",
+      "termsUrl": "https://cardies.co.za/terms-conditions/",
+      "lastChecked": "2026-12-31",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
       "id": "world-press-photo-contest-2027",
       "title": "2027 World Press Photo Contest",
       "brand": "World Press Photo",
@@ -2938,6 +2963,31 @@
       "officialUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/typek-ts-cs.pdf",
       "termsUrl": "https://www.termsconditions.co.za/content/dam/termsandconditions/Terms/PDFS/typek-ts-cs.pdf",
       "lastChecked": "2026-12-29",
+      "isHighValue": false,
+      "isClosingSoon": false
+    },
+    {
+      "id": "thecakehub-sweet-start-2027",
+      "title": "TheCakeHub Sweet Start to 2027 – win a R1,500 cake in Cape Town",
+      "brand": "TheCakeHub",
+      "summary": "Three Cape Town residents can each win a cake worth R1,500. Enter through the newsletter and complete the social steps. Winners must collect their cakes in Cape Town during 2027.",
+      "imageUrl": "https://freehub.co.za/assets/listings/za-2026-12-31/thecakehub-sweet-start-2027.webp",
+      "closingDate": "2027-01-31",
+      "category": "Food & Drink",
+      "prizeName": "A R1,500 cake for each of three winners",
+      "entryCostType": "account_required",
+      "entryCostLabel": "Account required",
+      "purchaseRequired": false,
+      "entryMethod": "Social",
+      "eligibility": "You must be a South African resident aged 18 or older living within TheCakeHub’s Cape Town service area. You need a valid email address and internet access. Employees, representatives, organisers and their immediate families cannot enter.",
+      "entrySteps": [
+        "Use the Sweet Start to 2027 form to subscribe to TheCakeHub’s marketing emails. You can unsubscribe later without losing a valid entry.",
+        "Follow TheCakeHub ZA on all three platforms using the official page links for Instagram, TikTok and Facebook.",
+        "Like the official competition post and tag two friends. The newsletter form alone is insufficient. The competition runs from 28 November 2026 to 31 January 2027."
+      ],
+      "officialUrl": "https://www.cakehub.co.za/competition",
+      "termsUrl": "https://www.cakehub.co.za/competition",
+      "lastChecked": "2026-12-31",
       "isHighValue": false,
       "isClosingSoon": false
     },

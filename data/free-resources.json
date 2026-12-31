@@ -2439,5 +2439,24 @@
     "lastReviewed": "2026-12-30",
     "reviewDueAt": "2027-01-29",
     "dateModified": "2026-12-30"
+  },
+  {
+    "id": "chieta-smart-skills-centres",
+    "detailSlug": "chieta-smart-skills-centres",
+    "name": "CHIETA Smart Skills Centres for free training and job applications",
+    "resourceType": "public_service",
+    "category": "consumer-support",
+    "categoryLabel": "Free community services",
+    "officialUrl": "https://ssc.chieta.org.za/SSC.html",
+    "bestFor": "Jobseekers who need a computer, an internet connection or a quiet place for an online interview, and anyone learning digital skills.",
+    "freeDetails": "CHIETA offers free computer access, internet, CV printing and digital training at centres in all nine provinces. You can apply for jobs without enrolling on a course.",
+    "requirements": "Visit a centre in person. Check workstation availability before travelling. Take your CV and the documents the employer requests. Bring ID or a student card if you have one.",
+    "watchOut": "A free workstation may be in use when you arrive. Ask about a private pod ahead of a scheduled interview. Travel to the centre is at your own expense.",
+    "availability": "active",
+    "verificationStatus": "verified",
+    "datePublished": "2026-12-31",
+    "lastReviewed": "2026-12-31",
+    "reviewDueAt": "2027-01-30",
+    "dateModified": "2026-12-31"
   }
 ]

@@ -4486,5 +4486,66 @@
       "ZeroToolLab",
       "Official calculator"
     ]
+  },
+  {
+    "resourceId": "chieta-smart-skills-centres",
+    "provider": "CHIETA",
+    "title": "CHIETA Smart Skills Centres | Free computers and training",
+    "description": "Find your nearest CHIETA centre in South Africa. Use a computer for a job application, print a CV or take a free digital skills course. Check hours before you go.",
+    "intro": "If a job application is difficult to finish on your phone, you can use a computer and internet connection at a CHIETA Smart Skills Centre for free. You can also print a CV or ask for a private space for an online interview.",
+    "accessHeading": "Plan your visit",
+    "accessNote": "CHIETA lists weekday hours of 08:00 to 16:00. Check holiday hours and computer availability before paying for transport.",
+    "steps": [
+      "Open the centre directory and select your province. Use the map link on the centre card to check the location.",
+      "For a job application, have your CV, supporting documents and access to your email ready. For a video interview, ask about a private pod in advance.",
+      "Save your application reference before you leave. On a shared computer, sign out of email and job sites and remove any copies of personal documents you downloaded."
+    ],
+    "sections": [
+      {
+        "heading": "Where can I find a centre?",
+        "paragraphs": [
+          "The provincial directory includes Saldanha Bay in the Western Cape, PE College’s Iqhayiya Campus in the Eastern Cape and the library in Fraserburg in the Northern Cape. Check your province in the directory for the full address and map."
+        ]
+      },
+      {
+        "heading": "Which courses can I take?",
+        "paragraphs": [
+          "Beginners can ask about Microsoft Digital Literacy or AI Fluency. CHIETA also lists self-paced courses in networking and software development. Ask the centre which courses are available and which certificate the provider issues on completion."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to join a course to use a computer?",
+        "answer": "No. You can use a computer and the internet to look for work and send applications when a workstation is available."
+      }
+    ],
+    "quickLinksHeading": "Check services before you travel",
+    "sourceSummary": "FreeHub checked CHIETA’s provincial directory, service descriptions and visitor FAQs on 31 December 2026.",
+    "sourceLinks": [
+      {
+        "label": "Visitor FAQs and courses",
+        "href": "https://ssc.chieta.org.za/FAQs.html",
+        "quickLink": true
+      },
+      {
+        "label": "Internet access, printing and training pods",
+        "href": "https://ssc.chieta.org.za/services.html",
+        "quickLink": true
+      }
+    ],
+    "ctaHeading": "Find a Smart Skills Centre",
+    "ctaText": "Choose a province to see the local centre and its map.",
+    "ctaLabel": "Open the CHIETA directory",
+    "exitNote": "You will go to CHIETA’s official list of centres.",
+    "trustItems": [
+      "Free access",
+      "All nine provinces",
+      "In person"
+    ],
+    "exitTrustItems": [
+      "CHIETA",
+      "Provincial directory"
+    ]
   }
 ]

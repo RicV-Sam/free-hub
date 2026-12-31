@@ -6869,5 +6869,29 @@
     "affiliate": false,
     "sponsored": false,
     "publishedAt": "2026-12-30"
+  },
+  {
+    "id": "yellow-sub-trading-app10",
+    "slug": "yellow-sub-trading-app10",
+    "type": "coupon",
+    "brand": "Yellow Sub Trading",
+    "brandSlug": "yellow-sub-trading",
+    "title": "Save 10% on your first Yellow Sub Trading app order",
+    "summary": "Use APP10 in the mobile app, even if you have shopped on the website before. A sale item marked down to R450 drops to R405 before delivery.",
+    "couponCode": "APP10",
+    "terms": "Follow the download link in Yellow Sub Trading’s help article on your phone. Enter APP10 at checkout on your first app order. Sale items qualify. Only one code applies per order, so compare the saving before replacing any other code. Check the discount and delivery charge before paying. The retailer gives no end date. FreeHub checked the published terms without placing an order.",
+    "category": "fashion",
+    "destinationUrl": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+    "sourceUrl": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+    "termsUrl": "https://www.yellowsubtrading.co.za/apps/help/articles/1786394926-the-yst-app-and-your-app10-discount",
+    "lastChecked": "2026-12-31",
+    "updatedAt": "2026-12-31",
+    "reviewDueAt": "2027-01-07",
+    "publicationStatus": "published",
+    "verificationStatus": "verified",
+    "country": "ZA",
+    "affiliate": false,
+    "sponsored": false,
+    "publishedAt": "2026-12-31"
   }
 ]
