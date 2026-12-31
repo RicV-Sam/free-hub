@@ -7,7 +7,7 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 ## WhatsApp Competitions in South Africa
 
 - URL: /whatsapp-competitions-south-africa/
-- Matching active public competitions: 16
+- Matching active public competitions: 15
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -18,7 +18,6 @@ Only active, published, public-safe competitions are counted. Held, unverified, 
 | Alpha Pharm Alpha 52 Competition (alpha-pharm-alpha-52-cash-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
 | Powerade Rugby World Cup 2027 Trip Competition (powerade-rwc-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Tropika at Engen: Win a Réunion Trip for Two (tropika-island-treasure-engen-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
-| Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | Nola Summer Drive WhatsApp draw for cash, vouchers and airtime (nola-whatsapp-summer-2026) | 2026-12-31 | purchase-required | yes | yes | WhatsApp entry tag; WhatsApp mentioned in entry text | none |
 | IMANA Christmas recipe draw for a Le Creuset pot (imana-christmas-recipe-2026) | 2027-01-03 | free-entry | yes | yes | WhatsApp mentioned in entry text | none |
 | Octotel and Heart FM R5,000 prepaid fibre draws (octotel-heart-fm-prepaid-fibre-r5000-2026) | 2027-01-28 | purchase-required | yes | yes | WhatsApp mentioned in entry text | none |
@@ -37,7 +36,7 @@ Recommended normalisation:
 ## SMS Competitions in South Africa
 
 - URL: /sms-competitions-south-africa/
-- Matching active public competitions: 9
+- Matching active public competitions: 7
 - Publication threshold: durable guide; independent of live listing count
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -47,9 +46,7 @@ Recommended normalisation:
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarBaby South Africa January 2027 photo competition (starbaby-south-africa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | StarPet South Africa January 2027 photo competition (starpet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
-| Ukhozi FM Song of the Year listener car competition (ukhozi-fm-ingoma-ehlukanisa-unyaka-2026) | 2026-12-31 | sms-rate | yes | yes | SMS entry tag; SMS or shortcode mentioned in entry text | none |
 | PEP Amplify Amp Up Your Summer instant prize game (pep-amplify-amp-up-your-summer-2026) | 2026-12-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
-| Vote for Ikwekwezi FM’s Song of the Year and win R5,000 (ikwekwezi-fm-song-of-the-year-r5000-2026) | 2026-12-31 | free-entry | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Boxer and NIVEA: win R5,000 in B Rewards (boxer-nivea-b-rewards-2026) | 2027-01-03 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | SMS or shortcode mentioned in entry text | none |
 | Win one of 140 R5,000 BIC Back to School vouchers (bic-back-to-school-vouchers-2027) | 2027-01-31 | purchase-required | yes | yes | SMS or shortcode mentioned in entry text | none |
@@ -115,7 +112,7 @@ Recommended normalisation:
 ## Online Competitions in South Africa
 
 - URL: /online-competitions-south-africa/
-- Matching active public competitions: 44
+- Matching active public competitions: 39
 - Publication threshold: 3
 - Safe to publish: yes
 - Status: indexable vertical page
@@ -129,17 +126,12 @@ Recommended normalisation:
 | Haier Unlock Match Day: Win a R2,000 Voucher (haier-unlock-match-day-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag | none |
 | Win the Penguin Post issue 45 book stack (penguin-post-issue-45-book-stack-2026) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Win a R200 Mr D voucher in the Colgate app quiz (colgate-mr-d-voucher-quiz-2026) | 2026-12-31 | app-required | yes | yes | Online entry mentioned in entry text | none |
-| Win a R1,000 Lamelle summer skincare set (beautysouthafrica-lamelle-summer-skincare-2026) | 2026-12-31 | account-required | yes | yes | Online entry mentioned in entry text | none |
-| Win a Bio Sculpture nail care set worth over R1,090 (beautysouthafrica-bio-sculpture-festive-nail-care-2026) | 2026-12-31 | account-required | yes | yes | Online entry mentioned in entry text | none |
 | House & Home festive draw for R110,000 in products (house-and-home-festive-giveaways-2026) | 2026-12-31 | purchase-required | yes | yes | Online entry mentioned in entry text | none |
 | Cute Pet SA January 2027 photo competition (cute-pet-sa-january-2027) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Beares Facebook draw: win a Washington seven-piece dining suite (beares-washington-dining-suite-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Beares Instagram draw: win a Russell Hobbs 32L microwave with air fryer (beares-russell-hobbs-microwave-air-fryer-december-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Win a Marc Anthony Grow Long haircare hamper (marc-anthony-grow-long-haircare-hamper-2026) | 2026-12-31 | free-entry | yes | yes | Online entry mentioned in entry text | none |
 | Win two Breedekloof Camino vouchers and Making Healthy Happen (penguin-breedekloof-camino-making-healthy-happen-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag | none |
 | Pick Your Wild Escape with Food Safari with Isibindi (penguin-isibindi-wild-escape-2026) | 2026-12-31 | account-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Win a Freedom of Movement Nina Pebble bag and straps (beauty-sa-fom-nina-pebble-bag-2026) | 2026-12-31 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
-| Win a Collagen Lift Paris hair serum and supplement duo (beauty-sa-collagen-lift-paris-hair-duo-2026) | 2026-12-31 | membership-required | yes | yes | Online entry tag; Online entry mentioned in entry text | none |
 | Choose a Woman Inc book in the December lucky draw (woman-inc-december-book-draw-2026) | 2026-12-31 | free-entry | yes | yes | Online entry tag | none |
 | Writers of the Future 2027 First Quarter (writers-of-the-future-q1-2027) | 2027-01-01 | free-entry | yes | yes | Online entry tag | none |
 | Bargain Books Christmas hampers – seven draws to enter (bargain-books-christmas-hampers-2027) | 2027-01-03 | conditional | yes | yes | Online entry tag; Online entry mentioned in entry text | none |

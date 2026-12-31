@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2026-12-31",
-  "count": 164,
+  "count": 157,
   "competitions": [
     {
       "id": "cashbuild-qwa-qwa-stationery-2026",
@@ -685,58 +685,6 @@
       "isClosingSoon": true
     },
     {
-      "id": "beautysouthafrica-lamelle-summer-skincare-2026",
-      "title": "Win a R1,000 Lamelle summer skincare set",
-      "brand": "BeautySouthAfrica",
-      "summary": "BeautySouthAfrica is giving away a Lamelle sunscreen and after-sun gel set worth R1,000.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-02/beautysouthafrica-lamelle-summer-skincare-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Beauty",
-      "prizeName": "Lamelle Helase 50 Photo-Repair Cream and Rescue Repair Gel",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents may enter once. BeautySouthAfrica prize winners from the previous two months are ineligible. Staff and related parties are excluded under the promoter’s rules.",
-      "entrySteps": [
-        "Open the promoter’s giveaway form.",
-        "Answer the question shown on the form and provide your contact details.",
-        "Accept the terms and required newsletter signup before noon on 31 December."
-      ],
-      "officialUrl": "https://beautysouthafrica.com/win-with-lamelle-your-summer-skincare-essentials/",
-      "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-02",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "beautysouthafrica-bio-sculpture-festive-nail-care-2026",
-      "title": "Win a Bio Sculpture nail care set worth over R1,090",
-      "brand": "BeautySouthAfrica",
-      "summary": "BeautySouthAfrica is giving away a Bio Sculpture nail and hand care collection valued at over R1,090.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-02/beautysouthafrica-bio-sculpture-festive-nail-care-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Beauty",
-      "prizeName": "Bio Sculpture nail and hand care collection",
-      "entryCostType": "account_required",
-      "entryCostLabel": "Account required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents may enter once. BeautySouthAfrica prize winners from the previous two months are ineligible. Staff and related parties are excluded under the promoter’s rules.",
-      "entrySteps": [
-        "Open the promoter’s giveaway form.",
-        "Answer the question shown on the form and provide your contact details.",
-        "Accept the terms and required newsletter signup before noon on 31 December."
-      ],
-      "officialUrl": "https://beautysouthafrica.com/win-a-festive-nail-care-collection-worth-over-r1090-from-bio-sculpture/",
-      "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-02",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
       "id": "sa-rugby-magazine-cat-footwear-december-2026",
       "title": "Win a pair of CAT shoes with SA Rugby Magazine",
       "brand": "SA Rugby Magazine / CAT Footwear",
@@ -888,32 +836,6 @@
       "isClosingSoon": true
     },
     {
-      "id": "ukhozi-fm-ingoma-ehlukanisa-unyaka-2026",
-      "title": "Ukhozi FM Song of the Year listener car competition",
-      "brand": "Ukhozi FM",
-      "summary": "Vote in Ukhozi FM’s Top 10 before noon on 31 December. Each SMS or WhatsApp vote costs R1.50. The listener with the most valid votes wins a car.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-08/ukhozi-fm-ingoma-ehlukanisa-unyaka-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Cars",
-      "prizeName": "A new car for the listener with the highest total of valid votes",
-      "entryCostType": "paid_entry",
-      "entryCostLabel": "Paid entry",
-      "purchaseRequired": false,
-      "entryMethod": "SMS",
-      "eligibility": "South African residents aged 18+. SABC, Ukhozi FM and campaign sponsor employees, their immediate families and people administering the competition are excluded.",
-      "entrySteps": [
-        "Find your song’s letter, A–J, on Ukhozi FM’s official Top 10 list.",
-        "For SMS, send INGOMA followed by the song’s letter to 33329. For WhatsApp, send INGOMA to 078 738 7582 and follow the prompts.",
-        "Complete voting before 12:00 SAST on 31 December. Ukhozi counts valid votes received through its official channels."
-      ],
-      "officialUrl": "https://www.ukhozifm.co.za/ukhozifm/competition/%F0%9F%9A%A8-ingoma-ehlukanisa-unyaka-2026-ukhozi-fm-top-10%F0%9F%9A%A8/",
-      "termsUrl": "https://www.sabc.co.za/sabc/ukhozi-fm-releases-top-20-songs-for-ingoma-ehlukanisa-unyaka-2026/",
-      "lastChecked": "2026-12-16",
-      "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
       "id": "beares-washington-dining-suite-december-2026",
       "title": "Beares Facebook draw: win a Washington seven-piece dining suite",
       "brand": "Beares",
@@ -986,32 +908,6 @@
       "termsUrl": "https://www.hulettssugar.co.za/competition-rules/huletts-festive-table-competition-ts-and-cs/",
       "lastChecked": "2026-12-09",
       "isHighValue": true,
-      "isClosingSoon": true
-    },
-    {
-      "id": "marc-anthony-grow-long-haircare-hamper-2026",
-      "title": "Win a Marc Anthony Grow Long haircare hamper",
-      "brand": "BeautySouthAfrica",
-      "summary": "One reader wins a five-product Grow Long hamper worth over R1,200. Answer the ingredient question and agree to the weekly BeautySouthAfrica newsletter.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-11/marc-anthony-grow-long-haircare-hamper-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Beauty",
-      "prizeName": "Five Marc Anthony Grow Long hair products",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents. One entry per person. Readers who won on BeautySouthAfrica in the last two months are ineligible.",
-      "entrySteps": [
-        "Read the product descriptions and name one Grow Long ingredient in the entry form.",
-        "Supply your details and agree to the weekly newsletter and publication of your name if you win.",
-        "Check your email after the draw. The winner has three days to respond."
-      ],
-      "officialUrl": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
-      "termsUrl": "https://beautysouthafrica.com/win-a-marc-anthony-grow-long-haircare-hamper/",
-      "lastChecked": "2026-12-11",
-      "isHighValue": false,
       "isClosingSoon": true
     },
     {
@@ -1193,58 +1089,6 @@
       "isClosingSoon": true
     },
     {
-      "id": "beauty-sa-fom-nina-pebble-bag-2026",
-      "title": "Win a Freedom of Movement Nina Pebble bag and straps",
-      "brand": "Beauty South Africa and Freedom of Movement",
-      "summary": "One reader wins a Nina Pebble bag with a selection of straps, together valued at R5,970.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/beauty-sa-fom-nina-pebble-bag-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Lifestyle",
-      "prizeName": "a Freedom of Movement Nina Pebble bag and straps",
-      "entryCostType": "membership_required",
-      "entryCostLabel": "Membership required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents able to show valid identification. Previous Beauty South Africa winners in the past two months, connected staff, suppliers and their families are excluded.",
-      "entrySteps": [
-        "Open the Freedom of Movement competition form on Beauty South Africa. Describe how you would wear the Nina Pebble bag.",
-        "Fill in the requested contact details and accept the terms. Entry includes the weekly newsletter and permission to publish the winner’s name.",
-        "Send one entry only. Check your inbox and junk folder promptly after the draw."
-      ],
-      "officialUrl": "https://beautysouthafrica.com/win-the-nina-pebble-bag-by-freedom-of-movement/",
-      "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "beauty-sa-collagen-lift-paris-hair-duo-2026",
-      "title": "Win a Collagen Lift Paris hair serum and supplement duo",
-      "brand": "Beauty South Africa and Collagen Lift Paris",
-      "summary": "One winner receives a Collagen Lift Paris HAIR GROWTH serum and HAIR supplement together.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-19/beauty-sa-collagen-lift-paris-hair-duo-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T12:00:00+02:00",
-      "category": "Beauty",
-      "prizeName": "a Collagen Lift Paris hair serum and supplement duo",
-      "entryCostType": "membership_required",
-      "entryCostLabel": "Membership required",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South African residents able to show valid identification. Previous Beauty South Africa winners in the past two months, connected staff, suppliers and their families are excluded.",
-      "entrySteps": [
-        "Open the Collagen Lift Paris competition form on Beauty South Africa. Name one ingredient in the HAIR supplement.",
-        "Fill in the requested contact details and accept the terms. Entry includes the weekly newsletter and permission to publish the winner’s name.",
-        "Send one entry only. Check your inbox and junk folder promptly after the draw."
-      ],
-      "officialUrl": "https://beautysouthafrica.com/win-the-collagen-lift-paris-hair-growth-serum-and-hair-supplement-duo/",
-      "termsUrl": "https://beautysouthafrica.com/competition-terms-and-conditions/",
-      "lastChecked": "2026-12-19",
-      "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
       "id": "woman-inc-december-book-draw-2026",
       "title": "Choose a Woman Inc book in the December lucky draw",
       "brand": "Woman Inc",
@@ -1393,32 +1237,6 @@
       "termsUrl": "https://midlandsmall.co.za/wp-content/uploads/2026/01/TikTok-Competition-Ts-and-Cs.pdf",
       "lastChecked": "2026-12-21",
       "isHighValue": false,
-      "isClosingSoon": true
-    },
-    {
-      "id": "ikwekwezi-fm-song-of-the-year-r5000-2026",
-      "title": "Vote for Ikwekwezi FM’s Song of the Year and win R5,000",
-      "brand": "Ikwekwezi FM",
-      "summary": "Choose one of 20 songs in Ikwekwezi FM’s online vote for the track to take listeners into 2027. The station is offering a R5,000 cash prize.",
-      "imageUrl": "https://freehub.co.za/assets/listings/alerts-2026-12-23/ikwekwezi-fm-song-of-the-year-r5000-2026.webp",
-      "closingDate": "2026-12-31",
-      "closingAt": "2026-12-31T10:00:00+02:00",
-      "category": "Cash",
-      "prizeName": "R5,000 cash for a listener",
-      "entryCostType": "free_entry",
-      "entryCostLabel": "Free entry",
-      "purchaseRequired": false,
-      "entryMethod": "Online",
-      "eligibility": "South Africans aged 18 or older. Anyone who won an Ikwekwezi FM competition within the last three months must sit this one out. Station and SABC staff, sponsors, organisers, contractors and their immediate families are excluded.",
-      "entrySteps": [
-        "Open Ikwekwezi FM’s R5,000 competition and find the SOTY 2026 form below the campaign artwork.",
-        "Choose one song from the list. Fill in the contact fields on the station’s form so it can reach you if you win.",
-        "Check the selection and submit the form before 10:00 on 31 December 2026, South African time."
-      ],
-      "officialUrl": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition/vote-to-stand-a-chance-to-win-r5-000-cash/",
-      "termsUrl": "https://www.ikwekwezifm.co.za/ikwekwezifm/competition-rules/",
-      "lastChecked": "2026-12-23",
-      "isHighValue": true,
       "isClosingSoon": true
     },
     {
