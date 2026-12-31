@@ -3,7 +3,7 @@
   "heading": "Student Freebies & Discounts in South Africa 2026",
   "description": "Compare verified student software, AI trials, travel discounts and everyday benefits in South Africa, with eligibility, claim steps, costs and official sources.",
   "datePublished": "2026-09-07",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-31",
   "intro": "Start with student tools you can use for free, then compare travel, tech and everyday savings. Each entry explains the published benefit, who can apply, how to claim and what it costs.",
   "categories": [
     {
@@ -669,17 +669,16 @@
       "name": "Free AI Literacy Learning for SU Staff and Students",
       "category": "software",
       "type": "completely_free",
-      "deal": "Stellenbosch University offers free AI learning access to its staff and students who register with a university email address. Course access is advertised as free for eligible SU users. Device and internet access remain necessary.",
-      "eligibility": "SU staff/students using an @sun.ac.za address. This is not an open-to-everyone South African course.",
+      "deal": "Stellenbosch University lists two free, self-paced courses for eligible SU users. AI Literacy for All takes about four hours. The Certificate in AI for Higher Education takes about 20 hours.",
+      "eligibility": "SU staff and students need an @sun.ac.za email address. Check which course is open to your group.",
       "claim": [
-        "Open the university’s official course page.",
-        "Choose the specific AI course offered to your staff/student group and follow its official registration link.",
-        "Register with your @sun.ac.za address. The university states access is normally granted within 24–48 business hours.",
-        "Complete the course requirements within the access period; the page describes approximately 90 days for the listed short-course access."
+        "Open the official SU short courses page and choose the course for your group.",
+        "Use the registration link for that course and your @sun.ac.za email address.",
+        "Allow 24–48 business hours for access. SU lists about 90 days to complete the course after access is granted."
       ],
-      "limitations": "Enrolment for the student-focused offering is described as open through 2026. Do not treat that as perpetual availability. Other courses and staff ULUs on the page have different hours and enrolment routes; do not mix their conditions.",
+      "limitations": "SU lists student enrolment for AI Literacy for All through 2026. It has not confirmed a 2027 intake on this page. Check the current registration dates before applying. You need a device and internet access.",
       "region": "SU staff and students; online",
-      "lastChecked": "2026-10-30",
+      "lastChecked": "2026-12-31",
       "sources": [
         {
           "label": "Stellenbosch University course access and registration",

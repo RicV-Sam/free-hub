@@ -390,5 +390,16 @@
     ],
     "unavailableSourceLabel": "original Kaya 959 campaign page",
     "evidence": "On 28 December 2026, repeated requests returned HTTP 404 and Kaya 959’s page not found message. The closed listing retains the station’s separate general terms."
+  },
+  "nedbank-old-mutual-budget-speech-2026": {
+    "reviewedAt": "2026-12-31",
+    "unavailableUrls": [
+      "https://budgetspeechcompetition.co.za/competition-rules/",
+      "https://budgetspeechcompetition.co.za/terms-and-conditions/",
+      "https://budgetspeechcompetition.co.za/student-registration-login/",
+      "https://www.budgetspeechcompetition.co.za/home/"
+    ],
+    "unavailableSourceLabel": "original competition rules, terms, registration page or image source",
+    "evidence": "The competition closed on 15 November 2026. On 31 December, direct and browser checks of the rules, terms, registration and image source pages all returned connection refused. No HTTP status was available. The original addresses are retained for rechecking."
   }
 }

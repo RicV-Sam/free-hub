@@ -11553,5 +11553,60 @@
     "sourceImage": "https://ssc.chieta.org.za/images/PE-smartskills.jpeg",
     "alt": "Individual computer workstations at the Eastern Cape Smart Skills Centre.",
     "caption": "CHIETA’s Smart Skills Centre at PE College, Iqhayiya Campus."
+  },
+  "best-before-pride-samp-beans-500g": {
+    "src": "/assets/grocery-savings/best-before-pride-samp-beans-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-samp-beans-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6002310009777.jpg",
+    "alt": "Pride Samp & Beans 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-soup-mix-500g": {
+    "src": "/assets/grocery-savings/best-before-pride-soup-mix-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-soup-mix-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6002310010919.jpg",
+    "alt": "Pride Soup Mix 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-green-split-peas-500g": {
+    "src": "/assets/grocery-savings/best-before-pride-green-split-peas-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-green-split-peas-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6002310006479.jpg",
+    "alt": "Pride Green Split Peas 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-noody-instant-noodles-hot-spicy-5x65g": {
+    "src": "/assets/grocery-savings/best-before-noody-instant-noodles-hot-spicy-5x65g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/noody-instant-noodles-hot-spicy-5x65g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/11/6009712762002.jpg",
+    "alt": "Noody Instant Noodles Hot & Spicy 5 × 65g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-instant-maize-porridge-strawberry-1kg": {
+    "src": "/assets/grocery-savings/best-before-pride-instant-maize-porridge-strawberry-1kg.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2026-12-31",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-instant-maize-porridge-strawberry-1kg/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6002310015044.jpg",
+    "alt": "Pride Instant Maize Porridge, Strawberry 1kg pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }

@@ -251,6 +251,30 @@
     },
     {
       "sourceType": "competition",
+      "recordId": "nedbank-old-mutual-budget-speech-2026",
+      "field": "sourceUrl",
+      "reason": "fetch_failed",
+      "url": "https://budgetspeechcompetition.co.za/competition-rules/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "nedbank-old-mutual-budget-speech-2026",
+      "field": "termsUrl",
+      "reason": "fetch_failed",
+      "url": "https://budgetspeechcompetition.co.za/terms-and-conditions/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "nedbank-old-mutual-budget-speech-2026",
+      "field": "url",
+      "reason": "fetch_failed",
+      "url": "https://budgetspeechcompetition.co.za/student-registration-login/",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
       "recordId": "nivea-men-real-madrid-cash-2026",
       "field": "url",
       "reason": "expired_archive_404",
@@ -511,6 +535,14 @@
       "field": "url",
       "reason": "expired_archive_404",
       "url": "https://www.standardbank.co.za/southafrica/personal/campaigns/game-day-everyday",
+      "lifecycle": "expired-archive"
+    },
+    {
+      "sourceType": "competition",
+      "recordId": "standard-bank-ucount-astron-energy-2026",
+      "field": "url",
+      "reason": "expired_archive_530",
+      "url": "https://ucount.standardbank.co.za/personal/rewards-campaigns/campaign-astron-energy/",
       "lifecycle": "expired-archive"
     },
     {
