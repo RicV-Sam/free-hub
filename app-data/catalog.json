@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2026-12-31",
-  "count": 172,
+  "asOfDate": "2027-01-01",
+  "count": 147,
   "counts": {
-    "freeStuff": 66,
-    "resources": 62,
+    "freeStuff": 49,
+    "resources": 45,
     "opportunities": 4,
-    "offers": 106
+    "offers": 98
   },
   "items": [
     {
@@ -330,182 +330,6 @@
       "lastChecked": "2026-12-29"
     },
     {
-      "id": "paarl-free-health-and-wellness-workshops",
-      "kind": "resource",
-      "title": "Free health and wellness workshops in Paarl",
-      "provider": "Free health and wellness workshops in Paarl",
-      "summary": "Winelands Medical Centre advertises free workshops led by healthcare professionals on the last Friday of each month.",
-      "category": "family-support",
-      "categoryLabel": "Community and family support",
-      "officialUrl": "https://winelandsmedicalcentre.co.za/competition-entry-form/",
-      "bestFor": "People who can attend an in-person health education session in Paarl.",
-      "requirements": [
-        "Contact the centre about the topic, start time and whether to reserve a place for the session you want."
-      ],
-      "watchOut": "The same page also hosts a competition form. Use the centre’s workshop WhatsApp link or reception number for attendance enquiries.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "western-cape-education-department-edbuddies-resources-for-grades-1012",
-      "kind": "resource",
-      "title": "EdBuddies resources for Grades 10–12",
-      "provider": "EdBuddies resources for Grades 10–12",
-      "summary": "Free curated FET learning and teaching resources.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://wcedeportal.westerncape.gov.za/edbuddies-fet-phase",
-      "bestFor": "South African FET learners and educators with internet access.",
-      "requirements": [
-        "Open the FET collection and select the subject or resource needed."
-      ],
-      "watchOut": "Free access. Internet or printing may cost extra.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "rhodes-university-family-maths-story-time-and-home-activities",
-      "kind": "resource",
-      "title": "Family Maths Story Time and home activities",
-      "provider": "Family Maths Story Time and home activities",
-      "summary": "Free early-number stories and activities, including English, Afrikaans and isiXhosa versions.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.ru.ac.za/sanc/mathsatschool/resources/families/",
-      "bestFor": "Parents, guardians, carers and young learners in SA.",
-      "requirements": [
-        "Choose a story and language from the Families page and read or print the attached activity."
-      ],
-      "watchOut": "Free downloads. Own data and optional printing.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "studytrust-grad-and-gradnext-student-to-work-guides",
-      "kind": "resource",
-      "title": "GRAD and GRADnext student-to-work guides",
-      "provider": "GRAD and GRADnext student-to-work guides",
-      "summary": "Two free guides on starting tertiary study and moving into work.",
-      "category": "online-courses",
-      "categoryLabel": "Learning and career resources",
-      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/grad/",
-      "bestFor": "South African students, recent graduates and school leavers.",
-      "requirements": [
-        "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant."
-      ],
-      "watchOut": "Free access. Data costs may apply.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "capitec-moneyup-academy-free-financial-skills-lessons",
-      "kind": "resource",
-      "title": "MoneyUp Academy free financial skills lessons",
-      "provider": "MoneyUp Academy free financial skills lessons",
-      "summary": "Free self-paced lessons, quizzes and budgeting skills for personal or business finances.",
-      "category": "online-courses",
-      "categoryLabel": "Learning and career resources",
-      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/live-better-academy/",
-      "bestFor": "Local learners using the MoneyUp platform.",
-      "requirements": [
-        "Use Sign up now on the bank’s academy page to create a learning profile."
-      ],
-      "watchOut": "Free learning account. Data may apply.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "office-of-the-tax-ombud-free-sars-service-complaint-review",
-      "kind": "resource",
-      "title": "Free SARS service-complaint review",
-      "provider": "Free SARS service-complaint review",
-      "summary": "Independent and free review of qualifying SARS administration, service or procedural complaints.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://www.taxombud.gov.za/complaints/",
-      "bestFor": "South African taxpayers with a qualifying complaint. Usually use SARS’s internal complaints process first.",
-      "requirements": [
-        "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud."
-      ],
-      "watchOut": "Free complaint service.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "motor-industry-ombudsman-of-south-africa-motor-industry-dispute-assistance",
-      "kind": "resource",
-      "title": "Motor-industry dispute assistance",
-      "provider": "Motor-industry dispute assistance",
-      "summary": "Independent dispute-resolution service for qualifying vehicle-industry complaints.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://newcomplaints.miosa.co.za/ARF/assistance-request-form.php",
-      "bestFor": "SA consumers with an in-scope automotive dispute.",
-      "requirements": [
-        "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence."
-      ],
-      "watchOut": "Complaint assistance free. Onsite technical inspections may be chargeable.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "legal-aid-south-africa-legal-aid-sa-toll-free-advice-and-callback",
-      "kind": "resource",
-      "title": "Legal Aid SA toll-free advice and callback",
-      "provider": "Legal Aid SA toll-free advice and callback",
-      "summary": "Weekday telephone legal advice or a callback.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://legal-aid.co.za/legal-advice/",
-      "bestFor": "People in South Africa seeking advice. Court representation has separate criteria.",
-      "requirements": [
-        "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179."
-      ],
-      "watchOut": "Toll-free advice or Please Call Me callback.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "cipc-iponline-basic-trade-mark-search-without-a-login",
-      "kind": "resource",
-      "title": "Basic trade mark search without a login",
-      "provider": "Basic trade mark search without a login",
-      "summary": "Free self-service search of the trade mark database.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://iponline.cipc.co.za/Trademarks/Search/FreeTMSearchNotice.aspx",
-      "bestFor": "South Africans researching a name or mark before a filing.",
-      "requirements": [
-        "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark."
-      ],
-      "watchOut": "Basic search free. Formal searches and registration may attract fees.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "central-applications-office-career-self-assessment-quiz",
-      "kind": "resource",
-      "title": "Career self-assessment quiz",
-      "provider": "Career self-assessment quiz",
-      "summary": "Online exercise linking interests and work preferences to career directions.",
-      "category": "school-resources",
-      "categoryLabel": "Free school resources",
-      "officialUrl": "https://www.cao.ac.za/Quiz.aspx",
-      "bestFor": "Prospective South African students exploring fields of study.",
-      "requirements": [
-        "Answer the CAO self-assessment questions and follow the related learning-field links."
-      ],
-      "watchOut": "Free access to the quiz. Applications for courses are separate.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "sanbi-lowveld-botanical-garden-pensioner-tuesdays",
-      "kind": "resource",
-      "title": "Lowveld Botanical Garden pensioner Tuesdays",
-      "provider": "Lowveld Botanical Garden pensioner Tuesdays",
-      "summary": "Free Tuesday entry for pensioners at Lowveld National Botanical Garden.",
-      "category": "family-support",
-      "categoryLabel": "Community and family support",
-      "officialUrl": "https://www.sanbi.org/gardens/lowveld/visitor-information/information/",
-      "bestFor": "Pensioners visiting the Lowveld garden in Mbombela. No numeric age stated on this tariff.",
-      "requirements": [
-        "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed."
-      ],
-      "watchOut": "Free Tuesday admission. Travel and extras separate.",
-      "lastChecked": "2026-12-01"
-    },
-    {
       "id": "university-of-the-witwatersrand-wits-art-museum-free-entry",
       "kind": "resource",
       "title": "Wits Art Museum free entry",
@@ -520,70 +344,6 @@
       ],
       "watchOut": "Free. Donations optional. Travel or parking may cost extra.",
       "lastChecked": "2026-12-18"
-    },
-    {
-      "id": "lourensford-market-free-admission",
-      "kind": "resource",
-      "title": "Lourensford Market free admission",
-      "provider": "Lourensford Market free admission",
-      "summary": "Free market entry in Somerset West.",
-      "category": "entertainment",
-      "categoryLabel": "Free entertainment",
-      "officialUrl": "https://www.lfhm.co.za/faq/",
-      "bestFor": "Visitors during the published summer market season.",
-      "requirements": [
-        "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates."
-      ],
-      "watchOut": "Free walk-in. Estate parking R30 per vehicle. Drop-off free if exiting within 40 minutes.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "moyaapp-data-free-text-messaging",
-      "kind": "resource",
-      "title": "MoyaApp data-free text messaging",
-      "provider": "MoyaApp data-free text messaging",
-      "summary": "Text messaging without a paid data balance on participating networks.",
-      "category": "consumer-support",
-      "categoryLabel": "Free consumer support",
-      "officialUrl": "https://moya.app/",
-      "bestFor": "SA users on participating networks. Moya currently names MTN, Vodacom, Cell C and Telkom.",
-      "requirements": [
-        "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it."
-      ],
-      "watchOut": "Eligible text traffic data-free. Calls and app updates use data.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "google-skilling-africa-with-google",
-      "kind": "resource",
-      "title": "Skilling Africa with Google",
-      "provider": "Skilling Africa with Google",
-      "summary": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
-      "category": "online-courses",
-      "categoryLabel": "Learning and career resources",
-      "officialUrl": "https://skillingafrica.withgoogle.com/",
-      "bestFor": "Open across Africa, including South Africa, to students, jobseekers, entrepreneurs and other learners.",
-      "requirements": [
-        "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed."
-      ],
-      "watchOut": "Free platform; connectivity to sign in or download may cost extra.",
-      "lastChecked": "2026-12-01"
-    },
-    {
-      "id": "kfc-south-africa-rewards-missions",
-      "kind": "resource",
-      "title": "KFC Rewards monthly missions",
-      "provider": "KFC Rewards monthly missions",
-      "summary": "Complete three monthly missions to unlock a choice of eligible food or app rewards.",
-      "category": "rewards",
-      "categoryLabel": "Loyalty and rewards",
-      "officialUrl": "https://order.kfc.co.za/loyalty-rewards",
-      "bestFor": "South African KFC app members; individual rewards depend on the missions offered.",
-      "requirements": [
-        "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering."
-      ],
-      "watchOut": "Free to join. Purchases and data can be necessary for some missions.",
-      "lastChecked": "2026-12-01"
     },
     {
       "id": "spinnit-free-ai-courses",
@@ -762,22 +522,6 @@
       "lastChecked": "2026-12-21"
     },
     {
-      "id": "rogerwilco-marketing-reports-cpd",
-      "kind": "resource",
-      "title": "Rogerwilco marketing reports and CPD activities",
-      "provider": "Rogerwilco marketing reports and CPD activities",
-      "summary": "Read four research reports or listen to three episodes of The Lead Creative at no charge. Each report has a separate assessment for eligible marketers.",
-      "category": "online-courses",
-      "categoryLabel": "Learning and career resources",
-      "officialUrl": "https://www.bizcommunity.com/article/marketers-can-still-earn-cpd-points-from-rogerwilco-as-year-end-deadline-looms-637631a",
-      "bestFor": "Marketers comparing South African customer experiences and designated MASA members planning their remaining professional development.",
-      "requirements": [
-        "Report forms ask for details. Continuing professional development (CPD) credit depends on a qualifying MASA designation, assessment and proof of completion."
-      ],
-      "watchOut": "Complete 2025/26 assessments by 31 December 2026. Submit evidence by 15 January 2027. Designation and category limits apply. Access to the material alone earns no points.",
-      "lastChecked": "2026-12-18"
-    },
-    {
       "id": "tygerberg-free-cricket-games",
       "kind": "resource",
       "title": "Tygerberg Cricket Club’s four free browser games",
@@ -903,22 +647,6 @@
         "Use the Visitors Complex at 9A John Zikhali Road. Check the seasonal hours and special event notices before leaving home."
       ],
       "watchOut": "Budget for travel, food and any extras. Paid events have their own tickets. Formal functions require booking. No braais, open fires or ball games.",
-      "lastChecked": "2026-12-24"
-    },
-    {
-      "id": "bunny-zone-malvern-free-play",
-      "kind": "resource",
-      "title": "Bunny Zone in Malvern with two free play areas",
-      "provider": "Bunny Zone in Malvern with two free play areas",
-      "summary": "Durban Tourism lists no entrance fee and two free play areas at Bunny Zone on Hopewell Road.",
-      "category": "family-support",
-      "categoryLabel": "Free family outings and public services",
-      "officialUrl": "https://visitdurban.travel/space/bunny-zone",
-      "bestFor": "Parents and carers with toddlers and young children near Malvern, Queensburgh.",
-      "requirements": [
-        "Confirm opening times and access with the venue on 060 320 4877 before you travel. Plan to accompany the children."
-      ],
-      "watchOut": "No festive opening timetable was confirmed. Allow for travel and ask about prices before ordering food or choosing any extras.",
       "lastChecked": "2026-12-24"
     },
     {
@@ -1076,47 +804,11 @@
       "lastChecked": "2026-12-28"
     },
     {
-      "id": "zeitz-mocaa-african-citizen-onsite-rate",
-      "kind": "deal",
-      "title": "Zeitz MOCAA R199 onsite tickets for African citizens",
-      "provider": "Zeitz MOCAA",
-      "summary": "African citizens presenting a South African ID or African passport can pay R199 in person at Zeitz MOCAA in Cape Town. A general adult ticket online costs R350.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://zeitzmocaa.museum/plan-your-visit/",
-      "termsUrl": "https://zeitzmocaa.museum/plan-your-visit/",
-      "requirements": [
-        "Buy at the museum at the V&A Waterfront with valid ID. The R199 rate has no stated end date. Check free access first if visiting on a Wednesday or during your birthday month. The museum is closed on 25 December 2026 and 1 January 2027."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "kirstenbosch-south-african-senior-free-tuesday",
-      "kind": "deal",
-      "title": "Free Tuesdays at Kirstenbosch for South African residents over 60",
-      "provider": "Kirstenbosch",
-      "summary": "South African residents over the age of 60 can enter Kirstenbosch National Botanical Garden free on Tuesdays, except public holidays. Bring your ID.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
-      "termsUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
-      "requirements": [
-        "The 2026/27 garden tariff lists R110 ordinary adult admission for South African residents. Take identification and proof of residency. The concession covers ordinary garden entry. Budget separately for transport, services and ticketed events."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "best-before-farmgirl-baked-beans-410g",
       "kind": "deal",
       "title": "Farmgirl baked beans 410g for R14.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Farmgirl baked beans at R14.00 for 410g (R34.15/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Farmgirl baked beans at R14.00 for 410g (R34.15/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/farmgirl-baked-beans-410g/",
@@ -1125,7 +817,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1134,7 +826,7 @@
       "kind": "deal",
       "title": "Koo mixed vegetables in brine 410g for R9.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Koo mixed vegetables in brine at R9.90 for 410g (R24.15/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Koo mixed vegetables in brine at R9.90 for 410g (R24.15/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/koo-mixed-vegetables-in-brine/",
@@ -1143,7 +835,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1152,7 +844,7 @@
       "kind": "deal",
       "title": "Bokomo Weet-Bix 450g for R29.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Bokomo Weet-Bix at R29.90 for 450g (R66.44/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Bokomo Weet-Bix at R29.90 for 450g (R66.44/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/bokomo-weet-bix-450g-ooters/",
@@ -1161,7 +853,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1170,7 +862,7 @@
       "kind": "deal",
       "title": "La Italiana butter beans 400g for R16.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed La Italiana butter beans at R16.90 for 400g (R42.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed La Italiana butter beans at R16.90 for 400g (R42.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/la-italiana-butter-beans-400g-looters/",
@@ -1179,7 +871,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1188,7 +880,7 @@
       "kind": "deal",
       "title": "Eezee assorted noodles 5 x 65g for R21.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Eezee assorted noodles at R21.90 for 5 × 65g (R67.38/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Eezee assorted noodles at R21.90 for 5 × 65g (R67.38/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/eezee-noodles-assorted-value-pack/",
@@ -1197,7 +889,7 @@
         "One pack contains five 65g sachets. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1206,7 +898,7 @@
       "kind": "deal",
       "title": "Serena chopped tomatoes 400g for R20.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Serena chopped tomatoes at R20.00 for 400g (R50.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Serena chopped tomatoes at R20.00 for 400g (R50.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/serena-chopped-tomatoes-400g/",
@@ -1215,7 +907,7 @@
         "The price covers one 400g tin of chopped tomatoes in tomato juice. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1224,7 +916,7 @@
       "kind": "deal",
       "title": "Donna Zeina macaroni 500g for R14.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Donna Zeina macaroni at R14.00 for 500g (R28.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Donna Zeina macaroni at R14.00 for 500g (R28.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/donna-zeina-macaroni-500g/",
@@ -1233,7 +925,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1242,7 +934,7 @@
       "kind": "deal",
       "title": "Pride brown lentils 500g for R22.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Pride brown lentils at R22.00 for 500g (R44.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Pride brown lentils at R22.00 for 500g (R44.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-brown-lentils-500g/",
@@ -1251,7 +943,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1260,7 +952,7 @@
       "kind": "deal",
       "title": "Craft coconut milk, choice grade 400ml for R29.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Craft coconut milk, choice grade at R29.90 for 400ml (R74.75/litre). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Craft coconut milk, choice grade at R29.90 for 400ml (R74.75/litre). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/craft-coconut-milk-choice-grade/",
@@ -1269,7 +961,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1278,7 +970,7 @@
       "kind": "deal",
       "title": "Noodle King assorted pasta 2kg for R46.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Noodle King assorted pasta at R46.90 for 2kg (R23.45/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Noodle King assorted pasta at R46.90 for 2kg (R23.45/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/noodle-king-assorted-pasta-2kg-looters/",
@@ -1287,26 +979,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "galileo-pensioner-special-2026-2027",
-      "kind": "deal",
-      "title": "The Galileo pensioner tickets from R99 on Wednesdays",
-      "provider": "The Galileo",
-      "summary": "South Africans aged 60 or older can get a Warm & Comfy ticket for R99 on eligible Wednesdays or R155 on other qualifying dates. The price includes the movie, a backrest and a blanket.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://thegalileo.co.za/pensioner-special/",
-      "termsUrl": "https://thegalileo.co.za/pensioner-special/",
-      "requirements": [
-        "Book the Pensioner Ticket on Webtickets with a valid South African ID number. Bring your ID to the ticket station. The season ends on 15 May 2027. Travel and refreshments are extra. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-05-15",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1333,7 +1006,7 @@
       "kind": "deal",
       "title": "Liberty Select baked beans in tomato sauce 410g for R13.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Liberty Select baked beans in tomato sauce at R13.00 for 410g (R31.71/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Liberty Select baked beans in tomato sauce at R13.00 for 410g (R31.71/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/liberty-select-baked-beans-410g/",
@@ -1342,7 +1015,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1351,7 +1024,7 @@
       "kind": "deal",
       "title": "Yummy macaroni pasta 400g for R12.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Yummy macaroni pasta at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Yummy macaroni pasta at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/yummy-macaroni-pasta-400g-looters/",
@@ -1360,7 +1033,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1369,7 +1042,7 @@
       "kind": "deal",
       "title": "La Italiana processed peas 400g for R15.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed La Italiana processed peas at R15.90 for 400g (R39.75/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed La Italiana processed peas at R15.90 for 400g (R39.75/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/la-italiana-processed-peas/",
@@ -1378,7 +1051,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1387,16 +1060,16 @@
       "kind": "deal",
       "title": "Epic sunflower oil 2L for R65 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Epic pure sunflower oil at R65.00 for 2L (R32.50/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Epic pure sunflower oil at R65.00 for 2L (R32.50/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/epic-sunflower-oil-2l/",
       "termsUrl": "https://www.best-before.co.za/shipping-information/",
       "requirements": [
-        "The 10–16 December promotion has ended. The retailer still displayed R65 for one 2L bottle on 31 December. This is a separate price check. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
+        "The 10–16 December promotion has ended. The retailer still displayed R65 for one 2L bottle on 1 January. This is a separate price check. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1405,7 +1078,7 @@
       "kind": "deal",
       "title": "Noody Durban Curry noodles 5x65g for R18 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Noody Instant Noodles, Durban Curry flavour at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Noody Instant Noodles, Durban Curry flavour at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/noody-instant-noodles-durban-curry-5x65g/",
@@ -1414,7 +1087,7 @@
         "One pack contains five 65g sachets. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1423,7 +1096,7 @@
       "kind": "deal",
       "title": "Craft red kidney beans 400g for R19.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Craft Red Kidney Beans in Brine, Choice Grade at R19.90 for 400g (R49.75/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Craft Red Kidney Beans in Brine, Choice Grade at R19.90 for 400g (R49.75/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/craft-red-kidney-beans-400g-looters/",
@@ -1432,7 +1105,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1514,7 +1187,7 @@
       "kind": "deal",
       "title": "La Italiana smooth peanut butter 400g for R32 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed La Italiana Smooth Peanut Butter at R32.00 for 400g (R80.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed La Italiana Smooth Peanut Butter at R32.00 for 400g (R80.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-400g/",
@@ -1523,7 +1196,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1532,7 +1205,7 @@
       "kind": "deal",
       "title": "La Italiana sugar beans 400g for R18 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed La Italiana Italian Sugar Beans at R18.00 for 400g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed La Italiana Italian Sugar Beans at R18.00 for 400g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/la-italiana-sugar-beans-400g/",
@@ -1541,7 +1214,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1550,7 +1223,7 @@
       "kind": "deal",
       "title": "Liberty Select chickpeas 400g for R18 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Liberty Select Chick Peas in Brine at R18.00 for 400g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Liberty Select Chick Peas in Brine at R18.00 for 400g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/liberty-select-chick-peas-400g/",
@@ -1559,7 +1232,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1660,7 +1333,7 @@
       "kind": "deal",
       "title": "Looters Housebrand Cornflakes 1kg for R26.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Looters Housebrand Cornflakes at R26.90 for 1kg (R26.90/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Looters Housebrand Cornflakes at R26.90 for 1kg (R26.90/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/looters-housebrand-cornflakes/",
@@ -1669,7 +1342,7 @@
         "Select the 1kg size. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1678,7 +1351,7 @@
       "kind": "deal",
       "title": "Truda My Life Original instant porridge 500g for R14.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Truda My Life Original Instant Porridge at R14.90 for 500g (R29.80/kg). The photo shows a past best-before date of 2 July 2026. Check the batch before paying.",
+      "summary": "On 1 January, Looters showed Truda My Life Original Instant Porridge at R14.90 for 500g (R29.80/kg). The photo shows a past best-before date of 2 July 2026. Check the batch before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/truda-my-life-original-instant-porridge/",
@@ -1687,99 +1360,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "discovery-vitality-ster-kinekor-movies",
-      "kind": "deal",
-      "title": "Vitality at Ster-Kinekor – save 50% or 25% on movie tickets",
-      "provider": "Discovery Vitality",
-      "summary": "Eligible members save 50% on qualifying 2D, 3D and Cinema Nouveau tickets, or 25% on Cine Prestige, NT Live and IMAX. Separate children’s rules apply.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.discovery.co.za/vitality/ster-kinekor",
-      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/sk-benefit-guide.pdf",
-      "requirements": [
-        "Monthly Vitality fees apply. Activate the benefit and use your Vitality Ster-Kinekor card. One discounted viewing per movie. No stacking with SK CLUB or other discounts. Qualifying Vitality Health child dependants aged 2 to 17 can watch selected 2D and 3D films before 19:00 at participating cinemas at no ticket cost after the annual Kids Vitality Health Review. Vitality Active excludes the children’s benefit. Extras such as 3D glasses cost more."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-17",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "discovery-vitality-padel-discount",
-      "kind": "deal",
-      "title": "Save 20% on qualifying padel bookings with Discovery Vitality",
-      "provider": "Discovery Vitality",
-      "summary": "Activate the benefit and book through Playtomic at a Discovery Vitality network court. Save 20% on your share or on up to 15 whole-court bookings a year.",
-      "category": "sports-outdoors",
-      "categoryLabel": "Sports & Outdoors",
-      "officialUrl": "https://www.discovery.co.za/vitality/discovery-padel-benefit",
-      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/padel-benefit-guide.pdf",
-      "requirements": [
-        "Age 18 or over with active Vitality Health, Vitality Active or Vitality Money membership. No benefit activation fee. Court and service charges apply. Service fees are excluded from the discount. You cannot combine offers. The whole-court allowance includes unused bookings. Under Pay Your Part, the person booking is responsible for non-members’ unpaid shares after 48 hours."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-17",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "galileo-student-special-2026-2027",
-      "kind": "deal",
-      "title": "The Galileo student tickets from R99 on Thursdays",
-      "provider": "The Galileo",
-      "summary": "Eligible tertiary students can book a Warm & Comfy ticket for R99 on qualifying Thursdays or R155 at other eligible screenings. Admission, a backrest and a blanket are included.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://thegalileo.co.za/student-special/",
-      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
-      "requirements": [
-        "Use a valid Varsity Vibe code and bring your current student card. Each code covers one student ticket per show. The season ends on 15 May 2027. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-05-15",
-      "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "galileo-season-pass-2026-2027",
-      "kind": "deal",
-      "title": "The Galileo season pass gives you six tickets for R900",
-      "provider": "The Galileo",
-      "summary": "Pay R900 upfront for six Warm & Comfy credits. Use them together or across eligible screenings by 15 May 2027. Redeeming all six brings the price down to R150 a ticket.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://thegalileo.co.za/season-pass-special/",
-      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
-      "requirements": [
-        "Buy and redeem through your Webtickets profile. Each ticket includes admission, a backrest and a blanket. Unused credits expire without a refund or rollover. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-05-15",
-      "lastChecked": "2026-12-18",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "smart-shopper-oliver-montecasino-2027",
-      "kind": "deal",
-      "title": "Smart Shopper members save R120 on selected OLIVER! seats",
-      "provider": "Pick n Pay Smart Shopper",
-      "summary": "Pick n Pay Smart Shopper members can save R120 on top-price seats for three OLIVER! performances at The Teatro, Montecasino in Johannesburg on 3 and 4 February 2027.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.webtickets.co.za/V2/loyaltypartner.aspx?program=smartshopper",
-      "termsUrl": "https://www.webtickets.co.za/V2/event.aspx?itemid=1591066786",
-      "requirements": [
-        "Open the Smart Shopper offers on Webtickets, choose OLIVER! (JHB) and sign in to validate membership. The top advertised price is R620. Check the actual seat price, fees and availability before paying. No booking cut-off is stated. No children under three or babies in arms. Recommended for ages seven and up."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-18",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1861,7 +1442,7 @@
       "kind": "deal",
       "title": "La Italiana quick-cooking white oats 1kg for R34.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed La Italiana quick-cooking white oats at R34.90 for 1kg (R34.90/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed La Italiana quick-cooking white oats at R34.90 for 1kg (R34.90/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/la-italiana-white-oats-looters-warehouse/",
@@ -1870,7 +1451,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1879,7 +1460,7 @@
       "kind": "deal",
       "title": "Regano Italian chopped tomatoes, choice grade 400g for R17.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Regano Italian chopped tomatoes, choice grade at R17.90 for 400g (R44.75/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Regano Italian chopped tomatoes, choice grade at R17.90 for 400g (R44.75/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/regano-italian-chopped-tomatoes/",
@@ -1888,7 +1469,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1897,7 +1478,7 @@
       "kind": "deal",
       "title": "Bravo Chef lentils in brine 400g for R16.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Bravo Chef lentils in brine at R16.00 for 400g (R40.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Bravo Chef lentils in brine at R16.00 for 400g (R40.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/bravo-chef-lentils-400g/",
@@ -1906,7 +1487,7 @@
         "The unit price uses the full 400g tin, including brine. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1915,7 +1496,7 @@
       "kind": "deal",
       "title": "Hommi beef instant noodles 5 × 73g for R20.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Hommi beef instant noodles at R20.00 for 5 × 73g (R54.79/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Hommi beef instant noodles at R20.00 for 5 × 73g (R54.79/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/hommi-beef-noodles-5x73g/",
@@ -1924,7 +1505,7 @@
         "Select the beef five-pack at R20. It works out to R4 per sachet. A single sachet is listed at R5. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1933,7 +1514,7 @@
       "kind": "deal",
       "title": "Pride super maize meal 2.5 kg for R32.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Pride super maize meal at R32.00 for 2.5 kg (R12.80/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Pride super maize meal at R32.00 for 2.5 kg (R12.80/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-super-maize-meal-2-5kg/",
@@ -1942,7 +1523,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1951,7 +1532,7 @@
       "kind": "deal",
       "title": "Sunshine brown sugar 2 kg for R45.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Sunshine brown sugar at R45.00 for 2 kg (R22.50/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Sunshine brown sugar at R45.00 for 2 kg (R22.50/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/sunshine-sugar-brown-2kg/",
@@ -1960,7 +1541,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1969,7 +1550,7 @@
       "kind": "deal",
       "title": "Pasta Joy spaghetti No. 7 500 g for R14.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Pasta Joy spaghetti No. 7 at R14.00 for 500 g (R28.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Pasta Joy spaghetti No. 7 at R14.00 for 500 g (R28.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pasta-joy-spaghetti-500g/",
@@ -1978,7 +1559,7 @@
         "This price covers one 500g bag of spaghetti No. 7. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -1987,7 +1568,7 @@
       "kind": "deal",
       "title": "La Italiana crunchy peanut butter 800 g for R59.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed La Italiana crunchy peanut butter at R59.00 for 800 g (R73.75/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed La Italiana crunchy peanut butter at R59.00 for 800 g (R73.75/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/la-italiana-crunchy-peanut-butter-800g/",
@@ -1996,7 +1577,7 @@
         "The price is for the 800g crunchy variety. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2005,7 +1586,7 @@
       "kind": "deal",
       "title": "Clover Dewlands orange and apple juice blend 1 L for R13.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Clover Dewlands orange and apple juice blend at R13.90 for 1 L (R13.90/litre). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Clover Dewlands orange and apple juice blend at R13.90 for 1 L (R13.90/litre). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/clover-dewlands-orange-fruit-juice-1l/",
@@ -2014,7 +1595,7 @@
         "The carton identifies an orange and apple juice blend made from concentrate. The price covers one 1L carton. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2023,7 +1604,7 @@
       "kind": "deal",
       "title": "Romi 37% fat spread block 500g for R8.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Romi 37% fat spread block at R8.90 for 500g (R17.80/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Romi 37% fat spread block at R8.90 for 500g (R17.80/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/romi-margarine-block/",
@@ -2032,7 +1613,7 @@
         "Looters calls this a margarine block. The pack identifies it as 37% fat spread. Check how it must be stored and whether the retailer can deliver it to your address. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2041,7 +1622,7 @@
       "kind": "deal",
       "title": "Yummy spaghetti 400g for R12.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Yummy spaghetti at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Yummy spaghetti at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/yummy-spaghetti-pasta/",
@@ -2050,7 +1631,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2059,7 +1640,7 @@
       "kind": "deal",
       "title": "More Jam choice grade apricot jam 300g for R16.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed More Jam choice grade apricot jam at R16.00 for 300g (R53.33/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed More Jam choice grade apricot jam at R16.00 for 300g (R53.33/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/more-jam-apricot-300g/",
@@ -2068,7 +1649,7 @@
         "The price covers one pack. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2077,7 +1658,7 @@
       "kind": "deal",
       "title": "Velha chickpeas in brine 400g for R19.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Velha chickpeas in brine at R19.90 for 400g (R49.75/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Velha chickpeas in brine at R19.90 for 400g (R49.75/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/velha-chickpeas-in-brine-400g/",
@@ -2086,7 +1667,7 @@
         "The price covers one 400g tin, including brine. The drained weight was not confirmed. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2095,7 +1676,7 @@
       "kind": "deal",
       "title": "Marino macaroni 400g for R10.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Marino macaroni at R10.90 for 400g (R27.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Marino macaroni at R10.90 for 400g (R27.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/marino-macaroni-dry-pasta/",
@@ -2104,7 +1685,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2113,7 +1694,7 @@
       "kind": "deal",
       "title": "Corona red split lentils 500g for R24.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Corona red split lentils at R24.90 for 500g (R49.80/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Corona red split lentils at R24.90 for 500g (R49.80/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/corona-red-split-lentils/",
@@ -2122,7 +1703,7 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2131,7 +1712,7 @@
       "kind": "deal",
       "title": "Corona red speckled beans 500g for R29.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Corona red speckled beans at R29.90 for 500g (R59.80/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Corona red speckled beans at R29.90 for 500g (R59.80/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/corona-red-speckled-beans/",
@@ -2140,7 +1721,7 @@
         "The photo shows Grade 2 beans. Confirm the grade on the pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2149,7 +1730,7 @@
       "kind": "deal",
       "title": "More Jam mixed fruit 600g for R27.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed More Jam mixed fruit at R27.00 for 600g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed More Jam mixed fruit at R27.00 for 600g (R45.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/more-jam-mixed-fruit-600g/",
@@ -2158,7 +1739,7 @@
         "The price is for one 600g tub of mixed fruit jam. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2167,7 +1748,7 @@
       "kind": "deal",
       "title": "La Italiana smooth peanut butter 800g for R59.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed La Italiana smooth peanut butter at R59.00 for 800g (R73.75/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed La Italiana smooth peanut butter at R59.00 for 800g (R73.75/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/la-italiana-smooth-peanut-butter-800g/",
@@ -2176,7 +1757,7 @@
         "The price is for one 800g jar of smooth peanut butter. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2201,49 +1782,11 @@
       "isSponsored": false
     },
     {
-      "id": "aesthetic-x-family-photoshoot-cape-town",
-      "kind": "deal",
-      "title": "R299 Aesthetic X family photoshoot for up to six people",
-      "provider": "Daddy’s Deals",
-      "summary": "Book an hour with Aesthetic X Photography in Helderberg or at Stellenbosch Eden Forest. The voucher includes 50 to 100 edited digital images. Confirm the exact spot and any travel charge first.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/1-hour-on-location-family-photoshoot-for-up-to-six-people/",
-      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
-      "requirements": [
-        "An adult must buy the voucher through Daddy’s Deals using a registered email address. Contact the operator to reserve a slot. The voucher alone does not confirm a booking. Use by 31 March 2027, subject to weather and availability. One voucher per buyer and per transaction. Give at least 24 hours’ notice to cancel. Late cancellations and no-shows forfeit the offer. Allow R100 per extra person, R200 to R350 for other locations and extra for prints or albums."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-03-31",
-      "lastChecked": "2026-12-24",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "ontours-atlantis-dunes-quad-biking-for-two",
-      "kind": "deal",
-      "title": "Atlantis Dunes quad biking for two costs R1,599 with permits",
-      "provider": "Daddy’s Deals",
-      "summary": "The OnTours voucher costs R999. Add two compulsory R300 permits for a total of R1,599 before transport. The first eligible date for the 50-minute ride is 6 January 2027.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/50-minute-quad-bike-experience-for-2-people-atlantis-dunes/",
-      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
-      "requirements": [
-        "An adult must buy the voucher through Daddy’s Deals using a registered email address. Contact the operator to reserve a slot. The voucher alone does not confirm a booking. Buy both permits before riding. This Atlantis Dunes voucher excludes 17 December 2026 to 5 January 2027 inclusive. Use from 6 January to 31 March 2027, subject to weather and availability. Limit two vouchers per buyer and transaction. Under-fours are excluded. Confirm driver and passenger requirements with OnTours. Give 72 hours’ notice to cancel. Late cancellations and no-shows forfeit the offer."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-03-31",
-      "lastChecked": "2026-12-24",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
       "id": "looters-natures-gift-mixed-vegetables-sweetened-brine-400g",
       "kind": "deal",
       "title": "Natures Gift mixed vegetables in sweetened brine 400g for R14.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Natures Gift mixed vegetables in sweetened brine at R14.90 for 400g (R37.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Natures Gift mixed vegetables in sweetened brine at R14.90 for 400g (R37.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/natures-gift-mixed-vegetables-in-sweetened-brine/",
@@ -2252,7 +1795,7 @@
         "The price covers one 400g tin in sweetened brine. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2261,7 +1804,7 @@
       "kind": "deal",
       "title": "Boston brown spirit vinegar 2L for R29.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Boston brown spirit vinegar at R29.00 for 2L (R14.50/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Boston brown spirit vinegar at R29.00 for 2L (R14.50/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/boston-brown-spirit-vinegar-2l/",
@@ -2270,7 +1813,7 @@
         "This price is for one 2 litre bottle. The 750ml bottle is sold separately. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2279,7 +1822,7 @@
       "kind": "deal",
       "title": "La Italiana cream style sweetcorn 425g for R19.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed La Italiana cream style sweetcorn at R19.90 for 425g (R46.82/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed La Italiana cream style sweetcorn at R19.90 for 425g (R46.82/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/la-italiana-cream-style-sweetcorn/",
@@ -2288,7 +1831,7 @@
         "The price covers one 425g tin of cream style sweetcorn. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2297,7 +1840,7 @@
       "kind": "deal",
       "title": "Apollo Wok cooking noodles 400g for R12.90 at Looters",
       "provider": "Looters",
-      "summary": "On 31 December, Looters showed Apollo Wok cooking noodles at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters showed Apollo Wok cooking noodles at R12.90 for 400g (R32.25/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/apollo-wok-cooking-noodles/",
@@ -2306,7 +1849,7 @@
         "The price covers one 400g pack of wok noodles and includes VAT. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2315,7 +1858,7 @@
       "kind": "deal",
       "title": "Importers Pure Original rooibos tea 100g for R22.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Importers Pure Original rooibos tea at R22.00 for 100g (R220.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Importers Pure Original rooibos tea at R22.00 for 100g (R220.00/kg). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/importers-rooibos-tea-100g/",
@@ -2324,7 +1867,7 @@
         "The price covers one 100g bag. The retailer’s photo shows 40 tagless sachets. Confirm the count on the bag. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2333,7 +1876,7 @@
       "kind": "deal",
       "title": "Boston 100% lemon juice 250ml for R12.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before showed Boston 100% lemon juice at R12.00 for 250ml (R48.00/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
+      "summary": "On 1 January, Best Before showed Boston 100% lemon juice at R12.00 for 250ml (R48.00/litre). Deliveries resume after 4 January 2027. Check the batch and delivery fee.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/boston-lemon-juice-250ml/",
@@ -2342,7 +1885,7 @@
         "This price is for one 250ml bottle of lemon juice. The 2 litre bottle is a separate listing. Guest checkout is available. Best Before’s summary requires buyers to be 18 or older. Its detailed terms also mention help from a parent or guardian. Check before ordering if you are under 18. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2369,7 +1912,7 @@
       "kind": "deal",
       "title": "La Italiana Elbows pasta 500g for R16.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed La Italiana Elbows pasta at R16.00 for 500g (R32.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed La Italiana Elbows pasta at R16.00 for 500g (R32.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/la-italiana-elbow-500g/",
@@ -2378,7 +1921,7 @@
         "The price covers one 500g bag of La Italiana elbow pasta. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2387,7 +1930,7 @@
       "kind": "deal",
       "title": "Mayfair four bean mix in brine 400g for R19.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Mayfair four bean mix in brine at R19.00 for 400g (R47.50/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Mayfair four bean mix in brine at R19.00 for 400g (R47.50/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/mayfair-four-bean-mix-400g/",
@@ -2396,7 +1939,7 @@
         "The 400g tin contains four kinds of beans in brine. The price per kilogram includes the brine. The drained weight was not confirmed. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2405,7 +1948,7 @@
       "kind": "deal",
       "title": "Sailors light meat shredded tuna in water 170g for R19.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Sailors light meat shredded tuna in water at R19.00 for 170g (R111.76/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Sailors light meat shredded tuna in water at R19.00 for 170g (R111.76/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/sailors-shredded-tuna-170g/",
@@ -2414,7 +1957,7 @@
         "The pictured tin shows shredded tuna in water with salt added. The rate uses the full 170g including water. The drained weight was not confirmed. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2423,7 +1966,7 @@
       "kind": "deal",
       "title": "Auson chicken Alfredo flavoured fettuccine with sauce 100g for R13.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Auson chicken Alfredo flavoured fettuccine with sauce at R13.00 for 100g (R130.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Auson chicken Alfredo flavoured fettuccine with sauce at R13.00 for 100g (R130.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/auson-chicken-alfredo-fettuccine-100g/",
@@ -2432,7 +1975,7 @@
         "The price covers one 100g packet of chicken Alfredo flavoured pasta and sauce. The unit price uses the dry pack weight. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2441,7 +1984,7 @@
       "kind": "deal",
       "title": "Serena Italian whole peeled tomatoes in tomato juice 400g for R22.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Serena Italian whole peeled tomatoes in tomato juice at R22.00 for 400g (R55.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Serena Italian whole peeled tomatoes in tomato juice at R22.00 for 400g (R55.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/serena-whole-peeled-tomatoes-400g/",
@@ -2450,7 +1993,7 @@
         "The 400g tin contains whole peeled tomatoes in tomato juice. The price per kilogram includes the juice. The drained weight was not confirmed. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2459,7 +2002,7 @@
       "kind": "deal",
       "title": "Craft pure honey 500g for R65.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Craft pure honey at R65.00 for 500g (R130.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Craft pure honey at R65.00 for 500g (R130.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/craft-pure-honey-500g/",
@@ -2468,7 +2011,7 @@
         "The price covers one 500g bottle of Craft honey. That works out to R13 per 100g. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2477,7 +2020,7 @@
       "kind": "deal",
       "title": "Pride instant maize porridge, original 1kg for R25.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride instant maize porridge, original at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride instant maize porridge, original at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-instant-maize-porridge-original-1kg/",
@@ -2486,7 +2029,7 @@
         "The price covers one 1kg bag of original-flavour instant maize porridge. That works out to R2.50 per 100g of dry porridge. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2495,7 +2038,7 @@
       "kind": "deal",
       "title": "Sealand iodated fine salt 1kg for R8.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Sealand iodated fine salt at R8.00 for 1kg (R8.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Sealand iodated fine salt at R8.00 for 1kg (R8.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/sealand-fine-salt-1kg/",
@@ -2504,7 +2047,7 @@
         "The blue 1kg pack contains iodated fine salt. Check the label for the fine variety. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2513,7 +2056,7 @@
       "kind": "deal",
       "title": "Sunshine white sugar 2kg for R49.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Sunshine white sugar at R49.00 for 2kg (R24.50/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Sunshine white sugar at R49.00 for 2kg (R24.50/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/sunshine-sugar-white-2kg/",
@@ -2522,7 +2065,7 @@
         "The price covers one 2kg bag of white sugar. The unit price is R24.50 per kilogram. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2531,7 +2074,7 @@
       "kind": "deal",
       "title": "Looters premium medium iodated salt 500g for R5.90",
       "provider": "Looters",
-      "summary": "On 31 December, Looters listed one 500g pouch of premium medium iodated salt at R5.90 (R11.80/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters listed one 500g pouch of premium medium iodated salt at R5.90 (R11.80/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/looters-premium-medium-iodated-salt/",
@@ -2540,27 +2083,7 @@
         "The price covers one 500g pouch. Account requirements were not tested. No coupon, membership or minimum spend was shown. Delivery costs extra. Confirm the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "gimme-first-app-order-r100-off",
-      "kind": "coupon",
-      "title": "R100 off your first Gimme app order of R1,000 or more",
-      "provider": "Gimme Online",
-      "summary": "Use WELCOME100 in the Gimme Online app by 31 December 2026. A qualifying R1,000 basket comes to R900 before delivery.",
-      "category": "home-garden",
-      "categoryLabel": "Home & Garden",
-      "officialUrl": "https://gimmeonline.co.za/download-app/",
-      "termsUrl": "https://gimmeonline.co.za/delivery-information-returns-policy/",
-      "couponCode": "WELCOME100",
-      "requirements": [
-        "One use per customer on a first app order. The code will not work at the website checkout. Enter it in the app and check that R100 comes off before you pay. Delivery charges depend on the items and South African delivery address. The separate delivery promotion has exclusions. Gimme may end the offer early. FreeHub checked the advertised code without placing an order."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
-      "lastChecked": "2026-12-28",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2587,7 +2110,7 @@
       "kind": "deal",
       "title": "Early Morning quick oats 1kg for R32.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Early Morning quick oats at R32.00 for 1kg (R32.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Early Morning quick oats at R32.00 for 1kg (R32.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/early-morning-quick-oats-1kg/",
@@ -2596,7 +2119,7 @@
         "One 1kg bag of quick oats. A 50g dry portion costs R1.60 before you add milk or toppings. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2605,7 +2128,7 @@
       "kind": "deal",
       "title": "Sailors middlecut in brine 400g for R32.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Sailors middlecut in brine at R32.00 for 400g (R80.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Sailors middlecut in brine at R32.00 for 400g (R80.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/sailors-middlecut-in-brine-400g/",
@@ -2614,7 +2137,7 @@
         "One 400g tin of middlecut in brine. The unit price uses the full listed weight, including the brine. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2623,7 +2146,7 @@
       "kind": "deal",
       "title": "Noody beef instant noodles 5 × 65g for R18.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Noody beef instant noodles at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Noody beef instant noodles at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/noody-instant-noodles-beef-5x65g/",
@@ -2632,7 +2155,7 @@
         "The R18.00 price covers five 65g packets of beef-flavoured noodles. That works out to R3.60 per packet when you buy the five-pack. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2641,7 +2164,7 @@
       "kind": "deal",
       "title": "Everyday apricot jam 520g for R28.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Everyday apricot jam at R28.00 for 520g (R53.85/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Everyday apricot jam at R28.00 for 520g (R53.85/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/everyday-apricot-jam-520g/",
@@ -2650,7 +2173,7 @@
         "One 520g tin of apricot jam. The price works out to R5.38 per 100g. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2659,7 +2182,7 @@
       "kind": "deal",
       "title": "Craft peach slices in syrup 410g for R26.90",
       "provider": "Looters",
-      "summary": "On 31 December, Looters listed a 410g tin of Craft peach slices in syrup at R26.90 (R65.61/kg). Confirm the pack date and delivery charge before paying.",
+      "summary": "On 1 January, Looters listed a 410g tin of Craft peach slices in syrup at R26.90 (R65.61/kg). Confirm the pack date and delivery charge before paying.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://looters.co.za/products/craft-peach-slices-in-syrup/",
@@ -2668,7 +2191,7 @@
         "One 410g tin of peach slices in syrup. The unit price uses the full tin contents, including the syrup. No coupon, membership or minimum spend was shown. Account requirements were not tested. Delivery costs extra. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2696,7 +2219,7 @@
       "kind": "deal",
       "title": "Pride vanilla instant maize porridge 1kg for R25.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride vanilla instant maize porridge at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride vanilla instant maize porridge at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-instant-maize-porridge-vanilla-1kg/",
@@ -2705,7 +2228,7 @@
         "One 1kg bag of vanilla instant maize porridge. A 50g dry portion costs R1.25 before adding milk or toppings. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2714,7 +2237,7 @@
       "kind": "deal",
       "title": "Hommi cheese instant noodles 5 × 73g for R20.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Hommi cheese instant noodles at R20.00 for 5 × 73g (R54.79/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Hommi cheese instant noodles at R20.00 for 5 × 73g (R54.79/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/hommi-cheese-noodles-5x73g/",
@@ -2723,7 +2246,7 @@
         "Select the cheese five-pack. R20 covers five 73g sachets, or R4 per sachet. A single 73g sachet is listed separately at R5. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2732,7 +2255,7 @@
       "kind": "deal",
       "title": "Craft nutty muesli 1kg for R65.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Craft nutty muesli at R65.00 for 1kg (R65.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Craft nutty muesli at R65.00 for 1kg (R65.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/craft-nutty-muesli-1kg/",
@@ -2741,7 +2264,7 @@
         "One 1kg bag of nutty muesli. A 50g portion costs R3.25 before adding milk or yoghurt. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2750,7 +2273,7 @@
       "kind": "deal",
       "title": "Cirio Napoli vegetable pasta sauce 340g for R34.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Cirio Napoli vegetable pasta sauce at R34.00 for 340g (R100.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Cirio Napoli vegetable pasta sauce at R34.00 for 340g (R100.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/cirio-napoli-pasta-sauce-340g/",
@@ -2759,7 +2282,7 @@
         "One 340g carton of Napoli vegetable pasta sauce. The price works out to R10 per 100g. The date in the product photo may differ from the date on your carton. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2768,7 +2291,7 @@
       "kind": "deal",
       "title": "Saltine Snax wholewheat crackers 100g for R10.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Saltine Snax wholewheat crackers at R10.00 for 100g (R100.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Saltine Snax wholewheat crackers at R10.00 for 100g (R100.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/saltine-snax-wholewheat-100g/",
@@ -2777,26 +2300,7 @@
         "One 100g pack of wholewheat crackers. Compare by weight when checking the price against a larger pack. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery and any rewards. Confirm the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "esjay-giba-gorge-5km-2027",
-      "kind": "deal",
-      "title": "Esjay Giba Gorge 5 km entry includes a T-shirt and 20% off shorts",
-      "provider": "Esjay Sportswear",
-      "summary": "The 30 January 2027 run or walk in KwaZulu-Natal costs R190 through 31 December 2026, then R220. Paid entrants get an event T-shirt and 20% off one pair of Esjay loose shorts or short tights.",
-      "category": "sports-outdoors",
-      "categoryLabel": "Sports & Outdoors",
-      "officialUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
-      "termsUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
-      "requirements": [
-        "Choose the 5 km run or walk and your T-shirt size on the Natal Adventure and Trail form. The early price saves R30. Registration closes at noon on 29 January 2027. The event starts at 08:00 on 30 January at Giba Gorge and welcomes all paces. Allow for travel. The form lists ladies’ T-shirts in sizes XS to XXL. The organiser gives no public code, redemption deadline or minimum age. Ask how to claim the clothing discount before buying shorts, and check with the organiser before registering a child."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2027-01-29",
-      "lastChecked": "2026-12-30",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2833,25 +2337,6 @@
         "Use the merchandise subtotal before delivery. Exactly R1,200 qualifies for free standard shipping only. Add physical prints to your basket and check both savings at checkout. Free standard shipping within South Africa starts at R750. Gift cards and digital products do not count towards the shipping threshold unless checkout states otherwise. No code is needed. You can combine discounts only if the shop expressly allows it. Allow time for production and delivery after the holiday break ends on 11 January. No end date is listed."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-30",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "crazy-plastics-buy-one-get-one-free-december-2026",
-      "kind": "deal",
-      "title": "Crazy Plastics buy one, get one free on marked products",
-      "provider": "Crazy Plastics",
-      "summary": "Look for the buy one, get one free signs in Crazy Plastics stores nationwide. The offer ends on 31 December 2026 or when your branch runs out of stock.",
-      "category": "home-garden",
-      "categoryLabel": "Home & Garden",
-      "officialUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
-      "termsUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
-      "requirements": [
-        "Take both marked items to the till and confirm they qualify together before you pay. Crazy Plastics does not specify whether you can mix products. Check that the receipt shows one item free. For example, if two identical qualifying items normally cost R60 each, you would pay R60 for the pair. Selection varies by store. The promotion runs in store from 9 November to 31 December 2026. The January deadline applies only to the separate school specials."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "expiresAt": "2026-12-31",
       "lastChecked": "2026-12-30",
       "isAffiliate": false,
       "isSponsored": false
@@ -2917,7 +2402,7 @@
       "kind": "deal",
       "title": "Pride Samp & Beans 500g for R12.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride Samp & Beans at R12.00 for 500g (R24.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride Samp & Beans at R12.00 for 500g (R24.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-samp-beans-500g/",
@@ -2926,7 +2411,7 @@
         "One 500g bag of samp and beans. Compare the price per kilogram with other dry mixes. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery. Check the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2935,7 +2420,7 @@
       "kind": "deal",
       "title": "Pride Soup Mix 500g for R15.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride Soup Mix at R15.00 for 500g (R30.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride Soup Mix at R15.00 for 500g (R30.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-soup-mix-500g/",
@@ -2944,7 +2429,7 @@
         "One 500g bag of dry soup mix. Use the dry weight when comparing pack prices. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery. Check the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2953,7 +2438,7 @@
       "kind": "deal",
       "title": "Pride Green Split Peas 500g for R18.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride Green Split Peas at R18.00 for 500g (R36.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride Green Split Peas at R18.00 for 500g (R36.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-green-split-peas-500g/",
@@ -2962,7 +2447,7 @@
         "One 500g bag of green split peas. Compare with other dry peas of the same type. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery. Check the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2971,7 +2456,7 @@
       "kind": "deal",
       "title": "Noody Instant Noodles Hot & Spicy 5 × 65g for R18.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Noody Instant Noodles Hot & Spicy at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Noody Instant Noodles Hot & Spicy at R18.00 for 5 × 65g (R55.38/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/noody-instant-noodles-hot-spicy-5x65g/",
@@ -2980,7 +2465,7 @@
         "One pack contains five 65g sachets of Hot & Spicy instant noodles, 325g in total. Each sachet works out to R3.60 when you buy this pack. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery. Check the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2989,7 +2474,7 @@
       "kind": "deal",
       "title": "Pride Instant Maize Porridge, Strawberry 1kg for R25.00 at Best Before",
       "provider": "Best Before",
-      "summary": "On 31 December, Best Before listed Pride Instant Maize Porridge, Strawberry at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
+      "summary": "On 1 January, Best Before listed Pride Instant Maize Porridge, Strawberry at R25.00 for 1kg (R25.00/kg). Deliveries resume after 4 January 2027.",
       "category": "groceries",
       "categoryLabel": "Groceries",
       "officialUrl": "https://www.best-before.co.za/product/pride-instant-maize-porridge-strawberry-1kg/",
@@ -2998,7 +2483,97 @@
         "One 1kg bag of strawberry instant maize porridge. A 50g dry portion costs R1.25 before you add milk or toppings. Guest checkout is available. Best Before asks buyers to be 18 or older. Its terms also mention help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. The price excludes delivery. Check the pack date and total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-pride-red-lentils-500g",
+      "kind": "deal",
+      "title": "Pride red lentils 500g for R22.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 1 January, Best Before listed Pride red lentils at R22.00 for 500g (R44.00/kg). Deliveries resume after 4 January 2027.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/pride-red-lentils-500g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "One 500g bag of dry red lentils. Compare prices using the dry weight before cooking. Guest checkout is available. Best Before requires buyers to be 18 or older or to have help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. Delivery costs extra. Check the pack date and order total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-pride-red-speckled-beans-500g",
+      "kind": "deal",
+      "title": "Pride red speckled beans 500g for R25.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 1 January, Best Before listed Pride red speckled beans at R25.00 for 500g (R50.00/kg). Deliveries resume after 4 January 2027.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/pride-red-speckled-beans-500g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "One 500g bag of dry red speckled beans. The retailer’s photo shows Grade 2 beans. Check the pack you receive. Guest checkout is available. Best Before requires buyers to be 18 or older or to have help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. Delivery costs extra. Check the pack date and order total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-quinns-vinegar-5l",
+      "kind": "deal",
+      "title": "Quinns white imitation vinegar 5 L for R45.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 1 January, Best Before listed Quinns white imitation vinegar at R45.00 for 5 L (R9.00/litre). Deliveries resume after 4 January 2027.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/quinns-vinegar-5l/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "One 5 L bottle. The label in the retailer’s photo reads white imitation vinegar, 5%. Check the delivery quote for the full basket. Guest checkout is available. Best Before requires buyers to be 18 or older or to have help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. Delivery costs extra. Check the pack date and order total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-reggia-penne-rigate-500g",
+      "kind": "deal",
+      "title": "Reggia Penne Ziti Rigate No. 34 500g for R26.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 1 January, Best Before listed Reggia Penne Ziti Rigate No. 34 at R26.00 for 500g (R52.00/kg). Deliveries resume after 4 January 2027.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/reggia-penne-rigate-500g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "One 500g bag. Best Before lists it as Penne Rigate. The pictured pack reads Penne Ziti Rigate No. 34. Guest checkout is available. Best Before requires buyers to be 18 or older or to have help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. Delivery costs extra. Check the pack date and order total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "best-before-hommi-seafood-noodles-5x73g",
+      "kind": "deal",
+      "title": "Hommi seafood instant noodles 5 × 73g for R20.00 at Best Before",
+      "provider": "Best Before",
+      "summary": "On 1 January, Best Before listed Hommi seafood instant noodles at R20.00 for 5 × 73g (R54.79/kg). Deliveries resume after 4 January 2027.",
+      "category": "groceries",
+      "categoryLabel": "Groceries",
+      "officialUrl": "https://www.best-before.co.za/product/hommi-seafood-noodles-5x73g/",
+      "termsUrl": "https://www.best-before.co.za/shipping-information/",
+      "requirements": [
+        "Select the seafood five-pack. It contains five 73g sachets, 365g in total. At R20.00 for the pack, each sachet costs R4.00. The single sachet is a separate option. Guest checkout is available. Best Before requires buyers to be 18 or older or to have help from a parent or guardian. No minimum spend, coupon or membership requirement was shown for this price. Delivery costs extra. Check the pack date and order total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     }

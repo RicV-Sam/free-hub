@@ -11608,5 +11608,60 @@
     "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2026/06/6002310015044.jpg",
     "alt": "Pride Instant Maize Porridge, Strawberry 1kg pack",
     "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-red-lentils-500g": {
+    "src": "/assets/grocery-savings/best-before-pride-red-lentils-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2027-01-01",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-red-lentils-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6002310009678.jpg",
+    "alt": "Pride red lentils 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-pride-red-speckled-beans-500g": {
+    "src": "/assets/grocery-savings/best-before-pride-red-speckled-beans-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2027-01-01",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/pride-red-speckled-beans-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/07/6002310005113.jpg",
+    "alt": "Pride red speckled beans 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-quinns-vinegar-5l": {
+    "src": "/assets/grocery-savings/best-before-quinns-vinegar-5l.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2027-01-01",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/quinns-vinegar-5l/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2025/03/6001712000856.jpg",
+    "alt": "Quinns white imitation vinegar 5 L bottle",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-reggia-penne-rigate-500g": {
+    "src": "/assets/grocery-savings/best-before-reggia-penne-rigate-500g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2027-01-01",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/reggia-penne-rigate-500g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/06/8008857300344.jpg.webp",
+    "alt": "Reggia Penne Ziti Rigate No. 34 500g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
+  },
+  "best-before-hommi-seafood-noodles-5x73g": {
+    "src": "/assets/grocery-savings/best-before-hommi-seafood-noodles-5x73g.webp",
+    "width": 600,
+    "height": 600,
+    "reviewedAt": "2027-01-01",
+    "kind": "official-source",
+    "sourcePage": "https://www.best-before.co.za/product/hommi-seafood-noodles-5x73g/",
+    "sourceImage": "https://www.best-before.co.za/wp-content/uploads/2023/02/799559037949.jpg.webp",
+    "alt": "Hommi seafood instant noodles 5 × 73g pack",
+    "caption": "Official Best Before photo. Packaging and batch dates may vary."
   }
 }
