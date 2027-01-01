@@ -1954,7 +1954,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The WCED ePortal confirms free access to the FET resource collection. A browser security check may appear first.",
     "ctaLabel": "Visit Western Cape Education Department",
     "ctaHeading": "Official provider information",
     "ctaText": "Open the FET collection and select the subject or resource needed.",
@@ -1988,7 +1988,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "Rhodes University lists the stories and activities. We opened the English, Afrikaans and isiXhosa editions of Monkeys in the Tree.",
     "ctaLabel": "Visit Rhodes University",
     "ctaHeading": "Official provider information",
     "ctaText": "Choose a story and language from the Families page and read or print the attached activity.",
@@ -2022,7 +2022,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "Capitec links to both magazines. We opened each PDF on 1 January 2027.",
     "ctaLabel": "Visit StudyTrust",
     "ctaHeading": "Official provider information",
     "ctaText": "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant.",
@@ -2056,7 +2056,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "Capitec describes free short lessons and quizzes for personal and business finances.",
     "ctaLabel": "Visit Capitec",
     "ctaHeading": "Official provider information",
     "ctaText": "Use Sign up now on the bank’s academy page to create a learning profile.",
@@ -2090,7 +2090,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The Office of the Tax Ombud explains the scope, free complaint process and exceptions to using the SARS complaints process first.",
     "ctaLabel": "Visit Office of the Tax Ombud",
     "ctaHeading": "Official provider information",
     "ctaText": "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud.",
@@ -2119,12 +2119,12 @@
         "heading": "Costs and conditions",
         "paragraphs": [
           "Complaint assistance free. Onsite technical inspections may be chargeable.",
-          "An on-site technical inspection may incur a charge. Ask about this before agreeing to an inspection."
+          "Keep the complaint and the supplier’s response together. Ask who will pay for any inspection before agreeing to it."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "MIOSA confirms free complaint assistance for consumers. An on-site inspection may be charged separately.",
     "ctaLabel": "Visit Motor Industry Ombudsman of South Africa",
     "ctaHeading": "Official provider information",
     "ctaText": "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence.",
@@ -2141,27 +2141,27 @@
     "resourceId": "legal-aid-south-africa-legal-aid-sa-toll-free-advice-and-callback",
     "provider": "Legal Aid South Africa",
     "title": "Legal Aid SA toll-free advice and callback | FreeHub",
-    "description": "Weekday telephone legal advice or a callback.",
+    "description": "Find the Legal Aid SA toll-free advice number, how to request a callback and when to call on weekdays.",
     "intro": "Get initial legal advice by telephone or request a callback.",
     "accessHeading": "How to use this service",
     "accessNote": "People in South Africa seeking advice. Court representation has separate criteria.",
     "steps": [
-      "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179."
+      "Call 0800 110 110 on weekdays, preferably between 07:00 and 17:00, or send a Please Call Me to 079 835 7179."
     ],
     "sections": [
       {
         "heading": "Costs and conditions",
         "paragraphs": [
-          "Toll-free advice or Please Call Me callback.",
-          "The phone service provides initial legal advice. Further help depends on the nature of the case and eligibility."
+          "Legal Aid SA gives different weekday closing times of 17:00 and 19:00. Call before 17:00. The holiday notice excludes public holidays.",
+          "The offices are due to reopen at 08:00 on 6 January 2027. The telephone service runs on weekdays during the closure, excluding public holidays. Court representation has separate eligibility requirements."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "Legal Aid SA’s advice page says 19:00. Its contact page says 17:00. Both list the same toll-free number.",
     "ctaLabel": "Visit Legal Aid South Africa",
     "ctaHeading": "Official provider information",
-    "ctaText": "Call 0800 110 110 on weekdays from 07:00 to 19:00, or send a Please Call Me to 079 835 7179.",
+    "ctaText": "Call 0800 110 110 on weekdays, preferably between 07:00 and 17:00, or send a Please Call Me to 079 835 7179.",
     "exitNote": "Continue to the provider for current availability.",
     "trustItems": [
       "Legal Aid South Africa",
@@ -2169,6 +2169,16 @@
     ],
     "exitTrustItems": [
       "Official provider page"
+    ],
+    "sourceLinks": [
+      {
+        "label": "Legal Aid SA contact details",
+        "href": "https://legal-aid.co.za/contact-us/"
+      },
+      {
+        "label": "Legal Aid SA office closure notice",
+        "href": "https://legal-aid.co.za/"
+      }
     ]
   },
   {
@@ -2180,23 +2190,23 @@
     "accessHeading": "How to use this service",
     "accessNote": "South Africans researching a name or mark before a filing.",
     "steps": [
-      "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark."
+      "Choose the basic trade mark search that requires no login. Search by keyword, name or trade mark number."
     ],
     "sections": [
       {
         "heading": "Costs and conditions",
         "paragraphs": [
-          "Basic search free. Formal searches and registration may attract fees.",
-          "A free database lookup cannot guarantee that a trade mark will be registrable."
+          "The public lookup is free. It does not register a mark or guarantee approval. Formal searches and applications can cost extra.",
+          "Check the listed owner, status and goods or services. A missing result alone cannot establish that a name is available."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The CIPC IPOnline notice describes its free search. We could read the notice on 1 January, but a direct connection also timed out. We did not run a search.",
     "ctaLabel": "Visit CIPC IPOnline",
     "ctaHeading": "Official provider information",
-    "ctaText": "Select Trade Marks › Basic (Free) Non-Log in Search on IPOnline and search for the proposed mark.",
-    "exitNote": "Continue to the provider for current availability.",
+    "ctaText": "Choose the basic trade mark search that requires no login. Search by keyword, name or trade mark number.",
+    "exitNote": "If IPOnline times out, try again later. Look for the free option without a login.",
     "trustItems": [
       "CIPC IPOnline",
       "Free consumer support"
@@ -2226,7 +2236,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The Central Applications Office presents this quiz as a way to explore career interests.",
     "ctaLabel": "Visit Central Applications Office",
     "ctaHeading": "Official provider information",
     "ctaText": "Answer the CAO self-assessment questions and follow the related learning-field links.",
@@ -2255,12 +2265,12 @@
         "heading": "Costs and conditions",
         "paragraphs": [
           "Free Tuesday admission. Travel and extras separate.",
-          "The listed December adult tariff is R80. Take proof of eligibility and check public holiday opening arrangements before travelling."
+          "SANBI lists standard adult entry at R80 from September to March and R65 from April to August. Check proof requirements and public holiday arrangements with the garden."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "SANBI lists free Tuesday entry for pensioners at Lowveld and separate adult rates for peak and off-peak months.",
     "ctaLabel": "Visit SANBI",
     "ctaHeading": "Official provider information",
     "ctaText": "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed.",
@@ -2322,13 +2332,13 @@
       {
         "heading": "Costs and conditions",
         "paragraphs": [
-          "Free walk-in. Estate parking R30 per vehicle. Drop-off free if exiting within 40 minutes.",
-          "Walk-in admission is free. Parking costs R30 per vehicle. Drop-off is free when the vehicle exits within 40 minutes."
+          "Entry is free. If you drive, budget R30 per vehicle for estate parking. A driver dropping someone off can leave within 40 minutes of arrival at no charge.",
+          "Check the summer events calendar for your weekend. Extreme weather can affect trading hours."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The market FAQ confirms hours, free entry and parking charges. The events calendar lists January weekends.",
     "ctaLabel": "Visit Lourensford Market",
     "ctaHeading": "Official provider information",
     "ctaText": "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates.",
@@ -2344,28 +2354,28 @@
   {
     "resourceId": "moyaapp-data-free-text-messaging",
     "provider": "MoyaApp",
-    "title": "MoyaApp data-free text messaging | FreeHub",
-    "description": "Text messaging without a paid data balance on participating networks.",
-    "intro": "Send eligible app text messages on a network that supports zero-rating.",
+    "title": "MoyaApp messaging when your data runs out | FreeHub",
+    "description": "See when MoyaApp text chat works without a data balance in South Africa and which activities can still use data or airtime.",
+    "intro": "You can keep chatting by text when you run out of data on a participating network. If you have a balance, MoyaApp says it can use it.",
     "accessHeading": "How to use this service",
     "accessNote": "SA users on participating networks. Moya currently names MTN, Vodacom, Cell C and Telkom.",
     "steps": [
-      "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it."
+      "Install MoyaApp over Wi-Fi and check whether your network still supports messaging at zero balance."
     ],
     "sections": [
       {
         "heading": "Costs and conditions",
         "paragraphs": [
-          "Eligible text traffic data-free. Calls and app updates use data.",
-          "Eligible text messages can be data-free on participating networks. Calls, installation and app updates can use ordinary data."
+          "MoyaApp says it can use your existing data or airtime. Voice and video calls and app updates use ordinary data. Other apps can also use your balance.",
+          "Moya lists MTN, Vodacom, Cell C and Telkom. Network arrangements can change. Check before relying on the service away from Wi-Fi."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "MoyaApp explains how it uses a remaining balance. Its FAQ lists separate costs for calls and updates.",
     "ctaLabel": "Visit MoyaApp",
     "ctaHeading": "Official provider information",
-    "ctaText": "Install the official app over Wi-Fi or ordinary data, then use eligible text messaging. Check the network agreement before relying on it.",
+    "ctaText": "Install MoyaApp over Wi-Fi and check whether your network still supports messaging at zero balance.",
     "exitNote": "Continue to the provider for current availability.",
     "trustItems": [
       "MoyaApp",
@@ -2379,27 +2389,27 @@
     "resourceId": "google-skilling-africa-with-google",
     "provider": "Google",
     "title": "Skilling Africa with Google | FreeHub",
-    "description": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
-    "intro": "Free access to a learning hub bringing together 15+ training initiatives. Some lessons can be downloaded for offline study.",
+    "description": "Explore free online courses from Google in AI, data, marketing and web development. Check account and connectivity requirements before starting.",
+    "intro": "Build a digital skill in short lessons. Choose a topic such as data analysis, AI or marketing and start with one course.",
     "accessHeading": "How to use this service",
     "accessNote": "Open across Africa, including South Africa, to students, jobseekers, entrepreneurs and other learners.",
     "steps": [
-      "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed."
+      "Choose a skill on the learning hub. Select Start for free to create an account or log in to continue."
     ],
     "sections": [
       {
         "heading": "Costs and conditions",
         "paragraphs": [
-          "Free platform; connectivity to sign in or download may cost extra.",
-          "Some pathways offer badges. Check the individual course for assessments, credentials and fees."
+          "Google lists the courses as free. Internet access can cost extra. Check the completion requirements on your chosen course.",
+          "Check the course page for any certificate you want before enrolling. Allow for mobile data if you study away from Wi-Fi."
         ]
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "The Skilling Africa hub describes free courses and short lessons. It does not confirm offline access on the landing page.",
     "ctaLabel": "Visit Google",
     "ctaHeading": "Official provider information",
-    "ctaText": "Visit the hub, choose a learning pathway and download supported lessons on Wi-Fi if needed.",
+    "ctaText": "Choose a skill on the learning hub. Select Start for free to create an account or log in to continue.",
     "exitNote": "Continue to the provider for current availability.",
     "trustItems": [
       "Google",
@@ -2430,7 +2440,7 @@
       }
     ],
     "faq": [],
-    "sourceSummary": "Provider information checked on 1 December 2026.",
+    "sourceSummary": "KFC describes three monthly missions. Its South African FAQ confirms free membership and possible purchase and data costs.",
     "ctaLabel": "Visit KFC South Africa",
     "ctaHeading": "Official provider information",
     "ctaText": "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering.",
@@ -3153,50 +3163,41 @@
   {
     "resourceId": "rogerwilco-marketing-reports-cpd",
     "provider": "Rogerwilco",
-    "title": "Free Rogerwilco marketing reports and MASA CPD | FreeHub",
-    "description": "Compare four South African customer experience reports. Find the 2026 MASA assessment deadline, approval numbers and steps for recording eligible CPD points.",
-    "intro": "If you want to understand what shoppers expect from local businesses, start with a customer experience report. If you also need professional development points, check your MASA tracker first. The assessment and the final submission have different deadlines.",
+    "title": "Free South African customer experience reports | FreeHub",
+    "description": "Compare Rogerwilco’s free national and township customer experience reports for 2025 and 2026. Check the submission deadline for work already completed.",
+    "intro": "Compare what customers say about South African businesses. The reports remain available after the 2025/26 professional development cycle closed.",
     "accessHeading": "Choose a topic and year",
-    "accessNote": "Rogerwilco lists the reports, episodes and questionnaire links in its announcement on Bizcommunity. The two report sites below handle downloads.",
+    "accessNote": "Choose the national or township report site below for the downloads. Rogerwilco’s article lists the original activities and approval numbers.",
     "steps": [
-      "Pick a South African Customer Experience report for a national view or a Township CX report for a more focused study. Give any required details directly to the provider.",
-      "For credit, check your remaining category allowance with the Marketing Association of South Africa (MASA). Match the report year and approval number to the questionnaire in Rogerwilco’s announcement.",
-      "Complete the assessment by 31 December 2026 and keep the confirmation. Record the activity and approval number on your CPD Tracker, upload evidence to your MASA profile and submit by 15 January 2027."
+      "Choose a national report for a broad view or a Township CX report to focus on township consumers.",
+      "Select the 2025 or 2026 edition. Use the provider’s form if it asks for download details.",
+      "Compare the same question across both editions. Check who was surveyed and whether the question changed before interpreting a difference."
     ],
     "sections": [
       {
-        "heading": "Which questionnaire matches your report?",
+        "heading": "Already completed an assessment?",
         "paragraphs": [
-          "For the national Customer Experience report, use MA RW 26003 for 2026 or MA RW 26002 for 2025. For Township CX, use MA RW 26004 for 2026 or MA RW 26001 for 2025. Each report activity carries 12 points for eligible members, subject to limits."
+          "Rogerwilco gives 15 January 2027 as the final date to submit proof for the 2025/26 Marketing Association of South Africa (MASA) cycle. The assessment itself was due on 31 December 2026.",
+          "If you met that deadline, match the report or episode to the approval number in the article. Record the activity on your CPD Tracker, upload the evidence to your MASA profile and check your category limits."
         ]
       },
       {
-        "heading": "If you prefer a podcast",
+        "heading": "Reading for the first time?",
         "paragraphs": [
-          "Rogerwilco lists three episodes of The Lead Creative at eight points each. We could locate an assessment for MA RW 26007. For 26005 and 26006, the episode links opened but the questionnaires were unclear. Confirm the assessment with Rogerwilco before relying on either episode for credit."
-        ]
-      },
-      {
-        "heading": "Use the research even if you do not need points",
-        "paragraphs": [
-          "Choose one customer problem from the latest report, then find the same topic in the previous edition. Check the survey groups and wording before comparing the results. Use the difference to frame a question for your own customers."
+          "You can still use the reports and podcast episodes. Check with MASA before counting any activity towards a new cycle."
         ]
       }
     ],
     "faq": [
       {
-        "question": "Who can claim points?",
-        "answer": "Rogerwilco lists designated Chartered Marketers (CMSA), Marketing Practitioners (MPSA) and Associate Marketers (AMSA). Your outstanding requirements and category limits determine how much you can claim."
-      },
-      {
-        "question": "Can I take the assessment in January?",
-        "answer": "Rogerwilco gives 31 December 2026 as the assessment deadline. The January window is for submitting the record and evidence."
+        "question": "Can I start an assessment in January for the 2025/26 cycle?",
+        "answer": "No. January submissions cover evidence of work completed by 31 December 2026."
       }
     ],
-    "sourceSummary": "Rogerwilco supplies the approval numbers and deadlines. MASA confirms the 2025/26 CPD cycle.",
+    "sourceSummary": "Rogerwilco lists the research and submission deadline. MASA confirms that the 2025/26 cycle ended on 31 December 2026.",
     "sourceLinks": [
       {
-        "label": "Rogerwilco’s activity list and questionnaires",
+        "label": "Rogerwilco’s 2025/26 activity list and deadlines",
         "href": "https://www.bizcommunity.com/article/marketers-can-still-earn-cpd-points-from-rogerwilco-as-year-end-deadline-looms-637631a"
       },
       {
@@ -3212,8 +3213,8 @@
         "href": "https://www.marketingsa.co.za/professional-development/"
       }
     ],
-    "ctaHeading": "Find the activity and assessment links",
-    "ctaText": "Check the report year, questionnaire and approval number together in Rogerwilco’s activity list.",
+    "ctaHeading": "Find the original activity list",
+    "ctaText": "Use Rogerwilco’s article to cross-check report years and approval numbers for completed activities.",
     "ctaLabel": "Open Rogerwilco’s list",
     "trustItems": [
       "Free learning material",
@@ -3224,7 +3225,7 @@
       "Issued by Rogerwilco",
       "Hosted by Bizcommunity"
     ],
-    "exitNote": "Complete any assessment with the provider. Submit proof only through your MASA profile."
+    "exitNote": "For a report download, use the report links on the FreeHub guide. Submit proof of eligible completed activities through your MASA profile."
   },
   {
     "resourceId": "tygerberg-free-cricket-games",
@@ -4010,7 +4011,7 @@
     "description": "Durban Tourism lists two free play areas for young children at Bunny Zone in Malvern. Get the Hopewell Road location and check what to ask before a visit.",
     "intro": "Bunny Zone on Hopewell Road in Malvern, Queensburgh, has two play areas for toddlers and young children. Durban Tourism lists both play areas and entrance as free.",
     "accessHeading": "Phone before setting out",
-    "accessNote": "Call 060 320 4877 and ask whether both areas are open on your chosen day. The tourism listing does not confirm a festive timetable.",
+    "accessNote": "Call 060 320 4877 and ask whether both play areas are open on your chosen day. Durban Tourism does not list holiday hours.",
     "steps": [
       "Use the Hopewell Road, Malvern address on Durban Tourism’s venue page. Check the map before arranging a lift.",
       "Tell the venue the ages of the children. Ask about suitable equipment, adult supervision and any restrictions on your date.",
@@ -4036,8 +4037,8 @@
         "answer": "No fixed end date is shown for free play. Check current access with the venue."
       },
       {
-        "question": "Is Bunny Zone open on Christmas Day?",
-        "answer": "FreeHub could not confirm Christmas Day hours. Call the venue before travelling."
+        "question": "Can we visit on a public holiday?",
+        "answer": "The listing gives no public holiday timetable. Confirm opening times with Bunny Zone before travelling."
       }
     ],
     "sourceSummary": "Durban Tourism is the source for the address, contact number and two free play areas. Holiday hours need a direct check.",

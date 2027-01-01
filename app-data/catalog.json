@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "asOfDate": "2027-01-01",
-  "count": 147,
+  "count": 176,
   "counts": {
-    "freeStuff": 49,
-    "resources": 45,
+    "freeStuff": 66,
+    "resources": 62,
     "opportunities": 4,
-    "offers": 98
+    "offers": 110
   },
   "items": [
     {
@@ -330,6 +330,182 @@
       "lastChecked": "2026-12-29"
     },
     {
+      "id": "paarl-free-health-and-wellness-workshops",
+      "kind": "resource",
+      "title": "Free health and wellness workshops in Paarl",
+      "provider": "Free health and wellness workshops in Paarl",
+      "summary": "Winelands Medical Centre advertises free workshops led by healthcare professionals on the last Friday of each month.",
+      "category": "family-support",
+      "categoryLabel": "Community and family support",
+      "officialUrl": "https://winelandsmedicalcentre.co.za/competition-entry-form/",
+      "bestFor": "People who can attend an in-person health education session in Paarl.",
+      "requirements": [
+        "Contact the centre about the topic, start time and whether to reserve a place for the session you want."
+      ],
+      "watchOut": "The same page also hosts a competition form. Use the centre’s workshop WhatsApp link or reception number for attendance enquiries.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "western-cape-education-department-edbuddies-resources-for-grades-1012",
+      "kind": "resource",
+      "title": "EdBuddies resources for Grades 10–12",
+      "provider": "EdBuddies resources for Grades 10–12",
+      "summary": "Free curated FET learning and teaching resources.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://wcedeportal.westerncape.gov.za/edbuddies-fet-phase",
+      "bestFor": "South African FET learners and educators with internet access.",
+      "requirements": [
+        "Open the FET collection and select the subject or resource needed."
+      ],
+      "watchOut": "Free access. Internet or printing may cost extra.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "rhodes-university-family-maths-story-time-and-home-activities",
+      "kind": "resource",
+      "title": "Family Maths Story Time and home activities",
+      "provider": "Family Maths Story Time and home activities",
+      "summary": "Free early-number stories and activities, including English, Afrikaans and isiXhosa versions.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.ru.ac.za/sanc/mathsatschool/resources/families/",
+      "bestFor": "Parents, guardians, carers and young learners in SA.",
+      "requirements": [
+        "Choose a story and language from the Families page and read or print the attached activity."
+      ],
+      "watchOut": "Free downloads. Own data and optional printing.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "studytrust-grad-and-gradnext-student-to-work-guides",
+      "kind": "resource",
+      "title": "GRAD and GRADnext student-to-work guides",
+      "provider": "GRAD and GRADnext student-to-work guides",
+      "summary": "Two free guides on starting tertiary study and moving into work.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/grad/",
+      "bestFor": "South African students, recent graduates and school leavers.",
+      "requirements": [
+        "Choose Get the magazine under GRAD or GRADnext. Use the budgeting, CV and interview sections as relevant."
+      ],
+      "watchOut": "Free access. Data costs may apply.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "capitec-moneyup-academy-free-financial-skills-lessons",
+      "kind": "resource",
+      "title": "MoneyUp Academy free financial skills lessons",
+      "provider": "MoneyUp Academy free financial skills lessons",
+      "summary": "Free self-paced lessons, quizzes and budgeting skills for personal or business finances.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.capitecbank.co.za/rewards/money-up/learning/live-better-academy/",
+      "bestFor": "Local learners using the MoneyUp platform.",
+      "requirements": [
+        "Use Sign up now on the bank’s academy page to create a learning profile."
+      ],
+      "watchOut": "Free learning account. Data may apply.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "office-of-the-tax-ombud-free-sars-service-complaint-review",
+      "kind": "resource",
+      "title": "Free SARS service-complaint review",
+      "provider": "Free SARS service-complaint review",
+      "summary": "Independent and free review of qualifying SARS administration, service or procedural complaints.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://www.taxombud.gov.za/complaints/",
+      "bestFor": "South African taxpayers with a qualifying complaint. Usually use SARS’s internal complaints process first.",
+      "requirements": [
+        "Use the official Complaints page and its guide. Gather the SARS complaint reference and supporting correspondence, then lodge with the Ombud."
+      ],
+      "watchOut": "Free complaint service.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "motor-industry-ombudsman-of-south-africa-motor-industry-dispute-assistance",
+      "kind": "resource",
+      "title": "Motor-industry dispute assistance",
+      "provider": "Motor-industry dispute assistance",
+      "summary": "Independent dispute-resolution service for qualifying vehicle-industry complaints.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://newcomplaints.miosa.co.za/ARF/assistance-request-form.php",
+      "bestFor": "SA consumers with an in-scope automotive dispute.",
+      "requirements": [
+        "Use the ombudsman’s Assistance Request Form and supply the dealer or supplier details and correspondence."
+      ],
+      "watchOut": "Complaint assistance free. Onsite technical inspections may be chargeable.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "legal-aid-south-africa-legal-aid-sa-toll-free-advice-and-callback",
+      "kind": "resource",
+      "title": "Legal Aid SA toll-free advice and callback",
+      "provider": "Legal Aid SA toll-free advice and callback",
+      "summary": "Weekday telephone legal advice or a callback.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://legal-aid.co.za/legal-advice/",
+      "bestFor": "People in South Africa seeking advice. Court representation has separate criteria.",
+      "requirements": [
+        "Call 0800 110 110 on weekdays, preferably between 07:00 and 17:00, or send a Please Call Me to 079 835 7179."
+      ],
+      "watchOut": "Legal Aid SA gives different weekday closing times of 17:00 and 19:00. Call before 17:00. The holiday notice excludes public holidays.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "cipc-iponline-basic-trade-mark-search-without-a-login",
+      "kind": "resource",
+      "title": "Basic trade mark search without a login",
+      "provider": "Basic trade mark search without a login",
+      "summary": "Free self-service search of the trade mark database.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://iponline.cipc.co.za/Trademarks/Search/FreeTMSearchNotice.aspx",
+      "bestFor": "South Africans researching a name or mark before a filing.",
+      "requirements": [
+        "Choose the basic trade mark search that requires no login. Search by keyword, name or trade mark number."
+      ],
+      "watchOut": "The public lookup is free. It does not register a mark or guarantee approval. Formal searches and applications can cost extra.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "central-applications-office-career-self-assessment-quiz",
+      "kind": "resource",
+      "title": "Career self-assessment quiz",
+      "provider": "Career self-assessment quiz",
+      "summary": "Online exercise linking interests and work preferences to career directions.",
+      "category": "school-resources",
+      "categoryLabel": "Free school resources",
+      "officialUrl": "https://www.cao.ac.za/Quiz.aspx",
+      "bestFor": "Prospective South African students exploring fields of study.",
+      "requirements": [
+        "Answer the CAO self-assessment questions and follow the related learning-field links."
+      ],
+      "watchOut": "Free access to the quiz. Applications for courses are separate.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "sanbi-lowveld-botanical-garden-pensioner-tuesdays",
+      "kind": "resource",
+      "title": "Lowveld Botanical Garden pensioner Tuesdays",
+      "provider": "Lowveld Botanical Garden pensioner Tuesdays",
+      "summary": "Free Tuesday entry for pensioners at Lowveld National Botanical Garden.",
+      "category": "family-support",
+      "categoryLabel": "Community and family support",
+      "officialUrl": "https://www.sanbi.org/gardens/lowveld/visitor-information/information/",
+      "bestFor": "Pensioners visiting the Lowveld garden in Mbombela. No numeric age stated on this tariff.",
+      "requirements": [
+        "Visit the Lowveld garden on a Tuesday. Ask the garden about acceptable proof if needed."
+      ],
+      "watchOut": "Free Tuesday admission. Travel and extras separate.",
+      "lastChecked": "2027-01-01"
+    },
+    {
       "id": "university-of-the-witwatersrand-wits-art-museum-free-entry",
       "kind": "resource",
       "title": "Wits Art Museum free entry",
@@ -344,6 +520,70 @@
       ],
       "watchOut": "Free. Donations optional. Travel or parking may cost extra.",
       "lastChecked": "2026-12-18"
+    },
+    {
+      "id": "lourensford-market-free-admission",
+      "kind": "resource",
+      "title": "Lourensford Market free admission",
+      "provider": "Lourensford Market free admission",
+      "summary": "Free market entry in Somerset West.",
+      "category": "entertainment",
+      "categoryLabel": "Free entertainment",
+      "officialUrl": "https://www.lfhm.co.za/faq/",
+      "bestFor": "Visitors during the published summer market season.",
+      "requirements": [
+        "Visit Friday 17:00–22:00 or Saturday/Sunday 11:00–16:00. Check the events calendar for exceptional dates."
+      ],
+      "watchOut": "Free walk-in. Estate parking R30 per vehicle. Drop-off free if exiting within 40 minutes.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "moyaapp-data-free-text-messaging",
+      "kind": "resource",
+      "title": "MoyaApp text messaging when your data runs out",
+      "provider": "MoyaApp text messaging when your data runs out",
+      "summary": "You can keep sending text messages on supported South African networks when you have no data or airtime left.",
+      "category": "consumer-support",
+      "categoryLabel": "Free consumer support",
+      "officialUrl": "https://moya.app/",
+      "bestFor": "SA users on participating networks. Moya currently names MTN, Vodacom, Cell C and Telkom.",
+      "requirements": [
+        "Install MoyaApp over Wi-Fi and check whether your network still supports messaging at zero balance."
+      ],
+      "watchOut": "MoyaApp says it can use your existing data or airtime. Voice and video calls and app updates use ordinary data. Other apps can also use your balance.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "google-skilling-africa-with-google",
+      "kind": "resource",
+      "title": "Skilling Africa with Google",
+      "provider": "Skilling Africa with Google",
+      "summary": "Google offers free short online courses in AI, data analysis, marketing, web development and other digital skills.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://skillingafrica.withgoogle.com/",
+      "bestFor": "Open across Africa, including South Africa, to students, jobseekers, entrepreneurs and other learners.",
+      "requirements": [
+        "Choose a skill on the learning hub. Select Start for free to create an account or log in to continue."
+      ],
+      "watchOut": "Google lists the courses as free. Internet access can cost extra. Check the completion requirements on your chosen course.",
+      "lastChecked": "2027-01-01"
+    },
+    {
+      "id": "kfc-south-africa-rewards-missions",
+      "kind": "resource",
+      "title": "KFC Rewards monthly missions",
+      "provider": "KFC Rewards monthly missions",
+      "summary": "Complete three monthly missions to unlock a choice of eligible food or app rewards.",
+      "category": "rewards",
+      "categoryLabel": "Loyalty and rewards",
+      "officialUrl": "https://order.kfc.co.za/loyalty-rewards",
+      "bestFor": "South African KFC app members; individual rewards depend on the missions offered.",
+      "requirements": [
+        "Open the KFC app, select Rewards and tap Join now. Read the individual mission and reward requirements before ordering."
+      ],
+      "watchOut": "Free to join. Purchases and data can be necessary for some missions.",
+      "lastChecked": "2027-01-01"
     },
     {
       "id": "spinnit-free-ai-courses",
@@ -522,6 +762,22 @@
       "lastChecked": "2026-12-21"
     },
     {
+      "id": "rogerwilco-marketing-reports-cpd",
+      "kind": "resource",
+      "title": "Free Rogerwilco customer experience reports",
+      "provider": "Free Rogerwilco customer experience reports",
+      "summary": "Read the 2025 and 2026 national and township customer experience reports for free. Rogerwilco also lists three episodes of The Lead Creative.",
+      "category": "online-courses",
+      "categoryLabel": "Learning and career resources",
+      "officialUrl": "https://www.bizcommunity.com/article/marketers-can-still-earn-cpd-points-from-rogerwilco-as-year-end-deadline-looms-637631a",
+      "bestFor": "Marketers and students comparing customer experiences across South Africa and its townships.",
+      "requirements": [
+        "Choose a report and give any required download details directly to the provider. You can use the research without claiming professional development credit."
+      ],
+      "watchOut": "The 2025/26 assessment deadline was 31 December 2026. Only eligible members who completed the activity in time can still submit evidence by 15 January 2027.",
+      "lastChecked": "2027-01-01"
+    },
+    {
       "id": "tygerberg-free-cricket-games",
       "kind": "resource",
       "title": "Tygerberg Cricket Club’s four free browser games",
@@ -648,6 +904,22 @@
       ],
       "watchOut": "Budget for travel, food and any extras. Paid events have their own tickets. Formal functions require booking. No braais, open fires or ball games.",
       "lastChecked": "2026-12-24"
+    },
+    {
+      "id": "bunny-zone-malvern-free-play",
+      "kind": "resource",
+      "title": "Bunny Zone in Malvern with two free play areas",
+      "provider": "Bunny Zone in Malvern with two free play areas",
+      "summary": "Durban Tourism lists no entrance fee and two free play areas at Bunny Zone on Hopewell Road.",
+      "category": "family-support",
+      "categoryLabel": "Free family outings and public services",
+      "officialUrl": "https://visitdurban.travel/space/bunny-zone",
+      "bestFor": "Parents and carers with toddlers and young children near Malvern, Queensburgh.",
+      "requirements": [
+        "Confirm opening times and access with the venue on 060 320 4877 before you travel. Plan to accompany the children."
+      ],
+      "watchOut": "Call ahead for public holiday hours. Allow for travel and ask about prices before ordering food or choosing extras.",
+      "lastChecked": "2027-01-01"
     },
     {
       "id": "south-africa-printable-calendars-2027",
@@ -802,6 +1074,42 @@
       ],
       "watchOut": "Availability and provider approval can change.",
       "lastChecked": "2026-12-28"
+    },
+    {
+      "id": "zeitz-mocaa-african-citizen-onsite-rate",
+      "kind": "deal",
+      "title": "Zeitz MOCAA R199 onsite tickets for African citizens",
+      "provider": "Zeitz MOCAA",
+      "summary": "African citizens presenting a South African ID or African passport can pay R199 in person at Zeitz MOCAA in Cape Town. A general adult ticket online costs R350.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://zeitzmocaa.museum/plan-your-visit/",
+      "termsUrl": "https://zeitzmocaa.museum/plan-your-visit/",
+      "requirements": [
+        "Buy at the museum at the V&A Waterfront with a South African ID or African passport. No end date is listed for the R199 rate. Check free entry first for Wednesday arrivals from 10:00 to 13:00 or a visit in your birthday month. The museum announced a closure for 1 January 2027. Check opening hours before travelling."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "kirstenbosch-south-african-senior-free-tuesday",
+      "kind": "deal",
+      "title": "Free Tuesdays at Kirstenbosch for South African residents over 60",
+      "provider": "Kirstenbosch",
+      "summary": "South African residents over the age of 60 can enter Kirstenbosch National Botanical Garden free on Tuesdays, except public holidays. Bring your ID.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
+      "termsUrl": "https://www.sanbi.org/gardens/kirstenboch/visitor-information/information/",
+      "requirements": [
+        "The 2026/27 garden tariff lists R110 ordinary adult admission for South African residents. Take identification and proof of residency. The concession covers ordinary garden entry. Budget separately for transport, services and ticketed events."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
     },
     {
       "id": "best-before-farmgirl-baked-beans-410g",
@@ -979,6 +1287,25 @@
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-pensioner-special-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo pensioner tickets from R99 on Wednesdays",
+      "provider": "The Galileo",
+      "summary": "South Africans aged 60 or older can get a Warm & Comfy ticket for R99 on eligible Wednesdays or R155 on other qualifying dates. The price includes the movie, a backrest and a blanket.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/pensioner-special/",
+      "termsUrl": "https://thegalileo.co.za/pensioner-special/",
+      "requirements": [
+        "Book the Pensioner Ticket on Webtickets with a valid South African ID number. Bring your ID to the ticket station. The season ends on 15 May 2027. Travel and refreshments are extra. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
       "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
@@ -1358,6 +1685,98 @@
       "termsUrl": "https://looters.co.za/collection-delivery/",
       "requirements": [
         "The price covers one pack. Account requirements were not tested. No coupon, membership or minimum basket was shown for this price. Rewards are excluded. Confirm the batch date and the final total before paying."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "discovery-vitality-ster-kinekor-movies",
+      "kind": "deal",
+      "title": "Vitality at Ster-Kinekor – save 50% or 25% on movie tickets",
+      "provider": "Discovery Vitality",
+      "summary": "Eligible members save 50% on qualifying 2D, 3D and Cinema Nouveau tickets. The 25% discount covers Cine Prestige, NT Live and IMAX, plus APEX at Ster-Kinekor Tyger Valley. Separate children’s rules apply.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.discovery.co.za/vitality/ster-kinekor",
+      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/sk-benefit-guide.pdf",
+      "requirements": [
+        "Monthly Vitality fees apply. Activate the benefit and use your Vitality Ster-Kinekor card. One discounted viewing per movie. No stacking with SK CLUB or other discounts. Qualifying Vitality Health child dependants aged 2 to 17 can watch selected 2D and 3D films before 19:00 at participating cinemas at no ticket cost after the annual Kids Vitality Health Review. Vitality Active excludes the children’s benefit. Extras such as 3D glasses cost more."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "discovery-vitality-padel-discount",
+      "kind": "deal",
+      "title": "Save 20% on qualifying padel bookings with Discovery Vitality",
+      "provider": "Discovery Vitality",
+      "summary": "Activate the benefit and book through Playtomic at a Discovery Vitality network court. Save 20% on your share or on up to 15 whole-court bookings a year.",
+      "category": "sports-outdoors",
+      "categoryLabel": "Sports & Outdoors",
+      "officialUrl": "https://www.discovery.co.za/vitality/discovery-padel-benefit",
+      "termsUrl": "https://www.discovery.co.za/wcm/discoverycoza/assets/vitality/benefit-guides/padel-benefit-guide.pdf",
+      "requirements": [
+        "Age 18 or over with active Vitality Health, Vitality Active or Vitality Money membership. No benefit activation fee. Court and service charges apply. Service fees are excluded from the discount. You cannot combine offers. The whole-court allowance includes unused bookings. Under Pay Your Part, the person booking is responsible for non-members’ unpaid shares after 48 hours."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-student-special-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo student tickets from R99 on Thursdays",
+      "provider": "The Galileo",
+      "summary": "Eligible tertiary students can book a Warm & Comfy ticket for R99 on qualifying Thursdays or R155 at other eligible screenings. Admission, a backrest and a blanket are included.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/student-special/",
+      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
+      "requirements": [
+        "Use a valid Varsity Vibe code and bring your current student card. Each code covers one student ticket per show. The season ends on 15 May 2027. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "galileo-season-pass-2026-2027",
+      "kind": "deal",
+      "title": "The Galileo season pass gives you six tickets for R900",
+      "provider": "The Galileo",
+      "summary": "Pay R900 upfront for six Warm & Comfy credits. Use them together or across eligible screenings by 15 May 2027. Redeeming all six brings the price down to R150 a ticket.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://thegalileo.co.za/season-pass-special/",
+      "termsUrl": "https://thegalileo.co.za/terms-and-conditions/",
+      "requirements": [
+        "Buy and redeem through your Webtickets profile. Each ticket includes admission, a backrest and a blanket. Unused credits expire without a refund or rollover. Check availability before travelling. Special shows including themed screenings, Royale and live rugby are excluded unless Galileo specifies otherwise."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-05-15",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "smart-shopper-oliver-montecasino-2027",
+      "kind": "deal",
+      "title": "Smart Shopper members save R120 on selected OLIVER! seats",
+      "provider": "Pick n Pay Smart Shopper",
+      "summary": "Pick n Pay Smart Shopper members can save R120 on top-price seats for three OLIVER! performances at The Teatro, Montecasino in Johannesburg on 3 and 4 February 2027.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://www.webtickets.co.za/V2/loyaltypartner.aspx?program=smartshopper",
+      "termsUrl": "https://www.webtickets.co.za/V2/event.aspx?itemid=1591066786",
+      "requirements": [
+        "Open the Smart Shopper offers on Webtickets, choose OLIVER! (JHB) and follow the membership validation link for your performance. The top advertised price is R620. Check the actual seat price, fees and availability before paying. No booking cut-off is stated. No children under three or babies in arms. Recommended for ages seven and up."
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2027-01-01",
@@ -1778,6 +2197,44 @@
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "expiresAt": "2027-03-01",
       "lastChecked": "2026-12-23",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "aesthetic-x-family-photoshoot-cape-town",
+      "kind": "deal",
+      "title": "R299 Aesthetic X family photoshoot for up to six people",
+      "provider": "Daddy’s Deals",
+      "summary": "Book an hour with Aesthetic X Photography in Helderberg or at Stellenbosch Eden Forest. The voucher includes 50 to 100 edited digital images. Confirm the exact spot and any travel charge first.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/1-hour-on-location-family-photoshoot-for-up-to-six-people/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "Buyers must be 18 or older. Book with the photographer using the code sent to your registered email. Use by 31 March 2027, subject to weather and availability. Limit one voucher per person and transaction. Give at least 24 hours’ notice to cancel and check the refund conditions before booking. Ask about R100 per extra person, R100 per extra hour and R200 to R350 for other locations. Prints and albums cost extra."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "ontours-atlantis-dunes-quad-biking-for-two",
+      "kind": "deal",
+      "title": "Atlantis Dunes quad biking for two costs R1,599 with permits",
+      "provider": "Daddy’s Deals",
+      "summary": "The OnTours voucher costs R999. Add two compulsory R300 permits for a total of R1,599 before transport. The first eligible date for the 50-minute ride is 6 January 2027.",
+      "category": "entertainment",
+      "categoryLabel": "Entertainment",
+      "officialUrl": "https://daddysdeals.co.za/deals/cape-town/vouchers/50-minute-quad-bike-experience-for-2-people-atlantis-dunes/",
+      "termsUrl": "https://daddysdeals.co.za/terms-conditions/",
+      "requirements": [
+        "Buyers must be 18 or older. Book with OnTours on WhatsApp using the code sent to your registered email. Buy both permits before riding. The blackout runs through 5 January 2027. Use at Atlantis Dunes from 6 January to 31 March 2027, subject to weather and availability. Limit two vouchers per person and transaction. The operator says the ride is unsuitable for children under four. Confirm driver and passenger requirements. Give 72 hours’ notice to cancel and check the refund conditions before booking."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-03-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
@@ -2305,6 +2762,25 @@
       "isSponsored": false
     },
     {
+      "id": "esjay-giba-gorge-5km-2027",
+      "kind": "deal",
+      "title": "Esjay Giba Gorge 5 km entry includes a T-shirt and 20% off shorts",
+      "provider": "Esjay Sportswear",
+      "summary": "The entry form lists R220 for the 5 km run or walk at Giba Gorge on 30 January 2027. Paid entry includes an event T-shirt and 20% off one pair of Esjay loose shorts or short tights.",
+      "category": "sports-outdoors",
+      "categoryLabel": "Sports & Outdoors",
+      "officialUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
+      "termsUrl": "https://www.naat.co.za/event.php?event=Get%20Your%20Shorts%20On%20-%20Esjay%205km%20Run/Walk&id=27",
+      "requirements": [
+        "The R190 early rate ended on 31 December. The flyer and introduction still show it, but the entry form now lists R220. Check the total before paying. Entries close at noon on 29 January 2027. Start at 08:00 on 30 January in KwaZulu-Natal. All paces welcome. Allow for travel. Choose your ladies’ T-shirt size from XS to XXL. Ask the organiser about age limits and how and when to claim the clothing discount."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-29",
+      "lastChecked": "2027-01-01",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
       "id": "majesty-first-order-10-off",
       "kind": "coupon",
       "title": "10% off your first Majesty South Africa fragrance order",
@@ -2338,6 +2814,25 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2026-12-30",
+      "isAffiliate": false,
+      "isSponsored": false
+    },
+    {
+      "id": "crazy-plastics-buy-one-get-one-free-december-2026",
+      "kind": "deal",
+      "title": "Crazy Plastics buy one, get one free on marked products",
+      "provider": "Crazy Plastics",
+      "summary": "Buy one marked product and get a second qualifying item free at Crazy Plastics stores nationwide through 31 January 2027. The selection varies by store and stock can run out.",
+      "category": "home-garden",
+      "categoryLabel": "Home & Garden",
+      "officialUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
+      "termsUrl": "https://www.crazyplastics.co.za/buy-one-get-one-free",
+      "requirements": [
+        "Look for the promotion signs in store and confirm that your two items qualify together. Crazy Plastics does not say whether you can mix products. Check that one item rings up free before paying. For two qualifying items priced at R60 each, you would pay R60 for the pair."
+      ],
+      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
+      "expiresAt": "2027-01-31",
+      "lastChecked": "2027-01-01",
       "isAffiliate": false,
       "isSponsored": false
     },
