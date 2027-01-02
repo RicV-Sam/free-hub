@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "asOfDate": "2027-01-01",
-  "count": 176,
+  "asOfDate": "2027-01-02",
+  "count": 172,
   "counts": {
-    "freeStuff": 66,
-    "resources": 62,
+    "freeStuff": 65,
+    "resources": 61,
     "opportunities": 4,
-    "offers": 110
+    "offers": 107
   },
   "items": [
     {
@@ -232,22 +232,6 @@
       ],
       "watchOut": "Do not touch displays unless interactive, disturb visitors, bring weapons or enter while intoxicated. Eating/drinking is limited to designated areas. Flash photography needs prior written consent; publishing photographs or videos also needs the director's prior written consent. The Kwa-Zuzulwazi Centre is temporarily closed and excluded. Research-collection visits have separate booking and permission conditions.",
       "lastChecked": "2026-12-24"
-    },
-    {
-      "id": "stellenbosch-ai-literacy-access",
-      "kind": "resource",
-      "title": "Free AI Literacy Learning for SU Staff and Students",
-      "provider": "Free AI Literacy Learning for SU Staff and Students",
-      "summary": "Stellenbosch University lists two free, self-paced courses for eligible SU users. AI Literacy for All takes about four hours. The Certificate in AI for Higher Education takes about 20 hours.",
-      "category": "online-courses",
-      "categoryLabel": "Free online courses",
-      "officialUrl": "https://www.su.ac.za/en/staff/services/teaching/learning-technologies/short-courses-upskilling-learning-units-ulus",
-      "bestFor": "Stellenbosch University staff and students using an @sun.ac.za email address",
-      "requirements": [
-        "SU staff and students need an @sun.ac.za email address. Check which course is open to your group. Open the official SU short courses page and choose the course for your group. Use the registration link for that course and your @sun.ac.za email address. Allow 24–48 business hours for access. SU lists about 90 days to complete the course after access is granted."
-      ],
-      "watchOut": "SU lists student enrolment for AI Literacy for All through 2026. It has not confirmed a 2027 intake on this page. Check the current registration dates before applying. You need a device and internet access.",
-      "lastChecked": "2026-12-31"
     },
     {
       "id": "dreamweaver-wallpaper-samples",
@@ -1780,60 +1764,6 @@
       ],
       "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
       "lastChecked": "2027-01-01",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "cape-piano-competition-event-pass-2027",
-      "kind": "deal",
-      "title": "Cape Piano 2027 event pass saves R850 on the full series",
-      "provider": "Cape Town International Piano Competition",
-      "summary": "Webtickets lists a R2,000 pass with allocated VIP seating for the Cape Town International Piano Competition from 7 to 17 March 2027 in Cape Town and Stellenbosch.",
-      "category": "entertainment",
-      "categoryLabel": "Entertainment",
-      "officialUrl": "https://www.webtickets.co.za/v2/event.aspx?itemid=1608814380",
-      "termsUrl": "https://www.webtickets.co.za/v2/Client.aspx?clientcode=CapePianoCompetition",
-      "requirements": [
-        "The pass covers rounds one and two, the semi-finals and both finals evenings. Collect the pass on arrival on the first day. Check dates, venues, fees and remaining availability before paying. The organiser gives no separate booking cut-off."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-19",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "capitec-connect-phone-5gb-each-month",
-      "kind": "deal",
-      "title": "Capitec Connect phones with 5GB a month for 12 months",
-      "provider": "Capitec Connect",
-      "summary": "Buy a qualifying phone in the Capitec app or at a participating branch and link your Connect SIM to your Main Account. Each monthly 5GB allocation lasts 30 days.",
-      "category": "mobile-data",
-      "categoryLabel": "Mobile & Data",
-      "officialUrl": "https://www.capitecbank.co.za/personal/connect/devices/",
-      "termsUrl": "https://www.capitecbank.co.za/globalassets/connect/capitec-connect-terms-and-conditions-2025.pdf",
-      "requirements": [
-        "Handset purchase required. Prices and stock vary by device. Confirm the model and data benefit before paying and use an active RICA-registered Connect SIM. The offer page gives no fixed end date. A SIM purchase on its own does not qualify."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-20",
-      "isAffiliate": false,
-      "isSponsored": false
-    },
-    {
-      "id": "leroy-merlin-price-match-and-delivery",
-      "kind": "deal",
-      "title": "Leroy Merlin in-store price match and R4,000 delivery threshold",
-      "provider": "Leroy Merlin",
-      "summary": "Show a lower promotional price for the identical item before paying in store. If you also need delivery, check the final basket after discounts against the R4,000 standard delivery threshold.",
-      "category": "home-garden",
-      "categoryLabel": "Home & Garden",
-      "officialUrl": "https://leroymerlin.co.za/price-match",
-      "termsUrl": "https://leroymerlin.co.za/terms-and-conditions",
-      "requirements": [
-        "Bring a current advert, catalogue or link from an authorised South African retailer with the item in stock. The store verifies the claim before purchase. No stacking with other discounts. Delivery eligibility depends on the products, seller and address. No fixed closing date is given."
-      ],
-      "watchOut": "Confirm the current price, availability and terms with the provider before buying.",
-      "lastChecked": "2026-12-20",
       "isAffiliate": false,
       "isSponsored": false
     },
